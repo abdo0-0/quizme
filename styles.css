@@ -2565,10 +2565,9 @@ a.mode:active { transform: scale(.996); }
 .mepill__chev { inline-size: 13px; block-size: 13px; flex: 0 0 auto; opacity: .6; }
 .mepill:hover { border-color: var(--accent-ring); color: var(--accent-ink); }
 
-/* on a phone there is exactly one route to the contacts: the floating button */
-@media (max-width: 880px) {
-  body .topbar .id { display: none; }
-}
+/* one route to the contacts, and it lives down the page with the support block.
+   the bar keeps the signed-in person's own avatar and name, nothing else. */
+body .topbar .id { display: none !important; }
 
 .mepage { display: block; }
 
