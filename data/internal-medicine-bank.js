@@ -46,6 +46,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 40
  },
  {
+  "id": "med-diabetes-025",
+  "difficulty": "hard",
+  "q": "Which insulin has a flat action without a peak?",
+  "options": [
+   "NPH",
+   "Regular insulin",
+   "Lispro",
+   "Glargine, with an onset of 1 to 3 hours and a duration of 18-24 hours"
+  ],
+  "answer": 3,
+  "why_ar": "الجلارجين مفعوله مستوي من غير peak، وبيبدأ بعد 1-3 ساعات ويفضل 18-24 ساعة.",
+  "why_en": "Glargine has a flat action without a peak, an onset of 1-3 hours and a duration of 18-24 hours.",
+  "page": 86
+ },
+ {
+  "id": "med-hepatitis-020",
+  "difficulty": "hard",
+  "q": "In which situations does fulminant hepatitis occur most frequently?",
+  "options": [
+   "Hepatitis A in children",
+   "Hepatitis B and D co-infection and pregnant women with hepatitis E",
+   "Hepatitis C in adults",
+   "Hepatitis E in men"
+  ],
+  "answer": 1,
+  "why_ar": "الالتهاب الخاطف بيحصل أكتر في العدوى المزدوجة B و D (2-20%) وفي الحوامل المصابات بفيروس E.",
+  "why_en": "Fulminant hepatitis occurs more frequently with hepatitis B and D co-infection and in pregnant women with hepatitis E.",
+  "page": 103
+ },
+ {
   "id": "med-rheumatic-fever-027",
   "difficulty": "hard",
   "q": "Which drugs does the book mention as beneficial for Sydenham chorea?",
@@ -76,6 +106,66 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 15
  },
  {
+  "id": "med-lipid-disorders-013",
+  "difficulty": "medium",
+  "q": "From what age and how often does the book advise lipid testing?",
+  "options": [
+   "Every year from age 40",
+   "Only if there is chest pain",
+   "Once at age 50",
+   "At least once every five years starting at age 20"
+  ],
+  "answer": 3,
+  "why_ar": "الكتاب بينصح بفحص الدهون مرة كل 5 سنين على الأقل بدءاً من سن 20، وفحص الأطفال المعرضين للخطر.",
+  "why_en": "Lipids should be checked at least once every five years starting at age 20, with screening for at-risk children.",
+  "page": 95
+ },
+ {
+  "id": "med-rheumatology-022",
+  "difficulty": "medium",
+  "q": "What is the female to male ratio in systemic lupus erythematosus?",
+  "options": [
+   "About 1 to 5",
+   "About 2 to 1 in older men",
+   "About 9 to 1, typically women of child-bearing age",
+   "About 1 to 1"
+  ],
+  "answer": 2,
+  "why_ar": "الإناث للذكور حوالي 9:1، وغالباً نساء في سن الإنجاب، والانتشار حوالي 0.2%.",
+  "why_en": "The female to male ratio is about 9 to 1, typically in women of child-bearing age.",
+  "page": 64
+ },
+ {
+  "id": "med-lipid-disorders-010",
+  "difficulty": "hard",
+  "q": "What is the main mechanism of hypercholesterolaemia in familial hypercholesterolaemia?",
+  "options": [
+   "Increased bile acid loss",
+   "Excess chylomicron formation",
+   "Reduced LDL receptor expression or activity, so hepatic LDL clearance falls",
+   "Overproduction of HDL"
+  ],
+  "answer": 2,
+  "why_ar": "الميكانيزم: قلة تعبير أو نشاط مستقبلات الـ LDL، فالكبد بيشيل كوليسترول أقل من الدم.",
+  "why_en": "Reduced LDL receptor expression or activity diminishes hepatic LDL clearance from plasma.",
+  "page": 94
+ },
+ {
+  "id": "med-cns-infections-006",
+  "difficulty": "medium",
+  "q": "In what percentage of bacterial meningitis do seizures occur?",
+  "options": [
+   "20% to 40%",
+   "Always",
+   "1% to 5%",
+   "60% to 80%"
+  ],
+  "answer": 0,
+  "why_ar": "التشنجات بتحصل في 20-40% من الحالات.",
+  "why_en": "Seizures occur in 20-40% of patients.",
+  "page": 67
+ },
+ {
   "id": "med-chronic-kidney-disease-003",
   "difficulty": "hard",
   "q": "Why is the CKD-EPI equation preferred over MDRD for estimating GFR?",
@@ -89,6 +179,66 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ CKD-EPI أفضل من الـ MDRD لأنه أقل عرضة لتقليل قيمة الـ GFR لما تكون طبيعية، ومعادلات cystatin-C أدق من الكرياتينين.",
   "why_en": "CKD-EPI is less likely than MDRD to underestimate GFR at normal values, and cystatin-C based formulae perform better still.",
   "page": 52
+ },
+ {
+  "id": "med-rheumatology-005",
+  "difficulty": "hard",
+  "q": "Which eye complication is listed in rheumatoid arthritis?",
+  "options": [
+   "Episcleritis, scleritis, scleromalacia and keratoconjunctivitis sicca",
+   "Acute angle closure glaucoma",
+   "Cataract only",
+   "Retinal detachment"
+  ],
+  "answer": 0,
+  "why_ar": "من مضاعفات العين في الـ RA: episcleritis، scleritis، scleromalacia، وجفاف الملتحمة والقرنية.",
+  "why_en": "Eye involvement includes episcleritis, scleritis, scleromalacia and keratoconjunctivitis sicca.",
+  "page": 63
+ },
+ {
+  "id": "med-typhoid-brucellosis-014",
+  "difficulty": "hard",
+  "q": "Which description fits the fever of acute brucellosis?",
+  "options": [
+   "A single spike with immediate drop",
+   "A step-ladder rise over one week",
+   "A fever that never exceeds 37.5 degrees",
+   "Undulant fever over 7 to 10 days, continuous or intermittent"
+  ],
+  "answer": 3,
+  "why_ar": "حمى البروسيلا متموجة (undulant) على 7-10 أيام، وممكن تكون مستمرة أو متقطعة، مع عرق ليلي وتعرق وألم عضلي وصداع وتضخم كبد وطحال.",
+  "why_en": "Acute brucellosis gives undulant fever over 7-10 days, continuous or intermittent.",
+  "page": 78
+ },
+ {
+  "id": "med-tuberculosis-022",
+  "difficulty": "medium",
+  "q": "Which side effects are listed for pyrazinamide?",
+  "options": [
+   "Optic neuritis and rash",
+   "Deafness and vertigo",
+   "Hepatotoxicity and hyperuricaemia",
+   "Orange-red urine and thrombocytopenia"
+  ],
+  "answer": 2,
+  "why_ar": "البيرازيناميد بجرعة 15-30 مجم/كجم بيسمو الكبد ويرفع حمض اليوريك.",
+  "why_en": "Pyrazinamide at 15-30 mg/kg daily is hepatotoxic and raises uric acid.",
+  "page": 74
+ },
+ {
+  "id": "med-hepatitis-018",
+  "difficulty": "hard",
+  "q": "How quickly does acute liver failure develop, according to the book?",
+  "options": [
+   "Within 30 days",
+   "Over 2 years",
+   "Within 48 to 72 hours",
+   "Over 6 months"
+  ],
+  "answer": 2,
+  "why_ar": "الفشل الكبدي الحاد بيحصل في خلال 48-72 ساعة، وغالباً لسبب غير الكحول، أما المزمن فبياخد وقت طويل.",
+  "why_en": "Acute liver failure happens within 48-72 hours and is generally caused by something other than alcohol.",
+  "page": 101
  },
  {
   "id": "med-hypertension-005",
@@ -121,6 +271,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 13
  },
  {
+  "id": "med-lipid-disorders-003",
+  "difficulty": "easy",
+  "q": "Which lipoprotein is called the bad cholesterol?",
+  "options": [
+   "High-density lipoprotein",
+   "Intermediate-density lipoprotein",
+   "Chylomicrons",
+   "Low-density lipoprotein"
+  ],
+  "answer": 3,
+  "why_ar": "الـ LDL بينقل الكوليسترول من الكبد للخلايا، وبيتسمى الكوليسترول الضار. الـ HDL هو النافع.",
+  "why_en": "LDL carries cholesterol from the liver to the cells and is called the bad cholesterol.",
+  "page": 94
+ },
+ {
+  "id": "med-diabetes-032",
+  "difficulty": "medium",
+  "q": "Which side effects are listed for GLP-1 analogues such as exenatide and liraglutide?",
+  "options": [
+   "Hypoglycaemia and weight gain",
+   "Optic neuritis",
+   "Nausea, vomiting, diarrhoea, headache and dizziness, with caution in pancreatitis",
+   "Oedema and heart failure"
+  ],
+  "answer": 2,
+  "why_ar": "الـ GLP-1 analogues: غثيان وقيء وإسهال وصداع ودوخة، مع حذر في التهاب البنكرياس.",
+  "why_en": "GLP-1 analogues cause nausea, vomiting, diarrhoea, headache and dizziness, with caution in pancreatitis.",
+  "page": 88
+ },
+ {
   "id": "med-chronic-kidney-disease-001",
   "difficulty": "easy",
   "q": "Chronic kidney disease is defined as a reduced GFR below 60 and/or kidney damage lasting at least:",
@@ -151,6 +331,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 59
  },
  {
+  "id": "med-typhoid-brucellosis-013",
+  "difficulty": "easy",
+  "q": "Which groups are most exposed to brucellosis?",
+  "options": [
+   "Farmers, butchers and veterinarians",
+   "Patients on dialysis",
+   "Teachers and office workers",
+   "Children in day care"
+  ],
+  "answer": 0,
+  "why_ar": "الأكثر عرضة: الفلاحين والجزارين والأطباء البيطريين، عن طريق التلامس المباشر أو شرب لبن غير مبستر.",
+  "why_en": "Farmers, butchers and veterinarians are most exposed through direct contact or unpasteurised milk.",
+  "page": 78
+ },
+ {
   "id": "med-ischemic-heart-disease-020",
   "difficulty": "medium",
   "q": "The definition of acute coronary syndrome is based on:",
@@ -164,6 +359,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ ACS بيتعرف من التاريخ المرضي للألم بخصائص الإقفار، مش من الإنزيمات أو الأنجيوجرافي.",
   "why_en": "ACS is based on a history of chest pain with features suggestive of ischemic disease, not on enzyme or angiography results.",
   "page": 28
+ },
+ {
+  "id": "med-hepatitis-013",
+  "difficulty": "medium",
+  "q": "Which group is typically affected by autoimmune hepatitis?",
+  "options": [
+   "Elderly men",
+   "Young females",
+   "Children under 2 years",
+   "Pregnant women only"
+  ],
+  "answer": 1,
+  "why_ar": "الالتهاب الكبدي المناعي غالباً بيصيب الإناث الصغيرات، وممكن يبقى معاه أعراض مناعة ذاتية تانية.",
+  "why_en": "Autoimmune hepatitis usually affects young females.",
+  "page": 100
+ },
+ {
+  "id": "med-hepatitis-004",
+  "difficulty": "hard",
+  "q": "In adults, what proportion of hepatitis B infections become chronic?",
+  "options": [
+   "All of them",
+   "About 50%",
+   "Less than 5%, while infection in infants and children often becomes chronic",
+   "About 80%"
+  ],
+  "answer": 2,
+  "why_ar": "في الكبار أقل من 5% بيتحول لمزمن، لكن في الرضع والأطفال العدوى غالباً بتتحول لمزمن. أما فيروس C فأغلب حالاته بتتحول لمزمن.",
+  "why_en": "In adults less than 5% become chronic, while infection in infants and children often does.",
+  "page": 98
  },
  {
   "id": "med-asthma-001",
@@ -194,6 +419,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الجراحة في الـ COPD: استئصال الـ bullae (bullectomy) أو زراعة الرئة.",
   "why_en": "The surgical options listed are bullectomy and lung transplantation.",
   "page": 60
+ },
+ {
+  "id": "med-hepatitis-002",
+  "difficulty": "easy",
+  "q": "Which hepatitis viruses are transmitted by the faeco-oral route and do not cause chronic disease?",
+  "options": [
+   "Hepatitis A and E",
+   "Hepatitis C and D",
+   "Hepatitis B and C",
+   "Hepatitis B and D"
+  ],
+  "answer": 0,
+  "why_ar": "A و E بينتقلوا فموي-برازي، وأكثر في الدول النامية، وبيشتفوا لوحدهم من غير ما يتحولوا لمزمن.",
+  "why_en": "Hepatitis A and E are faeco-orally transmitted, more common in developing countries, and self limiting.",
+  "page": 98
+ },
+ {
+  "id": "med-tuberculosis-007",
+  "difficulty": "medium",
+  "q": "Which early symptoms of post-primary pulmonary tuberculosis are listed?",
+  "options": [
+   "Chest pain on breathing only",
+   "Ankle edema and jaundice",
+   "Fever, night sweating, weight loss, anorexia, malaise and weakness",
+   "Sudden massive hemoptysis with no other symptoms"
+  ],
+  "answer": 2,
+  "why_ar": "الأعراض المبكرة: حرارة، عرق ليلي، نقص وزن، فقدان شهية، وهن وضعف، ومعاها كحة وبلغم مخاطي صديدي مع خطوط دم.",
+  "why_en": "Early symptoms are fever, night sweating, weight loss, anorexia, malaise and weakness.",
+  "page": 72
  },
  {
   "id": "med-ischemic-heart-disease-033",
@@ -256,6 +511,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 49
  },
  {
+  "id": "med-tuberculosis-014",
+  "difficulty": "medium",
+  "q": "Which cranial nerve involvement is emphasised in tuberculous meningitis?",
+  "options": [
+   "The accessory nerve",
+   "The facial nerve only",
+   "The ocular nerve",
+   "The hypoglossal nerve"
+  ],
+  "answer": 2,
+  "why_ar": "السل السحائي بيلحق العصب البصري خصوصاً، والسائل النخاعي بيبان فيه ارتفاع الخلايا الليمفاوية.",
+  "why_en": "Cranial nerve involvement in tuberculous meningitis particularly affects the ocular nerve.",
+  "page": 73
+ },
+ {
   "id": "med-hypertension-007",
   "difficulty": "hard",
   "q": "For an accurate reading, the cuff bladder length should be:",
@@ -269,6 +539,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "طول الـ bladder لازم يكون 80% على الأقل من محيط الذراع، والقياس على ذراع مكشوفة بدون قماش.",
   "why_en": "The bladder should be at least 80% of the arm circumference, on a bare arm.",
   "page": 37
+ },
+ {
+  "id": "med-tuberculosis-008",
+  "difficulty": "hard",
+  "q": "What causes massive haemoptysis in pulmonary tuberculosis?",
+  "options": [
+   "A bleeding peptic ulcer",
+   "Pulmonary embolism",
+   "Erosion of a vessel in the wall of a cavity",
+   "Rupture of a bulla"
+  ],
+  "answer": 2,
+  "why_ar": "الـ hemoptysis الغزير بيحصل من تآكل وعاء دموي في جدار الكهف (cavity).",
+  "why_en": "Massive haemoptysis follows erosion of a vessel in the wall of the cavity.",
+  "page": 72
+ },
+ {
+  "id": "med-cns-infections-002",
+  "difficulty": "medium",
+  "q": "Which predisposing factors for bacterial meningitis are listed in the book?",
+  "options": [
+   "Otitis media, sinusitis or pneumonia, asplenia, alcoholism, diabetes and head trauma with CSF leak",
+   "Smoking and obesity",
+   "Hypothyroidism and anemia",
+   "Chronic kidney disease and gout"
+  ],
+  "answer": 0,
+  "why_ar": "عوامل الاستعداد: عدوى في الأذن أو الجيوب أو الرئة، استئصال الطحال، الإدمان، السكري، وإصابة الرأس مع تسريب سائل النخاع.",
+  "why_en": "Predisposing factors are ear, sinus or lung infection, asplenia, alcoholism, diabetes and head trauma with CSF leak.",
+  "page": 67
  },
  {
   "id": "med-pneumonia-018",
@@ -316,6 +616,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 18
  },
  {
+  "id": "med-hepatitis-001",
+  "difficulty": "easy",
+  "q": "Hepatitis is classified as chronic when it lasts longer than:",
+  "options": [
+   "2 weeks",
+   "5 years",
+   "6 months",
+   "1 year"
+  ],
+  "answer": 2,
+  "why_ar": "الالتهاب الكبدي حاد لو اتحل في خلال 6 شهور، ومزمن لو زاد عن كده.",
+  "why_en": "Hepatitis is acute if it resolves within six months and chronic if it lasts longer.",
+  "page": 97
+ },
+ {
   "id": "med-ischemic-heart-disease-002",
   "difficulty": "medium",
   "q": "A family history counts as a significant risk factor for CAD when the affected relatives are:",
@@ -331,6 +646,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 24
  },
  {
+  "id": "med-typhoid-brucellosis-012",
+  "difficulty": "medium",
+  "q": "Which Brucella species is described as the main cause of brucellosis in Egypt?",
+  "options": [
+   "Brucella abortus, from cattle",
+   "Brucella melitensis, from goats and sheep",
+   "Brucella suis, from pigs",
+   "Brucella canis, from dogs"
+  ],
+  "answer": 1,
+  "why_ar": "B. melitensis من الماعز والأغنام وهو السبب الرئيسي في مصر، و B. abortus من البقر، و B. suis من الخنزير.",
+  "why_en": "B. melitensis from goats and sheep is the main cause in Egypt.",
+  "page": 78
+ },
+ {
   "id": "med-infective-endocarditis-007",
   "difficulty": "hard",
   "q": "Which organism is given as an example of a rickettsial cause of endocarditis?",
@@ -344,6 +674,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ rickettsial infections زي Q fever (Coxiella burnetii) مذكورة كسبب.",
   "why_en": "Rickettsial infections such as Q fever are listed among the causes.",
   "page": 10
+ },
+ {
+  "id": "med-cns-infections-019",
+  "difficulty": "hard",
+  "q": "How long is acyclovir given for confirmed viral encephalitis, and which drug is used for CMV encephalitis?",
+  "options": [
+   "21 days of acyclovir, with foscarnet for CMV",
+   "7 days of acyclovir, with ribavirin for CMV",
+   "14 days of acyclovir, with ganciclovir for CMV",
+   "5 days of acyclovir, with amantadine for CMV"
+  ],
+  "answer": 2,
+  "why_ar": "الـ encephalitis المؤكد بياخد أسيكلوفير 14 يوم، والـ CMV بيتعالج بالجانيسيكلوفير، والريبافيرين ممكن يفيد في الأربوفيروسات.",
+  "why_en": "Confirmed encephalitis receives 14 days of acyclovir, and CMV encephalitis is treated with ganciclovir.",
+  "page": 70
  },
  {
   "id": "med-rheumatic-fever-017",
@@ -376,6 +721,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 21
  },
  {
+  "id": "med-cns-infections-001",
+  "difficulty": "easy",
+  "q": "Which two organisms most frequently cause acute bacterial meningitis in immunocompetent people?",
+  "options": [
+   "Listeria and Klebsiella",
+   "Streptococcus pneumoniae and Neisseria meningitidis",
+   "Haemophilus influenzae and Pseudomonas",
+   "Staphylococcus aureus and Escherichia coli"
+  ],
+  "answer": 1,
+  "why_ar": "في غير ناقصي المناعة: pneumococcus و meningococcus هما الأشهر.",
+  "why_en": "In immunocompetent individuals Streptococcus pneumoniae and Neisseria meningitidis are the commonest organisms.",
+  "page": 67
+ },
+ {
   "id": "med-rheumatic-fever-019",
   "difficulty": "hard",
   "q": "When do streptococcal antibodies peak after the acute infection?",
@@ -406,6 +766,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 57
  },
  {
+  "id": "med-cns-infections-022",
+  "difficulty": "hard",
+  "q": "How is a brain abscess treated?",
+  "options": [
+   "Surgical drainage alone",
+   "Oral antibiotics for 4 weeks",
+   "Antibiotics alone for 10 days",
+   "High-dose parenteral antibiotics with neurosurgical drainage, for 6 to 8 weeks, plus anticonvulsant therapy"
+  ],
+  "answer": 3,
+  "why_ar": "خراج المخ: مضاد حيوي وريدياً بجرعة عالية + تصريف جراحي، لمدة 6-8 أسابيع، وكل المرضى بياخدوا مضاد تشنجات.",
+  "why_en": "Treatment is high-dose parenteral antibiotics with neurosurgical drainage for 6-8 weeks, and all patients receive anticonvulsants.",
+  "page": 70
+ },
+ {
+  "id": "med-rheumatology-010",
+  "difficulty": "easy",
+  "q": "Which drugs are listed as disease-modifying antirheumatic drugs?",
+  "options": [
+   "Colchicine and allopurinol",
+   "Methotrexate, sulfasalazine and hydroxychloroquine",
+   "Ibuprofen, diclofenac and naproxen",
+   "Prednisolone and methylprednisolone"
+  ],
+  "answer": 1,
+  "why_ar": "الـ DMARDs المذكورة: methotrexate و sulfasalazine و hydroxychloroquine، ومعاها immunosuppression و biological agents.",
+  "why_en": "The DMARDs named are methotrexate, sulfasalazine and hydroxychloroquine.",
+  "page": 63
+ },
+ {
   "id": "med-hypertension-002",
   "difficulty": "easy",
   "q": "A blood pressure of 150/95 mmHg is classified as:",
@@ -434,6 +824,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في stage B: ACEI أو ARB لكل المرضى، وبيتا بلوكر لكل مريض عنده تاريخ MI أو EF منخفض.",
   "why_en": "Stage B recommends ACE inhibitors or ARBs for all patients.",
   "page": 22
+ },
+ {
+  "id": "med-hepatitis-019",
+  "difficulty": "easy",
+  "q": "Which symptoms characterise the prodromal phase of acute viral hepatitis?",
+  "options": [
+   "Coma and convulsions",
+   "Deep jaundice with ascites",
+   "Haematemesis and encephalopathy",
+   "Flu-like symptoms with fatigue, nausea, poor appetite, joint pain and headache"
+  ],
+  "answer": 3,
+  "why_ar": "المرحلة الأولى (prodromal): أعراض زي الإنفلونزا، وفي آخرها ممكن بول غامق وبراز فاتح اللون.",
+  "why_en": "The prodromal phase brings flu-like symptoms, and late in it dark urine and clay coloured stools appear.",
+  "page": 102
  },
  {
   "id": "med-asthma-012",
@@ -481,6 +886,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 53
  },
  {
+  "id": "med-tuberculosis-017",
+  "difficulty": "medium",
+  "q": "Why is the tuberculin skin test of limited value in active tuberculosis?",
+  "options": [
+   "It requires a biopsy",
+   "It is positive only after treatment",
+   "It has low sensitivity and specificity, though it remains the most widely used screening test",
+   "It cannot be performed in adults"
+  ],
+  "answer": 2,
+  "why_ar": "اختبار الجلد حساسيته وخصوصيته ضعيفة في المرض النشط، لكنه لسه أكثر اختبار فحص استخداماً.",
+  "why_en": "The tuberculin skin test has low sensitivity and specificity in active disease but is still the most widely used screening test.",
+  "page": 74
+ },
+ {
   "id": "med-infective-endocarditis-013",
   "difficulty": "medium",
   "q": "Which investigation is described as the most important in infective endocarditis?",
@@ -494,6 +914,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ positive blood culture هي أهم investigation في الـ SBE.",
   "why_en": "A positive blood culture is marked as the most important investigation.",
   "page": 12
+ },
+ {
+  "id": "med-hepatitis-011",
+  "difficulty": "hard",
+  "q": "Which factors accelerate progression from fatty liver to steatohepatitis?",
+  "options": [
+   "A low fat diet",
+   "Regular exercise",
+   "Obesity, older age, female gender, diabetes, hypertension and higher ALT or AST",
+   "Young age and low body weight"
+  ],
+  "answer": 2,
+  "why_ar": "العوامل اللي بتسرع التحول لـ NASH: السمنة، السن الكبير، الأنثى، السكري، الضغط، وارتفاع ALT أو AST.",
+  "why_en": "Progression to steatohepatitis is accelerated by obesity, older age, female gender, diabetes, hypertension and higher transaminases.",
+  "page": 100
+ },
+ {
+  "id": "med-diabetes-028",
+  "difficulty": "medium",
+  "q": "How do sulfonylureas stimulate insulin secretion?",
+  "options": [
+   "They block the beta cell potassium channel, leading to calcium influx and insulin release",
+   "They are insulin sensitisers",
+   "They inhibit alpha glucosidase",
+   "They increase hepatic gluconeogenesis"
+  ],
+  "answer": 0,
+  "why_ar": "السلفونيل يوريا بتقفل قناة البوتاسيوم في خلايا بيتا، فالكالسيوم يدخل والأنسولين يتفرز، وممكن تعمل نقص سكر وزيادة وزن.",
+  "why_en": "Sulfonylureas close the beta cell potassium channel, causing calcium influx and insulin secretion.",
+  "page": 87
  },
  {
   "id": "med-urinalysis-proteinuria-017",
@@ -524,6 +974,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الأسباب: السكري 45%، وارتفاع الضغط أو ضيق الشريان الكلوي 27%، وبعدهم الأمراض الكبيبية 10%.",
   "why_en": "Diabetes accounts for 45% and hypertension or renal artery stenosis for 27%.",
   "page": 52
+ },
+ {
+  "id": "med-cns-infections-004",
+  "difficulty": "easy",
+  "q": "What is the classic clinical triad of acute bacterial meningitis?",
+  "options": [
+   "Headache, vomiting and jaundice",
+   "Fever, rash and diarrhoea",
+   "Fever, headache and nuchal rigidity",
+   "Confusion, tremor and ataxia"
+  ],
+  "answer": 2,
+  "why_ar": "التلاتية الكلاسيكية: حرارة، صداع، وتيبس الرقبة.",
+  "why_en": "The classic triad is fever, headache and nuchal rigidity.",
+  "page": 67
  },
  {
   "id": "med-urinalysis-proteinuria-012",
@@ -571,6 +1036,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 3
  },
  {
+  "id": "med-diabetes-022",
+  "difficulty": "easy",
+  "q": "How many meals a day does the diabetic diet recommend?",
+  "options": [
+   "Two meals only",
+   "One large meal",
+   "Three main meals with two snacks in between",
+   "Six small meals with no snacks"
+  ],
+  "answer": 2,
+  "why_ar": "3 وجبات رئيسية + 2 سناك بينهم لتجنب ارتفاع أو نقص السكر.",
+  "why_en": "Three main meals plus two snacks in between avoid both hyperglycaemia and hypoglycaemia.",
+  "page": 85
+ },
+ {
   "id": "med-pneumonia-019",
   "difficulty": "easy",
   "q": "When should the patient with pneumonia be reviewed after discharge?",
@@ -616,6 +1096,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 15
  },
  {
+  "id": "med-typhoid-brucellosis-017",
+  "difficulty": "hard",
+  "q": "Which regimen does the book give for brucellosis?",
+  "options": [
+   "Penicillin G for 10 days",
+   "Tetracycline 0.5 g every 6 hours plus rifampicin 600 mg daily for 4 weeks",
+   "Ceftriaxone 50 mg/kg for one week",
+   "Ciprofloxacin 500 mg twice daily for 2 weeks"
+  ],
+  "answer": 1,
+  "why_ar": "علاج البروسيلا: تتراسيكلين 0.5 جم كل 6 ساعات + ريفامبيسين 600 مجم يومياً لمدة 4 أسابيع، وممكن streptomycin 1 جم/يوم IM بدل الريفامبيسين.",
+  "why_en": "Brucellosis is treated with tetracycline 0.5 g every 6 hours plus rifampicin 600 mg daily for 4 weeks.",
+  "page": 79
+ },
+ {
   "id": "med-acute-kidney-injury-007",
   "difficulty": "hard",
   "q": "How is the fractional excretion of sodium calculated?",
@@ -646,6 +1141,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 37
  },
  {
+  "id": "med-thyroid-022",
+  "difficulty": "hard",
+  "q": "Why are a chest x-ray and CT scan done in thyroid disease?",
+  "options": [
+   "To measure the thyroid size in millimetres",
+   "To exclude lung metastases only",
+   "To look for retrosternal extension or tracheal compression",
+   "To assess the heart valves"
+  ],
+  "answer": 2,
+  "why_ar": "الأشعة المقطعية والصدر بتعمل لاستبعاد امتداد خلف القص أو ضغط على القصبة الهوائية.",
+  "why_en": "They look for retrosternal extension or tracheal compression.",
+  "page": 93
+ },
+ {
   "id": "med-heart-failure-022",
   "difficulty": "hard",
   "q": "When proBNP is cleaved, what is NT-proBNP?",
@@ -674,6 +1184,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "اللي بيقلل الوفيات دايماً: أسبرين، thrombolytics، angioplasty، metoprolol، statins، و clopidogrel/prasugrel/ticagrelor.",
   "why_en": "Aspirin, thrombolytics, primary angioplasty, metoprolol, statins and the P2Y12 agents always lower mortality.",
   "page": 31
+ },
+ {
+  "id": "med-cns-infections-017",
+  "difficulty": "hard",
+  "q": "Which feature distinguishes viral encephalitis from viral meningitis?",
+  "options": [
+   "A normal cerebrospinal fluid",
+   "Evidence of brain tissue involvement such as altered consciousness, behavioural change, seizures and focal deficits",
+   "A low cerebrospinal fluid glucose",
+   "A petechial rash"
+  ],
+  "answer": 1,
+  "why_ar": "الـ encephalitis بيمثل إصابة نسيج المخ: تغير وعي، تغير سلوك، هلوسة، تشنجات، وأعراض بؤرية زي aphasia و hemiparesis.",
+  "why_en": "Encephalitis adds evidence of brain tissue involvement: altered consciousness, behavioural change, hallucinations, seizures and focal deficits.",
+  "page": 70
+ },
+ {
+  "id": "med-diabetes-006",
+  "difficulty": "hard",
+  "q": "Which hormones raise insulin resistance during pregnancy?",
+  "options": [
+   "Thyroxine and calcitonin",
+   "Prolactin and oxytocin only",
+   "Insulin, glucagon and adrenaline",
+   "Growth hormone, progesterone, placental lactogen and cortisol"
+  ],
+  "answer": 3,
+  "why_ar": "الحمل بيعمل مقاومة أنسولين بزيادة هرمون النمو والبروجسترون واللاكتوجين المشيمي والكورتيزول.",
+  "why_en": "Pregnancy raises growth hormone, progesterone, placental lactogen and cortisol, producing insulin resistance.",
+  "page": 81
  },
  {
   "id": "med-infective-endocarditis-011",
@@ -736,6 +1276,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 16
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-015",
+  "difficulty": "medium",
+  "q": "Why does the spleen enlarge in cirrhosis?",
+  "options": [
+   "Portal hypertension with splenic congestion, which also causes leukopenia from splenic margination",
+   "Iron deposition in the spleen",
+   "Direct infection of the spleen",
+   "Splenic artery aneurysm"
+  ],
+  "answer": 0,
+  "why_ar": "تضخم الطحال بسبب ارتفاع ضغط الوريد البابي، وبيعمل نقص كريات بيضاء من احتجازها في الطحال. الطحال الطبيعي أقل من 11-12 سم.",
+  "why_en": "Splenomegaly comes from portal hypertension, and splenic margination causes leukopenia and neutropenia.",
+  "page": 117
+ },
+ {
   "id": "med-rheumatic-fever-025",
   "difficulty": "medium",
   "q": "How quickly does the fever and joint pain of acute rheumatic fever respond to salicylates?",
@@ -749,6 +1304,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الاستجابة للساليسيلات سريعة، في خلال 1-2 يوم.",
   "why_en": "The response to salicylates is rapid, within 1-2 days.",
   "page": 7
+ },
+ {
+  "id": "med-typhoid-brucellosis-002",
+  "difficulty": "medium",
+  "q": "How is typhoid fever transmitted?",
+  "options": [
+   "By a mosquito bite",
+   "By the faeco-oral route through contaminated food, often by food handlers",
+   "By blood transfusion only",
+   "By airborne droplets"
+  ],
+  "answer": 1,
+  "why_ar": "العدوى فموية-برازية عن طريق أكل ملوث أو حامل للمرض بيشتغل في الأكل، والميكروب بيقاوم التجميد.",
+  "why_en": "Transmission is faeco-oral through contaminated food and food handlers, and the organism resists freezing.",
+  "page": 75
  },
  {
   "id": "med-infective-endocarditis-014",
@@ -811,6 +1381,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 6
  },
  {
+  "id": "med-diabetes-019",
+  "difficulty": "hard",
+  "q": "Why may hypoglycaemia caused by a sulfonylurea last for days?",
+  "options": [
+   "The patient cannot absorb oral glucose",
+   "It causes renal failure",
+   "The drug destroys the beta cells",
+   "The drug effect persists, so glucose must be infused for a long time"
+  ],
+  "answer": 3,
+  "why_ar": "نقص السكر بسبب السلفونيل يوريا ممكن يفضل أيام، فلازم نستمر في محلول الجلوكوز الوريدي فترة طويلة.",
+  "why_en": "Hypoglycaemia from sulfonylureas may persist for days, so glucose has to be infused for a long time.",
+  "page": 84
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-014",
+  "difficulty": "hard",
+  "q": "Why does thrombocytopenia occur in cirrhosis?",
+  "options": [
+   "Vitamin B12 deficiency only",
+   "Iron deficiency only",
+   "Marrow suppression, folate lack, splenic sequestration and reduced thrombopoietin",
+   "Increased platelet production by the liver"
+  ],
+  "answer": 2,
+  "why_ar": "نقص الصفائح متعدد الأسباب: كبت النخاع، نقص الفولات، احتجاز في الطحال، ونقص الثرومبوبويتين، ونادراً بيقل عن 50,000.",
+  "why_en": "Thrombocytopenia comes from marrow suppression, folate lack, splenic sequestration and decreased thrombopoietin.",
+  "page": 117
+ },
+ {
+  "id": "med-hepatitis-003",
+  "difficulty": "medium",
+  "q": "Why can hepatitis D only occur with hepatitis B?",
+  "options": [
+   "It needs hepatitis C as a helper",
+   "It is a defective virus that needs hepatitis B to replicate",
+   "It is transmitted only by blood transfusion",
+   "It cannot infect liver cells"
+  ],
+  "answer": 1,
+  "why_ar": "فيروس D ناقص، ومحتاج فيروس B عشان يتكاثر، فبيتلاقى بس مع عدوى B.",
+  "why_en": "Hepatitis D is a defective virus that requires hepatitis B to replicate.",
+  "page": 98
+ },
+ {
   "id": "med-ischemic-heart-disease-031",
   "difficulty": "hard",
   "q": "Which conduction problems after acute myocardial infarction are indications for a pacemaker?",
@@ -839,6 +1454,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الكتاب بيقول إن نسبة انتشار الـ CKD حوالي 15%.",
   "why_en": "The book gives a prevalence of 15%.",
   "page": 52
+ },
+ {
+  "id": "med-thyroid-016",
+  "difficulty": "easy",
+  "q": "Which clinical features are listed in thyrotoxicosis?",
+  "options": [
+   "Bradycardia and constipation",
+   "Lethargy, cold intolerance, weight gain and dry skin",
+   "Nervousness, heat intolerance, sweating, palpitations, weight loss despite good appetite and warm moist skin",
+   "Hoarseness and dysphagia"
+  ],
+  "answer": 2,
+  "why_ar": "فرط النشاط: عصبية وقلق، تحمل ضعيف للحرارة، تعرق، خفقان، تعب، ونقص وزن مع شهية جيدة، والجلد دافي ورطب.",
+  "why_en": "Thyrotoxicosis gives nervousness, anxiety, heat intolerance, sweating, palpitations, weight loss with good appetite and warm moist skin.",
+  "page": 92
  },
  {
   "id": "med-pneumonia-005",
@@ -871,6 +1501,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 26
  },
  {
+  "id": "med-tuberculosis-013",
+  "difficulty": "hard",
+  "q": "What is characteristic of spinal tuberculosis (Pott's disease)?",
+  "options": [
+   "A single vertebral body with a normal disc",
+   "Isolated sacral disease with no abscess",
+   "Two or more adjacent vertebral bodies involved, later the disc collapses, often lower thoracic and upper lumbar",
+   "Only the cervical spine with no collapse"
+  ],
+  "answer": 2,
+  "why_ar": "السل الفقري بيصيب فقرتين متجاورتين أو أكتر، وبعدين ينتشر للقرص فينهار، وغالباً الفقرات الصدرية السفلية والقطنية العليا، وممكن يحصل cold abscess بجوار الفقرات.",
+  "why_en": "Pott's disease involves two or more adjacent vertebral bodies, spreads to the disc causing collapse, and affects the lower thoracic and upper lumbar spine.",
+  "page": 73
+ },
+ {
+  "id": "med-rheumatology-015",
+  "difficulty": "hard",
+  "q": "Which risk factors for gout act by reducing urate excretion?",
+  "options": [
+   "Elderly age, male sex, impaired renal function, hypertension, metabolic syndrome, diuretics and low-dose aspirin",
+   "Alcohol, red meat and seafood",
+   "Myeloproliferative disorders and tumour lysis",
+   "Psoriasis and cytotoxics"
+  ],
+  "answer": 0,
+  "why_ar": "أسباب نقص إخراج اليورات: السن، الذكورة، ضعف الكلى، الضغط، metabolic syndrome، المدرات، ومضادات الضغط والأسبرين بجرعة صغيرة.",
+  "why_en": "Reduced excretion is linked to age, male sex, renal impairment, hypertension, metabolic syndrome, diuretics and low-dose aspirin.",
+  "page": 64
+ },
+ {
   "id": "med-hypertension-009",
   "difficulty": "hard",
   "q": "A 24-hour ambulatory blood pressure of 125/75 mmHg corresponds to which office reading?",
@@ -884,6 +1544,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ 24-hour ABPM أعلى من 125/75 بيعادل قراءة عيادة أعلى من 130/80، وبيأكد تشخيص الضغط.",
   "why_en": "A 24-hour ambulatory pressure above 125/75 corresponds to an office reading above 130/80 and confirms hypertension.",
   "page": 38
+ },
+ {
+  "id": "med-typhoid-brucellosis-004",
+  "difficulty": "easy",
+  "q": "What is the incubation period of typhoid fever?",
+  "options": [
+   "2 to 3 days",
+   "10 to 14 days",
+   "6 weeks",
+   "3 months"
+  ],
+  "answer": 1,
+  "why_ar": "فترة الحضانة من 10 لـ 14 يوم.",
+  "why_en": "The incubation period is 10-14 days.",
+  "page": 76
+ },
+ {
+  "id": "med-lipid-disorders-012",
+  "difficulty": "hard",
+  "q": "Very high triglycerides can cause which acute organ problem?",
+  "options": [
+   "Pancreatitis",
+   "Nephritis",
+   "Hepatitis",
+   "Pericarditis"
+  ],
+  "answer": 0,
+  "why_ar": "الدهون الثلاثية العالية جداً ممكن تعمل التهاب بنكرياس، مع ألم أو تضخم في الكبد والطحال والبنكرياس.",
+  "why_en": "Very high triglycerides can cause pancreatitis, with pain or enlargement of the liver, spleen or pancreas.",
+  "page": 95
  },
  {
   "id": "med-rheumatic-fever-031",
@@ -946,6 +1636,96 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 56
  },
  {
+  "id": "med-diabetes-020",
+  "difficulty": "medium",
+  "q": "Which daily calorie intake does the book give for a diabetic patient with mild activity?",
+  "options": [
+   "1000 calories",
+   "3500 calories",
+   "2500 calories",
+   "1500 calories"
+  ],
+  "answer": 3,
+  "why_ar": "النشاط الخفيف 1500 سعر، المتوسط 2500، والنشاط الشديد والحمل 3500 سعر يومياً.",
+  "why_en": "Mild activity needs 1500 calories, moderate 2500, and severe activity or pregnancy 3500 calories a day.",
+  "page": 85
+ },
+ {
+  "id": "med-hepatitis-025",
+  "difficulty": "hard",
+  "q": "A patient has positive total anti-HBc with negative anti-HBc IgM. What does this mean?",
+  "options": [
+   "A resolved infection",
+   "An acute infection",
+   "A high viral load",
+   "Immunity from vaccination"
+  ],
+  "answer": 0,
+  "why_ar": "لو الـ anti-HBc الكلي إيجابي والـ IgM سلبي، يبقى العدوى اتحلت. أما الـ IgM فبيظهر في العدوى الحادة.",
+  "why_en": "A positive total anti-HBc with negative IgM antibodies indicates a resolved infection.",
+  "page": 106
+ },
+ {
+  "id": "med-tuberculosis-009",
+  "difficulty": "medium",
+  "q": "Which site accounts for about 40% of extrapulmonary tuberculosis?",
+  "options": [
+   "Pleural effusion",
+   "Tuberculous meningitis",
+   "Spinal disease",
+   "Lymphadenitis, with painless cervical and supraclavicular nodes"
+  ],
+  "answer": 3,
+  "why_ar": "الالتهاب الليمفاوي الدرني بيمثل 40% من حالات السل خارج الرئة، وبيبان كتورم غير مؤلم في الرقبة وفوق الترقوة.",
+  "why_en": "Lymphadenitis occurs in 40% of extrapulmonary tuberculosis, with painless cervical and supraclavicular swelling.",
+  "page": 72
+ },
+ {
+  "id": "med-diabetes-002",
+  "difficulty": "medium",
+  "q": "Which factors are named in the pathogenesis of type 2 diabetes?",
+  "options": [
+   "Autoimmune destruction of beta cells",
+   "A viral infection of the pancreas",
+   "Genetic predisposition and obesity, with peripheral insulin resistance",
+   "Removal of the pancreas"
+  ],
+  "answer": 2,
+  "why_ar": "النوع التاني (85%): استعداد وراثي وسمنة، وبيتميز بمقاومة الأنسولين في الأطراف.",
+  "why_en": "Type 2, about 85% of cases, involves genetic predisposition and obesity with peripheral insulin resistance.",
+  "page": 81
+ },
+ {
+  "id": "med-rheumatology-023",
+  "difficulty": "hard",
+  "q": "Which antibody is highly specific for lupus but positive in only about 60% of cases?",
+  "options": [
+   "Antinuclear antibody",
+   "Rheumatoid factor",
+   "Anticyclic citrullinated peptide",
+   "Anti-double-stranded DNA"
+  ],
+  "answer": 3,
+  "why_ar": "الـ anti-dsDNA عالي الخصوصية لكنه إيجابي في حوالي 60% بس، أما الـ ANA فإيجابي في أكثر من 95%.",
+  "why_en": "Anti-double-stranded DNA is highly specific but positive in only about 60% of cases.",
+  "page": 65
+ },
+ {
+  "id": "med-lipid-disorders-016",
+  "difficulty": "hard",
+  "q": "How do the fibric acid derivatives act?",
+  "options": [
+   "They activate lipoprotein lipase",
+   "They inhibit cholesterol absorption",
+   "They inhibit HMG CoA reductase",
+   "They bind bile acids"
+  ],
+  "answer": 0,
+  "why_ar": "مشتقات حمض الفيبريك (gemfibrozil، clofibrate، fenofibrate) بتفعل إنزيم lipoprotein lipase.",
+  "why_en": "Fibric acid derivatives activate lipoprotein lipase.",
+  "page": 96
+ },
+ {
   "id": "med-asthma-016",
   "difficulty": "easy",
   "q": "How do short-acting beta2 agonists such as salbutamol work?",
@@ -991,6 +1771,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 47
  },
  {
+  "id": "med-tuberculosis-012",
+  "difficulty": "medium",
+  "q": "Which finding suggests genitourinary tuberculosis?",
+  "options": [
+   "Pyuria and haematuria with negative urine cultures",
+   "Glycosuria with a normal blood glucose",
+   "Proteinuria with a low serum albumin",
+   "Pyuria with a positive urine culture for E. coli"
+  ],
+  "answer": 0,
+  "why_ar": "في السل البولي التناسلي: صديد ودم في البول مع مزرعة سلبية، والتشخيص بمزرعة 3 عينات بول صباحية.",
+  "why_en": "Urine analysis shows pyuria and haematuria with negative cultures, and three morning samples are diagnostic.",
+  "page": 73
+ },
+ {
   "id": "med-urinalysis-proteinuria-019",
   "difficulty": "hard",
   "q": "How is the 24-hour osmole excretion rate calculated?",
@@ -1034,6 +1829,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "من مضاعفات الـ COPD: هجمات حادة، polycythaemia، فشل تنفسي، cor pulmonale، pneumothorax من انفجار bulla، وسرطان الرئة.",
   "why_en": "Pneumothorax from a ruptured bulla is listed among the complications of COPD.",
   "page": 60
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-027",
+  "difficulty": "hard",
+  "q": "In cirrhosis, what proportion of the portal blood flow can be recovered from the hepatic veins?",
+  "options": [
+   "About 50%",
+   "All of it",
+   "About 80%",
+   "About 13%, compared with 100% normally"
+  ],
+  "answer": 3,
+  "why_ar": "في الطبيعي 100% من دم الوريد البابي بيرجع من الأوردة الكبدية، لكن في التليف 13% بس بسبب التحويل.",
+  "why_en": "Normally all of the portal flow can be recovered from the hepatic veins, but in cirrhosis only about 13% is.",
+  "page": 124
+ },
+ {
+  "id": "med-rheumatology-021",
+  "difficulty": "easy",
+  "q": "Systemic lupus erythematosus is caused by:",
+  "options": [
+   "Reduced bone density",
+   "Autoantibodies forming immune complexes that are not cleared, causing tissue inflammation",
+   "Urate crystal deposition",
+   "An infection of the joint lining"
+  ],
+  "answer": 1,
+  "why_ar": "الـ SLE: أجسام مضادة ضد مولدات ذاتية بتكوّن immune complexes، وعدم التخلص منها بيعمل التهاب وتلف في الأنسجة.",
+  "why_en": "SLE involves autoantibodies forming immune complexes that are not cleared properly, causing tissue inflammation and damage.",
+  "page": 64
  },
  {
   "id": "med-ischemic-heart-disease-040",
@@ -1096,6 +1921,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 57
  },
  {
+  "id": "med-hepatitis-024",
+  "difficulty": "hard",
+  "q": "Which serological marker is the hallmark of hepatitis B infection?",
+  "options": [
+   "Anti-HBc IgG alone",
+   "HBsAg",
+   "Anti-HBs",
+   "Anti-HBe"
+  ],
+  "answer": 1,
+  "why_ar": "الـ HBsAg هو علامة وجود عدوى فيروس B. والـ anti-HBs جسم محايد، والـ anti-HBc IgM بيظهر في العدوى الحادة.",
+  "why_en": "HBsAg is the hallmark of hepatitis B infection.",
+  "page": 106
+ },
+ {
   "id": "med-rheumatic-fever-026",
   "difficulty": "hard",
   "q": "When are corticosteroids used in the treatment of acute rheumatic fever?",
@@ -1124,6 +1964,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "العلامات: حرارة، زرقة، تشوش، تسرع تنفس، تسرع قلب، وهبوط ضغط.",
   "why_en": "Signs are pyrexia, cyanosis, confusion, tachypnoea, tachycardia and hypotension.",
   "page": 56
+ },
+ {
+  "id": "med-cns-infections-024",
+  "difficulty": "medium",
+  "q": "Which factors predispose to a brain abscess?",
+  "options": [
+   "Diabetes and hypertension",
+   "Smoking and alcohol only",
+   "Otitis media, mastoiditis, sinusitis, head trauma, neurosurgery and dental procedures",
+   "Chronic kidney disease"
+  ],
+  "answer": 2,
+  "why_ar": "عوامل الاستعداد: التهاب الأذن والماستويد، التهاب الجيوب، إصابات الرأس، جراحات المخ، وإجراءات الأسنان.",
+  "why_en": "Predisposing factors are otitis media, mastoiditis, sinusitis, head trauma, neurosurgical procedures and dental procedures.",
+  "page": 70
  },
  {
   "id": "med-rheumatic-fever-006",
@@ -1156,6 +2011,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 50
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-006",
+  "difficulty": "medium",
+  "q": "Which bowel disease is strongly associated with primary sclerosing cholangitis?",
+  "options": [
+   "Diverticular disease",
+   "Crohn's disease of the terminal ileum",
+   "Ulcerative colitis",
+   "Coeliac disease"
+  ],
+  "answer": 2,
+  "why_ar": "الـ primary sclerosing cholangitis مرتبط بقوة بأمراض الأمعاء الالتهابية، خصوصاً ulcerative colitis.",
+  "why_en": "Primary sclerosing cholangitis is strongly associated with inflammatory bowel disease, especially ulcerative colitis.",
+  "page": 111
+ },
+ {
+  "id": "med-thyroid-001",
+  "difficulty": "medium",
+  "q": "How is most of the thyroid hormone carried in the blood?",
+  "options": [
+   "Bound to albumin only",
+   "Entirely free and unbound",
+   "Carried inside red blood cells",
+   "Bound to thyroid binding globulin, with a small free unbound fraction"
+  ],
+  "answer": 3,
+  "why_ar": "أغلب الهرمون مربوط بـ TBG، والجزء الحر غير المرتبط هو اللي بيشتغل، فبنقيس total و free.",
+  "why_en": "Most hormone is bound to thyroid binding globulin, with a small free unbound fraction.",
+  "page": 89
+ },
+ {
   "id": "med-ischemic-heart-disease-037",
   "difficulty": "medium",
   "q": "How does the management of NSTEMI differ from STEMI?",
@@ -1169,6 +2054,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في الـ NSTEMI مفيش thrombolytics، والهيبارين بيتستخدم روتينياً، والـ LMWH أفضل من الـ unfractionated.",
   "why_en": "NSTEMI uses no thrombolytics and routine heparin, with low molecular weight heparin preferred.",
   "page": 33
+ },
+ {
+  "id": "med-diabetes-029",
+  "difficulty": "hard",
+  "q": "Which oral antidiabetic must not be used in heart failure?",
+  "options": [
+   "Metformin",
+   "Thiazolidinediones, because they cause oedema and weight gain",
+   "Alpha glucosidase inhibitors",
+   "DPP-4 inhibitors"
+  ],
+  "answer": 1,
+  "why_ar": "الثيازوليدينديون (insulin sensitizers) بيعملوا edema وزيادة وزن، وممنوعين في فشل القلب.",
+  "why_en": "Thiazolidinediones cause oedema and weight gain and should not be used in heart failure.",
+  "page": 88
  },
  {
   "id": "med-hypertension-030",
@@ -1186,6 +2086,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 42
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-010",
+  "difficulty": "easy",
+  "q": "Cardiac cirrhosis results from:",
+  "options": [
+   "Chronic right-sided heart failure causing liver congestion",
+   "Constrictive pericarditis only",
+   "Chronic left-sided heart failure",
+   "Aortic stenosis"
+  ],
+  "answer": 0,
+  "why_ar": "تليف الكبد القلبي سببه فشل القلب الأيمن المزمن اللي بيعمل احتقان في الكبد.",
+  "why_en": "Cardiac cirrhosis is due to chronic right-sided heart failure causing liver congestion.",
+  "page": 113
+ },
+ {
   "id": "med-infective-endocarditis-025",
   "difficulty": "hard",
   "q": "A child has a completely repaired congenital heart defect with prosthetic material. For how long after repair is prophylaxis needed?",
@@ -1199,6 +2114,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ completely repaired CHD مع prosthetic materials محتاجة prophylaxis أول 6 شهور لحد ما الـ endothelium يتكوّن.",
   "why_en": "Completely repaired congenital heart disease with prosthetic materials needs prophylaxis for the first 6 months, allowing endothelium formation.",
   "page": 14
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-018",
+  "difficulty": "easy",
+  "q": "What is the only curative treatment for advanced cirrhosis?",
+  "options": [
+   "Long-term lactulose",
+   "Beta blockers",
+   "Paracentesis",
+   "Liver transplantation"
+  ],
+  "answer": 3,
+  "why_ar": "زراعة الكبد هي العلاج الشافي الوحيد للتليف المتقدم، وباقي العلاجات بتوقف التدهور وتقلل المضاعفات.",
+  "why_en": "Liver transplantation is the only curative treatment of advanced cirrhosis.",
+  "page": 118
  },
  {
   "id": "med-heart-failure-030",
@@ -1261,6 +2191,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 27
  },
  {
+  "id": "med-cns-infections-018",
+  "difficulty": "medium",
+  "q": "Which neuroimaging is the procedure of choice in viral encephalitis?",
+  "options": [
+   "CT without contrast",
+   "Skull x-ray",
+   "MRI, showing areas of increased T2 signal",
+   "Carotid Doppler"
+  ],
+  "answer": 2,
+  "why_ar": "الـ MRI هي الأشعة الأمثل في الـ encephalitis، وبتظهر مناطق بزيادة إشارة T2.",
+  "why_en": "MRI is the imaging procedure of choice and shows areas of increased T2 signal.",
+  "page": 70
+ },
+ {
+  "id": "med-thyroid-004",
+  "difficulty": "medium",
+  "q": "Which actions are listed for T3 and T4?",
+  "options": [
+   "Reduced metabolism and increased appetite only",
+   "Bone resorption and water retention",
+   "Normal growth and development, increased metabolism and increased catecholamine effects",
+   "Erythropoiesis and clotting"
+  ],
+  "answer": 2,
+  "why_ar": "وظائف الهرمون: نمو وتطور طبيعي، زيادة معدل الأيض، وزيادة تأثير الكاتيكولامينات.",
+  "why_en": "T3 and T4 facilitate normal growth and development, increase metabolism and increase catecholamine effects.",
+  "page": 89
+ },
+ {
   "id": "med-pneumonia-022",
   "difficulty": "hard",
   "q": "What in-hospital mortality does the book give for pneumonia?",
@@ -1274,6 +2234,51 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الوفيات داخل المستشفى حوالي 21%.",
   "why_en": "In-hospital mortality is about 21%.",
   "page": 55
+ },
+ {
+  "id": "med-hepatitis-007",
+  "difficulty": "medium",
+  "q": "In what proportion of heavy drinkers does alcoholic hepatitis develop?",
+  "options": [
+   "50%",
+   "Less than 1%",
+   "80%",
+   "10% to 20%"
+  ],
+  "answer": 3,
+  "why_ar": "بيحصل في 10-20% من مدمني الكحول، وأهم عوامل الخطر كمية الكحول ومدة التعاطي.",
+  "why_en": "Hepatitis develops in 10-20% of alcoholics, with quantity and duration of intake as the main risk factors.",
+  "page": 99
+ },
+ {
+  "id": "med-thyroid-014",
+  "difficulty": "hard",
+  "q": "Which features are given for viral (de Quervain's) thyroiditis?",
+  "options": [
+   "A TSH secreting tumour",
+   "A high titre of TSH receptor antibodies",
+   "A painless goitre with a low ESR",
+   "Fever with a raised ESR, and a self limiting course"
+  ],
+  "answer": 3,
+  "why_ar": "التهاب الغدة الفيروسي (de Quervain): حرارة و ESR عالي، وبيتحسن لوحده.",
+  "why_en": "Viral thyroiditis gives fever with a raised ESR and is self limiting.",
+  "page": 92
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-024",
+  "difficulty": "medium",
+  "q": "Budd-Chiari syndrome is caused by:",
+  "options": [
+   "Hepatic vein thrombosis",
+   "Constrictive pericarditis",
+   "Portal vein thrombosis",
+   "Splenic vein thrombosis"
+  ],
+  "answer": 0,
+  "why_ar": "متلازمة بود-كياري هي تخثر في الأوردة الكبدية، وبتعتبر سبب بعد الكبد.",
+  "why_en": "Budd-Chiari syndrome is hepatic vein thrombosis, a posthepatic cause.",
+  "page": 120
  },
  {
   "id": "med-rheumatic-fever-002",
@@ -1306,6 +2311,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 17
  },
  {
+  "id": "med-rheumatology-004",
+  "difficulty": "medium",
+  "q": "Which joints are typically swollen early in rheumatoid arthritis?",
+  "options": [
+   "The distal interphalangeal joints only",
+   "The sacroiliac joints",
+   "The thoracic spine",
+   "The metacarpophalangeal, proximal interphalangeal, wrist and metatarsophalangeal joints"
+  ],
+  "answer": 3,
+  "why_ar": "في البداية: تورم في MCP و PIP والرسغ و MTP، وغالباً متماثل، من غير تلف في المفصل لسه.",
+  "why_en": "Early RA shows swelling of the MCP, PIP, wrist and MTP joints, often symmetrically, before joint damage appears.",
+  "page": 63
+ },
+ {
+  "id": "med-tuberculosis-019",
+  "difficulty": "easy",
+  "q": "Which anti-tuberculous drug is described as the most important and potent agent?",
+  "options": [
+   "Pyrazinamide",
+   "Rifampicin, at 600 mg a day",
+   "Ethambutol",
+   "Isoniazid, at 300 mg a day"
+  ],
+  "answer": 1,
+  "why_ar": "الريفامبيسين أقوى وأهم دواء، بجرعة 600 مجم يومياً، وبيصبغ سوائل الجسم برتقالي محمر.",
+  "why_en": "Rifampicin is the most important and potent agent at 600 mg a day and turns body fluids orange-red.",
+  "page": 74
+ },
+ {
+  "id": "med-tuberculosis-020",
+  "difficulty": "medium",
+  "q": "Why is pyridoxine given with isoniazid?",
+  "options": [
+   "To increase the absorption of isoniazid",
+   "To prevent optic neuritis",
+   "To protect the liver from isoniazid hepatitis",
+   "To prevent the peripheral neuropathy caused by isoniazid"
+  ],
+  "answer": 3,
+  "why_ar": "الـ INH بيسبب التهاب أعصاب طرفي، فبنعطي معاه بيريدوكسين (فيتامين B6) للوقاية.",
+  "why_en": "Pyridoxine is given with isoniazid to prevent its peripheral neuropathy.",
+  "page": 74
+ },
+ {
   "id": "med-rheumatic-fever-015",
   "difficulty": "hard",
   "q": "How is a recurrent attack diagnosed in a patient who already has established rheumatic heart disease?",
@@ -1319,6 +2369,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "لو عنده rheumatic heart disease قديمة، التكرار بيتشخص بـ 2 minor + دليل على عدوى streptococcal سابقة.",
   "why_en": "In established rheumatic heart disease a recurrence needs 2 minor manifestations plus recent evidence of a preceding GAS infection.",
   "page": 5
+ },
+ {
+  "id": "med-rheumatology-025",
+  "difficulty": "hard",
+  "q": "Which drug is a recognised cause of drug-induced lupus?",
+  "options": [
+   "Omeprazole",
+   "Amlodipine",
+   "Hydralazine",
+   "Metformin"
+  ],
+  "answer": 2,
+  "why_ar": "أدوية تسبب lupus دوائي: isoniazid، hydralazine، procainamide، quinidine، chlorpromazine، minocycline، phenytoin وغيرها.",
+  "why_en": "Drug-induced lupus is caused by drugs such as hydralazine, isoniazid, procainamide, quinidine, chlorpromazine, minocycline and phenytoin.",
+  "page": 65
  },
  {
   "id": "med-ischemic-heart-disease-011",
@@ -1366,6 +2431,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 7
  },
  {
+  "id": "med-rheumatology-012",
+  "difficulty": "easy",
+  "q": "Gout typically presents as:",
+  "options": [
+   "A chronic symmetrical polyarthritis",
+   "Painless swelling of both knees",
+   "Morning stiffness of the spine",
+   "An acute monoarthropathy with severe joint inflammation"
+  ],
+  "answer": 3,
+  "why_ar": "النقرس: التهاب مفصل واحد حاد وشديد، وأكثر من 50% في مشط القدم الكبير (podagra).",
+  "why_en": "Gout presents as an acute monoarthropathy with severe inflammation, over half at the first metatarsophalangeal joint.",
+  "page": 63
+ },
+ {
   "id": "med-heart-failure-010",
   "difficulty": "medium",
   "q": "Which renal symptom is listed among the effects of low cardiac output?",
@@ -1379,6 +2459,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "قلة النتاج بتقلل تدفق الدم للكلى، فتظهر oliguria مع nocturnal enuresis.",
   "why_en": "Low cardiac output reduces renal perfusion, giving oliguria with nocturnal enuresis.",
   "page": 18
+ },
+ {
+  "id": "med-thyroid-011",
+  "difficulty": "hard",
+  "q": "Why must levothyroxine be used with caution in ischaemic heart disease?",
+  "options": [
+   "Because it causes hyperkalaemia",
+   "Because it lowers the blood pressure suddenly",
+   "Because it may exacerbate myocardial infarction",
+   "Because it interacts with nitrates"
+  ],
+  "answer": 2,
+  "why_ar": "الليفوثيروكسين بحذر في مرضى القلب الإقفاري لأنه ممكن يفاقم الجلطة، وبحذر كذلك في كبار السن، والجرعة بتتظبط على الاستجابة والـ TSH.",
+  "why_en": "Levothyroxine may exacerbate myocardial infarction, so it is used with caution in ischemic heart disease and in the elderly.",
+  "page": 91
  },
  {
   "id": "med-urinalysis-proteinuria-006",
@@ -1411,6 +2506,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 22
  },
  {
+  "id": "med-diabetes-009",
+  "difficulty": "medium",
+  "q": "A two-hour post-load glucose of 160 mg/dL after 75 g of glucose means:",
+  "options": [
+   "Gestational diabetes",
+   "Impaired glucose tolerance",
+   "Normal glucose tolerance",
+   "Diabetes mellitus"
+  ],
+  "answer": 1,
+  "why_ar": "بعد 75 جم جلوكوز: 200 أو أكتر = سكري، ومن 140 لـ 199 = impaired glucose.",
+  "why_en": "After 75 g of glucose, 200 mg/dL or more means diabetes, and 140-199 means impaired glucose.",
+  "page": 82
+ },
+ {
   "id": "med-hypertension-003",
   "difficulty": "medium",
   "q": "What distinguishes a hypertensive emergency from hypertensive urgency?",
@@ -1424,6 +2534,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ urgency ضغط أعلى من 180/120 من غير تلف في الأعضاء، والـ emergency نفس الأرقام لكن مع target organ damage.",
   "why_en": "Urgency is a pressure above 180/120 without organ damage; emergency is the same pressure with target organ damage.",
   "page": 36
+ },
+ {
+  "id": "med-lipid-disorders-014",
+  "difficulty": "easy",
+  "q": "Which drugs are HMG CoA reductase inhibitors?",
+  "options": [
+   "Gemfibrozil and fenofibrate",
+   "Ezetimibe and gugulipid",
+   "Lovastatin, simvastatin and atorvastatin",
+   "Cholestyramine and colestipol"
+  ],
+  "answer": 2,
+  "why_ar": "الستاتينات: lovastatin و simvastatin و atorvastatin. والـ bile acid sequestrants هي cholestyramine و colestipol.",
+  "why_en": "Lovastatin, simvastatin and atorvastatin are HMG CoA reductase inhibitors.",
+  "page": 96
  },
  {
   "id": "med-infective-endocarditis-019",
@@ -1441,6 +2566,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 13
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-023",
+  "difficulty": "hard",
+  "q": "Which condition is a presinusoidal intrahepatic cause of portal hypertension?",
+  "options": [
+   "Cirrhosis",
+   "Schistosomiasis",
+   "Budd-Chiari syndrome",
+   "Right-sided heart failure"
+  ],
+  "answer": 1,
+  "why_ar": "البلهارسيا سبب داخل الكبد قبل الجيوب (presinusoidal)، والتليف والالتهاب الكحولي sinusoidal، وبود-كياري بعد الكبد.",
+  "why_en": "Schistosomiasis is a presinusoidal intrahepatic cause, while cirrhosis is sinusoidal.",
+  "page": 120
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-011",
+  "difficulty": "medium",
+  "q": "Spider angiomata in cirrhosis are caused by:",
+  "options": [
+   "Portal vein thrombosis",
+   "An increase in estradiol, forming a central arteriole with smaller surrounding vessels",
+   "A rise in aldosterone",
+   "A fall in albumin"
+  ],
+  "answer": 1,
+  "why_ar": "الأوعية العنكبوتية بتنتج من زيادة الإستراديول، وبتتكون من شريان مركزي وأوعية أصغر حواليه.",
+  "why_en": "Spider angiomata result from an increase in estradiol and consist of a central arteriole with smaller surrounding vessels.",
+  "page": 114
+ },
+ {
   "id": "med-urinalysis-proteinuria-010",
   "difficulty": "hard",
   "q": "Which condition is given as a cause of overflow proteinuria?",
@@ -1454,6 +2609,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ overflow proteinuria بتحصل لما يزيد إنتاج بروتين مفلتر، زي الـ multiple myeloma و myoglobinuria.",
   "why_en": "Overflow proteinuria comes from increased production of filtered proteins, as in multiple myeloma and myoglobinuria.",
   "page": 48
+ },
+ {
+  "id": "med-rheumatology-013",
+  "difficulty": "medium",
+  "q": "Gout is caused by deposition of which crystals?",
+  "options": [
+   "Cholesterol crystals",
+   "Hydroxyapatite crystals",
+   "Monosodium urate crystals in and near joints",
+   "Calcium pyrophosphate crystals"
+  ],
+  "answer": 2,
+  "why_ar": "النقرس سببه ترسيب بلورات monosodium urate في المفاصل وحولها، ومرتبط بارتفاع اليورات في البلازما.",
+  "why_en": "Gout is caused by deposition of monosodium urate crystals in and near joints, with a raised plasma urate.",
+  "page": 63
+ },
+ {
+  "id": "med-typhoid-brucellosis-005",
+  "difficulty": "hard",
+  "q": "How does the temperature behave in the first week of typhoid fever?",
+  "options": [
+   "It is normal throughout the first week",
+   "It rises suddenly to 40 degrees with a fast pulse",
+   "It falls gradually with a slow pulse",
+   "It rises in a step-ladder manner with relative bradycardia"
+  ],
+  "answer": 3,
+  "why_ar": "في الأسبوع الأول: الحرارة بتطلع سلّمياً مع بطء نسبي في النبض، وتعب وصداع وفقدان شهية وإمساك.",
+  "why_en": "In the first week the temperature rises in a step-ladder manner with relative bradycardia.",
+  "page": 76
  },
  {
   "id": "med-heart-failure-029",
@@ -1486,6 +2671,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 18
  },
  {
+  "id": "med-hepatitis-026",
+  "difficulty": "hard",
+  "q": "Which marker indicates high viral load and high infectivity in hepatitis B?",
+  "options": [
+   "Anti-HBc IgG",
+   "Anti-HBs",
+   "HBeAg",
+   "Anti-HBe"
+  ],
+  "answer": 2,
+  "why_ar": "الـ HBeAg مرتبط بحمل فيروسي عالي وعدوى شديدة، والـ anti-HBe معناه إن الـ HBV DNA بيقل.",
+  "why_en": "HBeAg is associated with a high viral load and high infectivity, while anti-HBe indicates falling HBV DNA.",
+  "page": 106
+ },
+ {
   "id": "med-infective-endocarditis-022",
   "difficulty": "hard",
   "q": "Which combination makes infective endocarditis only possible rather than definitive?",
@@ -1516,6 +2716,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 58
  },
  {
+  "id": "med-diabetes-004",
+  "difficulty": "easy",
+  "q": "Maturity onset diabetes of the young is caused by:",
+  "options": [
+   "Autoimmune destruction of the beta cells",
+   "A genetic defect of the beta cells",
+   "Pancreatic surgery",
+   "Insulin resistance from obesity"
+  ],
+  "answer": 1,
+  "why_ar": "الـ MODY سببه عيب وراثي في خلايا بيتا.",
+  "why_en": "MODY is caused by a genetic defect of the beta cells.",
+  "page": 81
+ },
+ {
   "id": "med-acute-kidney-injury-015",
   "difficulty": "medium",
   "q": "How long does recovery from acute tubular necrosis usually take?",
@@ -1529,6 +2744,51 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الشفاء من الـ ATN بياخد من أسبوع لـ 3 أسابيع، وخلالها نتوقع زيادة السوائل والبوتاسيوم والفوسفات وحماض.",
   "why_en": "Recovery from ATN takes 1-3 weeks, during which volume overload, hyperkalemia, hyperphosphatemia and acidosis are expected.",
   "page": 51
+ },
+ {
+  "id": "med-tuberculosis-015",
+  "difficulty": "hard",
+  "q": "Which gastrointestinal site is affected by tuberculosis, and which disease does it resemble?",
+  "options": [
+   "The oesophagus, resembling reflux",
+   "The terminal ileum and cecum, resembling Crohn's disease",
+   "The stomach, resembling a peptic ulcer",
+   "The rectum, resembling ulcerative colitis"
+  ],
+  "answer": 1,
+  "why_ar": "السل المعوي بيصيب اللفائفي الطرفي والأعور، وبيشبه مرض كرون، وبيسبب ألم بطني وإسهال.",
+  "why_en": "Gastrointestinal tuberculosis affects the terminal ileum and cecum and resembles Crohn's disease.",
+  "page": 73
+ },
+ {
+  "id": "med-typhoid-brucellosis-007",
+  "difficulty": "medium",
+  "q": "Which blood picture is typical of typhoid fever?",
+  "options": [
+   "Leucopenia with relative lymphocytosis",
+   "Pancytopenia",
+   "Eosinophilia",
+   "Leucocytosis with neutrophilia"
+  ],
+  "answer": 0,
+  "why_ar": "صورة الدم في التيفويد: نقص كريات بيضاء مع ليمفocytosis نسبي، أما لو حصل ثقب أو التهاب بريتوني فبيبقى فيه leukocytosis.",
+  "why_en": "Typhoid gives leucopenia with relative lymphocytosis, while perforation and peritonitis cause leucocytosis.",
+  "page": 77
+ },
+ {
+  "id": "med-diabetes-005",
+  "difficulty": "medium",
+  "q": "Which drugs are listed as causes of diabetes?",
+  "options": [
+   "Paracetamol and amoxicillin",
+   "Metformin and insulin",
+   "Cortisone and contraceptive pills",
+   "Furosemide and digoxin"
+  ],
+  "answer": 2,
+  "why_ar": "من أسباب السكري الدوائية: الكورتيزون وحبوب منع الحمل.",
+  "why_en": "Cortisone and contraceptive pills are listed among the drug causes of diabetes.",
+  "page": 81
  },
  {
   "id": "med-hypertension-033",
@@ -1561,6 +2821,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 41
  },
  {
+  "id": "med-diabetes-007",
+  "difficulty": "medium",
+  "q": "Which patients are at high risk of gestational diabetes?",
+  "options": [
+   "Those with previous gestational diabetes, a large baby, polyhydramnios, previous stillbirth, obesity or a family history",
+   "Those with low body weight",
+   "Those with no family history and a normal previous pregnancy",
+   "Those with a previous small baby"
+  ],
+  "answer": 0,
+  "why_ar": "المجموعات عالية الخطورة: سكري حمل سابق، طفل كبير، زيادة السائل الأمنيوسي، ولادة جنين ميت، سمنة الأم، وتاريخ عائلي.",
+  "why_en": "High risk groups are previous gestational diabetes, a large baby, polyhydramnios, previous stillbirth, maternal obesity and family history.",
+  "page": 81
+ },
+ {
   "id": "med-heart-failure-018",
   "difficulty": "medium",
   "q": "A patient in heart failure has a persistently slow pulse. Which three conditions should you look for?",
@@ -1574,6 +2849,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ heart failure مع bradycardia بيحصل في: hypothyroidism، CHB، والمرضى اللي بياخدوا digitalis.",
   "why_en": "Heart failure with bradycardia is seen in hypothyroidism, complete heart block and patients on digitalis.",
   "page": 20
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-016",
+  "difficulty": "medium",
+  "q": "Which ultrasound findings suggest cirrhosis?",
+  "options": [
+   "A small nodular liver with increased echogenicity, an enlarged caudate lobe, widened fissures and an enlarged spleen",
+   "A large smooth liver with a normal spleen",
+   "Multiple cysts in both kidneys",
+   "Dilated bile ducts only"
+  ],
+  "answer": 0,
+  "why_ar": "السونار في التليف: كبد صغير متعقد وزيادة في الصدى، وكبد ذيلي متضخم، واتساع الشقوق، وطحال متضخم.",
+  "why_en": "Ultrasound shows a small nodular liver with increased echogenicity, an enlarged caudate lobe, widened fissures and splenomegaly.",
+  "page": 117
  },
  {
   "id": "med-ischemic-heart-disease-007",
@@ -1591,6 +2881,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 25
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-013",
+  "difficulty": "easy",
+  "q": "Which laboratory findings are typical of cirrhosis?",
+  "options": [
+   "A low bilirubin with a high albumin",
+   "A normal albumin with a low globulin",
+   "Falling albumin, rising prothrombin time and rising globulins",
+   "Rising albumin and falling prothrombin time"
+  ],
+  "answer": 2,
+  "why_ar": "مع تدهور التصنيع: الألبومين بيقل، ووقت البروثرومبين بيطول، والجلوبيولين بيزيد. والبيليروبين طبيعي في الحالة المعاوضة.",
+  "why_en": "Albumin falls as synthesis declines, prothrombin time increases, and globulins rise.",
+  "page": 117
+ },
+ {
+  "id": "med-thyroid-017",
+  "difficulty": "medium",
+  "q": "Which antibody is requested in Graves' disease?",
+  "options": [
+   "Thyroid peroxidase antibodies only",
+   "TSH receptor antibodies",
+   "Anti-CCP",
+   "Antinuclear antibody"
+  ],
+  "answer": 1,
+  "why_ar": "في جريفز بنطلب TSH receptor antibodies، والـ anti-TPO بتتطلب كمان ضمن فحوصات الغدة.",
+  "why_en": "TSH receptor antibodies are requested for Graves' disease.",
+  "page": 93
+ },
+ {
   "id": "med-chronic-kidney-disease-016",
   "difficulty": "medium",
   "q": "Secondary hyperparathyroidism in CKD develops because of:",
@@ -1606,6 +2926,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 53
  },
  {
+  "id": "med-lipid-disorders-006",
+  "difficulty": "medium",
+  "q": "Which are the most important secondary causes of dyslipidaemia in adults?",
+  "options": [
+   "Genetic mutations of the LDL receptor",
+   "Cholestatic liver disease",
+   "Anabolic steroid use",
+   "Excessive intake of saturated fats, trans-fatty acids and cholesterol"
+  ],
+  "answer": 3,
+  "why_ar": "أهم أسباب ثانوية: الإفراط في الدهون المشبعة والدهون المتحولة والكوليسترول، وقلة الحركة.",
+  "why_en": "Excessive consumption of saturated fats, trans-fatty acids and cholesterol is the most important secondary cause.",
+  "page": 94
+ },
+ {
   "id": "med-hypertension-027",
   "difficulty": "hard",
   "q": "In the treatment algorithm, a patient counts as 'healthy' when he is:",
@@ -1619,6 +2954,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "تعريف healthy في الجدول: السن أقل من 65 ومن غير سكري أو CKD أو فشل قلب أو IHD أو PAD أو جلطة lacunar.",
   "why_en": "Healthy means age under 65 with no diabetes, CKD, heart failure, ischemic heart disease, peripheral arterial disease or lacunar stroke.",
   "page": 41
+ },
+ {
+  "id": "med-cns-infections-005",
+  "difficulty": "medium",
+  "q": "How often does alteration of mental status occur in bacterial meningitis?",
+  "options": [
+   "In about 20%",
+   "In less than 5%",
+   "Only in patients over 60",
+   "In more than 75% of cases"
+  ],
+  "answer": 3,
+  "why_ar": "تغير مستوى الوعي بيحصل في أكثر من 75%، من الخمول لحد الغيبوبة.",
+  "why_en": "Altered mental status occurs in more than 75% of cases, ranging from lethargy to coma.",
+  "page": 67
  },
  {
   "id": "med-heart-failure-005",
@@ -1726,6 +3076,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 19
  },
  {
+  "id": "med-hepatitis-030",
+  "difficulty": "hard",
+  "q": "Which three classes of direct acting antivirals are used for hepatitis C?",
+  "options": [
+   "Interferon, ribavirin and lamivudine",
+   "Nucleoside analogues, integrase inhibitors and protease inhibitors",
+   "Statins, fibrates and bile acid sequestrants",
+   "NS3/4A protease inhibitors, NS5A inhibitors and NS5B polymerase inhibitors"
+  ],
+  "answer": 3,
+  "why_ar": "مضادات الفيروس المباشرة بتستهدف بروتينات التكاثر: NS3/4A (telaprevir وغيرة)، NS5A (ledipasvir)، و NS5B (sofosbuvir).",
+  "why_en": "The three classes are NS3/4A protease inhibitors, NS5A inhibitors and NS5B polymerase inhibitors.",
+  "page": 109
+ },
+ {
+  "id": "med-diabetes-018",
+  "difficulty": "easy",
+  "q": "How is a conscious patient with hypoglycaemia treated?",
+  "options": [
+   "Oral glucose in the form of candy",
+   "A subcutaneous insulin dose",
+   "An intramuscular injection of glucagon",
+   "Intravenous 50% glucose"
+  ],
+  "answer": 0,
+  "why_ar": "لو المريض واعي: سكر فموي زي الحلوى. لو في غيبوبة: جلوكوز وريدياً 50 جم من محلول 50%.",
+  "why_en": "A conscious patient receives oral glucose such as candy, while a comatose patient receives 50 g of 50% glucose intravenously.",
+  "page": 84
+ },
+ {
   "id": "med-hypertension-029",
   "difficulty": "medium",
   "q": "How much aerobic exercise does the book recommend for hypertension?",
@@ -1771,6 +3151,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 40
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-017",
+  "difficulty": "hard",
+  "q": "How is cirrhosis caused by Wilson's disease treated?",
+  "options": [
+   "Corticosteroids alone",
+   "Deferoxamine to remove iron",
+   "Interferon alfa",
+   "Chelation with penicillamine to remove copper"
+  ],
+  "answer": 3,
+  "why_ar": "في مرض ويلسون بنشيل النحاس بالـ chelation زي penicillamine، أما زيادة الحديد فبتتعالج بـ deferoxamine.",
+  "why_en": "Wilson's disease is treated by copper chelation such as penicillamine, while iron overload uses deferoxamine.",
+  "page": 118
+ },
+ {
+  "id": "med-hepatitis-021",
+  "difficulty": "hard",
+  "q": "Which signs indicate fulminant hepatitis?",
+  "options": [
+   "A raised platelet count",
+   "A mild rise in transaminases with no symptoms",
+   "Isolated jaundice with a normal conscious level",
+   "Coagulopathy with bruising and bleeding, hypoglycaemia and encephalopathy"
+  ],
+  "answer": 3,
+  "why_ar": "في الالتهاب الخاطف: اضطراب تخثر مع كدمات ونزيف، نقص سكر، واعتلال دماغي (تشوش ونعاس).",
+  "why_en": "Fulminant hepatitis shows coagulopathy with bruising and bleeding, hypoglycaemia and encephalopathy.",
+  "page": 103
+ },
+ {
+  "id": "med-cns-infections-009",
+  "difficulty": "medium",
+  "q": "Which cerebrospinal fluid glucose finding supports bacterial meningitis?",
+  "options": [
+   "Glucose above 4 mmol/L with a ratio above 0.6",
+   "A normal glucose with a normal protein",
+   "Glucose below 2.2 mmol/L, with a CSF to serum ratio below 0.4",
+   "A glucose ratio above 1.0"
+  ],
+  "answer": 2,
+  "why_ar": "سكر السائل النخاعي أقل من 2.2 mmol (40 مجم/دل)، ونسبته للسكر في الدم أقل من 0.4، والبروتين أكثر من 0.45 جم/لتر.",
+  "why_en": "CSF glucose is below 2.2 mmol/L with a CSF to serum ratio under 0.4, and protein is above 0.45 g/L.",
+  "page": 68
+ },
+ {
   "id": "med-acute-kidney-injury-003",
   "difficulty": "hard",
   "q": "Which finding defines stage 3 AKI?",
@@ -1801,6 +3226,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 59
  },
  {
+  "id": "med-lipid-disorders-009",
+  "difficulty": "medium",
+  "q": "In primary dyslipidaemia, which finding should raise suspicion of the diagnosis?",
+  "options": [
+   "A normal family history",
+   "A cholesterol of 180 mg/dL",
+   "Obesity alone",
+   "Premature atherosclerotic disease, a family history of early atherosclerosis, cholesterol above 240 mg/dL or physical signs of hyperlipidaemia"
+  ],
+  "answer": 3,
+  "why_ar": "الشك في سبب وراثي بيزيد مع تصلب شرايين مبكر، تاريخ عائلي، كوليسترول أعلى من 240، أو علامات جسدية زي xanthoma.",
+  "why_en": "Suspicion is high with premature atherosclerotic disease, family history of early atherosclerosis, cholesterol above 240 mg/dL, or physical signs of hyperlipidaemia.",
+  "page": 94
+ },
+ {
+  "id": "med-diabetes-031",
+  "difficulty": "medium",
+  "q": "When are alpha glucosidase inhibitors used?",
+  "options": [
+   "Only in pregnancy",
+   "Only in type 1 diabetes",
+   "As first-line therapy in every patient",
+   "In patients unable to tolerate other drugs, taken with food to reduce the postprandial glucose peak"
+  ],
+  "answer": 3,
+  "why_ar": "مثبطات الألفا جلوكوزيديز بتتاخد مع الأكل لتقليل ارتفاع السكر بعد الأكل، وبتستخدم بس لما المريض مش بيتحمل الأدوية التانية.",
+  "why_en": "Alpha glucosidase inhibitors are used in patients who cannot tolerate other drugs, taken with food to reduce the postprandial glucose peak.",
+  "page": 88
+ },
+ {
   "id": "med-rheumatic-fever-024",
   "difficulty": "hard",
   "q": "What salicylate dose does the book give for the anti-inflammatory treatment of acute rheumatic fever?",
@@ -1814,6 +3269,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الساليسيلات بتبدأ 80-100 مجم/كجم/يوم على 4 جرعات لمدة أسبوعين، وبعدها 60-70 مجم/كجم/يوم لـ 2-4 أسابيع.",
   "why_en": "Salicylates are given at 80-100 mg/kg/day in 4 divided doses for 2 weeks, then reduced to 60-70 mg/kg/day.",
   "page": 7
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-025",
+  "difficulty": "hard",
+  "q": "Which mediators are involved in the increased resistance to portal flow?",
+  "options": [
+   "Prostacyclin and TNF only",
+   "Endothelin-1, angiotensin and eicosanoids with reduced nitric oxide",
+   "Insulin and glucagon",
+   "Increased nitric oxide with reduced endothelin"
+  ],
+  "answer": 1,
+  "why_ar": "زيادة المقاومة بتحصل بزيادة ET-1 والأنجيوتنسين والإيكوسانويدات ونقص أكسيد النيتريك، فينقبض البطانة والعضلات الملساء.",
+  "why_en": "Increased resistance involves endothelin-1, angiotensin and eicosanoids with reduced nitric oxide.",
+  "page": 121
  },
  {
   "id": "med-ischemic-heart-disease-017",
@@ -1861,6 +3331,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 42
  },
  {
+  "id": "med-tuberculosis-001",
+  "difficulty": "medium",
+  "q": "Why is the tubercle bacillus called an acid-fast bacillus?",
+  "options": [
+   "Once stained it cannot be decolorised by acid alcohol",
+   "It is destroyed by acid",
+   "It grows only in acid media",
+   "It stains only with acid dyes"
+  ],
+  "answer": 0,
+  "why_ar": "الميكوباكتيريا جرام محايدة، لكن بعد الصبغ مش بتتشال بالكحول الحمضي، فبتتسمى acid fast bacilli.",
+  "why_en": "Mycobacteria are neutral on Gram stain but once stained cannot be decolorised by acid alcohol, hence acid-fast bacilli.",
+  "page": 70
+ },
+ {
   "id": "med-chronic-kidney-disease-006",
   "difficulty": "hard",
   "q": "Which CKD stage is the point at which preparation for renal replacement therapy begins?",
@@ -1906,6 +3391,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 8
  },
  {
+  "id": "med-cns-infections-023",
+  "difficulty": "hard",
+  "q": "Which empirical antibiotics are used for a brain abscess?",
+  "options": [
+   "Cefotaxime or ceftriaxone with metronidazole",
+   "Amoxicillin with clavulanate",
+   "Erythromycin with rifampicin",
+   "Vancomycin with gentamicin"
+  ],
+  "answer": 0,
+  "why_ar": "العلاج التجريبي: cefotaxime أو ceftriaxone مع metronidazole، وفي إصابات الرأس النافذة نضيف ceftazidime و vancomycin.",
+  "why_en": "Empirical therapy is cefotaxime or ceftriaxone with metronidazole.",
+  "page": 70
+ },
+ {
   "id": "med-ischemic-heart-disease-041",
   "difficulty": "hard",
   "q": "Which finding is an indication for coronary artery bypass grafting?",
@@ -1934,6 +3434,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ CCB مكانها: عدم تحمل البيتا بلوكر (ربو شديد)، ألم الصدر بالكوكايين، أو vasospasm/Prinzmetal.",
   "why_en": "Calcium channel blockers are used for beta blocker intolerance such as severe asthma, cocaine-induced chest pain, and coronary vasospasm.",
   "page": 31
+ },
+ {
+  "id": "med-diabetes-014",
+  "difficulty": "medium",
+  "q": "Which investigation screens for early diabetic kidney disease?",
+  "options": [
+   "A urine culture",
+   "An abdominal x-ray",
+   "The urinary albumin to creatinine ratio with serum creatinine",
+   "Serum amylase"
+  ],
+  "answer": 2,
+  "why_ar": "من فحوصات المضاعفات: الدهون، تحليل بول، ECG، كرياتينين مع نسبة الألبومين/الكرياتينين في البول، ووظائف كبد وأشعة لتقييم الكبد الدهني.",
+  "why_en": "Complication screening includes lipids, urine analysis, ECG, creatinine with the urinary albumin to creatinine ratio, and liver tests with ultrasound for fatty liver.",
+  "page": 83
  },
  {
   "id": "med-acute-kidney-injury-018",
@@ -1966,6 +3481,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 49
  },
  {
+  "id": "med-lipid-disorders-008",
+  "difficulty": "hard",
+  "q": "Which drugs can cause mild to moderate dyslipidaemia?",
+  "options": [
+   "Antibiotics and antivirals",
+   "Metformin and insulin",
+   "High-dose thiazide diuretics, oral estrogens, glucocorticoids, anabolic steroids and atypical antipsychotics",
+   "Beta blockers and ACE inhibitors"
+  ],
+  "answer": 2,
+  "why_ar": "أدوية ترفع الدهون: ثيازيد بجرعة عالية، إستروجين فموي، كورتيزون، ستيرويدات ابتنائية، ومضادات الذهان غير التقليدية زي olanzapine و clozapine.",
+  "why_en": "High-dose thiazides, oral estrogens, glucocorticoids, anabolic steroids and atypical antipsychotics can cause dyslipidaemia.",
+  "page": 94
+ },
+ {
+  "id": "med-rheumatology-014",
+  "difficulty": "medium",
+  "q": "Which factors may precipitate an attack of gout?",
+  "options": [
+   "A high fibre diet",
+   "Trauma, surgery, starvation, infection and diuretics",
+   "Vaccination and physiotherapy",
+   "Regular exercise"
+  ],
+  "answer": 1,
+  "why_ar": "النوبات بتتثار بالرض، الجراحة، الصيام، العدوى، والمدرات.",
+  "why_en": "Attacks may be precipitated by trauma, surgery, starvation, infection and diuretics.",
+  "page": 63
+ },
+ {
   "id": "med-asthma-004",
   "difficulty": "medium",
   "q": "Which drugs are listed among the precipitants of an asthma attack?",
@@ -1979,6 +3524,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "من محفزات الربو: الهواء البارد، المجهود، الانفعال، المواد المسببة للحساسية، العدوى، التدخين والتلوث، الـ NSAIDs والـ beta blockers.",
   "why_en": "Precipitants include cold air, exercise, emotion, allergens, infection, smoking, pollution, NSAIDs and beta blockers.",
   "page": 58
+ },
+ {
+  "id": "med-thyroid-021",
+  "difficulty": "medium",
+  "q": "Which treatment is used for papillary and follicular thyroid cancer?",
+  "options": [
+   "Total thyroidectomy with wide lymph node clearance and radioactive iodine ablation",
+   "Radioactive iodine alone",
+   "External beam radiotherapy alone",
+   "Chemotherapy with cisplatin"
+  ],
+  "answer": 0,
+  "why_ar": "العلاج: استئصال الغدة الكامل مع تنظيف الغدد الليمفاوية، وبعدها RAI ablation للأنواع الحليمي والجريبي.",
+  "why_en": "Treatment is total thyroidectomy with wide lymph node clearance and radioactive iodine ablation for papillary and follicular cancer.",
+  "page": 93
+ },
+ {
+  "id": "med-rheumatology-008",
+  "difficulty": "hard",
+  "q": "Which early x-ray finding is described in rheumatoid arthritis?",
+  "options": [
+   "Chondrocalcinosis of the knee",
+   "Soft tissue swelling with juxta-articular osteopenia",
+   "Bony ankylosis of the sacroiliac joints",
+   "A punched-out lesion with a sclerotic margin"
+  ],
+  "answer": 1,
+  "why_ar": "الأشعة في البداية: تورم الأنسجة الرخوة وهشاشة حول المفصل، وبعدين تآكل عظمي. والـ ultrasound والـ MRI بيبينوا الـ synovitis.",
+  "why_en": "Early x-rays show soft tissue swelling and juxta-articular osteopenia, with bony erosions later.",
+  "page": 63
  },
  {
   "id": "med-heart-failure-001",
@@ -2026,6 +3601,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 51
  },
  {
+  "id": "med-diabetes-011",
+  "difficulty": "medium",
+  "q": "What does the book give as the normal value for HbA1c, and what value indicates poor control?",
+  "options": [
+   "Normally under 10%, with more than 15% poor control",
+   "Normally under 7%, with more than 12% indicating poor control over the past 3 months",
+   "Normally under 5%, with more than 7% poor control",
+   "Normally under 4%, with more than 6% poor control"
+  ],
+  "answer": 1,
+  "why_ar": "الـ HbA1c الطبيعي أقل من 7%، وأكثر من 12% معناه تحكم ضعيف في الـ 3 شهور اللي فاتوا.",
+  "why_en": "HbA1c is normally under 7%, and above 12% indicates poor control over the past three months.",
+  "page": 82
+ },
+ {
   "id": "med-infective-endocarditis-021",
   "difficulty": "medium",
   "q": "Which combination gives a definitive diagnosis of infective endocarditis by the modified Duke criteria?",
@@ -2041,6 +3631,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 14
  },
  {
+  "id": "med-tuberculosis-023",
+  "difficulty": "medium",
+  "q": "What does BCG vaccination protect against?",
+  "options": [
+   "Relapse after treatment",
+   "Tuberculous lymphadenitis only",
+   "Serious forms of tuberculosis in infants and young adults",
+   "Infection with any mycobacterium at any age"
+  ],
+  "answer": 2,
+  "why_ar": "الـ BCG بيحمي الرضع والشباب من الأشكال الخطيرة للسل.",
+  "why_en": "BCG protects infants and young adults from serious forms of tuberculosis.",
+  "page": 74
+ },
+ {
   "id": "med-chronic-kidney-disease-007",
   "difficulty": "easy",
   "q": "Albuminuria stage A2 corresponds to an albumin to creatinine ratio of:",
@@ -2054,6 +3659,66 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "A1 أقل من 30، A2 من 30 لـ 300، A3 أكثر من 300.",
   "why_en": "A1 is below 30, A2 is 30-300 and A3 is above 300 mg per gram.",
   "page": 52
+ },
+ {
+  "id": "med-thyroid-015",
+  "difficulty": "hard",
+  "q": "Which rare cause of hyperthyroidism is listed besides autoimmune disease, nodules and thyroiditis?",
+  "options": [
+   "A parathyroid adenoma",
+   "An adrenal adenoma",
+   "A pancreatic adenoma",
+   "A TSH secreting pituitary adenoma"
+  ],
+  "answer": 3,
+  "why_ar": "من الأسباب النادرة: ورم نخامي بيفرز TSH، وورم بيفرز HCG.",
+  "why_en": "Rare causes include a TSH secreting pituitary adenoma and an HCG producing tumour.",
+  "page": 92
+ },
+ {
+  "id": "med-diabetes-023",
+  "difficulty": "hard",
+  "q": "What does insulin do immediately besides lowering glucose?",
+  "options": [
+   "It raises serum potassium",
+   "It increases lipolysis",
+   "It drives potassium into the cells along with glucose",
+   "It breaks down protein"
+  ],
+  "answer": 2,
+  "why_ar": "الأنسولين بيدخل حاجتين للخلية: الجلوكوز والبوتاسيوم. وعلى المدى الطويل بيزيد تكوين الدهون ويقلل تحللها، وبيشتغل anabolic على البروتين.",
+  "why_en": "Insulin stimulates glucose and potassium entry into cells, and in the longer term increases lipogenesis, reduces lipolysis and is anabolic for protein.",
+  "page": 85
+ },
+ {
+  "id": "med-thyroid-020",
+  "difficulty": "hard",
+  "q": "Which tumour marker is measured in medullary thyroid cancer?",
+  "options": [
+   "CA 125",
+   "Serum calcitonin with CEA",
+   "Alpha fetoprotein",
+   "Thyroglobulin"
+  ],
+  "answer": 1,
+  "why_ar": "في سرطان الغدة النخاعي بنقيس calcitonin و CEA.",
+  "why_en": "Serum calcitonin and CEA are measured in medullary thyroid cancer.",
+  "page": 93
+ },
+ {
+  "id": "med-thyroid-003",
+  "difficulty": "easy",
+  "q": "Which test is the most useful marker of thyroid hormone function?",
+  "options": [
+   "Thyroid binding globulin",
+   "TSH",
+   "Serum iodine",
+   "Total T4"
+  ],
+  "answer": 1,
+  "why_ar": "الـ TSH هو أفضل مؤشر على وظيفة الغدة الدرقية.",
+  "why_en": "TSH is the most useful marker of thyroid hormone function.",
+  "page": 89
  },
  {
   "id": "med-heart-failure-019",
@@ -2176,6 +3841,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 13
  },
  {
+  "id": "med-hepatitis-009",
+  "difficulty": "medium",
+  "q": "Which two hepatotoxins are named besides drugs?",
+  "options": [
+   "Lead and mercury",
+   "Benzene and formaldehyde",
+   "Aflatoxin and arsenic",
+   "Carbon tetrachloride and the mushroom Amanita phalloides"
+  ],
+  "answer": 3,
+  "why_ar": "من السموم الكبدية: رابع كلوريد الكربون وعيش الغراب السام Amanita phalloides.",
+  "why_en": "The industrial toxin carbon tetrachloride and the mushroom Amanita phalloides are named hepatotoxins.",
+  "page": 99
+ },
+ {
   "id": "med-hypertension-034",
   "difficulty": "hard",
   "q": "Which drugs should be avoided in a hypertensive patient with aortic insufficiency?",
@@ -2189,6 +3869,96 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في الـ aortic insufficiency نتجنب البيتا بلوكر والأدوية اللي بتقلل النبض.",
   "why_en": "Beta blockers and other agents that slow the heart rate are to be avoided in aortic insufficiency.",
   "page": 44
+ },
+ {
+  "id": "med-rheumatology-027",
+  "difficulty": "hard",
+  "q": "Which treatment does lupus nephritis usually require?",
+  "options": [
+   "NSAIDs alone",
+   "Colchicine",
+   "Hydroxychloroquine alone",
+   "Steroids with cyclophosphamide or mycophenolate, plus blood pressure control"
+  ],
+  "answer": 3,
+  "why_ar": "الـ lupus nephritis محتاج كورتيزون مع cyclophosphamide أو mycophenolate، مع ضبط الضغط، وممكن نحتاج غسيل كلوي لو تقدم.",
+  "why_en": "Lupus nephritis needs steroids with cyclophosphamide or mycophenolate, plus blood pressure control.",
+  "page": 65
+ },
+ {
+  "id": "med-lipid-disorders-007",
+  "difficulty": "hard",
+  "q": "Which medical conditions are associated with dyslipidaemia?",
+  "options": [
+   "Hyperthyroidism and Addison's disease",
+   "Chronic renal insufficiency, diabetes mellitus, hypothyroidism and cholestatic liver disease",
+   "Gout and osteoporosis",
+   "Peptic ulcer and coeliac disease"
+  ],
+  "answer": 1,
+  "why_ar": "من الأمراض المرتبطة: قصور كلوي مزمن، سكري، نقص نشاط الغدة الدرقية، أمراض الكبد الركودية، وإدمان الكحول.",
+  "why_en": "Dyslipidaemia is associated with chronic renal insufficiency, diabetes mellitus, hypothyroidism, cholestatic liver disease and alcohol dependency.",
+  "page": 94
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-029",
+  "difficulty": "hard",
+  "q": "Which drug is given as a continuous infusion for acute variceal bleeding?",
+  "options": [
+   "Rifaximin by mouth",
+   "Octreotide, 1 microgram per kg up to 100 micrograms then 1 microgram per kg per hour",
+   "Carvedilol by mouth",
+   "Lactulose by mouth"
+  ],
+  "answer": 1,
+  "why_ar": "الأوكتريوتيد بيتعطى جرعة 1 ميكروجرام/كجم (بحد أقصى 100) وبعدها تسريب مستمر 1 ميكروجرام/كجم/ساعة.",
+  "why_en": "Octreotide is given as a bolus of 1 microgram per kg up to 100 micrograms, then 1 microgram per kg per hour as an infusion.",
+  "page": 127
+ },
+ {
+  "id": "med-rheumatology-029",
+  "difficulty": "hard",
+  "q": "Which feature is listed among the clinical features of lupus?",
+  "options": [
+   "Alopecia, nail-fold infarcts, Raynaud's phenomenon and non-infective endocarditis",
+   "Tophi of the pinna",
+   "Symmetrical erosion of the metacarpal heads",
+   "Kyphosis of the thoracic spine"
+  ],
+  "answer": 0,
+  "why_ar": "من ملامح الـ SLE: تساقط الشعر، احتشاءات ثنيات الأظافر، ظاهرة رينو، والتهاب شغاف غير معدٍ.",
+  "why_en": "Lupus features include alopecia, nail-fold infarcts, Raynaud's phenomenon and non-infective endocarditis.",
+  "page": 65
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-022",
+  "difficulty": "hard",
+  "q": "Which cause of portal hypertension is prehepatic?",
+  "options": [
+   "Schistosomiasis",
+   "Cirrhosis of the liver",
+   "Budd-Chiari syndrome",
+   "Portal vein thrombosis"
+  ],
+  "answer": 3,
+  "why_ar": "الأسباب قبل الكبد: تخثر الوريد البابي أو الطحالي، والناسور الشرياني الوريدي. والتليف سبب داخل الكبد، وبود-كياري بعد الكبد.",
+  "why_en": "Prehepatic causes are portal or splenic vein thrombosis and arteriovenous fistula.",
+  "page": 120
+ },
+ {
+  "id": "med-hepatitis-008",
+  "difficulty": "hard",
+  "q": "Which statement about drug-induced liver injury is correct?",
+  "options": [
+   "Neither drug affects the liver",
+   "Isoniazid causes dose-dependent damage and paracetamol idiosyncratic damage",
+   "Both drugs act only in overdose",
+   "Paracetamol causes predictable dose-dependent damage while isoniazid causes idiosyncratic reactions"
+  ],
+  "answer": 3,
+  "why_ar": "الباراسيتامول بيسم الكبد بجرعة معروفة (dose-dependent)، أما الإيزونيازيد فبيعمل تفاعل غير متوقع (idiosyncratic) بيختلف من شخص لشخص.",
+  "why_en": "Paracetamol gives predictable dose-dependent damage, while isoniazid causes idiosyncratic reactions.",
+  "page": 99
  },
  {
   "id": "med-pneumonia-013",
@@ -2206,6 +3976,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 57
  },
  {
+  "id": "med-thyroid-009",
+  "difficulty": "easy",
+  "q": "Which sign is listed in hypothyroidism?",
+  "options": [
+   "Tremor with tachycardia",
+   "Carpal tunnel syndrome with bradycardia",
+   "Lid retraction",
+   "Warm moist skin"
+  ],
+  "answer": 1,
+  "why_ar": "علامات نقص النشاط: بطء نبض، ارتفاع بسيط في الضغط الانبساطي، تضخم الغدة، carpal tunnel، وأطراف باردة.",
+  "why_en": "Hypothyroidism gives bradycardia, mild diastolic hypertension, goitre, carpal tunnel syndrome and cold extremities.",
+  "page": 90
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-033",
+  "difficulty": "medium",
+  "q": "Which measures are used in hepatic encephalopathy?",
+  "options": [
+   "High protein diet with no lactulose",
+   "Lactulose, enemas, antibiotics such as rifaximin and dietary protein restriction",
+   "Diuretics and fluid restriction",
+   "Beta blockers and nitrates"
+  ],
+  "answer": 1,
+  "why_ar": "اعتلال الدماغ الكبدي: لاكتولوز وحقن شرجية ومضادات حيوية زي ريفاكسيمين، مع تقييد البروتين في الأكل.",
+  "why_en": "Hepatic encephalopathy is managed with lactulose, enemas, antibiotics such as rifaximin, and protein restriction.",
+  "page": 129
+ },
+ {
+  "id": "med-typhoid-brucellosis-015",
+  "difficulty": "medium",
+  "q": "Which test diagnoses brucellosis, and when does it become positive?",
+  "options": [
+   "The Widal test, positive from the first day",
+   "The brucella agglutination test, positive from the second week",
+   "Blood culture, positive only in the fourth week",
+   "Urine culture, positive in the first week"
+  ],
+  "answer": 1,
+  "why_ar": "اختبار التلزن للبروسيلا بيبقى إيجابي من الأسبوع التاني، ومعاه صورة دم فيها نقص كريات بيضاء وليمفocytosis نسبي.",
+  "why_en": "The brucella agglutination test is positive from the second week.",
+  "page": 78
+ },
+ {
   "id": "med-ischemic-heart-disease-034",
   "difficulty": "hard",
   "q": "A patient becomes hypotensive after an inferior myocardial infarction and the EKG shows changes in the right-sided leads. What is the treatment?",
@@ -2219,6 +4034,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ right ventricular infarction بيتعالج بالـ fluid loading، مش بالمدرات أو النترات اللي هتزود الهبوط.",
   "why_en": "Right ventricular infarction is treated with fluid loading.",
   "page": 32
+ },
+ {
+  "id": "med-hepatitis-017",
+  "difficulty": "easy",
+  "q": "In the stages of liver disease, what is stage 2?",
+  "options": [
+   "Inflammation with an enlarged liver",
+   "End-stage liver disease",
+   "Complete cirrhosis",
+   "Scarring, where fibrous tissue replaces healthy liver tissue"
+  ],
+  "answer": 3,
+  "why_ar": "Stage 1 التهاب، Stage 2 تليف (scarring)، Stage 3 تليف كامل، Stage 4 فشل كبدي نهائي.",
+  "why_en": "Stage 1 is inflammation, stage 2 is scarring, stage 3 is cirrhosis and stage 4 is end-stage liver disease.",
+  "page": 101
+ },
+ {
+  "id": "med-hepatitis-005",
+  "difficulty": "hard",
+  "q": "Which parasite causes liver abscesses in parasitic hepatitis?",
+  "options": [
+   "Schistosoma haematobium",
+   "Entamoeba histolytica",
+   "Giardia lamblia",
+   "Ascaris lumbricoides"
+  ],
+  "answer": 1,
+  "why_ar": "الإنتاميبا هيستوليتيكا بتعمل خراج في الكبد، والـ Echinococcus بيعمل أكياس هيداتيد، والديدان المفلطحة بتصيب القنوات المرارية.",
+  "why_en": "Entamoeba histolytica causes distinct liver abscesses.",
+  "page": 98
  },
  {
   "id": "med-hypertension-011",
@@ -2249,6 +4094,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ Sydenham chorea هي حركات لا إرادية غير طبيعية في الأيدي، وبتشيع في الإناث.",
   "why_en": "It is described as abnormal movements of the hands, occurring in females.",
   "page": 3
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-003",
+  "difficulty": "medium",
+  "q": "Which substance formed from alcohol is described as injurious to the liver?",
+  "options": [
+   "Bilirubin",
+   "Urea",
+   "Lactic acid",
+   "Acetaldehyde"
+  ],
+  "answer": 3,
+  "why_ar": "الكحول بيتحول لأسيتالدهيد اللي بيأذي الكبد، والكحول نفسه بيعطل تمثيل البروتين والدهون والكربوهيدرات.",
+  "why_en": "Injury comes from acetaldehyde formed from alcohol, which also blocks normal metabolism of protein, fats and carbohydrates.",
+  "page": 110
  },
  {
   "id": "med-ischemic-heart-disease-035",
@@ -2296,6 +4156,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 11
  },
  {
+  "id": "med-rheumatology-002",
+  "difficulty": "medium",
+  "q": "How does the joint pain of rheumatoid arthritis behave during the day?",
+  "options": [
+   "It has no relation to time of day",
+   "It is worse in the morning",
+   "It is worst in the evening after activity",
+   "It wakes the patient from sleep only"
+  ],
+  "answer": 1,
+  "why_ar": "الألم والتيبس في الـ RA أسوأ الصبح، والمفاصل الصغيرة في اليدين والقدمين هي الأكثر إصابة.",
+  "why_en": "The pain and stiffness of RA are worse in the morning, affecting the small joints of the hands and feet.",
+  "page": 62
+ },
+ {
   "id": "med-hypertension-010",
   "difficulty": "hard",
   "q": "Which home blood pressure reading counts as high on ambulatory monitoring?",
@@ -2311,6 +4186,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 37
  },
  {
+  "id": "med-hepatitis-028",
+  "difficulty": "medium",
+  "q": "What are the maximum recommended weekly alcohol intakes?",
+  "options": [
+   "Up to 21 drinks a week for both",
+   "No limit is given",
+   "Up to 3 drinks a week for women and 5 for men",
+   "Up to 7 drinks a week for women and 14 for men"
+  ],
+  "answer": 3,
+  "why_ar": "الحد الأقصى: للستات 3 مشروبات في اليوم و7 في الأسبوع، وللرجال 4 في اليوم و14 في الأسبوع.",
+  "why_en": "Women should have no more than 3 drinks on any day and 7 a week, and men no more than 4 a day and 14 a week.",
+  "page": 108
+ },
+ {
   "id": "med-ischemic-heart-disease-014",
   "difficulty": "hard",
   "q": "Which cardiac marker rises first after the onset of chest pain?",
@@ -2324,6 +4214,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ myoglobin بيرتفع من 1-4 ساعات، فهو الأول في الظهور.",
   "why_en": "Myoglobin rises as early as 1-4 hours after the start of chest pain.",
   "page": 27
+ },
+ {
+  "id": "med-tuberculosis-006",
+  "difficulty": "medium",
+  "q": "Where is post-primary (secondary) pulmonary tuberculosis usually located?",
+  "options": [
+   "In the middle lobe only",
+   "In the hilar lymph nodes only",
+   "In the apical lobe, the posterior segment of the upper lobes and the superior segment of the lower lobes",
+   "At the lung bases"
+  ],
+  "answer": 2,
+  "why_ar": "المرض الثانوي غالباً في القمة والجزء الخلفي من الفصوص العلوية والجزء العلوي من الفصوص السفلية.",
+  "why_en": "Secondary disease is usually in the apical lobe, the posterior segment of the upper lobes and the superior segment of the lower lobes.",
+  "page": 72
  },
  {
   "id": "med-asthma-007",
@@ -2386,6 +4291,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 35
  },
  {
+  "id": "med-thyroid-002",
+  "difficulty": "medium",
+  "q": "How is T3 produced from T4?",
+  "options": [
+   "By binding to TBG in the liver",
+   "By conversion in the pituitary",
+   "By adding an iodine atom in the thyroid gland",
+   "By deiodination, removing one iodine atom in peripheral tissues"
+  ],
+  "answer": 3,
+  "why_ar": "الـ T4 فيه 4 ذرات يود، وبإزالة ذرة واحدة في الأنسجة الطرفية بيتحول لـ T3.",
+  "why_en": "T4 has four iodine atoms, and removing one by deiodination in peripheral tissues produces T3.",
+  "page": 89
+ },
+ {
   "id": "med-infective-endocarditis-027",
   "difficulty": "medium",
   "q": "Which regimen is used for dental prophylaxis in a patient who can take oral medication?",
@@ -2431,6 +4351,66 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 44
  },
  {
+  "id": "med-diabetes-008",
+  "difficulty": "hard",
+  "q": "When is screening for gestational diabetes done, and when for a woman with previous gestational diabetes?",
+  "options": [
+   "After delivery only",
+   "At 36 weeks only",
+   "At 12 weeks for everyone",
+   "At 24 weeks, and at 16 weeks if there was previous gestational diabetes"
+  ],
+  "answer": 3,
+  "why_ar": "الفحص في الأسبوع 24 للمجموعات عالية الخطورة، وفي الأسبوع 16 لو كان فيه سكري حمل سابق.",
+  "why_en": "Screening is at 24 weeks, and at 16 weeks when there is a history of previous gestational diabetes.",
+  "page": 82
+ },
+ {
+  "id": "med-thyroid-018",
+  "difficulty": "medium",
+  "q": "What size of thyroid nodule can ultrasound detect?",
+  "options": [
+   "Nodules larger than 1 cm",
+   "Nodules larger than 3 cm",
+   "Nodules larger than 3 mm",
+   "Only nodules visible on examination"
+  ],
+  "answer": 2,
+  "why_ar": "السونار بيكشف العقد أكبر من 3 مم، ومعاه FNAC و isotope scan.",
+  "why_en": "Ultrasound can detect nodules larger than 3 mm.",
+  "page": 93
+ },
+ {
+  "id": "med-rheumatology-026",
+  "difficulty": "medium",
+  "q": "Which drug is given to nearly every patient with lupus because it reduces disease activity and improves survival?",
+  "options": [
+   "Cyclophosphamide",
+   "Methotrexate",
+   "Hydroxychloroquine",
+   "Prednisolone"
+  ],
+  "answer": 2,
+  "why_ar": "الهيدروكسي كلوروكين بيقلل نشاط المرض ويحسن البقاء، ويستخدم إلا لو فيه مانع، مع واقي شمس عالي الحماية.",
+  "why_en": "Hydroxychloroquine reduces disease activity and improves survival and is used unless contraindicated.",
+  "page": 65
+ },
+ {
+  "id": "med-hepatitis-022",
+  "difficulty": "easy",
+  "q": "Which hormonal changes can chronic hepatitis cause in women?",
+  "options": [
+   "Diabetes insipidus",
+   "Precocious puberty",
+   "Acne, hirsutism and amenorrhoea",
+   "Galactorrhoea and virilisation only"
+  ],
+  "answer": 2,
+  "why_ar": "الالتهاب المزمن بيأثر على وظائف الكبد الهرمونية، فيعمل حب شباب وزيادة شعر وغياب الدورة الشهرية.",
+  "why_en": "Chronic hepatitis interferes with the hormonal functions of the liver, causing acne, hirsutism and amenorrhoea.",
+  "page": 103
+ },
+ {
   "id": "med-asthma-015",
   "difficulty": "hard",
   "q": "At the highest step of the asthma ladder, which drug is added to high-dose inhaled steroids?",
@@ -2459,6 +4439,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ wet/cold محتاج diuretics + inotropes و/أو vasodilators في الـ CCU.",
   "why_en": "The wet and cold profile needs diuretics plus inotropes and/or vasodilators in the CCU.",
   "page": 19
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-028",
+  "difficulty": "medium",
+  "q": "Which drug is used to prevent variceal bleeding?",
+  "options": [
+   "A beta blocker such as carvedilol, monitoring the heart rate",
+   "Vasopressin",
+   "Octreotide",
+   "Terlipressin"
+  ],
+  "answer": 0,
+  "why_ar": "الوقاية من نزيف الدوالي ببيتا بلوكر زي كارفيديلول مع مراقبة النبض. أما فازوبريسين وأوكتريوتيد وتيرليبريسين فللنزيف النشط.",
+  "why_en": "Prophylaxis uses a beta blocker such as carvedilol with heart rate monitoring.",
+  "page": 128
  },
  {
   "id": "med-asthma-020",
@@ -2491,6 +4486,66 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 52
  },
  {
+  "id": "med-diabetes-026",
+  "difficulty": "hard",
+  "q": "Which insulin has the longest duration in the book's table?",
+  "options": [
+   "Ultra Lente, up to 36 hours",
+   "Regular, up to 8 hours",
+   "NPH, up to 16 hours",
+   "Glargine, up to 24 hours"
+  ],
+  "answer": 0,
+  "why_ar": "الـ Ultra Lente بيفضل لحد 36 ساعة، أطول واحد في الجدول.",
+  "why_en": "Ultra Lente lasts up to 36 hours, the longest in the table.",
+  "page": 86
+ },
+ {
+  "id": "med-diabetes-017",
+  "difficulty": "medium",
+  "q": "Which factors cause hypoglycaemia in a patient on insulin?",
+  "options": [
+   "A missed meal, severe exercise, an insulin overdose, or reduced elimination in renal failure",
+   "Stopping insulin suddenly",
+   "A high fever only",
+   "Eating too much carbohydrate"
+  ],
+  "answer": 0,
+  "why_ar": "أسباب نقص السكر: وجبة فاتت، مجهود شديد، جرعة أنسولين زايدة، أو قلة التخلص من الأنسولين في الفشل الكلوي.",
+  "why_en": "Hypoglycaemia follows a missed meal, severe exercise, an insulin overdose, or reduced insulin elimination in renal failure.",
+  "page": 84
+ },
+ {
+  "id": "med-cns-infections-016",
+  "difficulty": "medium",
+  "q": "Which treatment is given for viral meningitis?",
+  "options": [
+   "Vancomycin and gentamicin",
+   "Ceftriaxone for 14 days",
+   "Supportive care with intravenous acyclovir 10 mg/kg every 8 hours for 7 to 14 days",
+   "Oral amoxicillin"
+  ],
+  "answer": 2,
+  "why_ar": "العلاج داعم مع أسيكلوفير وريدياً 10 مجم/كجم كل 8 ساعات لمدة 7-14 يوم.",
+  "why_en": "Treatment is supportive with IV acyclovir 10 mg/kg every 8 hours for 7-14 days.",
+  "page": 70
+ },
+ {
+  "id": "med-typhoid-brucellosis-009",
+  "difficulty": "medium",
+  "q": "Which culture is most useful in the first week of typhoid fever?",
+  "options": [
+   "Blood culture",
+   "Stool culture",
+   "Urine culture",
+   "Sputum culture"
+  ],
+  "answer": 0,
+  "why_ar": "الأسبوع الأول: مزرعة دم. الأسبوع التاني والتالت: مزرعة براز، لأن الميكروب بيظهر في البراز من الأسبوع التاني.",
+  "why_en": "Blood culture is used in the first week, and stool culture in the second and third weeks.",
+  "page": 77
+ },
+ {
   "id": "med-asthma-011",
   "difficulty": "medium",
   "q": "In the BTS stepwise approach, when should treatment move from step 1 to step 2?",
@@ -2519,6 +4574,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "لو المريض مش بيتحسن، نعيد الـ CRP والأشعة للبحث عن تطور أو مضاعفات.",
   "why_en": "If the patient is not improving, CRP and the chest x-ray are repeated to look for progression or complications.",
   "page": 57
+ },
+ {
+  "id": "med-cns-infections-003",
+  "difficulty": "medium",
+  "q": "Which organism commonly causes meningitis after a neurosurgical procedure such as a shunt for hydrocephalus?",
+  "options": [
+   "Neisseria meningitidis",
+   "Streptococcus pneumoniae",
+   "Staphylococcus",
+   "Mycobacterium tuberculosis"
+  ],
+  "answer": 2,
+  "why_ar": "الـ Staphylococcus شائع بعد جراحات المخ والأعصاب، خصوصاً تركيب الـ shunt.",
+  "why_en": "Staphylococcal infection is common after invasive neurosurgical procedures, especially shunting for hydrocephalus.",
+  "page": 67
  },
  {
   "id": "med-chronic-kidney-disease-009",
@@ -2581,6 +4651,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 21
  },
  {
+  "id": "med-hepatitis-014",
+  "difficulty": "hard",
+  "q": "Which pair of genetic diseases causes hepatitis by abnormal storage of minerals?",
+  "options": [
+   "Haemochromatosis with iron and Wilson's disease with copper",
+   "Galactosaemia and phenylketonuria",
+   "Alpha-1-antitrypsin deficiency and cystic fibrosis",
+   "Gaucher disease and Niemann-Pick disease"
+  ],
+  "answer": 0,
+  "why_ar": "الهيموكروماتوزيس بيخزن حديد، ومرض ويلسون بيخزن نحاس في الكبد والمخ، وكلاهما وراثي متنحٍ.",
+  "why_en": "Haemochromatosis stores excess iron and Wilson's disease stores copper, both autosomal recessive.",
+  "page": 100
+ },
+ {
   "id": "med-chronic-kidney-disease-008",
   "difficulty": "medium",
   "q": "When does the book recommend referral to a nephrologist?",
@@ -2624,6 +4709,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "لو الـ Uosm زاد أكتر من 50% بعد الفازوبريسين، يبقى central DI؛ ولو مفيش تغيير يبقى nephrogenic.",
   "why_en": "A rise of more than 50% in urine osmolality after vasopressin indicates central diabetes insipidus; no change indicates the nephrogenic type.",
   "page": 50
+ },
+ {
+  "id": "med-rheumatology-016",
+  "difficulty": "hard",
+  "q": "Which of these causes gout by increasing urate production?",
+  "options": [
+   "Elderly age and male sex",
+   "Hypertension and metabolic syndrome",
+   "Myeloproliferative and lymphoproliferative disorders, psoriasis and tumour lysis syndrome",
+   "Diuretics and low-dose aspirin"
+  ],
+  "answer": 2,
+  "why_ar": "زيادة إنتاج اليورات: أسباب غذائية، أمراض وراثية، أمراض النخاع والليمف، الصدفية، متلازمة تحلل الورم، وأدوية زي الكحول والوارفارين.",
+  "why_en": "Increased production comes from myeloproliferative and lymphoproliferative disorders, psoriasis, tumour lysis syndrome, and drugs.",
+  "page": 64
+ },
+ {
+  "id": "med-thyroid-005",
+  "difficulty": "medium",
+  "q": "In many parts of the world, the leading cause of hypothyroidism is:",
+  "options": [
+   "Post-thyroidectomy",
+   "Hashimoto's thyroiditis",
+   "Lithium therapy",
+   "Iodine deficiency"
+  ],
+  "answer": 3,
+  "why_ar": "نقص اليود هو السبب الأشهر في العالم، أما هاشيموتو فهو من أهم الأسباب المناعية.",
+  "why_en": "Iodine deficiency is the most common cause of hypothyroidism worldwide.",
+  "page": 90
  },
  {
   "id": "med-heart-failure-006",
@@ -2686,6 +4801,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 58
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-008",
+  "difficulty": "hard",
+  "q": "Which gene mutation is described in hereditary haemochromatosis?",
+  "options": [
+   "A mutation of the alpha-1-antitrypsin gene",
+   "The homozygous C282Y mutation of the HFE gene on chromosome 6",
+   "A mutation of the cystic fibrosis gene",
+   "A mutation of the ATP7B gene"
+  ],
+  "answer": 1,
+  "why_ar": "الهيموكروماتوزيس نوع 1: طفرة C282Y متماثلة الزيجوت في جين HFE على كروموسوم 6، فبيزيد امتصاص الحديد من الأمعاء.",
+  "why_en": "Hereditary haemochromatosis type 1 is caused by the homozygous C282Y mutation of the HFE gene on chromosome 6.",
+  "page": 112
+ },
+ {
   "id": "med-rheumatic-fever-016",
   "difficulty": "hard",
   "q": "A child presents with chorea only, and serology for antecedent streptococcal infection is negative. Which antibody is most likely to be positive?",
@@ -2731,6 +4861,96 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 58
  },
  {
+  "id": "med-diabetes-010",
+  "difficulty": "easy",
+  "q": "Glucosuria appears when the blood glucose exceeds which level?",
+  "options": [
+   "250 mg/dL",
+   "100 mg/dL",
+   "180 mg/dL, the renal threshold",
+   "300 mg/dL"
+  ],
+  "answer": 2,
+  "why_ar": "السكر بيظهر في البول لما يعدي 180 مجم/دل، وهو الـ renal threshold، ومش مؤشر جيد للتشخيص.",
+  "why_en": "Glucosuria appears above the renal threshold of 180 mg/dL and is not a good indicator for diagnosis.",
+  "page": 82
+ },
+ {
+  "id": "med-typhoid-brucellosis-011",
+  "difficulty": "hard",
+  "q": "Which antibiotic regimen does the book give for typhoid fever with ceftriaxone?",
+  "options": [
+   "10 mg/kg per day for 3 weeks",
+   "2 g once only",
+   "500 mg twice daily for 2 weeks",
+   "50 mg/kg per day for one week"
+  ],
+  "answer": 3,
+  "why_ar": "سيفترياكسون 50 مجم/كجم/يوم لمدة أسبوع، أو أموكسيسيلين 100 مجم/كجم/يوم مقسمة كل 6 ساعات، أو سiprofloxacin 500 مجم كل 12 ساعة لمدة أسبوعين.",
+  "why_en": "Ceftriaxone is given at 50 mg/kg per day for one week.",
+  "page": 77
+ },
+ {
+  "id": "med-lipid-disorders-001",
+  "difficulty": "easy",
+  "q": "What do chylomicrons carry?",
+  "options": [
+   "Bile acids to the intestine",
+   "Cholesterol from the tissues back to the liver",
+   "Triglycerides from the intestines to the liver, skeletal muscle and adipose tissue",
+   "Cholesterol from the liver to the cells"
+  ],
+  "answer": 2,
+  "why_ar": "الـ chylomicrons بتنقل الدهون الثلاثية من الأمعاء للكبد والعضلات والدهن.",
+  "why_en": "Chylomicrons carry triglycerides from the intestines to the liver, skeletal muscle and adipose tissue.",
+  "page": 93
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-002",
+  "difficulty": "medium",
+  "q": "In alcoholic liver disease, which enzyme pattern is described?",
+  "options": [
+   "AST and ALT above 1000 IU/L with ALT greater than AST",
+   "A normal AST with a high ALT",
+   "A raised alkaline phosphatase only",
+   "AST and ALT below 300 IU/L with an AST to ALT ratio above 2"
+  ],
+  "answer": 3,
+  "why_ar": "في مرض الكبد الكحولي: الإنزيمات أقل من 300 وحدة، ونسبة AST:ALT أكبر من 2، وده نادر في أمراض الكبد التانية.",
+  "why_en": "Alcoholic liver disease shows AST and ALT under 300 IU/L with an AST to ALT ratio above 2.",
+  "page": 110
+ },
+ {
+  "id": "med-thyroid-013",
+  "difficulty": "medium",
+  "q": "What is the mechanism of Graves' disease?",
+  "options": [
+   "A TSH secreting pituitary adenoma",
+   "IgG autoantibodies bind the TSH receptor and make the gland hyperfunction",
+   "Excess iodine intake",
+   "Destruction of the gland by lymphocytes"
+  ],
+  "answer": 1,
+  "why_ar": "أجسام مضادة من نوع IgG بترتبط بمستقبل الـ TSH وتنشط الغدة.",
+  "why_en": "IgG autoantibodies bind the TSH receptor and cause gland hyperfunction.",
+  "page": 91
+ },
+ {
+  "id": "med-thyroid-008",
+  "difficulty": "hard",
+  "q": "Which cause of secondary hypothyroidism is described in the book?",
+  "options": [
+   "Hypopituitarism from tumours, surgery, irradiation or Sheehan syndrome",
+   "Amiodarone therapy",
+   "Iodine deficiency",
+   "Hashimoto's thyroiditis"
+  ],
+  "answer": 0,
+  "why_ar": "الأسباب الثانوية: قصور الغدة النخامية (أورام، جراحة، إشعاع، أمراض ارتشاحية، ومتلازمة شيهان)، ونقص TSH المنفرد، وأسباب تحت المهاد.",
+  "why_en": "Secondary hypothyroidism comes from hypopituitarism, isolated TSH deficiency, or hypothalamic causes.",
+  "page": 90
+ },
+ {
   "id": "med-heart-failure-020",
   "difficulty": "easy",
   "q": "What is the main use of plasma BNP in the emergency department?",
@@ -2746,6 +4966,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 21
  },
  {
+  "id": "med-diabetes-016",
+  "difficulty": "medium",
+  "q": "Which gastrointestinal manifestation is listed in diabetes?",
+  "options": [
+   "Gastroparesis with nausea and vomiting, and diarrhoea or constipation",
+   "Melaena from varices",
+   "Ascites from cirrhosis",
+   "Dysphagia from achalasia"
+  ],
+  "answer": 0,
+  "why_ar": "الجهاز الهضمي في السكر: التهاب لثة، gastroparesis، إسهال أو إمساك، كبد دهني، وحصوات مرارة.",
+  "why_en": "Diabetes affects the gut with gingivitis, gastroparesis, diarrhoea or constipation, fatty liver and gallstones.",
+  "page": 83
+ },
+ {
+  "id": "med-rheumatology-009",
+  "difficulty": "medium",
+  "q": "When should disease-modifying antirheumatic drugs be started in rheumatoid arthritis?",
+  "options": [
+   "Ideally within 3 months of persistent symptoms",
+   "Only if steroids fail",
+   "After 2 years of symptoms",
+   "Only when erosions appear on x-ray"
+  ],
+  "answer": 0,
+  "why_ar": "الـ DMARDs هي الخط الأول، والأفضل تبدأ في خلال 3 شهور من الأعراض المستمرة، وبتاخد من 6 لـ 12 أسبوع لتأثيرها.",
+  "why_en": "DMARDs are first line and should ideally start within 3 months of persistent symptoms, taking 6-12 weeks to work.",
+  "page": 63
+ },
+ {
   "id": "med-ischemic-heart-disease-022",
   "difficulty": "medium",
   "q": "By how much does aspirin alone reduce mortality in acute myocardial infarction?",
@@ -2759,6 +5009,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الأسبرين لوحده بيقلل الوفيات 25% في الـ AMI، و50% في الـ unstable angina.",
   "why_en": "Aspirin alone reduces mortality by 25% in acute myocardial infarction.",
   "page": 29
+ },
+ {
+  "id": "med-typhoid-brucellosis-010",
+  "difficulty": "medium",
+  "q": "Which complication of typhoid fever requires surgery?",
+  "options": [
+   "Toxic myocarditis",
+   "Carrier state",
+   "Intestinal perforation",
+   "Reactive arthritis"
+  ],
+  "answer": 2,
+  "why_ar": "ثقب الأمعاء من مضاعفات التيفويد وبيحتاج جراحة.",
+  "why_en": "Intestinal perforation is a complication of typhoid fever and needs surgery.",
+  "page": 78
  },
  {
   "id": "med-hypertension-022",
@@ -2821,6 +5086,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 26
  },
  {
+  "id": "med-tuberculosis-003",
+  "difficulty": "medium",
+  "q": "What happens to tubercle bacilli when they first reach the alveoli?",
+  "options": [
+   "They are coughed out without entering cells",
+   "They are destroyed immediately by neutrophils",
+   "They remain dormant on the alveolar surface",
+   "They are ingested by macrophages, multiply inside them and lyse them"
+  ],
+  "answer": 3,
+  "why_ar": "العصيات اللي بتوصل للحويصلات بتبلعها الماكروفاجات، وبتتكاثر جواها، وبتفجرها، وبعدين تنتشر للغدد الليمفاوية والجسم.",
+  "why_en": "AFB reaching the alveoli are ingested by macrophages, multiply, lyse the macrophages, and spread to regional lymph nodes and the body.",
+  "page": 71
+ },
+ {
   "id": "med-chronic-kidney-disease-010",
   "difficulty": "easy",
   "q": "Which vaccinations does the book recommend in chronic kidney disease?",
@@ -2836,6 +5116,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 52
  },
  {
+  "id": "med-thyroid-007",
+  "difficulty": "hard",
+  "q": "Which type of thyroiditis causes transient hypothyroidism after pregnancy?",
+  "options": [
+   "Postpartum silent thyroiditis",
+   "Hashimoto's thyroiditis",
+   "Atrophic thyroiditis",
+   "De Quervain's thyroiditis"
+  ],
+  "answer": 0,
+  "why_ar": "من الأنواع المؤقتة: silent thyroiditis، والتهاب الغدة بعد الولادة، والتهاب الغدة تحت الحاد.",
+  "why_en": "Transient causes include silent thyroiditis, postpartum thyroiditis and subacute thyroiditis.",
+  "page": 90
+ },
+ {
+  "id": "med-diabetes-027",
+  "difficulty": "medium",
+  "q": "In which patients is metformin contraindicated according to the book?",
+  "options": [
+   "Those who are obese",
+   "Those over 40 years",
+   "Those with renal, hepatic or cardiac impairment",
+   "Those with a high HbA1c"
+  ],
+  "answer": 2,
+  "why_ar": "الميتفورمين ممنوع في ضعف الكلى أو الكبد أو القلب، وهو الخط الأول خصوصاً في مرضى السمنة.",
+  "why_en": "Metformin is contraindicated with renal, hepatic or cardiac impairment.",
+  "page": 87
+ },
+ {
   "id": "med-chronic-kidney-disease-021",
   "difficulty": "hard",
   "q": "If anticoagulation is needed in end-stage renal disease, which anticoagulant does the book prefer?",
@@ -2849,6 +5159,51 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في الـ ESRD خطر النزيف أعلى، فلو استخدمنا DOAC: apixaban أفضل من rivaroxaban، ودابيجاتران الأخير بسبب clearance الكلوي.",
   "why_en": "In ESRD apixaban is preferred over rivaroxaban, with dabigatran last because of renal clearance.",
   "page": 53
+ },
+ {
+  "id": "med-lipid-disorders-002",
+  "difficulty": "medium",
+  "q": "What do very-low-density lipoproteins carry?",
+  "options": [
+   "Cholesterol from the liver to the cells",
+   "Dietary fat from the intestine",
+   "Newly synthesised triglycerides from the liver to adipose tissue",
+   "Cholesterol from tissues to the liver"
+  ],
+  "answer": 2,
+  "why_ar": "الـ VLDL بتنقل الدهون الثلاثية المصنعة حديثاً من الكبد للنسيج الدهني.",
+  "why_en": "VLDL carry newly synthesised triglycerides from the liver to adipose tissue.",
+  "page": 94
+ },
+ {
+  "id": "med-hepatitis-016",
+  "difficulty": "medium",
+  "q": "Ischaemic hepatitis (shock liver) is characterised by:",
+  "options": [
+   "Permanent cirrhosis in every case",
+   "A raised alpha fetoprotein",
+   "Very high transaminases that resolve when the underlying cause is treated",
+   "A low transaminase with a high bilirubin"
+  ],
+  "answer": 2,
+  "why_ar": "الكبد الإقفاري (shock liver) بيبين إنزيمات عالية جداً، وبيتحسن لو السبب الأساسي اتعالج، ونادراً بيسيب تلف دائم.",
+  "why_en": "Ischaemic hepatitis gives very high transaminases and usually resolves once the cause is treated.",
+  "page": 100
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-007",
+  "difficulty": "hard",
+  "q": "Which findings belong to type 1 autoimmune hepatitis?",
+  "options": [
+   "Isolated bile duct damage",
+   "A low IgG with no autoantibodies",
+   "Iron overload of the liver",
+   "Elevated IgG with autoantibodies, interface hepatitis and a plasma cell infiltrate, mostly in young women"
+  ],
+  "answer": 3,
+  "why_ar": "الالتهاب الكبدي المناعي نوع 1: زيادة IgG وأجسام مضادة، و interface hepatitis وارتشاح خلايا بلازمية، وغالباً في الشابات مع أمراض مناعة ذاتية تانية.",
+  "why_en": "Type 1 autoimmune hepatitis shows elevated IgG, autoantibodies, interface hepatitis with plasma cells, and affects mostly young women.",
+  "page": 111
  },
  {
   "id": "med-infective-endocarditis-002",
@@ -2881,6 +5236,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 15
  },
  {
+  "id": "med-diabetes-021",
+  "difficulty": "medium",
+  "q": "How are the calories of the diabetic diet divided between the macronutrients?",
+  "options": [
+   "20% carbohydrate, 50% fat and 30% protein",
+   "40% carbohydrate, 40% fat and 20% protein",
+   "70% carbohydrate, 15% fat and 15% protein",
+   "50% carbohydrate, 30% fat and 20% protein"
+  ],
+  "answer": 3,
+  "why_ar": "الكربوهيدرات 50% (مع تجنب السكريات البسيطة)، الدهون 30% (مع تجنب المشبعة)، والبروتين 20%.",
+  "why_en": "The diet is 50% carbohydrate, 30% fat and 20% protein.",
+  "page": 85
+ },
+ {
   "id": "med-chronic-kidney-disease-019",
   "difficulty": "hard",
   "q": "What is the action of cinacalcet in CKD?",
@@ -2909,6 +5279,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في الـ chronic angina: أسبرين و metoprolol بيفيدوا الوفيات، أما النترات فللألم بس.",
   "why_en": "Aspirin and metoprolol are routinely indicated for their mortality benefit; nitrates only relieve pain.",
   "page": 34
+ },
+ {
+  "id": "med-diabetes-001",
+  "difficulty": "easy",
+  "q": "Which form of diabetes is caused by autoimmune destruction of the pancreatic beta cells?",
+  "options": [
+   "Type 1, which is about 10% of cases",
+   "Type 2, which is about 85% of cases",
+   "Maturity onset diabetes of the young",
+   "Gestational diabetes"
+  ],
+  "answer": 0,
+  "why_ar": "النوع الأول (10%): تدمير مناعي ذاتي لخلايا بيتا، فنقص مطلق في الأنسولين.",
+  "why_en": "Type 1, about 10% of cases, comes from autoimmune destruction of the beta cells with absolute insulin deficiency.",
+  "page": 81
  },
  {
   "id": "med-acute-kidney-injury-002",
@@ -2941,6 +5326,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 53
  },
  {
+  "id": "med-hepatitis-012",
+  "difficulty": "hard",
+  "q": "Which autoantibodies are more specific for autoimmune hepatitis?",
+  "options": [
+   "Anti-mitochondrial antibody",
+   "Antinuclear antibody and smooth muscle antibody",
+   "Rheumatoid factor",
+   "Antibodies against liver kidney microsome 1 and soluble liver antigen"
+  ],
+  "answer": 3,
+  "why_ar": "الـ ANA و SMA و pANCA حساسة لكن أقل خصوصية، أما anti-LKM1 و SLA فأقل شيوعاً لكن أكثر خصوصية.",
+  "why_en": "Anti-LKM1 and soluble liver antigen antibodies are less common but more specific for autoimmune hepatitis.",
+  "page": 100
+ },
+ {
   "id": "med-urinalysis-proteinuria-024",
   "difficulty": "medium",
   "q": "Which urine osmolality suggests complete diabetes insipidus during the workup?",
@@ -2954,6 +5354,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ Uosm أقل من 300 = complete DI، ومن 300 لـ 600 = partial.",
   "why_en": "A urine osmolality below 300 indicates complete diabetes insipidus, while 300 to 600 indicates partial.",
   "page": 49
+ },
+ {
+  "id": "med-tuberculosis-002",
+  "difficulty": "easy",
+  "q": "How is Mycobacterium bovis acquired according to the book?",
+  "options": [
+   "By sexual contact",
+   "By a tick bite",
+   "By ingestion of unpasteurised milk",
+   "By inhalation of dust from soil"
+  ],
+  "answer": 2,
+  "why_ar": "الـ M. bovis بيتاخد عن طريق شرب لبن غير مبستر.",
+  "why_en": "M. bovis is acquired through ingestion of unpasteurised milk.",
+  "page": 70
  },
  {
   "id": "med-copd-001",
@@ -2971,6 +5386,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 59
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-019",
+  "difficulty": "medium",
+  "q": "The portal vein is formed by the union of which two veins?",
+  "options": [
+   "The gastric and the oesophageal veins",
+   "The renal and the gonadal veins",
+   "The superior mesenteric vein and the splenic vein",
+   "The inferior mesenteric and the hepatic veins"
+  ],
+  "answer": 2,
+  "why_ar": "الوريد البابي بيتكون من اتحاد الوريد المساريقي العلوي والوريد الطحالي، خلف رأس البنكرياس عند مستوى الفقرة القطنية التانية.",
+  "why_en": "The portal vein is formed by the union of the superior mesenteric and splenic veins behind the head of the pancreas.",
+  "page": 118
+ },
+ {
+  "id": "med-typhoid-brucellosis-008",
+  "difficulty": "hard",
+  "q": "When is the Widal test best performed?",
+  "options": [
+   "Only after antibiotics are started",
+   "In the second week, after 10 days of infection",
+   "In the first 24 hours",
+   "In the fourth week"
+  ],
+  "answer": 1,
+  "why_ar": "اختبار Widal أفضل وقته في الأسبوع التاني بعد 10 أيام من العدوى.",
+  "why_en": "The Widal test is best done in the second week, after 10 days of infection.",
+  "page": 77
+ },
+ {
   "id": "med-hypertension-021",
   "difficulty": "hard",
   "q": "What are the three objectives of evaluating a newly diagnosed hypertensive patient?",
@@ -2984,6 +5429,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "التقييم بيدور على: عوامل خطر قلبية أخرى، أسباب ثانوية محتملة، وتلف في الأعضاء المستهدفة.",
   "why_en": "The evaluation looks for other cardiovascular risk factors, possible secondary causes, and target organ damage.",
   "page": 40
+ },
+ {
+  "id": "med-rheumatology-018",
+  "difficulty": "medium",
+  "q": "How is an acute attack of gout treated?",
+  "options": [
+   "Allopurinol at high dose during the attack",
+   "A high-dose NSAID, or colchicine if NSAIDs are contraindicated, with steroids as an option",
+   "Antibiotics",
+   "Bed rest alone"
+  ],
+  "answer": 1,
+  "why_ar": "الهجمة الحادة: NSAID بجرعة عالية، أو كولشيسين لو ممنوع، وممكن ستيرويد فموي أو عضلي أو داخل المفصل، مع راحة ورفع الطرف.",
+  "why_en": "An acute attack is treated with a high-dose NSAID, or colchicine if NSAIDs are contraindicated, with steroids as an alternative.",
+  "page": 64
  },
  {
   "id": "med-acute-kidney-injury-017",
@@ -3014,6 +5474,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "ضغط انقباضي أقل من 90 أو انبساطي 60 أو أقل بياخد نقطة.",
   "why_en": "A systolic below 90 or a diastolic of 60 mmHg or less scores a point.",
   "page": 57
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-004",
+  "difficulty": "hard",
+  "q": "What proportion of patients with chronic hepatitis C develop cirrhosis?",
+  "options": [
+   "Less than 1%",
+   "All of them",
+   "70% to 80%",
+   "20% to 30%"
+  ],
+  "answer": 3,
+  "why_ar": "من 20 لـ 30% من مرضى الالتهاب الكبدي C المزمن بيتحولوا لتليف كبدي على مدى عقود.",
+  "why_en": "Among patients with chronic hepatitis C, 20-30% develop cirrhosis over several decades.",
+  "page": 111
  },
  {
   "id": "med-hypertension-028",
@@ -3061,6 +5536,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 7
  },
  {
+  "id": "med-rheumatology-017",
+  "difficulty": "easy",
+  "q": "Which investigation confirms gout?",
+  "options": [
+   "Urate crystals in the synovial fluid",
+   "An x-ray showing osteopenia",
+   "A raised ESR",
+   "A positive rheumatoid factor"
+  ],
+  "answer": 0,
+  "why_ar": "تحليل سائل المفصل اللي بيبين بلورات اليورات هو اللي بيأكد التشخيص، ومعاه serum urate وتحليل البول.",
+  "why_en": "Analysis of synovial fluid showing urate crystals confirms the diagnosis.",
+  "page": 64
+ },
+ {
   "id": "med-acute-kidney-injury-001",
   "difficulty": "easy",
   "q": "Acute kidney injury is defined as an abrupt rise in serum creatinine within:",
@@ -3074,6 +5564,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ AKI: ارتفاع مفاجئ في الكرياتينين في خلال 48 ساعة (زيادة 0.3 مجم/دل أو 50%)، أو نقص البول.",
   "why_en": "AKI is an abrupt rise in creatinine within 48 hours, by 0.3 mg/dL or 50%, or a fall in urine output.",
   "page": 50
+ },
+ {
+  "id": "med-cns-infections-020",
+  "difficulty": "easy",
+  "q": "What is the classic triad of a brain abscess?",
+  "options": [
+   "Fever, neck stiffness and photophobia",
+   "Confusion, rash and jaundice",
+   "Headache, fever and focal neurological deficit",
+   "Headache, vomiting and papilledema"
+  ],
+  "answer": 2,
+  "why_ar": "تلاتية خراج المخ: صداع، حرارة، وعجز عصبي بؤري.",
+  "why_en": "The classic triad of brain abscess is headache, fever and focal neurological deficit.",
+  "page": 70
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-005",
+  "difficulty": "hard",
+  "q": "Which antibody is typical of primary biliary cholangitis?",
+  "options": [
+   "Anti-mitochondrial antibody, with a prominent alkaline phosphatase rise",
+   "Anti-smooth muscle antibody with a high AST",
+   "Anti-mitochondrial antibody with a normal alkaline phosphatase",
+   "Anti-LKM1 with a low bilirubin"
+  ],
+  "answer": 0,
+  "why_ar": "في الـ primary biliary cholangitis: ارتفاع واضح في الـ alkaline phosphatase، ويرقان، وأجسام مضادة للميتوكوندريا.",
+  "why_en": "Primary biliary cholangitis shows prominent alkaline phosphatase elevation with positive anti-mitochondrial antibodies.",
+  "page": 111
  },
  {
   "id": "med-hypertension-012",
@@ -3151,6 +5671,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 41
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-032",
+  "difficulty": "easy",
+  "q": "Why must ascites be treated gradually?",
+  "options": [
+   "Sudden changes in volume status can precipitate hepatic encephalopathy, kidney failure and death",
+   "Rapid treatment causes hyperkalaemia only",
+   "Rapid treatment causes bleeding varices",
+   "Diuretics stop working if given quickly"
+  ],
+  "answer": 0,
+  "why_ar": "علاج الاستسقاء لازم يكون تدريجي، لأن التغير المفاجئ في حجم السوائل ممكن يعمل اعتلال دماغي كبدي أو فشل كلوي.",
+  "why_en": "Ascites management must be gradual because sudden changes in volume status can precipitate hepatic encephalopathy, kidney failure and death.",
+  "page": 128
+ },
+ {
   "id": "med-rheumatic-fever-001",
   "difficulty": "easy",
   "q": "Acute rheumatic fever is a delayed reaction to infection with which organism?",
@@ -3181,6 +5716,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 57
  },
  {
+  "id": "med-rheumatology-003",
+  "difficulty": "medium",
+  "q": "Which systemic manifestation is listed for rheumatoid arthritis?",
+  "options": [
+   "Hemoptysis and clubbing",
+   "Polyuria and polydipsia",
+   "Pericarditis and pleurisy with fatigue, fever and weight loss",
+   "Jaundice and ascites"
+  ],
+  "answer": 2,
+  "why_ar": "المظاهر الجهازية: إجهاد، حرارة، نقص وزن، pericarditis، و pleurisy.",
+  "why_en": "Systemic manifestations include fatigue, fever, weight loss, pericarditis and pleurisy.",
+  "page": 62
+ },
+ {
+  "id": "med-lipid-disorders-004",
+  "difficulty": "easy",
+  "q": "What is the function of high-density lipoprotein?",
+  "options": [
+   "It transports bile salts",
+   "It collects cholesterol from the tissues and takes it back to the liver",
+   "It delivers cholesterol to the tissues",
+   "It carries dietary triglycerides"
+  ],
+  "answer": 1,
+  "why_ar": "الـ HDL بيجمع الكوليسترول من الأنسجة ويرجعه للكبد، وبيتسمى الكوليسترول النافع.",
+  "why_en": "HDL collects cholesterol from the body's tissues and returns it to the liver.",
+  "page": 94
+ },
+ {
+  "id": "med-thyroid-019",
+  "difficulty": "hard",
+  "q": "Which features suggest a malignant thyroid nodule?",
+  "options": [
+   "A painful nodule with fever",
+   "Recent or rapid growth, hoarseness of voice and lymph node involvement",
+   "A nodule with a raised TSH",
+   "A soft nodule that has been stable for years"
+  ],
+  "answer": 1,
+  "why_ar": "علامات الشك في ورم خبيث: نمو حديث أو سريع للعقدة، بحة في الصوت، وإصابة الغدد الليمفاوية.",
+  "why_en": "Malignancy is suggested by recent or rapid growth, hoarseness of voice and lymph node involvement.",
+  "page": 93
+ },
+ {
   "id": "med-hypertension-020",
   "difficulty": "medium",
   "q": "A hypertensive patient snores heavily and is sleepy during the day. Which investigation do you arrange?",
@@ -3194,6 +5774,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ obstructive sleep apnea بيتقيّم بدراسة النوم (sleep study).",
   "why_en": "Obstructive sleep apnea is screened with a sleep study.",
   "page": 39
+ },
+ {
+  "id": "med-cns-infections-015",
+  "difficulty": "medium",
+  "q": "Which test is the procedure of choice for diagnosing viral meningitis?",
+  "options": [
+   "Gram stain",
+   "CSF PCR testing",
+   "Blood culture",
+   "CSF culture"
+  ],
+  "answer": 1,
+  "why_ar": "الـ CSF PCR هو الاختبار الأمثل لتشخيص الالتهاب السحائي الفيروسي.",
+  "why_en": "CSF PCR testing is the procedure of choice.",
+  "page": 70
+ },
+ {
+  "id": "med-tuberculosis-021",
+  "difficulty": "easy",
+  "q": "Which side effect is specific to ethambutol?",
+  "options": [
+   "Optic neuritis",
+   "Orange-red body fluids",
+   "Hyperuricaemia",
+   "Peripheral neuropathy"
+  ],
+  "answer": 0,
+  "why_ar": "الإيثامبوتول بجرعة 15-20 مجم/كجم بيسبب التهاب العصب البصري. أما البيرازيناميد فبيسمو الكبد ويرفع اليوريك.",
+  "why_en": "Ethambutol at 15-20 mg/kg daily causes optic neuritis.",
+  "page": 74
  },
  {
   "id": "med-rheumatic-fever-021",
@@ -3331,6 +5941,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 24
  },
  {
+  "id": "med-hepatitis-023",
+  "difficulty": "hard",
+  "q": "How do the enzyme patterns differ between alcoholic and non-alcoholic steatohepatitis?",
+  "options": [
+   "Alcoholic shows AST greater than ALT with a ratio above 2, while non-alcoholic shows ALT greater than AST with a ratio above 1.5",
+   "Non-alcoholic shows AST greater than ALT",
+   "Both show ALT greater than AST",
+   "Alcoholic shows a normal AST and ALT"
+  ],
+  "answer": 0,
+  "why_ar": "الكحولي: AST أكبر من ALT بنسبة أكثر من 2:1. وغير الكحولي: ALT أكبر من AST بنسبة أكثر من 1.5:1.",
+  "why_en": "Alcoholic steatohepatitis gives AST greater than ALT at over 2:1, while non-alcoholic gives ALT greater than AST at over 1.5:1.",
+  "page": 105
+ },
+ {
+  "id": "med-thyroid-012",
+  "difficulty": "medium",
+  "q": "Graves' disease accounts for what proportion of hyperthyroidism?",
+  "options": [
+   "About 76%",
+   "About 20%",
+   "About 95%",
+   "About 5%"
+  ],
+  "answer": 0,
+  "why_ar": "مرض جريفز بيمثل حوالي 76% من حالات فرط نشاط الغدة، وأكثر في الإناث، والسن من 20 لـ 40.",
+  "why_en": "Graves' disease accounts for about 76% of hyperthyroidism.",
+  "page": 91
+ },
+ {
   "id": "med-heart-failure-028",
   "difficulty": "easy",
   "q": "What is added to the stage A measures once a patient reaches stage C?",
@@ -3359,6 +5999,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ microscopic hematuria: 2 كريات حمراء أو أكتر في الـ high-power field في الرواسب.",
   "why_en": "Microscopic hematuria is two or more red blood cells per high-power field in the urinary sediment.",
   "page": 47
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-020",
+  "difficulty": "easy",
+  "q": "What percentage of the liver's blood supply comes from the portal vein?",
+  "options": [
+   "80%",
+   "20%",
+   "100%",
+   "50%"
+  ],
+  "answer": 0,
+  "why_ar": "الوريد البابي بيوفر 80% من دم الكبد، والشريان الكبدي 20%.",
+  "why_en": "The portal vein supplies 80% of the blood to the liver, and the hepatic artery the remaining 20%.",
+  "page": 119
  },
  {
   "id": "med-pneumonia-016",
@@ -3436,6 +6091,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 17
  },
  {
+  "id": "med-tuberculosis-018",
+  "difficulty": "medium",
+  "q": "Which stain is used to examine a specimen for acid-fast bacilli?",
+  "options": [
+   "Periodic acid-Schiff stain",
+   "Gram stain",
+   "Giemsa stain",
+   "Auramine-rhodamine stain"
+  ],
+  "answer": 3,
+  "why_ar": "صبغة الـ auramine-rhodamine بتستخدم لفحص العينات للـ AFB، ومعاها المزرعة والـ PCR والـ BACTEC.",
+  "why_en": "Auramine-rhodamine stain is used to examine specimens for AFB.",
+  "page": 74
+ },
+ {
   "id": "med-heart-failure-013",
   "difficulty": "medium",
   "q": "How does the book describe the bilateral pitting edema of systemic venous congestion?",
@@ -3449,6 +6119,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ bilateral pitting edema في الأطراف السفلية وبيقل الصبح.",
   "why_en": "The edema is bilateral and pitting in the lower limbs and is less in the morning.",
   "page": 18
+ },
+ {
+  "id": "med-diabetes-003",
+  "difficulty": "hard",
+  "q": "Which conditions are listed as endocrinopathies that cause diabetes?",
+  "options": [
+   "Diabetes insipidus and SIADH",
+   "Hypothyroidism and hypoparathyroidism",
+   "Addison's disease and hypopituitarism",
+   "Cushing syndrome, acromegaly, pheochromocytoma, hyperthyroidism and glucagonoma"
+  ],
+  "answer": 3,
+  "why_ar": "من الأسباب الثانوية للسكري: Cushing، acromegaly، pheochromocytoma، فرط نشاط الغدة الدرقية، و glucagonoma.",
+  "why_en": "Endocrinopathies causing diabetes include Cushing syndrome, acromegaly, pheochromocytoma, hyperthyroidism and glucagonoma.",
+  "page": 81
  },
  {
   "id": "med-copd-014",
@@ -3481,6 +6166,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 10
  },
  {
+  "id": "med-cirrhosis-portal-hypertension-030",
+  "difficulty": "hard",
+  "q": "When is the Sengstaken-Blakemore tube used?",
+  "options": [
+   "For prophylaxis of bleeding",
+   "As the first choice in every variceal bleed",
+   "For ascites that does not respond to diuretics",
+   "In active bleeding when endoscopy is not available"
+  ],
+  "answer": 3,
+  "why_ar": "استخدام أنبوب سنجستاكن-بليكيمور قلّ دلوقتي، وبيستخدم في النزيف النشط بس لما المنظار مش متاح.",
+  "why_en": "Its use has decreased and it is reserved for active bleeding when endoscopy is unavailable.",
+  "page": 128
+ },
+ {
+  "id": "med-cns-infections-011",
+  "difficulty": "medium",
+  "q": "When is empirical antibiotic treatment for bacterial meningitis started?",
+  "options": [
+   "After 48 hours of observation",
+   "Only if the CSF protein is raised",
+   "Only after the culture is positive",
+   "Before the culture results are available, then adjusted to the results"
+  ],
+  "answer": 3,
+  "why_ar": "العلاج التجريبي بيبدأ قبل نتيجة المزرعة، وبعدها بيتعدل حسب النتيجة.",
+  "why_en": "Empirical treatment starts before culture results and is then modified according to them.",
+  "page": 68
+ },
+ {
+  "id": "med-cns-infections-007",
+  "difficulty": "hard",
+  "q": "How does the rash of meningococcaemia evolve?",
+  "options": [
+   "It starts petechial and fades to maculopapular",
+   "It starts as a diffuse maculopapular rash and rapidly becomes petechial over the trunk and lower limbs",
+   "It appears only on the palms",
+   "It remains vesicular throughout"
+  ],
+  "answer": 1,
+  "why_ar": "طفح الميننجوكوك بيبدأ maculopapular منتشر وبعدين بسرعة بيتحول لـ petechial على الجسم والأطراف السفلية والأغشية المخاطية والملتحمة.",
+  "why_en": "The rash begins as a diffuse maculopapular rash and rapidly turns petechial over the trunk, lower limbs, mucous membranes and conjunctiva.",
+  "page": 67
+ },
+ {
   "id": "med-urinalysis-proteinuria-018",
   "difficulty": "easy",
   "q": "Polyuria is defined as a urine output greater than:",
@@ -3494,6 +6224,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ polyuria: أكثر من 3 لتر بول في اليوم، وسببها osmotic أو water diuresis.",
   "why_en": "Polyuria is more than 3 litres of urine a day and is due to an osmotic or a water diuresis.",
   "page": 49
+ },
+ {
+  "id": "med-rheumatology-011",
+  "difficulty": "medium",
+  "q": "What is the role of NSAIDs in rheumatoid arthritis?",
+  "options": [
+   "Symptom relief, with no effect on disease progression",
+   "Remission induction",
+   "Prevention of joint erosion",
+   "Replacement for methotrexate"
+  ],
+  "answer": 0,
+  "why_ar": "الـ NSAIDs بتريح الأعراض بس، وملهاش تأثير على تقدم المرض. الكورتيزون بيقلل الأعراض والالتهاب بسرعة.",
+  "why_en": "NSAIDs relieve symptoms but have no effect on disease progression.",
+  "page": 63
+ },
+ {
+  "id": "med-lipid-disorders-015",
+  "difficulty": "hard",
+  "q": "Which drug group is described as bile acid sequestrants?",
+  "options": [
+   "Ezetimibe",
+   "Nicotinic acid",
+   "Cholestyramine and colestipol",
+   "Gemfibrozil and clofibrate"
+  ],
+  "answer": 2,
+  "why_ar": "الـ bile acid sequestrants: cholestyramine و colestipol.",
+  "why_en": "Cholestyramine and colestipol are the bile acid sequestrants.",
+  "page": 96
  },
  {
   "id": "med-copd-009",
@@ -3571,6 +6331,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 40
  },
  {
+  "id": "med-hepatitis-010",
+  "difficulty": "easy",
+  "q": "Non-alcoholic fatty liver disease is strongly associated with:",
+  "options": [
+   "Metabolic syndrome, obesity, insulin resistance, diabetes and hypertriglyceridaemia",
+   "Iron overload",
+   "Alcohol intake of any amount",
+   "Viral hepatitis only"
+  ],
+  "answer": 0,
+  "why_ar": "الـ NAFLD مرتبط بقوة بالـ metabolic syndrome والسمنة ومقاومة الأنسولين والسكري وزيادة الدهون الثلاثية.",
+  "why_en": "NAFLD is strongly associated with metabolic syndrome, obesity, insulin resistance, diabetes and hypertriglyceridaemia.",
+  "page": 100
+ },
+ {
+  "id": "med-cns-infections-021",
+  "difficulty": "medium",
+  "q": "Which investigation is the procedure of choice for a brain abscess?",
+  "options": [
+   "Skull x-ray",
+   "Lumbar puncture",
+   "MRI",
+   "EEG"
+  ],
+  "answer": 2,
+  "why_ar": "الـ MRI هي الإجراء الأمثل لخراج المخ، وتحليل السائل النخاعي قيمته محدودة.",
+  "why_en": "MRI is the procedure of choice; CSF analysis is of limited value.",
+  "page": 70
+ },
+ {
   "id": "med-acute-kidney-injury-008",
   "difficulty": "medium",
   "q": "A fractional excretion of sodium below 1% suggests:",
@@ -3614,6 +6404,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الأشعة التلفزيونية أو الـ CT للكلى بتستبعد الانسداد وبتقدّر إذا كان المرض مزمناً من حجم الكلى.",
   "why_en": "Renal ultrasound or CT rules out obstruction and estimates chronicity from kidney size.",
   "page": 51
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-026",
+  "difficulty": "medium",
+  "q": "Caput medusae in portal hypertension is:",
+  "options": [
+   "A hernia through the umbilicus",
+   "A pulsating mass at the umbilicus",
+   "A cluster of spider naevi on the chest",
+   "Dilated paraumbilical collateral veins on the abdominal wall"
+  ],
+  "answer": 3,
+  "why_ar": "الـ caput medusae: أوردة حول السرة متسعة على جدار البطن بسبب تحويل الدم عن الوريد البابي.",
+  "why_en": "Caput medusae are dilated paraumbilical collateral veins on the abdominal wall.",
+  "page": 123
  },
  {
   "id": "med-ischemic-heart-disease-028",
@@ -3691,6 +6496,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 5
  },
  {
+  "id": "med-diabetes-024",
+  "difficulty": "medium",
+  "q": "Which patients need insulin?",
+  "options": [
+   "Only patients with renal failure",
+   "Only type 1 patients",
+   "All type 1 patients, type 2 not controlled by diet and oral drugs, during pregnancy, infection or surgery, and in ketoacidosis or hyperosmolar coma",
+   "Only pregnant women"
+  ],
+  "answer": 2,
+  "why_ar": "الأنسولين لكل النوع الأول، والنوع التاني غير المضبوط بالدايت والأدوية الفموية، وأثناء الحمل والعدوى والجراحة، وفي الـ DKA و HHNK.",
+  "why_en": "Insulin is needed by all type 1 patients, type 2 uncontrolled on diet and oral drugs, during pregnancy, infection or surgery, and in ketoacidosis or hyperosmolar coma.",
+  "page": 86
+ },
+ {
   "id": "med-heart-failure-017",
   "difficulty": "medium",
   "q": "In the bedside profile, what does a 'wet' patient mean?",
@@ -3736,6 +6556,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 11
  },
  {
+  "id": "med-hepatitis-032",
+  "difficulty": "medium",
+  "q": "How is autoimmune hepatitis treated?",
+  "options": [
+   "Corticosteroids alone or with azathioprine",
+   "Pentoxifylline",
+   "Interferon alfa",
+   "Entecavir"
+  ],
+  "answer": 0,
+  "why_ar": "الالتهاب الكبدي المناعي بيتعالج بالكورتيزون، وممكن معاه أزاثيوبرين لتقليل جرعة الكورتيزون وآثاره.",
+  "why_en": "Autoimmune hepatitis is treated with corticosteroids, alone or combined with azathioprine.",
+  "page": 109
+ },
+ {
+  "id": "med-typhoid-brucellosis-016",
+  "difficulty": "hard",
+  "q": "Which cardiac complication is listed for brucellosis?",
+  "options": [
+   "Myocarditis and endocarditis",
+   "Constrictive pericarditis",
+   "Atrial myxoma",
+   "Aortic dissection"
+  ],
+  "answer": 0,
+  "why_ar": "من مضاعفات البروسيلا: التهاب سحايا والتهاب دماغ وأعصاب، إصابة عظام ومفاصل، رئة (التهاب رئوي وانصباب)، وقلب (myocarditis و endocarditis).",
+  "why_en": "Cardiac complications of brucellosis are myocarditis and endocarditis.",
+  "page": 78
+ },
+ {
+  "id": "med-diabetes-030",
+  "difficulty": "hard",
+  "q": "How do DPP-4 inhibitors lower blood glucose?",
+  "options": [
+   "They close the beta cell potassium channel",
+   "They inhibit the enzyme that degrades the incretin hormones GLP-1 and GIP",
+   "They increase hepatic glucose output",
+   "They block glucose absorption in the gut"
+  ],
+  "answer": 1,
+  "why_ar": "مثبطات الـ DPP-4 بتمنع تكسير incretins (GLP-1 و GIP)، وآثارها الجانبية طفح جلدي والتهاب أنف وحلق، وبتحتاج حذر في pancreatitis وضعف الكبد.",
+  "why_en": "DPP-4 inhibitors block the enzyme that degrades the incretin hormones GLP-1 and GIP.",
+  "page": 88
+ },
+ {
   "id": "med-ischemic-heart-disease-023",
   "difficulty": "medium",
   "q": "Which three agents are given in ACS but do NOT lower mortality?",
@@ -3766,6 +6631,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 48
  },
  {
+  "id": "med-lipid-disorders-011",
+  "difficulty": "medium",
+  "q": "Which physical sign can very high lipids produce?",
+  "options": [
+   "Spider naevi",
+   "Xanthelasma and xanthoma",
+   "Clubbing of the fingers",
+   "Kayser-Fleischer rings"
+  ],
+  "answer": 1,
+  "why_ar": "الدهون العالية جداً ممكن تعمل ترسبات دهنية في الجلد والأوتار (xanthelasma و xanthoma)، وألم أو تضخم في الكبد والطحال والبنكرياس، وانسداد الأوعية.",
+  "why_en": "Very high lipids can cause fat deposits in skin and tendons, such as xanthelasma and xanthoma.",
+  "page": 95
+ },
+ {
+  "id": "med-tuberculosis-011",
+  "difficulty": "medium",
+  "q": "Which description fits tuberculous pleural effusion?",
+  "options": [
+   "Purulent fluid with a very low pH",
+   "A straw coloured exudate with protein over half the serum level and normal to low glucose",
+   "A clear transudate with very low protein",
+   "Blood-stained fluid with a high glucose"
+  ],
+  "answer": 1,
+  "why_ar": "الانصباب البلوري الدرني: سائل أصفر قشي، exudate، بروتينه أكثر من نص بروتين الدم، سكر طبيعي أو واطي، وخلايا 500-6000.",
+  "why_en": "The fluid is straw coloured and exudative, with protein over 50% of serum and normal to low glucose.",
+  "page": 72
+ },
+ {
   "id": "med-copd-011",
   "difficulty": "easy",
   "q": "Which drugs are used for oedema in chronic stable COPD?",
@@ -3779,6 +6674,51 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في الـ COPD المستقر: الإقلاع عن التدخين، mucolytics، ومدرات البول للـ oedema، مع التطعيمات والأكسجين المنزلي.",
   "why_en": "In chronic stable COPD, oedema is treated with diuretics, alongside smoking cessation, mucolytics, vaccines and long-term oxygen.",
   "page": 60
+ },
+ {
+  "id": "med-diabetes-012",
+  "difficulty": "hard",
+  "q": "How often should a patient with type 2 diabetes on oral medication measure blood glucose at home?",
+  "options": [
+   "One to two measurements a day",
+   "Only when symptomatic",
+   "Once a week",
+   "Three or more times a day"
+  ],
+  "answer": 0,
+  "why_ar": "النوع التاني على أدوية فموية: قياس أو اتنين يومياً، أما النوع الأول أو اللي بياخد أنسولين عدة مرات فـ 3 مرات أو أكتر يومياً.",
+  "why_en": "Type 2 patients on oral agents measure once or twice daily, while type 1 or multiple insulin injections need three or more measurements a day.",
+  "page": 82
+ },
+ {
+  "id": "med-hepatitis-029",
+  "difficulty": "medium",
+  "q": "How is acute hepatitis B treated in a healthy patient?",
+  "options": [
+   "With interferon injections",
+   "With liver transplantation",
+   "Supportively, because 95-99% recover and antiviral treatment is not warranted",
+   "With immediate entecavir for everyone"
+  ],
+  "answer": 2,
+  "why_ar": "العدوى الحادة في الشخص السليم بتتحسن لوحدها في 95-99%، فمش محتاجة مضادات فيروسية إلا في الحالات الشديدة.",
+  "why_en": "In healthy patients 95-99% recover without long-lasting effects and antiviral treatment is not warranted.",
+  "page": 108
+ },
+ {
+  "id": "med-rheumatology-020",
+  "difficulty": "medium",
+  "q": "Which long-term complications are described in gout?",
+  "options": [
+   "Tophi in the pinna, tendons and joints, and renal disease with stones or interstitial nephritis",
+   "Joint ankylosis and fusion",
+   "Aortic regurgitation",
+   "Optic neuritis"
+  ],
+  "answer": 0,
+  "why_ar": "على المدى الطويل: tophi في صيوان الأذن والأوتار والمفاصل، وأمراض كلوية بحصوات أو التهاب كلوي خلالي.",
+  "why_en": "Long term gout gives tophi in the pinna, tendons and joints, and renal disease with stones or interstitial nephritis.",
+  "page": 64
  },
  {
   "id": "med-copd-005",
@@ -3796,6 +6736,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 60
  },
  {
+  "id": "med-rheumatology-030",
+  "difficulty": "medium",
+  "q": "Which autoimmune diseases are associated with lupus?",
+  "options": [
+   "Rheumatoid arthritis in 80%",
+   "Sjogren's syndrome in 15-20% and autoimmune thyroid disease in 5-10%",
+   "Type 1 diabetes in 50%",
+   "Myasthenia gravis in 40%"
+  ],
+  "answer": 1,
+  "why_ar": "الـ SLE مرتبط بـ Sjogren's في 15-20% وأمراض الغدة الدرقية المناعية في 5-10%.",
+  "why_en": "Lupus is associated with Sjogren's syndrome in 15-20% and autoimmune thyroid disease in 5-10%.",
+  "page": 65
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-021",
+  "difficulty": "hard",
+  "q": "At what portal pressure does variceal bleeding occur?",
+  "options": [
+   "Above 20 mmHg",
+   "Above 10 mmHg",
+   "Above 12 mmHg",
+   "Above 7 mmHg"
+  ],
+  "answer": 2,
+  "why_ar": "الضغط الطبيعي 7 مم زئبق، وأعلى من 10 يعتبر ارتفاع ضغط بابي، لكن النزيف من الدوالي بيحصل لما يعدي 12.",
+  "why_en": "Normal portal pressure is 7 mmHg, above 10 is portal hypertension, and variceal bleeding occurs only above 12 mmHg.",
+  "page": 119
+ },
+ {
   "id": "med-pneumonia-020",
   "difficulty": "hard",
   "q": "Which complication of pneumonia is described as cholestatic?",
@@ -3809,6 +6779,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "من مضاعفات الـ pneumonia: انصباب بلوري، empyema، خراج رئة، فشل تنفسي، تسمم دم، خراج مخ، pericarditis، myocarditis، و cholestatic jaundice.",
   "why_en": "Cholestatic jaundice is listed among the complications, with effusion, empyema, abscess, respiratory failure, septicaemia, brain abscess, pericarditis and myocarditis.",
   "page": 57
+ },
+ {
+  "id": "med-cns-infections-008",
+  "difficulty": "easy",
+  "q": "Which cell type predominates in the cerebrospinal fluid of bacterial meningitis?",
+  "options": [
+   "Neutrophils, with a count of 10 to 10,000",
+   "Lymphocytes, with a count of 25 to 500",
+   "Eosinophils",
+   "Red blood cells"
+  ],
+  "answer": 0,
+  "why_ar": "في الـ bacterial meningitis: خلايا بيضاء من 10 لـ 10,000 وأغلبها neutrophils.",
+  "why_en": "Bacterial meningitis gives 10 to 10,000 white cells, mainly neutrophils.",
+  "page": 67
  },
  {
   "id": "med-acute-kidney-injury-005",
@@ -3856,6 +6841,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 38
  },
  {
+  "id": "med-hepatitis-027",
+  "difficulty": "medium",
+  "q": "When does HBsAg appear after infection, and how long does it persist in a resolving case?",
+  "options": [
+   "It appears 2 to 10 weeks after infection and disappears within 6 months, when anti-HBs appears",
+   "It appears after 6 months",
+   "It never disappears",
+   "It appears on day one and persists for life"
+  ],
+  "answer": 0,
+  "why_ar": "الـ HBsAg بيظهر بعد 2-10 أسابيع، وبيختفي هو والـ IgM anti-HBc في خلال 6 شهور، وبعدها يظهر anti-HBs اللي بيفضل مدى الحياة.",
+  "why_en": "HBsAg appears 2-10 weeks after infection and disappears within 6 months, when anti-HBs appears and persists for life.",
+  "page": 107
+ },
+ {
+  "id": "med-rheumatology-007",
+  "difficulty": "medium",
+  "q": "Which antibody is highly specific for rheumatoid arthritis?",
+  "options": [
+   "Anticyclic citrullinated peptide antibody, at about 98% specificity",
+   "Anti-double-stranded DNA",
+   "Antinuclear antibody",
+   "Rheumatoid factor"
+  ],
+  "answer": 0,
+  "why_ar": "الـ anti-CCP خصوصيته عالية جداً، حوالي 98%.",
+  "why_en": "Anticyclic citrullinated peptide antibodies are highly specific, at about 98%.",
+  "page": 63
+ },
+ {
   "id": "med-rheumatic-fever-011",
   "difficulty": "medium",
   "q": "When does chorea usually appear after the streptococcal pharyngitis?",
@@ -3901,6 +6916,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 10
  },
  {
+  "id": "med-cns-infections-012",
+  "difficulty": "hard",
+  "q": "How long is the treatment course for meningococcal meningitis compared with pneumococcal meningitis?",
+  "options": [
+   "3 days for meningococcus and 5 days for pneumococcus",
+   "14 days for all types",
+   "7 days for meningococcus, 14 days for pneumococcus, and 21 days for gram-negative meningitis",
+   "21 days for meningococcus and 7 days for pneumococcus"
+  ],
+  "answer": 2,
+  "why_ar": "المدة: 7 أيام للميننجوكوك، 14 يوم للـ pneumococcus، و21 يوم للجرام سالب.",
+  "why_en": "Treatment lasts 7 days for meningococcus, 14 days for pneumococcus and 21 days for gram-negative meningitis.",
+  "page": 68
+ },
+ {
+  "id": "med-typhoid-brucellosis-001",
+  "difficulty": "easy",
+  "q": "Typhoid fever is caused by:",
+  "options": [
+   "Shigella dysenteriae",
+   "Entamoeba histolytica",
+   "Salmonella typhi and paratyphi A and B",
+   "Brucella melitensis"
+  ],
+  "answer": 2,
+  "why_ar": "التيفويد سببه Salmonella typhi و paratyphi A و B.",
+  "why_en": "Typhoid is caused by Salmonella typhi and paratyphi A and B.",
+  "page": 75
+ },
+ {
   "id": "med-hypertension-026",
   "difficulty": "medium",
   "q": "How does the book start treatment when the blood pressure is 140/90 mmHg or more?",
@@ -3931,6 +6976,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 49
  },
  {
+  "id": "med-lipid-disorders-005",
+  "difficulty": "medium",
+  "q": "Which lipoprotein is described as intermediate between VLDL and LDL and not usually detectable in blood?",
+  "options": [
+   "Lipoprotein(a)",
+   "High-density lipoprotein",
+   "Intermediate-density lipoprotein",
+   "Chylomicron remnants"
+  ],
+  "answer": 2,
+  "why_ar": "الـ IDL وسط بين VLDL و LDL، ومالوش وجود عادةً في الدم.",
+  "why_en": "Intermediate-density lipoprotein lies between VLDL and LDL and is not usually detectable in blood.",
+  "page": 94
+ },
+ {
   "id": "med-asthma-008",
   "difficulty": "hard",
   "q": "A patient in an asthma attack now has a silent chest, is becoming confused and the pulse is slowing. What does this mean?",
@@ -3959,6 +7019,81 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ calciphylaxis: تكلس جدار الأوعية الصغيرة والمتوسطة في الجلد والدهن تحت الجلد، فيحصل نقص تروية وتنكرز مؤلم.",
   "why_en": "Calciphylaxis is calcification of the media of dermal small and medium vessels and subcutaneous fat, causing ischemia and skin necrosis.",
   "page": 53
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-009",
+  "difficulty": "medium",
+  "q": "Which eye finding is described in Wilson's disease?",
+  "options": [
+   "Xanthelasma",
+   "Arcus senilis",
+   "Kayser-Fleischer rings in the cornea",
+   "Roth spots"
+  ],
+  "answer": 2,
+  "why_ar": "مرض ويلسون: نحاس في الكبد والمخ، مع حلقات Kayser-Fleischer في القرنية وتغير في الوعي، وسيرولوبلازمين منخفض.",
+  "why_en": "Wilson's disease gives Kayser-Fleischer rings in the cornea with altered mental status and low ceruloplasmin.",
+  "page": 112
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-012",
+  "difficulty": "medium",
+  "q": "What causes palmar erythema in cirrhosis?",
+  "options": [
+   "Increased estrogen",
+   "Reduced albumin synthesis",
+   "Portal vein thrombosis",
+   "Vitamin K deficiency"
+  ],
+  "answer": 0,
+  "why_ar": "الاحمرار الراحي سببه زيادة الإستروجين، وبيظهر في thenar و hypothenar في حوالي 23% من حالات التليف.",
+  "why_en": "Palmar erythema is caused by increased estrogen, appearing at the thenar and hypothenar eminences in about 23% of cases.",
+  "page": 114
+ },
+ {
+  "id": "med-rheumatology-028",
+  "difficulty": "medium",
+  "q": "Which NSAID precaution applies in lupus?",
+  "options": [
+   "NSAIDs are the first-line treatment for nephritis",
+   "NSAIDs replace hydroxychloroquine",
+   "NSAIDs prevent disease flares",
+   "NSAIDs are avoided when there is renal disease"
+  ],
+  "answer": 3,
+  "why_ar": "الـ NSAIDs للـ maintenance لأعراض المفاصل والجلد، لكن بتتجنب لو فيه مرض كلوي.",
+  "why_en": "NSAIDs are used for joint and skin symptoms but avoided when there is renal disease.",
+  "page": 65
+ },
+ {
+  "id": "med-hepatitis-015",
+  "difficulty": "hard",
+  "q": "At what age does haemochromatosis usually present clinically?",
+  "options": [
+   "In the neonatal period",
+   "Before age 20",
+   "After age 50",
+   "In childhood"
+  ],
+  "answer": 2,
+  "why_ar": "الهيموكروماتوزيس عادةً بعد سن 50، أما نقص ألفا-1 أنتيتريبسين ومرض ويلسون فبيظهروا في حديثي الولادة أو الطفولة.",
+  "why_en": "Haemochromatosis usually presents after age 50, while alpha-1-antitrypsin deficiency and Wilson's disease present in the neonatal period or childhood.",
+  "page": 100
+ },
+ {
+  "id": "med-tuberculosis-016",
+  "difficulty": "hard",
+  "q": "Which complication of tuberculous pericarditis is described as common and fatal?",
+  "options": [
+   "Pulmonary embolism",
+   "Cardiac tamponade in the first day",
+   "Aortic dissection",
+   "Chronic constrictive pericarditis"
+  ],
+  "answer": 3,
+  "why_ar": "الالتهاب التاموري الدرني بيسبب انصباب، ومضاعفته الشائعة والخطيرة هي الـ chronic constrictive pericarditis، والستيرويدات المساعدة ممكن تفيد.",
+  "why_en": "Chronic constrictive pericarditis is the common fatal complication, and adjunctive steroids may help the acute disease.",
+  "page": 73
  },
  {
   "id": "med-ischemic-heart-disease-009",
@@ -4021,6 +7156,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 48
  },
  {
+  "id": "med-rheumatology-019",
+  "difficulty": "hard",
+  "q": "How does febuxostat lower uric acid?",
+  "options": [
+   "It blocks urate reabsorption in the proximal tubule",
+   "It increases renal urate excretion",
+   "It dissolves tophi directly",
+   "It inhibits xanthine oxidase"
+  ],
+  "answer": 3,
+  "why_ar": "الـ febuxostat بديل للألوبيورينول لما يكون ممنوع أو مش محتمل، وبيقلل اليوريك أسيد بتثبيط الـ xanthine oxidase.",
+  "why_en": "Febuxostat decreases uric acid by inhibiting xanthine oxidase.",
+  "page": 64
+ },
+ {
+  "id": "med-diabetes-015",
+  "difficulty": "hard",
+  "q": "Why may a myocardial infarction be painless in a diabetic patient?",
+  "options": [
+   "Because of hyperinsulinaemia",
+   "Because of gastroparesis",
+   "Because of diabetic neuropathy",
+   "Because of a low cholesterol level"
+  ],
+  "answer": 2,
+  "why_ar": "الجلطة في مريض السكر ممكن تيجي من غير ألم بسبب الـ neuropathy.",
+  "why_en": "Coronary events may be painless in diabetes because of neuropathy.",
+  "page": 83
+ },
+ {
   "id": "med-pneumonia-014",
   "difficulty": "medium",
   "q": "A CURB-65 score of 2 means the patient should be:",
@@ -4049,6 +7214,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ emphysema تعريف نسيجي: اتساع المسافات الهوائية بعد الـ terminal bronchioles مع تدمير الجدران السنخية.",
   "why_en": "Emphysema is defined histologically as enlarged air spaces distal to the terminal bronchioles with destruction of alveolar walls.",
   "page": 60
+ },
+ {
+  "id": "med-lipid-disorders-017",
+  "difficulty": "medium",
+  "q": "Which non-pharmacologic measures are advised for hyperlipidaemia?",
+  "options": [
+   "Fasting two days a week",
+   "A diet low in total fat, saturated fat and cholesterol, more fibre, weight loss, quitting smoking and regular exercise",
+   "A high fat, low carbohydrate diet",
+   "Stopping all exercise"
+  ],
+  "answer": 1,
+  "why_ar": "العلاج غير الدوائي: تقليل الدهون الكلية والمشبعة والكوليسترول، زيادة الألياف، تقليل الكحول، إنقاص الوزن، الإقلاع عن التدخين، وممارسة الرياضة بعد استشارة الطبيب.",
+  "why_en": "Treatment is a diet low in total and saturated fat and cholesterol, more fibre, weight loss, stopping smoking and regular exercise.",
+  "page": 96
  },
  {
   "id": "med-pneumonia-008",
@@ -4096,6 +7276,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 47
  },
  {
+  "id": "med-tuberculosis-005",
+  "difficulty": "easy",
+  "q": "Where is the primary lesion of pulmonary tuberculosis usually located?",
+  "options": [
+   "In the middle and lower lobe",
+   "In the apex of the upper lobe",
+   "In the posterior segment of the upper lobe",
+   "In the pleural space"
+  ],
+  "answer": 0,
+  "why_ar": "العدوى الأولية غالباً في الفص الأوسط والسفلي، وبتلتئم لوحدها وتسيب عقيدة متكلسة.",
+  "why_en": "The initial infection is frequently located in the middle and lower lobe and usually heals with a calcified nodule.",
+  "page": 72
+ },
+ {
   "id": "med-copd-010",
   "difficulty": "hard",
   "q": "Which CT findings are described in COPD?",
@@ -4109,6 +7304,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ CT بيبين تسمك جدار الشعب، تليف، واتساع المسافات الهوائية.",
   "why_en": "CT shows bronchial wall thickening, scarring and air space enlargement.",
   "page": 60
+ },
+ {
+  "id": "med-cns-infections-010",
+  "difficulty": "hard",
+  "q": "How often are Gram stain and culture positive in bacterial meningitis?",
+  "options": [
+   "Gram stain in more than 60% and culture in more than 80%",
+   "Both in more than 99%",
+   "Both are usually negative",
+   "Gram stain in 20% and culture in 30%"
+  ],
+  "answer": 0,
+  "why_ar": "صبغة الجرام إيجابية في أكثر من 60%، والمزرعة في أكثر من 80%، والـ PCR بيكشف DNA البكتيريا.",
+  "why_en": "Gram stain is positive in over 60% and culture in over 80% of cases.",
+  "page": 68
  },
  {
   "id": "med-ischemic-heart-disease-005",
@@ -4126,6 +7336,81 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 24
  },
  {
+  "id": "med-rheumatology-024",
+  "difficulty": "medium",
+  "q": "Which three tests are used to monitor lupus activity?",
+  "options": [
+   "Anti-dsDNA titre, complement levels and ESR",
+   "ANA, blood culture and urine culture",
+   "Rheumatoid factor, CRP and a full blood count",
+   "Anti-CCP, serum urate and creatinine"
+  ],
+  "answer": 0,
+  "why_ar": "متابعة النشاط بأحسن 3 اختبارات: anti-dsDNA، الكومبليمنت (C3 و C4 منخفضين)، والـ ESR. والـ CRP غالباً طبيعي.",
+  "why_en": "Activity is monitored with anti-dsDNA titres, complement levels and ESR; CRP is usually normal.",
+  "page": 65
+ },
+ {
+  "id": "med-hepatitis-031",
+  "difficulty": "hard",
+  "q": "What is the first-line treatment of alcoholic hepatitis?",
+  "options": [
+   "Treatment of the alcoholism itself, with support for ascites, encephalopathy and infection",
+   "Immediate liver transplantation",
+   "Interferon alfa",
+   "Direct acting antivirals"
+  ],
+  "answer": 0,
+  "why_ar": "الخط الأول في التهاب الكبد الكحولي هو علاج إدمان الكحول، مع علاج المضاعفات، وممكن بنتوكسيفيلين أو كورتيزون.",
+  "why_en": "First-line treatment of alcoholic hepatitis is treatment of the alcoholism, alongside care of ascites, encephalopathy and infection.",
+  "page": 109
+ },
+ {
+  "id": "med-hepatitis-006",
+  "difficulty": "medium",
+  "q": "Which organisms commonly cause pyogenic liver abscesses?",
+  "options": [
+   "Escherichia coli and Klebsiella pneumoniae, with multiple bacteria in up to half of cases",
+   "Mycobacterium tuberculosis",
+   "Staphylococcus aureus only",
+   "Candida species"
+  ],
+  "answer": 0,
+  "why_ar": "الخراج الصديدي في الكبد غالباً E. coli و Klebsiella، وأكثر من نوع بكتيريا في حوالي نص الحالات.",
+  "why_en": "Pyogenic abscesses usually involve enteric bacteria such as E. coli and Klebsiella pneumoniae, and are polymicrobial in up to half.",
+  "page": 99
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-031",
+  "difficulty": "medium",
+  "q": "Which measures are included in the general management of variceal bleeding?",
+  "options": [
+   "Diuretics alone",
+   "Venous access with fluids or packed cells, vitamin K and plasma or platelets, gastric lavage through a nasogastric tube, and an intravenous PPI or H2 blocker",
+   "Beta blockers during the bleed",
+   "Immediate oral feeding"
+  ],
+  "answer": 1,
+  "why_ar": "الإجراءات العامة: خط وريدي ومحاليل أو دم، فيتامين K وبلازما وصفائح، غسيل معدة بأنبوب أنفي معدي، ومثبط مضخة أو H2 وريدياً، مع متابعة العلامات والبول.",
+  "why_en": "General measures are venous access with fluids or blood, vitamin K and plasma or platelets, gastric lavage, an IV proton pump inhibitor or H2 blocker, and monitoring.",
+  "page": 127
+ },
+ {
+  "id": "med-cns-infections-013",
+  "difficulty": "hard",
+  "q": "Which empirical antibiotics are used for an immunocompetent adult under 55 years with bacterial meningitis?",
+  "options": [
+   "Ampicillin plus cefotaxime",
+   "Cefotaxime or ceftriaxone plus vancomycin",
+   "Penicillin alone",
+   "Metronidazole plus gentamicin"
+  ],
+  "answer": 1,
+  "why_ar": "للبالغ غير ناقص المناعة وأقل من 55 سنة: cefotaxime أو ceftriaxone مع vancomycin.",
+  "why_en": "Immunocompetent adults under 55 receive cefotaxime or ceftriaxone plus vancomycin.",
+  "page": 68
+ },
+ {
   "id": "med-infective-endocarditis-003",
   "difficulty": "easy",
   "q": "Which organism is named as the commonest cause of infective endocarditis?",
@@ -4139,6 +7424,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ streptococcal viridans هو الـ commonest organism، أما Staph aureus فهو الأشد ضراوة (most virulent).",
   "why_en": "Streptococcal viridans is marked as the commonest organism, while Staph aureus is the most virulent form.",
   "page": 10
+ },
+ {
+  "id": "med-cns-infections-014",
+  "difficulty": "medium",
+  "q": "Which cerebrospinal fluid finding suggests viral rather than bacterial meningitis?",
+  "options": [
+   "A lymphocyte pleocytosis with a normal glucose",
+   "A neutrophil pleocytosis with a low glucose",
+   "Numerous red blood cells",
+   "A very high protein with a low glucose"
+  ],
+  "answer": 0,
+  "why_ar": "الفيروسي: خلايا ليمفاوية من 25 لـ 500، بروتين 20-80 مجم/دل، وسكر طبيعي.",
+  "why_en": "Viral meningitis gives a lymphocyte pleocytosis of 25 to 500 with a normal glucose.",
+  "page": 70
  },
  {
   "id": "med-acute-kidney-injury-016",
@@ -4184,6 +7484,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "النزيف اليوريمي بيتعالج بالـ desmopressin (dDAVP) وريدياً أو بالأنف.",
   "why_en": "Uremic bleeding is treated with desmopressin, 0.3 micrograms per kg intravenously or 3 micrograms per kg intranasally.",
   "page": 53
+ },
+ {
+  "id": "med-typhoid-brucellosis-006",
+  "difficulty": "easy",
+  "q": "Which sign appears in the second week of typhoid fever?",
+  "options": [
+   "Cyanosis of the lips",
+   "Petechiae on the palms",
+   "Rose spots over the trunk with splenomegaly",
+   "Jaundice with dark urine"
+  ],
+  "answer": 2,
+  "why_ar": "في الأسبوع التاني: بقع وردية على الجسم وتضخم الطحال.",
+  "why_en": "The second week brings rose spots over the trunk and splenomegaly.",
+  "page": 76
  },
  {
   "id": "med-rheumatic-fever-030",
@@ -4276,6 +7591,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 30
  },
  {
+  "id": "med-tuberculosis-010",
+  "difficulty": "hard",
+  "q": "What does biopsy of a tuberculous lymph node show?",
+  "options": [
+   "AFB smear positive in about 50% and culture positive in 70-80%",
+   "Only non-specific inflammation",
+   "AFB smear positive in 100%",
+   "Culture negative in every case"
+  ],
+  "answer": 0,
+  "why_ar": "الخزعة بتظهر AFB في حوالي 50%، والمزرعة إيجابية في 70-80%.",
+  "why_en": "Biopsy shows AFB in about 50% of cases and culture is positive in 70-80%.",
+  "page": 72
+ },
+ {
+  "id": "med-thyroid-010",
+  "difficulty": "medium",
+  "q": "Which antibody supports the diagnosis of hypothyroidism?",
+  "options": [
+   "Anti-dsDNA",
+   "TSH receptor antibodies",
+   "Rheumatoid factor",
+   "Thyroid peroxidase antibodies"
+  ],
+  "answer": 3,
+  "why_ar": "في نقص نشاط الغدة: TSH حساس للكشف، وأجسام مضادة للـ thyroid peroxidase إيجابية، وصورة دم للأنيميا.",
+  "why_en": "Thyroid peroxidase antibodies are positive in hypothyroidism, and a full blood count is done for anemia.",
+  "page": 91
+ },
+ {
   "id": "med-pneumonia-009",
   "difficulty": "easy",
   "q": "In the CURB-65 score, the C stands for:",
@@ -4306,6 +7651,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 22
  },
  {
+  "id": "med-rheumatology-006",
+  "difficulty": "easy",
+  "q": "Rheumatoid factor is positive in about what proportion of patients with rheumatoid arthritis?",
+  "options": [
+   "40%",
+   "20%",
+   "70%",
+   "98%"
+  ],
+  "answer": 2,
+  "why_ar": "الـ rheumatoid factor إيجابي في حوالي 70%، أما الـ anti-CCP فخصوصيته حوالي 98%.",
+  "why_en": "Rheumatoid factor is positive in about 70% of patients.",
+  "page": 63
+ },
+ {
   "id": "med-rheumatic-fever-012",
   "difficulty": "hard",
   "q": "Which of these is true of erythema marginatum in acute rheumatic fever?",
@@ -4319,6 +7679,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ erythema marginatum بتفضل مدة أطول، ومرتبطة بمرض أشد، لكنها قليلة نسبياً في الأطفال.",
   "why_en": "It is present for a longer period, is often associated with severe disease, and is relatively uncommon in children.",
   "page": 4
+ },
+ {
+  "id": "med-tuberculosis-004",
+  "difficulty": "hard",
+  "q": "How long after infection does delayed type hypersensitivity develop in tuberculosis?",
+  "options": [
+   "24 to 48 hours",
+   "Immediately",
+   "6 months",
+   "About 2 to 4 weeks"
+  ],
+  "answer": 3,
+  "why_ar": "الحساسية المتأخرة بتتكون بعد 2-4 أسابيع من العدوى، وعليها بيعتمد اختبار الجلد (tuberculin skin test).",
+  "why_en": "Delayed type hypersensitivity develops about 2-4 weeks after infection and is the basis of the tuberculin skin test.",
+  "page": 71
  },
  {
   "id": "med-hypertension-035",
@@ -4351,6 +7726,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 4
  },
  {
+  "id": "med-typhoid-brucellosis-003",
+  "difficulty": "hard",
+  "q": "Where does Salmonella typhi localise after bacteraemia?",
+  "options": [
+   "The lymphoid tissue of the small intestine (Peyer's patches), which may ulcerate, perforate or bleed",
+   "The thyroid gland",
+   "The bone marrow only",
+   "The cerebral cortex"
+  ],
+  "answer": 0,
+  "why_ar": "بعد البكتيريميا بيتوطن في النسيج الليمفاوي للأمعاء الدقيقة (Peyer's patches)، اللي ممكن يتقرح أو يتثقب أو ينزف.",
+  "why_en": "It localises in the lymphoid tissue of the small intestine, the Peyer's patches, which may ulcerate, perforate or bleed.",
+  "page": 76
+ },
+ {
+  "id": "med-rheumatology-001",
+  "difficulty": "easy",
+  "q": "Rheumatoid arthritis is characterised by:",
+  "options": [
+   "An asymmetrical arthritis of the spine only",
+   "A non-inflammatory mechanical joint pain",
+   "An acute monoarthritis of the big toe",
+   "A symmetrical, deforming, peripheral polyarthritis"
+  ],
+  "answer": 3,
+  "why_ar": "الـ RA مرض التهابي جهازي مزمن، وبيتميز بالتهاب مفاصل طرفي متماثل ومشوه.",
+  "why_en": "RA is a chronic systemic inflammatory disease with a symmetrical, deforming, peripheral polyarthritis.",
+  "page": 62
+ },
+ {
   "id": "med-pneumonia-015",
   "difficulty": "hard",
   "q": "A CURB-65 score of 3 or more carries a mortality of:",
@@ -4381,6 +7786,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 56
  },
  {
+  "id": "med-thyroid-006",
+  "difficulty": "medium",
+  "q": "Which drugs are listed as causes of hypothyroidism?",
+  "options": [
+   "Metformin and insulin",
+   "Anti-thyroid drugs, lithium, amiodarone and iodine containing contrast media",
+   "Aspirin and paracetamol",
+   "Beta blockers and statins"
+  ],
+  "answer": 1,
+  "why_ar": "أدوية تسبب نقص نشاط الغدة: مضادات الغدة، الليثيوم، الأميودارون، وأصباغ اليود.",
+  "why_en": "Anti-thyroid drugs, lithium, amiodarone and iodine containing contrast media can cause hypothyroidism.",
+  "page": 90
+ },
+ {
   "id": "med-rheumatic-fever-020",
   "difficulty": "hard",
   "q": "About what percentage of patients with acute rheumatic fever mount an ASO response?",
@@ -4409,6 +7829,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الكتاب بيقول إن السكري هو أسوأ وأخطر عامل خطر واحد للـ CAD.",
   "why_en": "The book calls diabetes the single worst or most dangerous factor for CAD.",
   "page": 24
+ },
+ {
+  "id": "med-diabetes-013",
+  "difficulty": "medium",
+  "q": "Why is urine glucose testing not used to assess control?",
+  "options": [
+   "It requires a fasting sample",
+   "It measures ketones instead",
+   "It is too expensive",
+   "It does not give an accurate assessment of glycaemic control"
+  ],
+  "answer": 3,
+  "why_ar": "تحليل السكر في البول مش بيدي تقييم دقيق للتحكم في السكر.",
+  "why_en": "Urine glucose testing does not provide an accurate assessment of glycaemic control.",
+  "page": 82
+ },
+ {
+  "id": "med-cirrhosis-portal-hypertension-001",
+  "difficulty": "easy",
+  "q": "What happens to the liver in cirrhosis?",
+  "options": [
+   "Scar tissue replaces normal hepatocytes, so liver function is impaired",
+   "The bile ducts dilate and bile flow stops",
+   "The liver becomes acutely inflamed and recovers in weeks",
+   "Fluid collects in the peritoneal cavity without liver damage"
+  ],
+  "answer": 0,
+  "why_ar": "التليف الكبدي: ضعف في وظائف الكبد بسبب نسيج ليفي بيحل محل خلايا الكبد الطبيعية، وبيتطور على شهور أو سنين.",
+  "why_en": "Cirrhosis is impaired liver function caused by scar tissue replacing normal hepatocytes, developing over months or years.",
+  "page": 110
  },
  {
   "id": "med-copd-012",

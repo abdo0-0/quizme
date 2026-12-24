@@ -6,7 +6,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Regarding blood vessels in the microscopic picture:",
   "options": [
    "carcinoma has more numerous thin-walled vessels",
-   "carcinoma has fewer, better formed vessels while sarcoma has more numerous thin-walled vessels",
+   "carcinoma fewer vessels, sarcoma more",
    "both have equal numbers of vessels",
    "neither contains vessels"
   ],
@@ -23,7 +23,7 @@ window.QBANK["pathology-bank"] = [
    "varices at the lower end of the oesophagus",
    "piles with bleeding per rectum",
    "ascites with a fluid thrill",
-   "varicosities in the anterior abdominal wall radiating from the umbilicus"
+   "abdominal wall veins from the umbilicus"
   ],
   "answer": 3,
   "why_en": "Caput medusae refers to varicosities in the anterior abdominal wall radiating from the umbilicus, one of the portosystemic collaterals.",
@@ -53,7 +53,7 @@ window.QBANK["pathology-bank"] = [
    "Increased iron absorption",
    "Excessive erythropoietin production only",
    "Improved appetite",
-   "Recurrent hemorrhages from the tumour and bone marrow destruction by metastases"
+   "recurrent hemorrhage, marrow metastases"
   ],
   "answer": 3,
   "why_en": "Anaemia may result from recurrent hemorrhages, marrow destruction by metastases, folate and iron deficiency, and autoimmune hemolysis.",
@@ -65,7 +65,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Cachexia in malignant disease is:",
   "options": [
-   "marked wasting and weakness due to anaemia, toxemia, malnutrition and organ failure",
+   "wasting and weakness with anaemia",
    "an abnormal hormone produced by the tumour",
    "a type of benign tumour",
    "a form of metastasis to the liver"
@@ -140,7 +140,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Septicaemia is described as:",
   "options": [
-   "large numbers of virulent bacteria and their toxins circulating in blood, commonly fatal",
+   "virulent bacteria with their toxins in blood, fatal",
    "a transient invasion of blood by bacteria without toxaemia",
    "multiple small abscesses from septic emboli",
    "bacterial toxins only in the blood"
@@ -201,7 +201,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Which of the following is a mechanism of cell injury in bacterial infections?",
   "options": [
    "Formation of granulomas only",
-   "Bacterial adhesion to host cells directly causing cell death",
+   "adhesion directly killing cells",
    "Deposition of calcium in dead tissue",
    "Accumulation of fat in hepatocytes"
   ],
@@ -217,7 +217,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "a specific granulomatous reaction",
    "inflammation that lasts less than 24 hours",
-   "an ill-defined grade lying between acute and chronic types",
+   "a grade between acute and chronic types",
    "inflammation with no exudate at all"
   ],
   "answer": 2,
@@ -262,7 +262,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "the heart and spleen",
    "the liver only",
-   "the central nervous system and the centre of pyogenic abscesses",
+   "CNS and abscess centres",
    "the breast after trauma"
   ],
   "answer": 2,
@@ -293,7 +293,7 @@ window.QBANK["pathology-bank"] = [
    "direct extension of tumour into adjacent tissue",
    "encapsulation of a tumour by fibrous tissue",
    "complete surgical removal of a tumour",
-   "spread of tumour by invasion forming discontinuous secondary tumour masses at the site of lodgement"
+   "invasion forming separate secondary masses"
   ],
   "answer": 3,
   "why_en": "Metastasis is spread by invasion forming discontinuous secondary tumour masses at the site of lodgement.",
@@ -320,7 +320,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Stable cells are described as cells that:",
   "options": [
-   "have low ability to proliferate after adolescence but retain the capacity to multiply in response to stimuli",
+   "low proliferation after adolescence",
    "cannot divide at any time",
    "divide continuously throughout life",
    "divide only during embryonic life"
@@ -365,7 +365,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Bilharzial dysentery is characterized by:",
   "options": [
-   "recurrent attacks of diarrhoea with passage of mucus and blood, and anaemia from recurrent bleeding",
+   "diarrhoea with mucus and blood",
    "chronic constipation only",
    "painless jaundice",
    "profuse watery diarrhoea without blood"
@@ -398,7 +398,7 @@ window.QBANK["pathology-bank"] = [
    "50% of cases and are caused by metastases",
    "1% of cases and are always due to infection",
    "90% of cases and are due to cachexia",
-   "10% of cases and are caused by abnormal products of the tumour"
+   "10% of cases from abnormal tumour products"
   ],
   "answer": 3,
   "why_en": "Paraneoplastic syndromes occur in 10% of cases, caused by abnormal tumour products such as ACTH causing Cushing syndrome.",
@@ -425,7 +425,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Bacterial endotoxin is:",
   "options": [
-   "a lipopolysaccharide forming a structural component of the outer cell wall of gram negative bacteria",
+   "a lipopolysaccharide of the gram negative wall",
    "a protein produced by living gram positive bacteria",
    "a polysaccharide of the bacterial capsule",
    "an enzyme secreted by neutrophils"
@@ -518,7 +518,7 @@ window.QBANK["pathology-bank"] = [
    "acute infective endocarditis",
    "osteomyelitis",
    "puerperal sepsis",
-   "acute cholecystitis, acute appendicitis or infected piles"
+   "cholecystitis or appendicitis"
   ],
   "answer": 3,
   "why_en": "Portal pyaemia follows septic thrombophlebitis of a portal vein tributary, as in acute cholecystitis, acute appendicitis or infected piles.",
@@ -592,7 +592,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "shrunken with an irregular surface",
    "pale yellow and greasy",
-   "enlarged and firm with mild thickening of the portal tracts",
+   "enlarged, thick portal tracts",
    "small and black with a sharp edge"
   ],
   "answer": 2,
@@ -606,7 +606,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Toxaemia is defined as:",
   "options": [
    "transient presence of bacteria in the blood",
-   "circulation of bacterial toxins in the blood with clinical and pathological manifestations",
+   "bacterial toxins in blood with manifestations",
    "multiple small abscesses in the organs",
    "bacteria multiplying in the blood with severe toxaemia"
   ],
@@ -620,7 +620,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Regarding lysosomes and the cell membrane in apoptosis:",
   "options": [
-   "lysosomes remain intact and the cell membrane is intact with blebbing",
+   "lysosomes and cell membrane stay intact",
    "lysosomes break down and the membrane loses its integrity",
    "both lysosomes and membrane break down",
    "lysosomes swell and the membrane ruptures"
@@ -651,7 +651,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Hyperaemia and congestion are terms used for:",
   "options": [
    "decreased volume of blood in a tissue",
-   "increased volume of blood within dilated vessels of an organ or tissue",
+   "more blood in dilated vessels of a tissue",
    "formation of a solid mass in a vessel",
    "accumulation of fluid in the interstitial spaces"
   ],
@@ -683,7 +683,7 @@ window.QBANK["pathology-bank"] = [
    "with arterial occlusion in solid organs",
    "only in the heart and spleen",
    "only in the kidney",
-   "with venous occlusion as in ovarian torsion, in loose tissues such as lung, and in tissues with double blood supply"
+   "venous occlusion or loose tissue"
   ],
   "answer": 3,
   "why_en": "Red infarcts occur with venous occlusion, in loose tissues such as lung, and in tissues with double blood supply such as lung and intestine.",
@@ -770,7 +770,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Urinary calculi in bilharziasis may form because:",
   "options": [
-   "bilharzial ova with epithelial debris form the nucleus of stones, and secondary infection raises the pH favouring calcium phosphate stones",
+   "ova nidus and alkaline urine",
    "the urine becomes acidic",
    "the bladder mucosa secretes calcium",
    "the ova dissolve in urine"
@@ -862,7 +862,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "chromatin condensation in the nucleus",
    "accumulation of haemosiderin pigment",
-   "a large fat vacuole pushing the nucleus to the periphery",
+   "a vacuole pushing the nucleus aside",
    "swelling of the mitochondria"
   ],
   "answer": 2,
@@ -937,7 +937,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "rich in thin-walled vessels with frequent necrosis",
    "absent",
-   "containing few vessels, with necrosis and hemorrhage being extremely exceptional",
+   "few vessels, necrosis and hemorrhage rare",
    "composed only of tumour cells"
   ],
   "answer": 2,
@@ -983,7 +983,7 @@ window.QBANK["pathology-bank"] = [
    "single, large and deep",
    "cystic and calcified",
    "firm and greyish white",
-   "numerous, small, superficial and nearly of the same size, containing pus and surrounded by congestion"
+   "many small abscesses"
   ],
   "answer": 3,
   "why_en": "Pyaemic abscesses are usually numerous, small, superficial, nearly the same size, peripheral, containing pus and surrounded by a zone of congestion.",
@@ -1013,7 +1013,7 @@ window.QBANK["pathology-bank"] = [
    "a small depressed scar",
    "a blind-ended tract of granulation tissue",
    "a cyst filled with keratin",
-   "a large protuberant scar covered by thin stretched epidermis"
+   "large bulging scar with thin epidermis"
   ],
   "answer": 3,
   "why_en": "Keloid is a large bulging scar covered by thin stretched epidermis, formed by excess collagen raising the epidermis.",
@@ -1025,7 +1025,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "easy",
   "q": "Apoptosis is best described as:",
   "options": [
-   "programmed cell death to remove diseased and unnecessary tissue",
+   "programmed cell death of unwanted tissue",
    "focal death of a group of cells in a living body",
    "self-digestion by lysosomal enzymes after death",
    "accumulation of neutral fat in the cytoplasm"
@@ -1043,7 +1043,7 @@ window.QBANK["pathology-bank"] = [
    "carcinoma spreads early by blood then lymphatic",
    "sarcoma spreads only by lymphatics",
    "both spread only by blood",
-   "carcinoma spreads early by lymphatic then by blood, while sarcoma spreads early by blood then by lymphatic"
+   "carcinoma lymphatic first, sarcoma blood first"
   ],
   "answer": 3,
   "why_en": "Carcinoma spreads early by the lymphatic route and then by blood; sarcoma spreads early by blood and then by lymphatic.",
@@ -1056,7 +1056,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Paradoxical embolism occurs when emboli in the systemic veins cause systemic embolism because they:",
   "options": [
    "are too large for the pulmonary artery",
-   "bypass the pulmonary circulation or pass through a septal defect",
+   "bypass the lung or a septal defect",
    "are septic",
    "arise in the left atrium"
   ],
@@ -1073,7 +1073,7 @@ window.QBANK["pathology-bank"] = [
    "cardiac muscle cells in the lung",
    "neutrophils in the alveoli",
    "red blood cells in the septa",
-   "alveolar macrophages containing hemosiderin pigment"
+   "macrophages with hemosiderin"
   ],
   "answer": 3,
   "why_en": "Breakdown of erythrocytes liberates hemosiderin, which is taken up by alveolar macrophages called heart failure cells.",
@@ -1088,7 +1088,7 @@ window.QBANK["pathology-bank"] = [
    "arteriolar dilatation",
    "increased cardiac output",
    "arterial thrombosis",
-   "impaired venous drainage with dilatation of veins and capillaries"
+   "impaired venous drainage"
   ],
   "answer": 3,
   "why_en": "Venous congestion results from impaired venous drainage causing dilatation of veins and capillaries.",
@@ -1131,7 +1131,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Microscopically, a bilharzial polyp consists of:",
   "options": [
    "a core of caseous necrosis with giant cells",
-   "a fibrovascular core containing bilharzial ova surrounded by chronic inflammatory cells, covered by hyperplastic epithelium",
+   "fibrovascular core containing ova",
    "mature adipose tissue with a thin capsule",
    "proliferated glands with a delicate stroma"
   ],
@@ -1176,7 +1176,7 @@ window.QBANK["pathology-bank"] = [
   "q": "An epidermoid (implantation) cyst is:",
   "options": [
    "a cyst filled with pus and lined by granulation tissue",
-   "a cyst lined by stratified squamous epithelium and filled with keratin",
+   "a cyst lined by squamous epithelium with keratin",
    "a blind tract lined by granulation tissue",
    "a cyst lined by respiratory epithelium"
   ],
@@ -1191,7 +1191,7 @@ window.QBANK["pathology-bank"] = [
   "q": "The white pulp follicles of the bilharzial spleen show:",
   "options": [
    "complete necrosis from the start",
-   "early lymphoid hyperplasia followed later by pressure atrophy",
+   "early hyperplasia then atrophy",
    "caseating granulomas",
    "no change at all"
   ],
@@ -1252,7 +1252,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "Splenomegaly with hypersplenism only",
    "Pyaemic abscesses in the liver",
-   "Acute adrenal insufficiency and bone marrow depression",
+   "adrenal and marrow depression",
    "Chronic venous congestion of the lung"
   ],
   "answer": 2,
@@ -1266,9 +1266,9 @@ window.QBANK["pathology-bank"] = [
   "q": "An ulcer is defined as:",
   "options": [
    "a blind tract opening on the skin",
-   "a cavity filled with pus",
-   "a protuberant scar",
-   "a local defect or excavation of the surface with discontinuity of the epithelium"
+   "a cavity filled with pus and debris",
+   "a protuberant scar of dense collagen",
+   "a local defect of the surface with loss of epithelium"
   ],
   "answer": 3,
   "why_en": "An ulcer is a local defect or excavation of the surface due to discontinuity of the epithelium.",
@@ -1280,7 +1280,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Uterine leiomyomas may occur:",
   "options": [
-   "within the myometrium, under the serosa or just underneath the endometrium",
+   "myometrium, serosa or endometrium",
    "only under the serosa",
    "only inside the endometrial cavity",
    "only in the cervix"
@@ -1357,7 +1357,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "squamous, transitional and duct adenoma",
    "lipoma and leiomyoma",
-   "tubular, villous, fibroadenoma of breast, cystadenoma and papillary adenoma",
+   "tubular, villous and cystadenoma",
    "teratoma and mesothelioma"
   ],
   "answer": 2,
@@ -1417,7 +1417,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "a central abscess surrounded by neutrophils",
    "a fibrous capsule with no central necrosis",
-   "a central caseation surrounded by epithelioid and giant cells, enclosed in a wide zone of lymphocytes and fibroblasts",
+   "central caseation with giant cells",
    "fat vacuoles surrounded by macrophages"
   ],
   "answer": 2,
@@ -1448,7 +1448,7 @@ window.QBANK["pathology-bank"] = [
    "sandy patches with calcification",
    "polyps and ulcers",
    "squamous metaplasia",
-   "hyperaemia, petechial haemorrhages and granularity of the mucosal surface"
+   "hyperaemia, petechiae"
   ],
   "answer": 3,
   "why_en": "Early lesions are hyperemia, petechial hemorrhages and granularity resulting from the early inflammatory response with congestion.",
@@ -1461,7 +1461,7 @@ window.QBANK["pathology-bank"] = [
   "q": "The hallmark of coagulative necrosis is:",
   "options": [
    "complete loss of all cellular outlines",
-   "cell outlines are maintained with preservation of the general tissue architecture",
+   "outlines and architecture preserved",
    "chromatin condensation with blebbing",
    "a central area of caseation"
   ],
@@ -1550,7 +1550,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "The essential components of a granuloma are:",
   "options": [
-   "collections of modified macrophages termed epithelioid cells, usually with a surrounding zone of lymphocytes",
+   "epithelioid macrophages with lymphocytes",
    "collections of neutrophils with fibrin",
    "liquefied necrotic tissue with pus cells",
    "red blood cells and platelets"
@@ -1582,7 +1582,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "right-sided heart failure",
    "portal hypertension",
-   "left-sided heart failure, especially rheumatic mitral stenosis",
+   "mitral stenosis",
    "pulmonary embolism"
   ],
   "answer": 2,
@@ -1640,7 +1640,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Streptococcus viridans bacteraemia after tooth extraction may lead to:",
   "options": [
-   "subacute infective endocarditis in patients with a rheumatic valve or congenital heart disease",
+   "subacute endocarditis",
    "acute renal failure",
    "pyaemic abscesses in the liver",
    "tetanic spasms"
@@ -1670,7 +1670,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Chronic non-specific inflammation is called non-specific because:",
   "options": [
-   "it shows the same microscopic features irrespective of the cause",
+   "same picture whatever the cause",
    "it always follows acute inflammation",
    "it contains no inflammatory cells",
    "it never causes fibrosis"
@@ -1717,7 +1717,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "tuberculosis",
    "cat-scratch disease",
-   "sarcoidosis, Crohn's disease and tuberculoid leprosy",
+   "sarcoidosis, Crohn's",
    "lepromatous leprosy"
   ],
   "answer": 2,
@@ -1806,7 +1806,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Which change suggests that a benign tumour has become malignant?",
   "options": [
    "Slower growth with a thick capsule",
-   "Elevated rate of growth with capsular invasion and necrosis",
+   "faster growth, capsular invasion",
    "Reduction in tumour size",
    "Absence of mitoses"
   ],
@@ -1820,7 +1820,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Toxic myocarditis and acute infective endocarditis in septicaemia are due to:",
   "options": [
-   "invasion of the valves and formation of septic vegetations followed by pyaemia",
+   "valve invasion, septic vegetations",
    "direct extension from the pericardium",
    "coronary atherosclerosis",
    "endotoxic bone marrow depression"
@@ -1853,7 +1853,7 @@ window.QBANK["pathology-bank"] = [
    "toxins circulating in blood",
    "a single large abscess in the lung",
    "transient bacteraemia after tooth extraction",
-   "multiple small abscesses caused by septic emboli from septic thrombi"
+   "multiple abscesses from septic emboli"
   ],
   "answer": 3,
   "why_en": "Pyaemia is multiple small abscesses produced by septic emboli derived from septic thrombi.",
@@ -1912,7 +1912,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "cardiac, renal, nutritional and hepatic oedema",
    "only cardiac oedema",
-   "inflammatory oedema, venous obstruction, lymphoedema and allergic oedema",
+   "inflammatory, venous, lymphatic, allergic",
    "only hepatic oedema"
   ],
   "answer": 2,
@@ -1925,7 +1925,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "In malignant tumours, the stroma is:",
   "options": [
-   "rich in vessels which may be thin-walled, with hemorrhage and necrosis common",
+   "rich in vessels with necrosis",
    "poor in vessels with no necrosis",
    "always calcified",
    "replaced by fat"
@@ -1957,7 +1957,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "deficiency of vitamin K",
    "bone marrow depression only",
-   "destruction of the endothelial lining of capillaries by bacterial toxins",
+   "endothelial damage",
    "hypersplenism"
   ],
   "answer": 2,
@@ -1985,7 +1985,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Within 2 days of primary union, epidermal regeneration occurs by:",
   "options": [
-   "epidermal cells proliferating from both edges and growing across the clot",
+   "epidermal cells grow from both edges",
    "fibroblasts laying down collagen across the gap",
    "macrophages phagocytosing the clot",
    "myofibroblasts contracting the wound"
@@ -2003,7 +2003,7 @@ window.QBANK["pathology-bank"] = [
    "a tract with two openings between two hollow organs",
    "a local defect of the surface epithelium",
    "a cyst lined by squamous epithelium",
-   "a blind-ended tract between a deep abscess and the surface"
+   "a blind tract from a deep abscess to the surface"
   ],
   "answer": 3,
   "why_en": "A sinus is a blind-ended tract between a deep abscess and the surface; a fistula has two openings.",
@@ -2015,7 +2015,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "The currently used classification of tumours is based on:",
   "options": [
-   "histogenesis (tissue of origin) and anticipated behaviour",
+   "histogenesis and behaviour",
    "size and colour of the tumour",
    "site of the tumour only",
    "the patient's age only"
@@ -2030,7 +2030,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "easy",
   "q": "Ischaemia is defined as:",
   "options": [
-   "local diminution of blood supply due to obstruction of inflow of arterial blood",
+   "local fall in arterial blood supply",
    "increased blood volume in dilated vessels",
    "impaction of an embolus in a vein",
    "accumulation of fluid in the serous sacs"
@@ -2060,7 +2060,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Lymph nodes with metastatic tumour are grossly:",
   "options": [
-   "enlarged, firm, with a grayish white cut surface and an adherent capsule",
+   "enlarged, firm, greyish white",
    "small and soft with a red cut surface",
    "cystic and fluctuant",
    "black and calcified"
@@ -2075,7 +2075,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Healing of skin wounds is a classical example of:",
   "options": [
-   "regeneration of the epidermis and repair by fibrosis of the dermis",
+   "epidermal regeneration and dermal fibrosis",
    "regeneration of both epidermis and dermis",
    "fibrosis of both epidermis and dermis",
    "regeneration of the dermis only"
@@ -2090,7 +2090,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Grossly, bilharzial ulcers are described as:",
   "options": [
-   "single or multiple, superficial or very deep (fissure ulcer), with sharp edges, a granular floor and a firm base",
+   "sharp edges with a firm base",
    "irregular grayish patches with thin mucosa",
    "branching pinkish polyps",
    "cystic spaces lined by epithelium"
@@ -2136,7 +2136,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Bilharzial polyps of the bladder result from:",
   "options": [
    "dystrophic calcification of dead ova",
-   "repeated submucosal deposition of ova surrounded by inflammation leading to mucosal elevation and hyperplasia",
+   "repeated ova deposition",
    "ulceration of sandy patches",
    "fibrosis of the bladder neck"
   ],
@@ -2166,7 +2166,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Leukocytosis in acute inflammation is associated with:",
   "options": [
    "destruction of the bone marrow",
-   "increased release of mature cells from bone marrow and stimulation of granulopoiesis",
+   "increased marrow release of cells and granulopoiesis",
    "reduced production of colony stimulating factors",
    "loss of circulating white cells into the tissues only"
   ],
@@ -2183,7 +2183,7 @@ window.QBANK["pathology-bank"] = [
    "caseous necrosis",
    "liquefactive necrosis with pus",
    "complete resolution without fibrosis",
-   "a fibrous granuloma, with fibrosis surrounding the ova and minimal inflammatory cells"
+   "fibrous granuloma around the ova"
   ],
   "answer": 3,
   "why_en": "The fibrocellular granuloma is surrounded by granulation tissue, and the end result is fibrosis around the ova with minimal inflammatory cells (fibrous granuloma).",
@@ -2211,7 +2211,7 @@ window.QBANK["pathology-bank"] = [
   "q": "A chronic fistula is defined as:",
   "options": [
    "a persistent blind-ended tract with one opening",
-   "a persistent double-ended tract of infected granulation tissue opening at both ends",
+   "a persistent tract with two openings",
    "a cyst lined by squamous epithelium",
    "a weak scar causing a hernia"
   ],
@@ -2225,7 +2225,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Sandy patches of the bladder result from:",
   "options": [
-   "heavy submucosal deposition of large numbers of ova with dystrophic calcification and mucosal atrophy",
+   "heavy ova deposits with calcification",
    "repeated inflammation with polyp formation",
    "penetration of ova through the mucosa",
    "fibrosis of the bladder neck"
@@ -2241,7 +2241,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Bacteraemia is defined as:",
   "options": [
    "circulation of bacterial toxins in the blood",
-   "transient invasion of the blood by bacteria without significant toxaemia",
+   "transient blood invasion without toxaemia",
    "multiple small abscesses in the organs",
    "large numbers of virulent bacteria multiplying in the blood"
   ],
@@ -2331,7 +2331,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Grossly, a fatty liver is:",
   "options": [
    "shrunken and black",
-   "enlarged with rounded margins, a pale yellow greasy cut surface",
+   "enlarged, rounded, pale yellow and greasy",
    "firm and brown with a bulging cut surface",
    "small with a capsule"
   ],
@@ -2348,7 +2348,7 @@ window.QBANK["pathology-bank"] = [
    "the ova are heavier and settle at the base",
    "the bladder neck is obstructed",
    "the bleeding comes from the urethra",
-   "muscular contraction of the bladder at the end of micturition causes more ova to penetrate and damage the mucosa"
+   "contraction pushes ova into mucosa"
   ],
   "answer": 3,
   "why_en": "It is terminal because muscular contraction of the bladder at the end of micturition leads to more ova penetrating and damaging the mucosa with hemorrhage.",
@@ -2378,7 +2378,7 @@ window.QBANK["pathology-bank"] = [
    "an ulcer with everted edges",
    "a capsulated globular mass",
    "a deeply infiltrative mass",
-   "a small sessile or pedunculated projection from the surface epithelium"
+   "a small surface projection"
   ],
   "answer": 3,
   "why_en": "It is a small sessile or pedunculated projection arising from the surface epithelium.",
@@ -2390,10 +2390,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "If an abscess is neither evacuated spontaneously nor surgically, it becomes:",
   "options": [
-   "a carbuncle",
-   "a keloid",
-   "a chronic abscess surrounded by fibrosis with dystrophic calcification",
-   "a fistula"
+   "a carbuncle with multiple openings on the skin",
+   "a keloid of excessive collagen in the scar",
+   "a chronic abscess walled by fibrosis with calcification",
+   "a fistula with two openings between surfaces"
   ],
   "answer": 2,
   "why_en": "An un evacuated abscess gets surrounded by fibrosis and becomes chronic; pus dries and dystrophic calcification may occur.",
@@ -2408,7 +2408,7 @@ window.QBANK["pathology-bank"] = [
    "a white infarct of the lung",
    "chronic venous congestion",
    "lymphoedema",
-   "disseminated intravascular coagulation with fatal uterine hemorrhage"
+   "DIC with uterine bleeding"
   ],
   "answer": 3,
   "why_en": "Solid fetal elements cause pulmonary embolism or infarction, while the amniotic fluid produces DIC and fatal uterine hemorrhage.",
@@ -2423,7 +2423,7 @@ window.QBANK["pathology-bank"] = [
    "septic thrombophlebitis of the portal vein",
    "septic thrombophlebitis of a systemic vein only",
    "infected piles",
-   "septic vegetations of the mitral or aortic valves in acute infective endocarditis"
+   "septic vegetations of mitral or aortic valves"
   ],
   "answer": 3,
   "why_en": "Systemic pyaemia may follow septic vegetations of mitral or aortic valves in acute infective endocarditis, septic thrombophlebitis of pulmonary veins, or small emboli bypassing the lungs.",
@@ -2467,7 +2467,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "pale, emphysematous lungs",
    "small, shrunken black lungs",
-   "heavier, firm lungs with a dark brown cut surface (brown induration)",
+   "heavy firm brown lungs",
    "lungs with caseous nodules"
   ],
   "answer": 2,
@@ -2481,7 +2481,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Bilharzial splenomegaly is:",
   "options": [
    "rare and never associated with liver fibrosis",
-   "the commonest cause of huge splenomegaly in Egypt, and enlargement always develops with bilharzial fibrosis of the liver",
+   "commonest cause of huge splenomegaly",
    "caused only by splenic tumours",
    "always mild and asymptomatic"
   ],
@@ -2495,7 +2495,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "easy",
   "q": "Thrombosis is defined as:",
   "options": [
-   "formation of a solid undissolved mass from constituents of the blood within vessels or the heart during life",
+   "solid mass in vessels during life",
    "impaction of an embolus in a vessel",
    "postmortem clotting of blood",
    "accumulation of fluid in a serous sac"
@@ -2511,7 +2511,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Which malignant tumours are stated not to metastasize?",
   "options": [
    "Carcinomas of the breast",
-   "Gliomas of the central nervous system and locally malignant tumours",
+   "gliomas of the CNS",
    "Sarcomas of bone",
    "Melanomas of the skin"
   ],
@@ -2525,10 +2525,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "A carbuncle occurs only in sites where:",
   "options": [
-   "the skin is thin and loose",
-   "the skin and subcutaneous tissue are thick and tough with dense fibrous septa",
-   "there is no subcutaneous fat",
-   "the area is highly vascular like the lip"
+   "the skin is thin and loose over the underlying muscle",
+   "thick tough skin with dense fibrous septa",
+   "there is no subcutaneous fat to limit the infection",
+   "the area is highly vascular, like the lip"
   ],
   "answer": 1,
   "why_en": "Carbuncle occurs where dense fibrous septa divide the subcutaneous fat into compartments, giving multiple suppurative foci.",
@@ -2571,7 +2571,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Encapsulation of a large caseous tuberculous lesion is important because:",
   "options": [
    "it means the bacilli are all dead",
-   "bacilli may remain alive and dormant and reactivate if body resistance is lowered",
+   "dormant bacilli may reactivate",
    "it prevents any future disease",
    "it causes miliary tuberculosis immediately"
   ],
@@ -2588,7 +2588,7 @@ window.QBANK["pathology-bank"] = [
    "a caseating granuloma with giant cells",
    "fibrous granuloma with minimal cells",
    "no reaction at all",
-   "severe necrosis and inflammation with eosinophils, neutrophils and macrophages, plus thrombophlebitis"
+   "necrosis with eosinophils"
   ],
   "answer": 3,
   "why_en": "Dead worms cause severe venous wall necrosis and inflammation with eosinophils, neutrophils and macrophages, and thrombophlebitis.",
@@ -2738,7 +2738,7 @@ window.QBANK["pathology-bank"] = [
    "only hypoxia and infection",
    "only genetic defects",
    "only nutritional imbalance",
-   "hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance"
+   "hypoxia, physical agents"
   ],
   "answer": 3,
   "why_en": "The acquired causes are hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance.",
@@ -2797,7 +2797,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "cannot proliferate at all after birth",
    "divide only after adolescence",
-   "continue to divide throughout life under normal physiologic conditions",
+   "keep dividing throughout life",
    "divide only in response to injury"
   ],
   "answer": 2,
@@ -2858,7 +2858,7 @@ window.QBANK["pathology-bank"] = [
    "a small dose of bacilli with high immunity",
    "no hypersensitivity at all",
    "a healed primary lesion",
-   "a large dose of bacilli, low immunity and high hypersensitivity"
+   "large dose with low immunity"
   ],
   "answer": 3,
   "why_en": "Exudative lesions occur with a large dose of bacilli, low immunity and high hypersensitivity.",
@@ -2870,10 +2870,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Pseudomembranous inflammation is characterized by:",
   "options": [
-   "excessive serous fluid poor in fibrin",
-   "mucosal necrosis and marked submucosal inflammation forming a false membrane",
-   "a cavity containing pus",
-   "fibrosis and endarteritis obliterans"
+   "excessive serous fluid poor in fibrin in the tissue",
+   "mucosal necrosis with a false membrane",
+   "a cavity containing pus and necrotic debris",
+   "fibrosis with endarteritis obliterans of vessels"
   ],
   "answer": 1,
   "why_en": "It is a severe acute inflammation of mucous membranes with mucosal necrosis and marked submucosal inflammation, giving a false membrane.",
@@ -2885,10 +2885,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "easy",
   "q": "The main inflammatory cells of chronic inflammation are:",
   "options": [
-   "neutrophils and eosinophils",
+   "neutrophils and eosinophils in large numbers",
    "macrophages, lymphocytes, plasma cells and giant cells",
-   "erythrocytes and platelets",
-   "mast cells only"
+   "erythrocytes and platelets in the exudate",
+   "mast cells and basophils only"
   ],
   "answer": 1,
   "why_en": "Chronic inflammation is dominated by macrophages, lymphocytes, plasma cells and giant cells.",
@@ -2903,7 +2903,7 @@ window.QBANK["pathology-bank"] = [
    "only squamous metaplasia",
    "only carcinoma in situ",
    "atrophy of the transitional epithelium only",
-   "hyperplasia of transitional epithelium, Brunn's nests, cystitis cystica and glandularis, squamous metaplasia, leukoplakia, dysplasia and carcinoma in situ"
+   "Brunn's nests and cystitis cystica"
   ],
   "answer": 3,
   "why_en": "Chronic irritation produces hyperplasia of transitional epithelium, Brunn's nests, cystitis cystica, cystitis glandularis, squamous metaplasia and leukoplakia, dysplasia and carcinoma in situ.",
@@ -2946,7 +2946,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Bilharzial antigens released from worms and ova induce:",
   "options": [
    "caseous necrosis of lymph nodes",
-   "hyperplasia of lymphoid and reticuloendothelial cells",
+   "lymphoid hyperplasia",
    "fat necrosis of the omentum",
    "squamous metaplasia of the bladder"
   ],
@@ -2977,7 +2977,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "fat vacuoles pushing the nucleus to the periphery",
    "loss of cellular outlines with preserved architecture",
-   "swollen cells compressing the surrounding capillaries with small clear vacuoles",
+   "swollen cells compressing capillaries, clear vacuoles",
    "chromatin condensation with blebbing"
   ],
   "answer": 2,
@@ -2990,7 +2990,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Early in its formation, an abscess consists of:",
   "options": [
-   "a central zone of necrosis and a peripheral zone of inflammation",
+   "a central necrotic zone and a peripheral inflamed zone",
    "a central core of pus and a peripheral fibrous capsule",
    "three zones including a pyogenic membrane",
    "granulation tissue only"
@@ -3005,7 +3005,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "easy",
   "q": "Embolism is defined as:",
   "options": [
-   "impaction of an undissolved substance causing partial or complete obstruction of a blood vessel",
+   "impaction of an undissolved mass in a vessel",
    "formation of a solid mass within a vessel during life",
    "local diminution of blood supply",
    "accumulation of fluid in the tissues"
@@ -3037,7 +3037,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "it is scanty in acute and abundant in chronic",
    "it is absent in both",
-   "it is more abundant in acute inflammation and scanty in chronic inflammation",
+   "more abundant in acute, scanty in chronic",
    "it is equal in both"
   ],
   "answer": 2,
@@ -3052,7 +3052,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "portal venous obstruction only",
    "localized venous obstruction by a tumour",
-   "left-sided and right-sided heart failure and lung diseases that interfere with pulmonary blood flow",
+   "left and right heart failure",
    "obstruction of a single limb vein"
   ],
   "answer": 2,
@@ -3097,7 +3097,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "young adults only",
    "pregnant women only",
-   "extremes of age, such as neonates, infants and the elderly",
+   "neonates, the elderly",
    "patients with allergy"
   ],
   "answer": 2,
@@ -3261,7 +3261,7 @@ window.QBANK["pathology-bank"] = [
   "q": "A benign tumour may be dangerous if it:",
   "options": [
    "is completely encapsulated",
-   "arises in a vital organ such as the brain, or in a hollow organ causing obstruction, or produces hormones",
+   "vital organ or hollow organ",
    "grows slowly for many years",
    "contains few blood vessels"
   ],
@@ -3276,7 +3276,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Transpleural and transpericardial spread from lung and breast carcinoma causes:",
   "options": [
    "metastases in the liver only",
-   "metastases on the diaphragm with hemorrhagic pleural or pericardial effusion",
+   "diaphragm deposits",
    "metastases in the kidney only",
    "metastases in bone only"
   ],
@@ -3290,10 +3290,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Cellulitis occurs typically in:",
   "options": [
-   "solid organs such as the kidney",
-   "the centre of pyogenic abscesses",
-   "the central nervous system",
-   "loose connective tissue such as subcutaneous tissue and areolar tissue of the orbit"
+   "solid organs such as the kidney and the spleen",
+   "the centre of pyogenic abscesses in any organ",
+   "the central nervous system, especially the brain",
+   "loose tissue such as subcutaneous areolar tissue"
   ],
   "answer": 3,
   "why_en": "Cellulitis occurs in loose connective tissues such as subcutaneous tissue, areolar tissue of the orbit, scrotum and pelvis.",
@@ -3307,7 +3307,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "fibrinolysin from streptococci",
    "platelet aggregation",
-   "proteolytic enzymes derived from inflammatory cells",
+   "proteolytic enzymes",
    "hyaluronidase from the thrombus"
   ],
   "answer": 2,
@@ -3335,7 +3335,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "easy",
   "q": "The cellular response to injury depends on:",
   "options": [
-   "the type of cell and tissue involved and the extent and type of injury",
+   "the cell type and the extent of injury",
    "the age of the patient only",
    "the colour of the affected organ only",
    "the presence of fever only"
@@ -3367,7 +3367,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "a pale yellow greasy surface",
    "a uniform greyish white surface",
-   "a sharp edge and a brown or blackish colour due to bilharzial pigment, with whitish thickened portal tracts",
+   "sharp edge, brown cut surface",
    "a spongy red surface"
   ],
   "answer": 2,
@@ -3397,7 +3397,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "only the primary focus in the lung",
    "the cavity and the pleura",
-   "the infected organ (primary focus), draining lymphatics and draining lymph nodes",
+   "focus, lymphangitis, nodes",
    "the hilar nodes only"
   ],
   "answer": 2,
@@ -3563,7 +3563,7 @@ window.QBANK["pathology-bank"] = [
    "poor collateral circulation",
    "a septic focus",
    "venous obstruction",
-   "a good collateral circulation, and infarction when the collateral is poor"
+   "good or poor collateral"
   ],
   "answer": 3,
   "why_en": "An aseptic embolus produces transient ischaemia if collateral circulation is good and infarction if it is poor.",
@@ -3576,7 +3576,7 @@ window.QBANK["pathology-bank"] = [
   "q": "A neoplasm is defined as a mass of tissue formed as a result of:",
   "options": [
    "controlled proliferation of cells in response to injury",
-   "abnormal, excessive, uncoordinated, autonomous and purposeless proliferation of cells",
+   "abnormal, excessive, uncoordinated cell proliferation",
    "accumulation of fluid in a cavity",
    "replacement of damaged tissue by fibrous tissue"
   ],
@@ -3593,7 +3593,7 @@ window.QBANK["pathology-bank"] = [
    "septic thrombophlebitis of the portal vein",
    "acute infective endocarditis of the mitral valve",
    "septic thrombophlebitis of the pulmonary veins",
-   "septic thrombophlebitis of a systemic vein due to abscesses, acute haematogenous osteomyelitis or puerperal sepsis"
+   "septic thrombophlebitis of a systemic vein"
   ],
   "answer": 3,
   "why_en": "Pulmonary pyaemia derives from septic emboli from systemic vein thrombophlebitis, as in abscesses or cellulitis, acute haematogenous osteomyelitis and puerperal sepsis.",
@@ -3621,7 +3621,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Haemoptysis in secondary pulmonary tuberculosis is due to:",
   "options": [
    "rupture of the cavity into the pleural sac",
-   "erosion of blood vessels traversing the tuberculous cavity",
+   "erosion of vessels in the cavity",
    "amyloid deposition in the lung",
    "right-sided heart failure"
   ],
@@ -3638,7 +3638,7 @@ window.QBANK["pathology-bank"] = [
    "left-sided heart failure",
    "pulmonary fibrosis",
    "emphysema",
-   "obstruction to the venous outflow from an organ, as portal venous obstruction in cirrhosis"
+   "obstructed venous outflow"
   ],
   "answer": 3,
   "why_en": "Local venous congestion follows obstruction to venous outflow, as portal venous obstruction in cirrhosis of the liver.",
@@ -3653,7 +3653,7 @@ window.QBANK["pathology-bank"] = [
    "a polyp covered by hyperplastic epithelium",
    "a calcified sandy patch",
    "a fistula between bladder and rectum",
-   "a herniated mucosal pouch through a weakened fibrotic area, particularly at sites of vessel perforation or entry"
+   "pouch through a weak fibrotic area"
   ],
   "answer": 3,
   "why_en": "A diverticulum is a herniated mucosal pouch through a weakened fibrotic area of the bladder wall, particularly at sites of vessel perforation or entry.",
@@ -3771,7 +3771,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Catarrhal inflammation is best described as:",
   "options": [
    "a severe inflammation with mucosal necrosis and a false membrane",
-   "a mild acute inflammation of mucous membranes with an exudate mixed with mucus",
+   "mild inflammation of mucosa with a mucus-rich exudate",
    "an exudate rich in fibrin over serous membranes",
    "an inflammation with excessive erythrocytes in the exudate"
   ],
@@ -3802,7 +3802,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "liver, kidney and pancreas",
    "lung alveoli only",
-   "skin, lip, oral mucosa, tongue, pharynx, larynx, oesophagus, anal canal, vagina and ectocervix",
+   "skin, lip and oral mucosa",
    "bone and cartilage"
   ],
   "answer": 2,
@@ -3818,7 +3818,7 @@ window.QBANK["pathology-bank"] = [
    "is composed of fibrous tissue and blood vessels",
    "is always composed of lymphocytes",
    "provides only the blood supply",
-   "is comprised of the proliferating tumour cells and determines the nature of the tumour"
+   "tumour cells that determine its nature"
   ],
   "answer": 3,
   "why_en": "The parenchyma is the proliferating tumour cells and determines the nature of the tumour; the stroma is the supporting framework.",
@@ -3861,7 +3861,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Clostridium botulinum toxin causes paralysis by:",
   "options": [
    "stimulating the release of acetylcholine",
-   "blocking the release of cholinergic neurotransmitters particularly at the neuromuscular junctions",
+   "blocking cholinergic release at the junction",
    "destroying the motor cortex",
    "blocking inhibitory transmitters in the spinal cord"
   ],
@@ -3890,10 +3890,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Which of the following is classified as acute non-suppurative inflammation?",
   "options": [
-   "Carbuncle",
+   "carbuncle of the back of the neck",
    "Catarrhal inflammation",
-   "Abscess",
-   "Cellulitis"
+   "abscess of the subcutaneous tissue",
+   "cellulitis of the loose connective tissue"
   ],
   "answer": 1,
   "why_en": "Catarrhal inflammation is one of the non-suppurative acute types; the other three are suppurative.",
@@ -3921,7 +3921,7 @@ window.QBANK["pathology-bank"] = [
   "q": "In secondary union, epidermal cells grow at the wound margins but:",
   "options": [
    "cover the wound immediately",
-   "fail to cover the wound until the gap is filled with granulation tissue",
+   "cover only after the gap fills",
    "do not grow at all",
    "form a scab instead of epithelium"
   ],
@@ -3935,7 +3935,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Implantation as a route of tumour spread occurs by:",
   "options": [
-   "a surgeon's scalpel, needles or sutures, or transfer of cancer of the lower lip to the upper lip",
+   "by surgical instruments",
    "the thoracic duct",
    "the cerebrospinal fluid",
    "the portal vein"
@@ -3951,7 +3951,7 @@ window.QBANK["pathology-bank"] = [
   "q": "A bilharzial pericolic mass (pericolic bilharzioma) forms because:",
   "options": [
    "ova are carried by the portal vein to the liver",
-   "extensive fibrosis of the colonic wall compresses venous radicles, so ova are deposited outside the wall in the peritoneum",
+   "colonic fibrosis pushes ova into peritoneum",
    "a polyp prolapses through the anus",
    "the bowel perforates and forms an abscess"
   ],
@@ -4011,7 +4011,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Tubular adenoma arises from endocrine and exocrine glands and microscopically consists of:",
   "options": [
    "a connective tissue core covered by squamous epithelium",
-   "proliferated glands lined by cuboidal or columnar epithelium separated by delicate fibrovascular stroma",
+   "glands lined by cuboidal cells in a loose stroma",
    "lobules of mature fat cells",
    "bundles of smooth muscle"
   ],
@@ -4028,7 +4028,7 @@ window.QBANK["pathology-bank"] = [
    "a small dose of bacilli enters the blood and is destroyed",
    "the organism settles in one organ only",
    "bacilli spread along the bronchial tree",
-   "large numbers of organisms reach the bloodstream and seed the lungs, spleen, liver and kidney with millet seed sized granulomas"
+   "large numbers seed organs with miliary granulomas"
   ],
   "answer": 3,
   "why_en": "Miliary TB follows a large number of organisms entering the blood, seeding organs with numerous millet seed sized granulomas; it is rapidly fatal.",
@@ -4057,7 +4057,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "pinkish branching polyps",
    "deep ulcers with sharp edges",
-   "irregular grayish yellow patches covered by thin atrophic mucosa",
+   "grey-yellow patches",
    "diffuse black pigmentation"
   ],
   "answer": 2,
@@ -4071,7 +4071,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Cholera exotoxin causes voluminous watery diarrhoea by acting on:",
   "options": [
    "the myocardium",
-   "intestinal epithelial cells, causing excessive secretion of fluid",
+   "intestinal epithelium, fluid secretion",
    "presynaptic terminals of spinal interneurons",
    "the adrenal cortex"
   ],
@@ -4085,10 +4085,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "easy",
   "q": "Suppurative inflammation is caused by pyogenic organisms such as:",
   "options": [
-   "Mycobacterium tuberculosis",
+   "Mycobacterium tuberculosis and Mycobacterium bovis",
    "Staphylococcus aureus and Streptococcus haemolyticus",
-   "Clostridium welchii only",
-   "Corynebacterium diphtheriae"
+   "Clostridium welchii and Clostridium tetani",
+   "Corynebacterium diphtheriae and Vibrio cholerae"
   ],
   "answer": 1,
   "why_en": "Pyogenic organisms such as Staphylococcus aureus and Streptococcus haemolyticus cause suppurative inflammation.",
@@ -4132,7 +4132,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "a diffuse spreading inflammation of loose tissue",
    "a blind-ended tract opening on the surface",
-   "a localized suppurative inflammation with a cavity containing pus",
+   "localized suppuration with a cavity of pus",
    "a false membrane on a mucous surface"
   ],
   "answer": 2,
@@ -4147,7 +4147,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "a solid mass formed in a vessel during life",
    "an undissolved mass circulating in the blood",
-   "an area of ischaemic necrosis caused by occlusion of the arterial supply or the venous drainage",
+   "ischaemic necrosis from vessel occlusion",
    "an area of inflammation with pus"
   ],
   "answer": 2,
@@ -4223,7 +4223,7 @@ window.QBANK["pathology-bank"] = [
    "no immunity at all, with a rapid course",
    "high immunity and no hypersensitivity",
    "primary infection in childhood",
-   "moderate immunity and hypersensitivity, with a slow chronic course"
+   "moderate immunity, slow chronic course"
   ],
   "answer": 3,
   "why_en": "Secondary pulmonary TB, chronic fibrocaseous, occurs in patients with moderate immunity and hypersensitivity and has a slow chronic course.",
@@ -4250,7 +4250,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Regarding their relation to the cell cycle, labile cells:",
   "options": [
-   "have a short G0 phase and continuously enter the cell cycle",
+   "have a short G0 and continuously divide",
    "remain in G0 for long times without dividing",
    "have no capacity for mitotic division",
    "stay in G2 permanently"
@@ -4298,7 +4298,7 @@ window.QBANK["pathology-bank"] = [
    "more apparent than in the bladder",
    "absent entirely",
    "the only lesion that occurs",
-   "not so apparent as in the bladder, because the intestinal mucosa is thick"
+   "less apparent than in bladder"
   ],
   "answer": 3,
   "why_en": "They are not so apparent as those of the bladder mucosa because the intestinal mucosa is thick.",
@@ -4358,7 +4358,7 @@ window.QBANK["pathology-bank"] = [
    "proliferated glands with a fibrovascular stroma",
    "bundles of smooth muscle with fibrous tissue",
    "stratified squamous epithelium over a core",
-   "lobules of mature adipose cells separated by delicate fibrous septa, surrounded by a thin fibrous capsule"
+   "lobules of mature fat cells"
   ],
   "answer": 3,
   "why_en": "It consists of lobules of mature adipose cells separated by delicate fibrous septa, with a thin fibrous capsule.",
@@ -4370,7 +4370,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Ghon's complex comprises:",
   "options": [
-   "a subpleural parenchymal Ghon focus, tuberculous lymphangitis and enlarged caseating hilar lymph nodes",
+   "Ghon focus, caseating hilar nodes",
    "a cavity with a fibrous wall",
    "an apical caseous lesion only",
    "a pleural effusion with hilar nodes"
@@ -4385,7 +4385,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Exotoxins differ from endotoxins in that exotoxins:",
   "options": [
-   "are produced by living bacteria, are more potent and have selective effects",
+   "living bacteria, more potent",
    "are liberated only after bacterial death",
    "are lipopolysaccharides of the cell wall",
    "have the same effect on all tissues"
@@ -4402,7 +4402,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "gapped with extensive tissue loss and infection",
    "a burn with a large tissue defect",
-   "a clean incision with minimal cell loss and approximated edges",
+   "clean incision with minimal loss, close edges",
    "an abscess cavity"
   ],
   "answer": 2,
@@ -4418,7 +4418,7 @@ window.QBANK["pathology-bank"] = [
    "Increased platelets after operation",
    "Dehydration",
    "Cancer of the pancreas",
-   "Abnormal dilatation of an aneurysm or a dilated heart chamber"
+   "aneurysm or dilated heart chamber"
   ],
   "answer": 3,
   "why_en": "Stasis is caused by abnormal dilatation such as aneurysm, varicose veins or a dilated heart chamber, heart failure and CVC.",
@@ -4521,7 +4521,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Which change in blood composition predisposes to thrombosis?",
   "options": [
    "Decreased platelet count",
-   "Increased fibrinogen as in cancer of the pancreas and lobar pneumonia",
+   "raised fibrinogen",
    "Anaemia with low fibrinogen",
    "Increased plasma volume"
   ],
@@ -4581,7 +4581,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Cellular differentiation in a benign tumour means:",
   "options": [
    "the cells show marked pleomorphism",
-   "the cells are perfectly differentiated and closely mimic the corresponding normal cells",
+   "cells perfectly differentiated, like normal",
    "the cells have a high nucleo-cytoplasmic ratio",
    "the cells have abnormal mitotic figures"
   ],
@@ -4640,7 +4640,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "All infarcts in organs with a hilum, such as kidney, lung and spleen, are:",
   "options": [
-   "wedge-shaped with the occluded vessel at the apex and the organ periphery at the base",
+   "wedge-shaped, vessel at the apex",
    "spherical with a central vessel",
    "irregular with no relation to vessels",
    "cylindrical along the vessel"
@@ -4673,7 +4673,7 @@ window.QBANK["pathology-bank"] = [
    "a large bilharzial polyp",
    "squamous metaplasia",
    "dystrophic calcification of sandy patches",
-   "localized fibrosis due to bilharziasis in the region of the bladder neck"
+   "localized fibrosis at the bladder neck"
   ],
   "answer": 3,
   "why_en": "Bladder neck obstruction results from localized fibrosis in the region of the bladder neck.",
@@ -4687,7 +4687,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "immediate infarction and gangrene",
    "acute right-sided heart failure",
-   "degenerative and atrophic tissue changes with replacement fibrosis",
+   "atrophy and replacement fibrosis",
    "pyaemic abscesses"
   ],
   "answer": 2,
@@ -4700,7 +4700,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "The margins of an infarct show:",
   "options": [
-   "dilated congested capillaries, extravascular edema, fibrin and neutrophilic infiltrate",
+   "edema and fibrin",
    "caseous granulomas",
    "fat cysts",
    "hyaline membranes only"
@@ -4718,7 +4718,7 @@ window.QBANK["pathology-bank"] = [
    "always, even in health",
    "only after entering from outside",
    "only after antibiotic treatment",
-   "only when the defensive mechanisms of the body are overcome"
+   "only when body defences fail"
   ],
   "answer": 3,
   "why_en": "Endogenous organisms are normally present without producing disease unless the body's defensive mechanisms are overcome.",
@@ -4731,7 +4731,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Oedema is defined as:",
   "options": [
    "accumulation of blood in dilated vessels",
-   "pathological accumulation of excess fluid in the interstitial tissue spaces and serous sacs",
+   "fluid in interstitial spaces and sacs",
    "accumulation of fat inside parenchymal cells",
    "deposition of calcium in dead tissue"
   ],
@@ -4747,7 +4747,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "produces melanin from the skin",
    "destroys liver cells directly",
-   "ingests red blood cells and excretes incompletely digested haemoglobin as brown to blackish pigment granules",
+   "excretes dark brown pigment",
    "stores iron in its gut"
   ],
   "answer": 2,
@@ -4777,7 +4777,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "a carcinoma of the colon",
    "a pericolic mass only",
-   "a large polyp or intussusception due to abnormal peristalsis",
+   "large polyp",
    "sandy patches"
   ],
   "answer": 2,
@@ -4821,7 +4821,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Systemic embolism is derived from thrombi in the:",
   "options": [
    "systemic veins of the leg",
-   "pulmonary veins, left atria, mural thrombus of the left ventricle or aorta",
+   "pulmonary veins",
    "portal vein tributaries",
    "right atrium"
   ],
@@ -4883,7 +4883,7 @@ window.QBANK["pathology-bank"] = [
    "increased oxygen delivery to the tissue",
    "excess removal of waste products",
    "increased nutrient supply",
-   "hypoxia, inadequate supply of nutrients and inadequate clearance of metabolic waste"
+   "hypoxia and poor waste clearance"
   ],
   "answer": 3,
   "why_en": "Ischaemia causes hypoxia, inadequate nutrient supply and inadequate clearance of metabolic waste.",
@@ -4895,7 +4895,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Emboli detached from tumours of the lungs reach other organs through:",
   "options": [
-   "the pulmonary veins, left side of the heart and then the systemic circulation",
+   "pulmonary to left heart",
    "the portal vein directly",
    "the thoracic duct only",
    "the cerebrospinal fluid"
@@ -4910,7 +4910,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Clinically, fat embolism presents with:",
   "options": [
-   "respiratory distress, tachycardia, petechial skin rash and coma",
+   "dyspnoea, rash and coma",
    "jaundice and ascites",
    "hemoptysis and clubbing",
    "terminal hematuria"
@@ -4955,7 +4955,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Septic emboli impact in small vessels which are located:",
   "options": [
-   "peripherally in the organs, while larger vessels are central or hilar",
+   "peripheral vessels",
    "in the hilum of the organ",
    "in the main artery only",
    "in the lymph nodes"
@@ -4972,7 +4972,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "caseous necrosis and epithelioid cells only",
    "neutrophils and fibrin only",
-   "macrophages, eosinophils, lymphocytes, occasional giant cells and fibroblasts",
+   "macrophages, eosinophils and lymphocytes",
    "dense collagen with no cells"
   ],
   "answer": 2,
@@ -5017,7 +5017,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "fibrosis only",
    "accumulation of fat",
-   "interstitial edema and dilated congested capillaries",
+   "interstitial edema",
    "caseous necrosis"
   ],
   "answer": 2,
@@ -5045,10 +5045,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Haemorrhagic inflammation is characterized by:",
   "options": [
-   "a false membrane on the mucosa",
-   "an exudate mixed with mucus",
-   "excessive erythrocytes in the exudate due to vascular damage",
-   "a cavity filled with pus"
+   "a false membrane covering the inflamed mucosa",
+   "an exudate mixed with mucus from the mucosa",
+   "excess erythrocytes due to vascular damage",
+   "a cavity filled with pus and pus cells"
   ],
   "answer": 2,
   "why_en": "Haemorrhagic inflammation shows excessive erythrocytes in the exudate because of associated vascular damage, as in small pox.",
@@ -5077,7 +5077,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "squamous cell carcinoma only",
    "adenocarcinoma only",
-   "squamous cell carcinoma, transitional cell carcinoma and adenocarcinoma",
+   "squamous and transitional",
    "small cell carcinoma only"
   ],
   "answer": 2,
@@ -5123,7 +5123,7 @@ window.QBANK["pathology-bank"] = [
    "hugely enlarged and firm with a fibrotic capsule",
    "small and fibrotic",
    "filled with caseous nodules",
-   "moderately enlarged, very soft and friable, with semifluid dark red pulp that can be washed out by tap water"
+   "very soft, friable, semifluid dark red pulp"
   ],
   "answer": 3,
   "why_en": "The spleen is moderately enlarged, very soft and friable, and its cut section shows semifluid dark red pulp that can be easily washed out by tap water.",
@@ -5166,7 +5166,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Hepatic encephalopathy in bilharzial hepatic fibrosis is explained by:",
   "options": [
    "excess urea production by the liver",
-   "portosystemic shunts letting ammonia reach the systemic circulation, and liver cell failure if hepatitis B or C is superimposed",
+   "shunts carry ammonia to the brain",
    "hypersplenism destroying brain cells",
    "portal vein thrombosis only"
   ],
@@ -5211,7 +5211,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Microscopically, a pyaemic abscess contains:",
   "options": [
    "caseous material with giant cells",
-   "debris, neutrophils, pus cells, macrophages and congested capillaries",
+   "neutrophils and macrophages",
    "fat vacuoles and calcification",
    "fibrous tissue only"
   ],
@@ -5228,7 +5228,7 @@ window.QBANK["pathology-bank"] = [
    "only blood transfusion",
    "only sexual contact",
    "only insect bites",
-   "direct contact through skin and mucous membrane, inhalation and ingestion"
+   "contact, inhalation"
   ],
   "answer": 3,
   "why_en": "Exogenous organisms enter by direct contact through skin and mucous membrane, by inhalation through the respiratory tract, and by ingestion through the GIT.",
@@ -5273,7 +5273,7 @@ window.QBANK["pathology-bank"] = [
    "neutrophils replace macrophages",
    "collagen fibres begin to appear",
    "the scab separates completely",
-   "macrophages replace neutrophils and release growth factors"
+   "macrophages replace neutrophils"
   ],
   "answer": 3,
   "why_en": "By day 3 macrophages replace neutrophils, phagocytose the clot and inflammatory products, and release growth factors.",
@@ -5288,7 +5288,7 @@ window.QBANK["pathology-bank"] = [
    "through the portal vein to the liver",
    "through the thoracic duct to the lungs",
    "through the CSF to the meninges",
-   "through the fallopian tube from the endometrium to the ovaries"
+   "through the fallopian tube"
   ],
   "answer": 3,
   "why_en": "Spread along epithelium-lined surfaces occurs through the fallopian tube, the bronchus into alveoli, and the ureters from kidney to bladder.",
@@ -5330,7 +5330,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "The tuberculin (Mantoux) test uses PPD, which is:",
   "options": [
-   "purified protein derivative injected intradermally in the forearm and read within 48-72 hours",
+   "PPD read at 48-72 hours",
    "a live vaccine given orally",
    "a stain for acid-fast bacilli",
    "a culture medium"
@@ -5363,7 +5363,7 @@ window.QBANK["pathology-bank"] = [
    "a chronic granuloma with caseation",
    "thrombophlebitis of the portal vein",
    "sandy patches in the bladder",
-   "acute allergic dermatitis with erythematous papules appearing few hours after penetration and lasting about one week"
+   "allergic dermatitis with papules"
   ],
   "answer": 3,
   "why_en": "Cercarial penetration causes acute allergic dermatitis with erythematous papules appearing a few hours later and lasting about one week.",
@@ -5377,7 +5377,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "circulation of bacterial toxins in the blood",
    "transient invasion of the blood by bacteria",
-   "development of multiple small abscesses within one or more organs due to impaction of septic emboli",
+   "small abscesses from impacted septic emboli",
    "large numbers of bacteria multiplying in the blood"
   ],
   "answer": 2,
@@ -5420,7 +5420,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Grossly, the chronically enlarged bilharzial spleen:",
   "options": [
-   "weighs 1-3 kg, is firm and grayish brown with a thickened fibrosed capsule and adhesions",
+   "1-3 kg, firm, grayish brown",
    "weighs up to 300 g and is soft",
    "is small and shrunken",
    "is pale yellow and greasy"
@@ -5438,7 +5438,7 @@ window.QBANK["pathology-bank"] = [
    "only viral infections",
    "only ischaemia of the brain",
    "only genetic defects",
-   "bacterial toxins, chemicals, poisons, burns and high fever"
+   "bacterial toxins and burns"
   ],
   "answer": 3,
   "why_en": "The book lists bacterial toxins, chemicals, poisons, burns and high fever as causes of cellular swelling.",
@@ -5450,7 +5450,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Lines of Zahn are formed by:",
   "options": [
-   "fused platelets forming homogenous structureless pinkish lines",
+   "fused platelets",
    "layers of fat and calcium",
    "bands of fibrous tissue",
    "columns of bacteria"
@@ -5480,7 +5480,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Amniotic fluid embolism occurs following:",
   "options": [
-   "rupture of fetal membranes, with amniotic fluid and fetal elements such as hair and meconium",
+   "fetal membrane rupture",
    "fracture of the femur",
    "decompression sickness",
    "ligation of a vein"
@@ -5570,7 +5570,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Autolysis is defined as:",
   "options": [
-   "self-digestion of the cell by its own hydrolytic enzymes liberated from lysosomes",
+   "self-digestion by its own lysosomal enzymes",
    "programmed cell death of a single cell",
    "focal death of a group of cells in a living body",
    "accumulation of fat in the cytoplasm"
@@ -5587,7 +5587,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "type I hypersensitivity with urticaria",
    "acute suppurative inflammation",
-   "type IV hypersensitivity with immune-mediated inflammatory response, commonly in the form of granulomas (bilharziomas)",
+   "type IV hypersensitivity, granulomas",
    "direct chemical necrosis"
   ],
   "answer": 2,
@@ -5601,7 +5601,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Microscopically, the spleen in septicaemia shows:",
   "options": [
    "caseating granulomas",
-   "sinusoids filled with neutrophils and macrophages, with lymphoid follicles showing early hyperplasia then necrosis",
+   "sinusoids with neutrophils",
    "amyloid deposition only",
    "fatty change of the red pulp"
   ],
@@ -5616,7 +5616,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Septicaemia is defined as:",
   "options": [
    "transient presence of bacteria in the blood without toxaemia",
-   "a serious, possibly fatal condition in which large numbers of virulent bacteria circulate and multiply in the blood with severe toxaemia",
+   "bacteria multiplying with severe toxaemia",
    "circulation of bacterial toxins alone",
    "multiple small abscesses in the organs"
   ],
@@ -5648,7 +5648,7 @@ window.QBANK["pathology-bank"] = [
    "shrunken and dark",
    "enlarged and greasy to touch",
    "firm with a brown cut surface",
-   "enlarged with a cut surface that bulges outwards and is pale"
+   "enlarged and pale on section"
   ],
   "answer": 3,
   "why_en": "The affected organ, such as kidney, liver or heart muscle, is enlarged with a bulging pale cut surface.",
@@ -5675,7 +5675,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Myofibroblasts, responsible for wound contraction, are:",
   "options": [
-   "altered fibroblasts with ultrastructural features of smooth muscle cells",
+   "altered fibroblasts like smooth muscle cells",
    "macrophages that phagocytose collagen",
    "epithelial cells that migrate over the wound",
    "endothelial cells forming new capillaries"
@@ -5722,7 +5722,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "the neuromuscular junction, blocking acetylcholine release",
    "intestinal epithelial cells",
-   "presynaptic terminals of spinal interneurons, interfering with the release of inhibitory transmitter",
+   "presynaptic terminals of spinal interneurons",
    "the adrenal medulla"
   ],
   "answer": 2,
@@ -5750,7 +5750,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "In most cases, small numbers of bacteria reaching the blood are:",
   "options": [
-   "rapidly eliminated and destroyed by the lymphoreticular system",
+   "killed by lymphoreticular cells",
    "always fatal",
    "converted into septic emboli",
    "deposited in the adrenal glands"
@@ -5782,7 +5782,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "dystrophic calcification of the submucosa",
    "fibrosis of the bladder neck",
-   "mucosal damage by penetration of large numbers of ova on their way to urine, ulceration of a polyp, or shedding of atrophic mucosa of sandy patches",
+   "ova penetration or polyp ulceration",
    "squamous metaplasia of the urothelium"
   ],
   "answer": 2,
@@ -5811,7 +5811,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Local spread of tuberculosis to the surroundings occurs by:",
   "options": [
    "the bloodstream only",
-   "macrophages carrying bacilli into surrounding tissues",
+   "carried by macrophages",
    "the bronchial tree only",
    "lymphatic channels only"
   ],
@@ -5873,7 +5873,7 @@ window.QBANK["pathology-bank"] = [
    "the wound contracts for the first time",
    "neutrophils first appear at the edge",
    "the dermal adnexa regenerate fully",
-   "granulation tissue matures into fibrous tissue and the scab separates within 2 weeks"
+   "granulation matures to fibrous tissue"
   ],
   "answer": 3,
   "why_en": "The granulation tissue matures into fibrous tissue, and the scab becomes loose and separates within two weeks.",
@@ -5901,9 +5901,9 @@ window.QBANK["pathology-bank"] = [
   "q": "Which vascular change is described in chronic inflammation?",
   "options": [
    "Mild vasodilatation with endarteritis obliterans",
-   "Marked vasodilatation",
-   "No vascular change at all",
-   "Hemorrhagic vasculitis"
+   "marked vasodilatation with abundant exudate",
+   "no vascular change in the affected tissue",
+   "hemorrhagic vasculitis of the small vessels"
   ],
   "answer": 0,
   "why_en": "Chronic inflammation shows mild vasodilatation and endarteritis obliterans, with scanty fluid exudate.",
@@ -5916,7 +5916,7 @@ window.QBANK["pathology-bank"] = [
   "q": "The scab in a healing wound is:",
   "options": [
    "the newly formed collagen in the dermis",
-   "the remnant of the clot at the surface of the growing epidermis",
+   "clot remnant on the growing epidermis",
    "the granulation tissue filling the gap",
    "the mature fibrous scar"
   ],
@@ -5945,10 +5945,10 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "easy",
   "q": "An abscess can occur in any organ but is most common in the:",
   "options": [
-   "brain",
-   "liver",
+   "brain tissue",
+   "liver tissue",
    "subcutaneous tissue",
-   "lung"
+   "lung tissue"
   ],
   "answer": 2,
   "why_en": "The book states abscess is most common in the subcutaneous tissues.",
@@ -5960,7 +5960,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Which of the following is a mechanism of wound contraction?",
   "options": [
-   "Dehydration due to removal of fluid, contraction of collagen, and myofibroblasts",
+   "dehydration, collagen contraction",
    "Proliferation of epidermal cells only",
    "Phagocytosis of the clot by neutrophils",
    "Deposition of fibrin in the wound"
@@ -6023,7 +6023,7 @@ window.QBANK["pathology-bank"] = [
    "large cystic lesions filled with pus",
    "soft fatty masses",
    "calcified stones",
-   "microscopic in size (1-2 mm) and firm, forming yellowish grayish nodules when they fuse"
+   "1-2 mm firm yellowish nodules"
   ],
   "answer": 3,
   "why_en": "Tubercles are microscopic (1-2 mm), firm, and when they fuse form small yellowish grayish nodules; they may appear soft and cheesy due to caseation.",
@@ -6035,7 +6035,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Cancer cells invade capillaries, venules and veins more than arteries because arteries:",
   "options": [
-   "have thick walls containing elastic tissue resistant to invasion",
+   "thick elastic walls",
    "carry oxygenated blood",
    "have no endothelium",
    "are always thrombosed"
@@ -6157,7 +6157,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "portal vein thrombosis alone",
    "right-sided heart failure",
-   "portal hypertension and lowering of plasma proteins",
+   "portal hypertension",
    "hypersplenism"
   ],
   "answer": 2,
@@ -6170,7 +6170,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "The fate of a septic thrombus is:",
   "options": [
-   "fragmentation by proteolytic enzymes into septic emboli causing pyaemic abscesses",
+   "fragmentation into septic emboli",
    "organization and canalization",
    "dystrophic calcification only",
    "complete resolution without emboli"
@@ -6232,7 +6232,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "red pulp congestion from portal hypertension",
    "Gandy-Gamna nodule formation",
-   "hyperplasia of the lymphoreticular cells of the spleen in response to bilharzial antigens",
+   "lymphoreticular hyperplasia from antigens",
    "splenic infarction"
   ],
   "answer": 2,
@@ -6247,7 +6247,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "spread through the bloodstream to the spleen",
    "spread by macrophages to surrounding tissue",
-   "TB of the larynx spreading through the intrabronchial route, and TB of the kidney spreading down the ureter to the bladder trigone",
+   "larynx via bronchus, kidney via ureter",
    "spread through lymphatics to the hilar nodes"
   ],
   "answer": 2,
@@ -6261,7 +6261,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Exudative tuberculous lesions are characterized by:",
   "options": [
    "a central caseation with many epithelioid and giant cells",
-   "an exudate rich in fibrin with numerous lymphocytes and often polymorphs, but scanty epithelioid and giant cells",
+   "fibrin-rich exudate, scanty epithelioid cells",
    "dense fibrosis with calcification",
    "fat necrosis with chalky deposits"
   ],
@@ -6275,7 +6275,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "According to physical state, the types of emboli include:",
   "options": [
-   "detached thrombus, tumour, parasitic, amniotic fluid, fat and air emboli",
+   "thrombus, tumour, fat, air",
    "pale, red and mixed emboli",
    "occlusive and mural emboli",
    "septic and aseptic emboli"
@@ -6323,7 +6323,7 @@ window.QBANK["pathology-bank"] = [
    "right-sided heart failure",
    "portal vein thrombosis only",
    "hypoalbuminaemia",
-   "portal tract fibrosis compressing portal veins, and angiomatoids conveying high pressure from the hepatic artery to portal veins"
+   "fibrosis and angiomatoids"
   ],
   "answer": 3,
   "why_en": "The two causes given are portal tract fibrosis compressing portal veins and angiomatoids conveying the high hepatic artery pressure to portal veins.",
@@ -6351,7 +6351,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Air embolism causes sudden death because the air mixes with blood forming froth that:",
   "options": [
    "blocks the coronary arteries completely",
-   "interferes with ventricular contractions, causing acute right-sided heart failure",
+   "froth blocks ventricular contraction",
    "causes cerebral infarction",
    "produces a pyaemic abscess"
   ],
@@ -6367,7 +6367,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "there is extensive tissue destruction",
    "the injurious agent cannot be eliminated",
-   "the inflammation is limited and tissue damage is minimal",
+   "limited inflammation with minimal damage",
    "bacteria spread into the blood stream"
   ],
   "answer": 2,
@@ -6380,7 +6380,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Microscopically, secondary pulmonary tuberculosis shows:",
   "options": [
-   "large areas of caseous necrosis surrounded by few tubercles and fibrosis",
+   "large caseous areas with fibrosis",
    "small tubercles only with no caseation",
    "an exudate rich in fibrin only",
    "diffuse granulomatous reaction"
@@ -6425,7 +6425,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Which of the following is an effect of endotoxic toxaemia?",
   "options": [
-   "Bone marrow depression leading to normocytic anaemia",
+   "marrow depression",
    "Progressive paralysis of the limbs",
    "Excessive watery diarrhoea",
    "Tetanic muscle spasms"
@@ -6440,7 +6440,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "In the bilharzial liver, the hepatic lobular architecture is:",
   "options": [
-   "preserved, with most liver cells normal but minimal fatty change possible",
+   "preserved, cells mostly normal",
    "completely destroyed by fibrosis",
    "replaced by granulomas",
    "cirrhotic with regenerating nodules"
@@ -6518,7 +6518,7 @@ window.QBANK["pathology-bank"] = [
    "detachment of tumour cells to form emboli",
    "spread through the thoracic duct only",
    "implantation of tumour cells on serosal surfaces",
-   "invasion of lymphatic walls by malignant cells forming a continuous growth in the lymphatic channels"
+   "invasion of lymphatic walls, continuous growth"
   ],
   "answer": 3,
   "why_en": "In lymphatic permeation the walls of lymphatics are invaded and a continuous growth forms in the lymphatic channels; the other method is tumour emboli.",
@@ -6533,7 +6533,7 @@ window.QBANK["pathology-bank"] = [
    "resolution without fibrosis",
    "caseation and softening",
    "liquefactive necrosis",
-   "fibrosis, with small lesions totally replaced by fibrous tissue"
+   "fibrosis of small lesions"
   ],
   "answer": 3,
   "why_en": "Healing is produced by fibrosis; small lesions are totally replaced by fibrous tissue and larger caseous lesions are encapsulated.",
@@ -6548,7 +6548,7 @@ window.QBANK["pathology-bank"] = [
    "a carcinoma of the colon",
    "caseous necrosis of the bowel wall",
    "a diverticulum",
-   "a localized band of intestinal fibrosis, causing recurrent colic, distension and constipation"
+   "fibrosis causing colic"
   ],
   "answer": 3,
   "why_en": "Intestinal stenosis due to fibrosis may cause chronic obstruction with recurrent attacks of intestinal colic, distension and constipation.",
@@ -6560,7 +6560,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "The fate of primary pulmonary tuberculosis includes:",
   "options": [
-   "localization and healing by fibrosis, reactivation of dormant bacilli, or spread due to failure of localization",
+   "healing, reactivation or spread",
    "always complete resolution without fibrosis",
    "always miliary tuberculosis",
    "always progression to carcinoma"
@@ -6577,7 +6577,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "smooth edges and a clean floor",
    "a thin capsule around it",
-   "raised everted edges, a rough necrotic floor and an indurated fixed base",
+   "everted edges, necrotic floor",
    "a uniform cut surface"
   ],
   "answer": 2,
@@ -6607,7 +6607,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "the wound is fully contracted",
    "epidermal cells first begin to migrate",
-   "the gap under the epidermis fills with granulation tissue and collagen fibres begin to appear",
+   "granulation tissue fills the gap",
    "a keloid starts to form"
   ],
   "answer": 2,
@@ -6636,7 +6636,7 @@ window.QBANK["pathology-bank"] = [
   "q": "The mode of growth of a benign tumour is:",
   "options": [
    "invasive and infiltrating",
-   "expansile, compressing surrounding tissues without invasion",
+   "expansile, not invasive",
    "always metastatic",
    "ulcerative"
   ],
@@ -6652,7 +6652,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "the patient's blood group only",
    "the site of the lesion only",
-   "dose and virulence of the organism, immunity status and hypersensitivity of the host",
+   "dose, virulence, host immunity",
    "the season of the year"
   ],
   "answer": 2,
@@ -6711,7 +6711,7 @@ window.QBANK["pathology-bank"] = [
   "q": "A chronic ulcer as a complication of wound healing occurs because of:",
   "options": [
    "excess regeneration of the epidermis",
-   "persistent infection destroying granulation tissue or excess collagen at the edges without filling the wound",
+   "persistent infection destroying granulation tissue",
    "early separation of the scab",
    "excessive granulation tissue filling the whole wound"
   ],
@@ -6727,7 +6727,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "an acute suppurative inflammation with pus formation",
    "an area of ischaemic necrosis",
-   "a particular form of chronic inflammatory reaction characterized by nodular aggregates of particular inflammatory cells",
+   "nodular aggregates of chronic inflammatory cells",
    "accumulation of fluid in the interstitial spaces"
   ],
   "answer": 2,
@@ -6757,7 +6757,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "ova are swallowed and absorbed from the intestine",
    "the hepatic artery carries the ova",
-   "marked fibrosis of the intestinal wall blocks the way for freshly coming ova, which instead reach the portal vein branches as parasitic emboli",
+   "intestinal fibrosis drives ova to portal veins",
    "the lymphatics drain ova directly to the liver"
   ],
   "answer": 2,
@@ -6800,7 +6800,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "hard",
   "q": "Bladder neck obstruction leads to:",
   "options": [
-   "diffuse hypertrophy and dilatation of the bladder, diverticulum formation, urinary stasis with bilateral hydroureter and hydronephrosis",
+   "diverticula and hydronephrosis",
    "shrunken fibrotic bladder with no stasis",
    "unilateral hydronephrosis only",
    "immediate carcinoma of the bladder"
@@ -6817,7 +6817,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "it occurs only in light-skinned people",
    "it never recurs after surgical removal",
-   "people with dark skin are more susceptible and it has a hereditary tendency",
+   "dark skin is more susceptible, hereditary",
    "it is caused by deficient collagen formation"
   ],
   "answer": 2,
@@ -6861,7 +6861,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Regarding the severity of fatty change, the book states that:",
   "options": [
    "it is always irreversible",
-   "it may be mild and reversible or severe producing irreversible injury and cell death",
+   "mild, or severe with cell death",
    "it never affects cell survival",
    "it always progresses to cirrhosis"
   ],
@@ -6878,7 +6878,7 @@ window.QBANK["pathology-bank"] = [
    "Neurons, skeletal muscle and cardiac muscle",
    "Epidermis, alimentary tract and urinary tract",
    "Bone marrow and lymph node cells",
-   "Smooth muscle, fibroblasts, endothelium, bone and cartilage"
+   "fibroblasts, endothelium, bone and cartilage"
   ],
   "answer": 3,
   "why_en": "Smooth muscle, fibroblasts, endothelium, bone and cartilage are the mesenchymal stable cells listed.",
@@ -6922,7 +6922,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "cause severe venous wall necrosis",
    "produce caseating granulomas",
-   "excite little or no reaction in the surrounding tissue",
+   "little or no tissue reaction",
    "cause acute suppuration"
   ],
   "answer": 2,
@@ -6951,7 +6951,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Regarding differentiation and growth, the book states that:",
   "options": [
    "better differentiated tumours grow faster",
-   "better differentiated tumours show less anaplasia and grow slower",
+   "less anaplasia and slower growth",
    "undifferentiated tumours grow slower",
    "differentiation has no relation to growth rate"
   ],
@@ -6981,7 +6981,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Angiomatoids in bilharzial hepatic fibrosis are:",
   "options": [
    "caseating granulomas around ova",
-   "dilated collateral vascular channels between the branches of the hepatic artery and portal vein",
+   "artery-to-portal collaterals",
    "proliferated bile ducts",
    "fibrous bands between portal tracts"
   ],
@@ -7011,7 +7011,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Coarse or pipe-stem fibrosis of the liver refers to fibrosis of the:",
   "options": [
    "small portal tracts, while big ones give fine fibrosis",
-   "big portal tracts, while fibrosis of small portal tracts is fine or diffuse",
+   "big portal tracts; small ones fine fibrosis",
    "centrilobular veins",
    "hepatic capsule"
   ],
@@ -7041,7 +7041,7 @@ window.QBANK["pathology-bank"] = [
   "q": "Microscopically, squamous cell papilloma consists of:",
   "options": [
    "proliferated glands lined by columnar cells",
-   "a connective tissue core covered by hyperplastic stratified squamous epithelium",
+   "connective tissue core, squamous lining",
    "lobules of mature adipose cells",
    "bundles of smooth muscle"
   ],
@@ -7058,7 +7058,7 @@ window.QBANK["pathology-bank"] = [
    "fibrous encapsulation of a caseous focus",
    "liquefactive necrosis of a pyogenic abscess",
    "rupture of the pleura",
-   "progressive caseation, bronchial erosion and evacuation of caseous material in the eroded bronchus"
+   "caseation, bronchial erosion, cavitation"
   ],
   "answer": 3,
   "why_en": "Bacteria cause progressive caseation, bronchial erosion and evacuation of caseous material in the eroded bronchus, forming cavities.",
@@ -7073,7 +7073,7 @@ window.QBANK["pathology-bank"] = [
    "always pathogenic",
    "only found outside the body",
    "the cause of toxaemia",
-   "non-pathogenic and can be present in the body without producing infection under normal circumstances"
+   "non-pathogenic"
   ],
   "answer": 3,
   "why_en": "Saprophytic bacteria are non-pathogenic and can be present in the body without causing infection or disease normally.",
@@ -7103,7 +7103,7 @@ window.QBANK["pathology-bank"] = [
    "Normal turnover of cells",
    "Development of the embryo",
    "Endometrial shedding",
-   "Cell death in tumours exposed to chemotherapeutic agents"
+   "death by chemotherapy"
   ],
   "answer": 3,
   "why_en": "Pathological apoptosis includes cell death in tumours exposed to chemotherapy, death by cytotoxic T cells in rejection, and cell death in viral infections such as hepatitis.",
@@ -7147,7 +7147,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "slow putrefaction with mummification and marked demarcation",
    "mild toxaemia and slow spread",
-   "rapid putrefaction, tissue oedema, severe toxaemia and a poor line of demarcation",
+   "rapid putrefaction, oedema, severe toxaemia",
    "auto separation and slow spread"
   ],
   "answer": 2,
@@ -7177,7 +7177,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "with venous occlusion in the lung",
    "in tissues with double blood supply",
-   "with arterial occlusion in solid organs such as heart, spleen and kidney",
+   "arterial occlusion, solid organs",
    "only in loose tissues"
   ],
   "answer": 2,
@@ -7190,7 +7190,7 @@ window.QBANK["pathology-bank"] = [
   "difficulty": "medium",
   "q": "Grossly, tuberculous lymphadenitis shows lymph nodes that are:",
   "options": [
-   "enlarged and discrete, later matted and soft (cold abscess) due to caseation",
+   "enlarged, later matted and soft",
    "small and hard with no caseation",
    "cystic and calcified from the start",
    "normal in size but fibrotic"
@@ -7207,7 +7207,7 @@ window.QBANK["pathology-bank"] = [
   "options": [
    "a single deep abscess with one opening",
    "a diffuse spreading inflammation of loose tissue",
-   "multiple communicating deep subcutaneous abscesses each opening by a sinus",
+   "communicating deep abscesses, each with a sinus",
    "a blind tract with no opening"
   ],
   "answer": 2,
