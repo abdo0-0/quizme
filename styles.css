@@ -2010,3 +2010,461 @@ a.mode:active { transform: scale(.996); }
   inline-size: 0;
 }
 
+/* hidden means hidden, even on elements that carry a display of their own */
+[hidden] { display: none !important; }
+
+/* ================= v7: the same language, inside ================= */
+
+/* ---- the entrance: the pulse runs, then the app comes in ---- */
+
+}
+
+/* ---- the front page when someone is already signed in ---- */
+
+.btn--continue { gap: 10px; }
+
+.btn__photo {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.btn__avatar {
+  --me-hue: 205;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  inline-size: 26px;
+  block-size: 26px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .18);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .38);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+.card--welcome { padding-block: 22px 18px; }
+
+.welcome {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-align: center;
+}
+
+.welcome__avatar {
+  --me-hue: 205;
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: 66px;
+  block-size: 66px;
+  margin-block-end: 10px;
+  border-radius: 50%;
+  border: 1px solid hsl(var(--me-hue) 42% 79%);
+  background: hsl(var(--me-hue) 62% 90%);
+  color: hsl(var(--me-hue) 46% 25%);
+  font-size: 21px;
+  font-weight: 800;
+  overflow: hidden;
+}
+
+.welcome__photo {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.welcome__photo[hidden] { display: none; }
+
+.welcome__eyebrow {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.card--welcome .card__title { margin-block: 3px 2px; }
+.welcome__go { margin-block-start: 16px; }
+.welcome__out { margin-block-start: 10px; }
+
+[data-theme="dark"] .welcome__avatar {
+  background: hsl(var(--me-hue) 38% 22%);
+  border-color: hsl(var(--me-hue) 32% 33%);
+  color: hsl(var(--me-hue) 72% 81%);
+}
+
+/* ---- lecture rows: a chart annotation and a monitor strip ---- */
+
+.lec__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lec__pages {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 10px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .02em;
+}
+
+.lec__bar {
+  position: relative;
+  overflow: visible;
+  background:
+    repeating-linear-gradient(90deg, var(--line-strong) 0 1px, transparent 1px 7px),
+    var(--bg-2);
+}
+
+.lec__dot {
+  position: absolute;
+  inset-block-start: 50%;
+  inline-size: 7px;
+  block-size: 7px;
+  margin-inline-start: -3.5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--surface);
+  transform: translateY(-50%);
+}
+
+/* ---- the question card: a chart rule over the stem ---- */
+
+.qcard__rule {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block-end: 11px;
+}
+
+.qcard__line {
+  flex: 1 1 auto;
+  block-size: 1px;
+  background: linear-gradient(90deg, var(--accent-ring), transparent);
+}
+
+/* ---- the reveal reads as a clinical note ---- */
+
+.reveal {
+  margin-block-start: 15px;
+  padding: 12px 14px 11px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 4px 14px 14px 4px;
+  background: var(--surface-2);
+}
+
+.reveal__head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-block-end: 8px;
+  color: var(--accent-ink);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.reveal__head .vitals { inline-size: 20px; block-size: 10px; }
+
+.reveal__page {
+  display: inline-block;
+  margin-block-start: 10px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-theme="dark"] .reveal { background: rgba(255, 255, 255, .03); }
+
+/* ---- the result reads like a monitor ---- */
+
+.score__monitor {
+  margin: -2px 0 12px;
+  color: var(--accent);
+  opacity: .5;
+}
+
+.score__monitor .trace {
+  display: block;
+  inline-size: 100%;
+  block-size: 38px;
+}
+
+.score__bar {
+  position: relative;
+  overflow: visible;
+  background:
+    repeating-linear-gradient(90deg, var(--line-strong) 0 1px, transparent 1px 8px),
+    var(--bg-2);
+}
+
+.score__dot {
+  position: absolute;
+  inset-block-start: 50%;
+  inline-size: 9px;
+  block-size: 9px;
+  margin-inline-start: -4.5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--surface);
+  transform: translateY(-50%);
+}
+
+/* ---- the loading line while one bank is fetched ---- */
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding-block: 64px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.loading .vitals { inline-size: 26px; block-size: 13px; }
+
+/* bars take their width from --w so they can fill instead of jumping */
+.lec__bar-fill { inline-size: var(--w, 0%); }
+.subj__bar-fill { inline-size: var(--w, 0%); }
+.score__fill { inline-size: var(--w, 0%); }
+
+/* ================= motion, one curve, short =================
+   Everything here is inside a no-preference query, so reduced motion turns the
+   whole language off. Nothing delays a tap or a read: these are paint only. */
+
+@media (prefers-reduced-motion: no-preference) {
+  :root { --ease: cubic-bezier(.2, .7, .2, 1); }
+
+  #view .subj,
+  #view .lec {
+    animation: settle .22s var(--ease) both;
+    animation-delay: calc(var(--i, 0) * 14ms);
+  }
+
+  @keyframes settle {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .lec__bar-fill,
+  .subj__bar-fill,
+  .score__fill {
+    animation: grow .32s var(--ease) both;
+  }
+
+  @keyframes grow {
+    from { inline-size: 0; }
+    to { inline-size: var(--w, 0%); }
+  }
+
+  .qcard--quiz.is-new { animation: card-in .2s var(--ease) both; }
+
+  @keyframes card-in {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .option.is-correct { animation: resolve .26s var(--ease) both; }
+
+  @keyframes resolve {
+    0% { transform: none; }
+    45% { transform: scale(1.012); }
+    100% { transform: none; }
+  }
+
+  .reveal { animation: note-in .26s var(--ease) both; }
+
+  @keyframes note-in {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .score__big { animation: land .34s var(--ease) both; }
+
+  @keyframes land {
+    from { opacity: 0; transform: translateY(4px) scale(.985); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .score__monitor .trace path {
+    stroke-dasharray: 330;
+    stroke-dashoffset: 330;
+    animation: trace-run .75s var(--ease) .05s forwards;
+  }
+
+  @keyframes trace-run { to { stroke-dashoffset: 0; } }
+
+  .jump { opacity: 0; transition: opacity .2s var(--ease); }
+  .jump.is-open { opacity: 1; }
+  .jump__panel { transform: translateY(16px); transition: transform .22s var(--ease); }
+  .jump.is-open .jump__panel { transform: none; }
+}
+
+
+/* ================= v7: the admin sees everyone's photo =================
+   The same circle the header draws for you, drawn for every student, in the
+   colour that account already owns. The photo fades in over the initials when
+   the file arrives; with no photo, the initials simply stay. */
+
+.ava {
+  position: relative;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid hsl(var(--me-hue, 205) 42% 79%);
+  background: hsl(var(--me-hue, 205) 62% 90%);
+  color: hsl(var(--me-hue, 205) 46% 25%);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: .03em;
+  overflow: hidden;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.ava--sm { inline-size: 34px; block-size: 34px; font-size: 12px; }
+.ava--lg { inline-size: 64px; block-size: 64px; font-size: 22px; }
+
+.ava__in { display: block; }
+
+.ava__img {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.ava.is-photo .ava__img { opacity: 1; }
+
+[data-theme="dark"] .ava {
+  background: hsl(var(--me-hue, 205) 38% 22%);
+  border-color: hsl(var(--me-hue, 205) 32% 33%);
+  color: hsl(var(--me-hue, 205) 72% 81%);
+}
+
+/* a row of the student list: circle, then name */
+.adm__top { align-items: center; }
+.adm__who { display: flex; align-items: center; gap: 10px; min-inline-size: 0; }
+
+/* one student, at the top of the drill-down */
+.adm__head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-block-end: 12px;
+}
+
+.adm__id { min-inline-size: 0; }
+.adm__head .adm__name,
+.adm__head .adm__mail,
+.adm__head .adm__meta { margin: 0; }
+
+/* the one action that can take a photo down, kept behind a confirm */
+.adm__photo {
+  margin-block-start: 12px;
+  padding-block-start: 12px;
+  border-block-start: 1px solid var(--line);
+}
+
+.adm__remove { color: var(--danger); text-decoration-color: var(--danger-ring); }
+
+.adm__ask { margin: 0 0 9px; font-size: 13px; color: var(--ink-2); }
+
+.adm__askrow { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.adm__yes,
+.adm__no {
+  border-radius: var(--r-md);
+  font: inherit;
+  font-size: 13px;
+  padding: 9px 14px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .16s ease, border-color .16s ease;
+}
+
+.adm__yes {
+  border: 1px solid transparent;
+  background: var(--danger);
+  color: #fff;
+  font-weight: 700;
+}
+
+.adm__yes:hover { background: #a52d30; }
+
+.adm__no {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.adm__no:hover { border-color: var(--accent-ring); }
+
+
+/* ================= v8: his own drawing =================
+   The character sits on a cream plate in both themes, so the cut-out edge
+   never shows against a dark page. In the flow of the copy, so it can never
+   cover the headline on a phone. */
+
+.hero__figure {
+  display: flex;
+  justify-content: flex-end;
+  margin-block-end: 4px;
+}
+
+.hero__plate {
+  display: block;
+  inline-size: 138px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fdfbf6;
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 44px -26px rgba(11, 21, 18, .45);
+}
+
+.hero__plate img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+[data-theme="dark"] .hero__plate {
+  background: #f7f4ec;
+  border-color: rgba(255, 255, 255, .14);
+  box-shadow: 0 24px 50px -28px rgba(0, 0, 0, .8);
+}
+
+@media (min-width: 880px) {
+  .hero__plate { inline-size: 196px; }
+}

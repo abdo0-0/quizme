@@ -1,0 +1,14 @@
+{
+  "name": "Quizme",
+  "short_name": "Quizme",
+  "description": "Nursing question bank: multiple choice questions on every lecture, with the answer and a short explanation.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f5",
+  "theme_color": "#0b7a66",
+  "icons": [
+    { "src": "assets/quizme-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/quizme-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

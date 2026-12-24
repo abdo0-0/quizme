@@ -6,7 +6,21 @@
 <meta name="color-scheme" content="light dark">
 <title>Quizme · Nursing question bank</title>
 <meta name="description" content="A nursing question bank for second year: multiple choice questions on every lecture, with the right answer and a short explanation.">
-<meta name="theme-color" content="#f6f7f5">
+<meta name="theme-color" content="#f6f7f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080c0b" media="(prefers-color-scheme: dark)">
+
+<link rel="icon" sizes="32x32" href="assets/quizme-icon-32.png">
+<link rel="apple-touch-icon" href="assets/quizme-icon-180.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Quizme">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quizme · Nursing question bank">
+<meta property="og:description" content="Multiple choice questions on every lecture, with the right answer and a short explanation.">
+<meta property="og:url" content="https://abdo0-0.github.io/quizme/">
+<meta property="og:image" content="https://abdo0-0.github.io/quizme/assets/quizme-icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
 
 <script>
 /* Theme is set before first paint so the page never flashes the wrong mode.
@@ -20,7 +34,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -108,22 +122,18 @@
 
   <section class="hero">
 
-    <!-- the motif: a stethoscope drawn here, not a picture -->
-    <div class="hero__emblem" aria-hidden="true">
-      <svg class="steth" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="26" cy="14" r="5"/>
-        <circle cx="94" cy="14" r="5"/>
-        <path d="M26 19v13c0 11 9 20 20 20h4"/>
-        <path d="M94 19v13c0 11-9 20-20 20h-4"/>
-        <path d="M50 52c0 19 6 33 21 41"/>
-        <circle cx="84" cy="100" r="13"/>
-        <circle cx="84" cy="100" r="5.5"/>
-      </svg>
-    </div>
-
     <div class="shell hero__grid">
 
       <div class="hero__copy">
+
+        <div class="hero__figure">
+          <span class="hero__plate">
+            <img src="assets/quizme-hero-1x.png"
+                 srcset="assets/quizme-hero-1x.png 1x, assets/quizme-hero-2x.png 2x"
+                 width="389" height="514" alt="" decoding="async">
+          </span>
+        </div>
+
         <p class="eyebrow">
           <span class="eyebrow__pulse" aria-hidden="true">
             <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
@@ -151,6 +161,13 @@
         </div>
 
         <div class="hero__actions">
+          <a class="btn btn--primary btn--continue" href="#/subjects" id="continueBtn" hidden>
+            <span class="btn__avatar" id="continueAvatar" aria-hidden="true"><span id="continueInitials"></span><img class="btn__photo" id="continuePhoto" alt="" hidden></span>
+            <span id="continueLabel">Continue</span>
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 6l6 6-6 6"/>
+            </svg>
+          </a>
           <a class="btn btn--primary" href="#signup" id="ctaStart">
             Start now
             <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -171,19 +188,19 @@
 
       <div class="hero__panel" id="signup">
 
-        <section class="card" aria-labelledby="cardTitle" aria-live="polite">
+        <section class="card" id="authCard" aria-labelledby="cardTitle" aria-live="polite">
 
           <svg class="collar" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true">
             <path d="M0 0 L50 11 L100 0" fill="none" stroke="currentColor" stroke-width="1.2"/>
           </svg>
 
           <div class="card__head" id="formView">
-            <h2 class="card__title" id="cardTitle">Sign up</h2>
-            <p class="card__hint" id="cardHint">Name, email and a password.</p>
+            <h2 class="card__title" id="cardTitle">Sign in</h2>
+            <p class="card__hint" id="cardHint">Your email and password.</p>
           </div>
 
           <form class="form" id="signupForm" novalidate autocomplete="on">
-            <div class="field" id="nameField">
+            <div class="field" id="nameField" hidden>
               <label class="field__label" for="name">Name</label>
               <input class="field__input" id="name" name="name" type="text"
                      autocomplete="name" aria-describedby="nameError" maxlength="60">
@@ -207,9 +224,9 @@
               <p class="field__error" id="passwordError" role="alert" hidden></p>
             </div>
 
-            <button class="btn btn--primary btn--block" type="submit" id="submitBtn">Create account</button>
+            <button class="btn btn--primary btn--block" type="submit" id="submitBtn">Sign in</button>
 
-            <p class="card__switch" id="modeSwitch" hidden>
+            <p class="card__switch" id="modeSwitch">
               <button class="linkbtn" type="button" id="modeToggle">Back to sign up</button>
             </p>
 
@@ -219,6 +236,7 @@
           </form>
 
         </section>
+
 
         <p class="panel__note" id="panelNote" role="status"></p>
       </div>
@@ -342,29 +360,13 @@
 <!-- question data: one file per lecture, plain script tags -->
 <script src="data/index.js"></script>
 <!-- lecture banks: one file per lecture, in book order.
-     to add a lecture, drop data/<lecture-slug>.js next to the others and add one
-     line below. the lecture id must match the id in data/index.js. a lecture
+     a lecture's file is fetched the moment that lecture is opened, so the front
+     page never waits for 17 files. to add a lecture, drop data/<slug>.js next to
+     the others and add it to data/index.js with its question count. a lecture
      with no file simply shows "Questions are still being added" and nothing breaks. -->
-<script src="data/adult-preoperative.js"></script>
-<script src="data/adult-cholecystitis.js"></script>
-<script src="data/adult-appendicitis.js"></script>
-<script src="data/adult-abscess-gangrene.js"></script>
-<script src="data/adult-hernia.js"></script>
-<script src="data/adult-pneumonia.js"></script>
-<script src="data/adult-copd.js"></script>
-<script src="data/adult-hypertension.js"></script>
-<script src="data/adult-heart-failure.js"></script>
-<script src="data/adult-dvt.js"></script>
-<script src="data/adult-anemia.js"></script>
-<script src="data/adult-diabetes.js"></script>
-<script src="data/adult-thyroid.js"></script>
-<script src="data/adult-hepatitis.js"></script>
-<script src="data/adult-cirrhosis.js"></script>
-<script src="data/adult-peptic-ulcer.js"></script>
-<script src="data/adult-oncology.js"></script>
 
 <!-- supabase-js v2, pinned. the only external dependency on the page. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

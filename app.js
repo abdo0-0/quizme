@@ -109,6 +109,82 @@
     return !!currentUser();
   }
 
+  /* ---------- opening fast ----------
+     The session and the last progress are read from local storage before any
+     network call, so the front page and the "Continue as" button are there on
+     the first frame. Everything else fills in behind it. */
+
+  var SESSION_KEY = 'sb-fhknehpuzzqfavzpglth-auth-token';
+  var CACHE_KEY = 'quizme.cache.v1';
+
+  function readCachedSession() {
+    try {
+      var raw = localStorage.getItem(SESSION_KEY);
+      if (!raw) return null;
+      var d = JSON.parse(raw);
+      var s = d && (d.currentSession || d);
+      if (!s || !s.user || !s.user.id) return null;
+      if (!s.access_token && !s.refresh_token) return null;
+      return s;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function readCachedProgress(uid) {
+    try {
+      var raw = localStorage.getItem(CACHE_KEY);
+      if (!raw) return {};
+      var d = JSON.parse(raw);
+      return (d && d.uid === uid && d.cloud) ? d.cloud : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function writeCachedProgress() {
+    var u = currentUser();
+    if (!u) return;
+    try {
+      localStorage.setItem(CACHE_KEY, JSON.stringify({ uid: u.id, cloud: cloud }));
+    } catch (e) { /* the cache is a nicety, never a requirement */ }
+  }
+
+  /* ---------- lecture banks, one file per lecture, fetched when opened ---------- */
+
+  function bankLoaded(id) {
+    return Array.isArray((window.QBANK || {})[id]);
+  }
+
+  var bankLoads = {};
+
+  function loadBank(id) {
+    if (bankLoaded(id)) return Promise.resolve();
+    if (bankLoads[id]) return bankLoads[id];
+    bankLoads[id] = new Promise(function (resolve) {
+      var el = document.createElement('script');
+      el.src = 'data/' + id + '.js';
+      el.async = true;
+      el.onload = function () { resolve(); };
+      el.onerror = function () { resolve(); };
+      document.head.appendChild(el);
+    });
+    return bankLoads[id];
+  }
+
+  function catalogueLecture(id) {
+    var found = null;
+    subjects().forEach(function (sub) {
+      (sub.lectures || []).forEach(function (l) { if (l.id === id) found = l; });
+    });
+    return found;
+  }
+
+  function catalogueCount(id) {
+    var l = catalogueLecture(id);
+    return (l && l.count) || 0;
+  }
+
   // two letters for the avatar: "Abdelrahman Mohammed" -> AM, "sara" -> SA
   function initialsOf(name, email) {
     var src = String(name || '').trim();
@@ -153,7 +229,8 @@
     return base + (avatarStamp ? '?v=' + avatarStamp : '');
   }
 
-  function avatarProblem(message) {
+  // one short line at the bottom of the screen, then it goes away
+  function notice(message) {
     var old = document.getElementById('toast');
     if (old && old.parentNode) old.parentNode.removeChild(old);
     var el = document.createElement('div');
@@ -165,6 +242,10 @@
     setTimeout(function () {
       if (el.parentNode) el.parentNode.removeChild(el);
     }, 4600);
+  }
+
+  function avatarProblem(message) {
+    notice(message);
   }
 
   function avatarReason(err) {
@@ -508,6 +589,19 @@
     }).catch(function () { isAdmin = false; });
   }
 
+  /* the one exception to the front page: the admin. The answer comes from the
+     server on every open, never from anything the browser could have edited,
+     and it only applies to a session the server has just accepted. Everyone
+     else, and any expired session, lands on the form like anyone else. */
+  var adminEntered = false;
+  function adminEnter() {
+    if (adminEntered || !isAdmin || !signedIn()) return;
+    var h = location.hash;
+    if (h && h !== '#' && h !== '#/') return;
+    adminEntered = true;
+    go('#/subjects');
+  }
+
   function fmtDate(iso) {
     if (!iso) return '—';
     var d = new Date(iso);
@@ -631,14 +725,15 @@
     var answers = lectureRecord(lectureId).answers || {};
     var answered = 0;
     var correct = 0;
-    qs.forEach(function (q) {
-      var a = answers[q.id];
-      if (a) {
-        answered += 1;
-        if (a.correct) correct += 1;
-      }
+    // answers are stored by question id, so the counts hold before the bank loads
+    Object.keys(answers).forEach(function (id) {
+      var a = answers[id];
+      if (!a) return;
+      answered += 1;
+      if (a.correct) correct += 1;
     });
-    return { total: qs.length, answered: answered, correct: correct, answers: answers };
+    var total = qs.length || catalogueCount(lectureId);
+    return { total: total, answered: answered, correct: correct, answers: answers, loaded: qs.length > 0 };
   }
 
   function subjectStats(subject) {
@@ -697,6 +792,8 @@
 
   var VITALS = '<svg class="vitals" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h4.4l1.7-4 2.6 8 1.9-6 1.5 2H23"/></svg>';
 
+  var TRACE = '<svg class="trace" viewBox="0 0 300 40" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 20h58l7-9 6 18 7-26 8 32 6-15h44l6-7 5 14 6-20 7 26 6-13h144"/></svg>';
+
   var COLLAR = '<svg class="collar" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L50 11 L100 0" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>';
 
   var TG_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 4.3 18.5 19c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 12.2l-4.8-1.5c-1-.3-1-1 .2-1.5L20 3.2c.9-.3 1.6.2 1.6 1.1Z"/></svg>';
@@ -737,20 +834,40 @@
     topbar.classList.toggle('is-signed', authed);
     brandLink.setAttribute('href', authed ? '#/subjects' : '#/');
 
+    // the front page is the entrance: it opens for everyone, signed in or not
+    if (!route.parts.length) {
+      landing.hidden = false;
+      appShell.hidden = true;
+      paintLanding(authed);
+      if (!keepScroll) window.scrollTo(0, 0);
+      return;
+    }
+
     if (!authed) {
       landing.hidden = false;
       appShell.hidden = true;
-      if (route.parts.length) { location.replace('#/'); return; }
-      if (!keepScroll) window.scrollTo(0, 0);
+      paintLanding(false);
+      location.replace('#/');
       return;
     }
 
     landing.hidden = true;
     appShell.hidden = false;
 
-    if (!route.parts.length) { location.replace('#/subjects'); return; }
-
     var p = route.parts;
+
+    // a lecture's questions are fetched when that lecture is opened, not before
+    var bankId = (p[0] === 'l' || p[0] === 'q' || p[0] === 'r' || p[0] === 'v') ? p[1] : null;
+    if (bankId && !bankLoaded(bankId)) {
+      var here = location.hash;
+      loadBank(bankId).then(function () {
+        if (location.hash === here) render(true);
+      });
+      if (p[0] !== 'l') {
+        document.getElementById('view').innerHTML = loadingScreen();
+        return;
+      }
+    }
     var html;
 
     if (p[0] === 'subjects') {
@@ -774,8 +891,23 @@
     }
 
     view().innerHTML = html;
+    markNewQuestion();
     bind(route);
     if (!keepScroll) window.scrollTo(0, 0);
+  }
+
+  // a card only slides in when the question itself changed, never when the same
+  // question re-renders because an answer was picked
+  var lastQuestionKey = '';
+
+  function markNewQuestion() {
+    var card = document.querySelector('#view .qcard--quiz');
+    if (!card) { lastQuestionKey = ''; return; }
+    var key = card.getAttribute('data-q') || '';
+    if (key && key !== lastQuestionKey) {
+      card.classList.add('is-new');
+      lastQuestionKey = key;
+    }
   }
 
   window.addEventListener('hashchange', function () { render(); });
@@ -791,6 +923,57 @@
     if (sub) html += '<p class="page__sub">' + sub + '</p>';
     html += '</header>';
     return html;
+  }
+
+  function loadingScreen() {
+    return '<div class="page"><div class="loading">' + VITALS +
+      '<span>Loading questions</span></div></div>';
+  }
+
+  /* the front page is the way in, always. A signed-in visitor gets one
+     deliberate button, and the form stays there for anyone else. Nothing
+     moves them by itself. */
+  function paintLanding(authed) {
+    var authCard = document.getElementById('authCard');
+    var ctaStart = document.getElementById('ctaStart');
+    var ctaSignin = document.getElementById('ctaSignin');
+    var cont = document.getElementById('continueBtn');
+
+    if (authCard) authCard.hidden = false;
+    if (ctaStart) ctaStart.hidden = authed;
+    if (ctaSignin) ctaSignin.hidden = authed;
+    if (!cont) return;
+    cont.hidden = !authed;
+    if (!authed) return;
+
+    var u = currentUser();
+    var name = displayName() || 'you';
+    var first = name.split(/\s+/)[0];
+    var ini = initialsOf(name, u && u.email);
+    var hue = String(hueOf((u && u.id) || name));
+
+    var label = document.getElementById('continueLabel');
+    if (label) label.textContent = 'Continue as ' + first;
+    var cIni = document.getElementById('continueInitials');
+    if (cIni) cIni.textContent = ini;
+    var cAv = document.getElementById('continueAvatar');
+    if (cAv) cAv.style.setProperty('--me-hue', hue);
+    paintContinuePhoto(u && u.id);
+  }
+
+  function paintContinuePhoto(uid) {
+    var img = document.getElementById('continuePhoto');
+    if (!img || !uid) return;
+    var probe = new Image();
+    probe.onload = function () {
+      img.src = probe.src;
+      img.hidden = false;
+    };
+    probe.onerror = function () {
+      img.hidden = true;
+      img.removeAttribute('src');
+    };
+    probe.src = avatarUrl(uid);
   }
 
   function notFound() {
@@ -828,7 +1011,7 @@
     else meta += ' · Questions are still being added';
 
     var bar = st.answered
-      ? '<span class="subj__bar"><span class="subj__bar-fill" style="inline-size:' + pct(st.answered, st.total) + '%"></span></span>'
+      ? '<span class="subj__bar"><span class="subj__bar-fill" style="--w:' + pct(st.answered, st.total) + '%"></span></span>'
       : '';
 
     var body = '<span class="subj__body">' +
@@ -843,7 +1026,7 @@
         body + '<span class="pill">Soon</span></div>';
     }
 
-    return '<a class="subj" href="#/s/' + esc(s.id) + '">' +
+    return '<a class="subj" href="#/s/' + esc(s.id) + '" style="--i:' + (s.order || 0) + '">' +
       '<span class="subj__icon" aria-hidden="true">' + bookIcon() + '</span>' +
       body + chevron() + '</a>';
   }
@@ -887,27 +1070,30 @@
     var st = lectureStats(lecture.id);
     var num = String(index + 1).padStart(2, '0');
     var hasQ = st.total > 0;
+    var range = lecturePages(lecture);
 
     var meta = !hasQ ? 'Questions are still being added'
       : st.answered ? 'Answered ' + st.answered + ' of ' + st.total + ' · ' + st.correct + ' correct'
       : st.total + ' questions';
 
     var bar = st.answered
-      ? '<span class="lec__bar"><span class="lec__bar-fill" style="inline-size:' + pct(st.answered, st.total) + '%"></span></span>'
+      ? '<span class="lec__bar"><span class="lec__bar-fill" style="--w:' + pct(st.answered, st.total) + '%"></span><span class="lec__dot" style="inset-inline-start:' + pct(st.answered, st.total) + '%"></span></span>'
       : '';
 
+    var pages = range ? '<span class="lec__pages">p. ' + esc(range) + '</span>' : '';
+
     var body = '<span class="lec__body">' +
-      '<span class="lec__name">' + esc(lecture.name_en) + '</span>' +
+      '<span class="lec__top"><span class="lec__name">' + esc(lecture.name_en) + '</span>' + pages + '</span>' +
       '<span class="lec__meta">' + meta + '</span>' +
       bar +
       '</span>';
 
     if (!hasQ) {
-      return '<li><div class="lec lec--soon">' +
+      return '<li><div class="lec lec--soon" style="--i:' + index + '">' +
         '<span class="lec__no">' + num + '</span>' + body + '</div></li>';
     }
 
-    return '<li><a class="lec" href="#/l/' + esc(lecture.id) + '">' +
+    return '<li><a class="lec" href="#/l/' + esc(lecture.id) + '" style="--i:' + index + '">' +
       '<span class="lec__no">' + num + '</span>' + body + chevron() + '</a></li>';
   }
 
@@ -971,6 +1157,37 @@
 
   /* ================= admin views ================= */
 
+  /* ---------- the admin sees everyone's photo ----------
+     The same public object the header reads: <user id>/avatar.jpg in the
+     avatars bucket. Every circle paints the initials first and swaps in the
+     photo only once the file has arrived, so a slow or missing image never
+     holds up the list and nobody with no photo shows a broken box. */
+  function avatarChip(uid, name, email, size) {
+    return '<span class="ava ava--' + size + '" style="--me-hue:' + hueOf(uid || name || '') + '">' +
+      '<span class="ava__in">' + esc(initialsOf(name, email)) + '</span>' +
+      '<img class="ava__img" alt="" loading="lazy" decoding="async" data-ava="' + esc(uid || '') + '">' +
+      '</span>';
+  }
+
+  // hand the images their source after the markup is in the page
+  function paintAdminAvatars(root, onPhoto) {
+    if (!root) return;
+    var imgs = root.querySelectorAll('img[data-ava]');
+    Array.prototype.forEach.call(imgs, function (img) {
+      var uid = img.getAttribute('data-ava');
+      if (!uid) return;
+      var box = img.parentNode;
+      img.addEventListener('load', function () {
+        if (box) box.classList.add('is-photo');
+        if (onPhoto) onPhoto(uid, box);
+      });
+      img.addEventListener('error', function () {
+        if (box) box.classList.remove('is-photo');
+      });
+      img.src = avatarUrl(uid);
+    });
+  }
+
   function viewAdmin() {
     var html = pageHead('Students', '', 'Everyone who signed up, what they did, and how they scored.',
       { href: '#/subjects', label: 'All subjects' });
@@ -1002,7 +1219,8 @@
       var pct = pctOf(r.correct || 0, r.answered || 0);
       html += '<a class="adm__card" href="#/admin/' + esc(r.user_id) + '">' +
         '<span class="adm__top">' +
-        '<span class="adm__name">' + esc(r.name || 'No name') + '</span>' +
+        '<span class="adm__who">' + avatarChip(r.user_id, r.name, r.email, 'sm') +
+        '<span class="adm__name">' + esc(r.name || 'No name') + '</span></span>' +
         '<span class="adm__pct">' + (r.answered ? pct + '%' : '—') + '</span>' +
         '</span>' +
         '<span class="adm__mail" dir="ltr">' + esc(r.email || '') + '</span>' +
@@ -1022,11 +1240,17 @@
     var correct = student.correct || 0;
 
     var html = '<div class="adm__one">' +
+      '<div class="adm__head">' +
+      avatarChip(student.user_id, student.name, student.email, 'lg') +
+      '<div class="adm__id">' +
       '<p class="adm__name">' + esc(student.name || 'No name') + '</p>' +
       '<p class="adm__mail" dir="ltr">' + esc(student.email || '') + '</p>' +
       '<p class="adm__meta">Signed up ' + esc(fmtDate(student.signed_up)) + ' · active ' + esc(fmtAgo(student.last_active)) + '</p>' +
+      '</div>' +
+      '</div>' +
       '<p class="adm__stats">' + answered + ' answered · ' + correct + ' correct · ' +
       (answered ? pctOf(correct, answered) + '% right' : 'nothing answered yet') + '</p>' +
+      '<div class="adm__photo" id="photoTools" hidden></div>' +
       '</div>';
 
     if (!detail.length) {
@@ -1098,8 +1322,9 @@
     html += '<div class="quizbar"><span class="quizbar__count">' + VITALS + 'Wrong answer ' + (index + 1) +
       ' of ' + set.length + '</span><span class="quizbar__score">Review</span></div>';
 
-    html += '<article class="qcard qcard--quiz">';
+    html += '<article class="qcard qcard--quiz" data-q="' + esc(q.id) + '">';
     html += COLLAR;
+    html += '<div class="qcard__rule">' + VITALS + '<span class="qcard__line"></span></div>';
     html += '<h2 class="qcard__question">' + rich(q.q) + '</h2>';
     html += '<ul class="options">';
     q.options.forEach(function (opt, i2) {
@@ -1170,8 +1395,9 @@
     html += '<div class="progress progress--thin"><span class="progress__bar" style="inline-size:' +
       pct(index + (given ? 1 : 0), set.length) + '%"></span></div>';
 
-    html += '<article class="qcard qcard--quiz">';
+    html += '<article class="qcard qcard--quiz" data-q="' + esc(q.id) + '">';
     html += COLLAR;
+    html += '<div class="qcard__rule">' + VITALS + '<span class="qcard__line"></span></div>';
     html += '<h2 class="qcard__question">' + rich(q.q) + '</h2>';
 
     html += '<div class="options options--live">';
@@ -1241,6 +1467,7 @@
 
   function revealBlock(q) {
     return '<div class="reveal">' +
+      '<div class="reveal__head">' + VITALS + '<span>Explanation</span></div>' +
       '<p class="reveal__en">' + rich(q.why_en) + '</p>' +
       '<p class="reveal__ar" dir="rtl" lang="ar">' + rich(q.why_ar) + '</p>' +
       '<p class="reveal__page">Book p. ' + esc(q.page) + '</p>' +
@@ -1280,9 +1507,10 @@
 
     html += '<section class="score">';
     html += COLLAR;
+    html += '<div class="score__monitor">' + TRACE + '</div>';
     html += '<div class="score__top"><span class="score__big">' + correct.length + '<span class="score__slash">/</span>' + set.length + '</span>';
     html += '<span class="score__pct">' + score + '%</span></div>';
-    html += '<div class="score__bar"><span class="score__fill" style="inline-size:' + score + '%"></span></div>';
+    html += '<div class="score__bar"><span class="score__fill" style="--w:' + score + '%"></span><span class="score__dot" style="inset-inline-start:' + score + '%"></span></div>';
     html += '<p class="score__meta">' + answered.length + ' of ' + set.length +
       ' answered · ' + wrong.length + ' wrong</p>';
     html += '</section>';
@@ -1346,6 +1574,7 @@
   function bindAdmin(userId) {
     var box = document.getElementById(userId ? 'admOne' : 'admList');
     if (!box) return;
+    removingFor = userId || null;
 
     if (userId) {
       Promise.all([sb.rpc('admin_students'), sb.rpc('admin_student_detail', { target: userId })]).then(function (out) {
@@ -1354,6 +1583,10 @@
         var student = null;
         list.forEach(function (r) { if (r.user_id === userId) student = r; });
         box.innerHTML = adminStudentHtml(student, detail);
+        paintAdminAvatars(box, function () {
+          // the photo is on screen, so there is something to remove
+          paintPhotoTools('idle');
+        });
         if (student && student.name) {
           var title = document.querySelector('#view .page__title');
           if (title) title.textContent = student.name;
@@ -1367,8 +1600,67 @@
     sb.rpc('admin_students').then(function (res) {
       if (res && res.error) { box.innerHTML = '<p class="empty">' + esc(adminError(res.error)) + '</p>'; return; }
       box.innerHTML = adminListHtml((res && res.data) || []);
+      paintAdminAvatars(box);
     }).catch(function () {
       box.innerHTML = '<p class="empty">No connection. Check your internet and try again.</p>';
+    });
+  }
+
+  /* ---------- removing a photo ----------
+     Two taps, never one: the admin asks, then confirms. The delete itself runs
+     in a server function, because the bucket only lets a person touch their
+     own folder and this is the one case where the admin must touch someone
+     else's. */
+  var removingFor = null;
+
+  function paintPhotoTools(state) {
+    var tools = document.getElementById('photoTools');
+    if (!tools) return;
+    if (!removingFor) { tools.hidden = true; tools.innerHTML = ''; return; }
+    tools.hidden = false;
+    if (state === 'ask') {
+      tools.innerHTML = '<p class="adm__ask">Remove this photo? ' +
+        'The student goes back to their initials circle.</p>' +
+        '<span class="adm__askrow">' +
+        '<button type="button" class="adm__yes" id="photoYes">Yes, remove it</button>' +
+        '<button type="button" class="adm__no" id="photoNo">Keep it</button>' +
+        '</span>';
+      var no = document.getElementById('photoNo');
+      if (no) no.addEventListener('click', function () { paintPhotoTools('idle'); });
+      var yes = document.getElementById('photoYes');
+      if (yes) yes.addEventListener('click', function () { removeStudentPhoto(removingFor); });
+      return;
+    }
+    if (state === 'busy') {
+      tools.innerHTML = '<p class="adm__ask">Removing the photo…</p>';
+      return;
+    }
+    tools.innerHTML = '<button type="button" class="linkbtn adm__remove" id="photoRemove">Remove photo</button>';
+    var btn = document.getElementById('photoRemove');
+    if (btn) btn.addEventListener('click', function () { paintPhotoTools('ask'); });
+  }
+
+  function removeStudentPhoto(uid) {
+    paintPhotoTools('busy');
+    sb.rpc('admin_remove_avatar', { target: uid }).then(function (res) {
+      if (res && res.error) {
+        var msg = String((res.error && res.error.message) || '');
+        if (/does not exist|schema cache|PGRST202/i.test(msg)) {
+          notice('Removing photos is not switched on yet. Run the photo SQL block in Supabase, then reload.');
+        } else {
+          notice(adminError(res.error));
+        }
+        paintPhotoTools('idle');
+        return;
+      }
+      // drop the browser's copy of the old file, then draw the circle again
+      avatarStamp = Date.now();
+      var had = res && res.data !== false;
+      notice(had ? 'Photo removed.' : 'That student had no photo stored.');
+      bindAdmin(uid);
+    }).catch(function () {
+      notice('No connection. Check your internet and try again.');
+      paintPhotoTools('idle');
     });
   }
 
@@ -1406,11 +1698,19 @@
     var sheet = document.getElementById('jumpSheet');
     var close = document.getElementById('jumpClose');
 
+    var sheetTimer = null;
     function setSheet(open) {
       if (!sheet || !jump) return;
-      sheet.hidden = !open;
+      if (sheetTimer) { clearTimeout(sheetTimer); sheetTimer = null; }
       jump.setAttribute('aria-expanded', open ? 'true' : 'false');
       document.documentElement.classList.toggle('is-locked', open);
+      if (open) {
+        sheet.hidden = false;
+        requestAnimationFrame(function () { sheet.classList.add('is-open'); });
+      } else {
+        sheet.classList.remove('is-open');
+        sheetTimer = setTimeout(function () { sheet.hidden = true; }, 220);
+      }
     }
 
     if (jump && sheet) {
@@ -1463,7 +1763,7 @@
   var ctaStart = document.getElementById('ctaStart');
   var ctaSignin = document.getElementById('ctaSignin');
 
-  var mode = 'signup';
+  var mode = 'signin';
 
   // Any name is fine: the only rule is that it is not empty.
   function checkName(raw) {
@@ -1472,10 +1772,15 @@
     return { ok: true, value: value, msg: '' };
   }
 
-  function checkEmail(raw) {
-    var value = String(raw || '').trim();
+  /* trimmed, lower case, and a real address. Signing up also has to be a
+     Gmail address: the site only keeps accounts on gmail.com for now. */
+  function checkEmail(raw, needGmail) {
+    var value = String(raw || '').trim().toLowerCase();
     if (!value) return { ok: false, value: value, msg: 'Enter your email.' };
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)) return { ok: false, value: value, msg: 'That email does not look right.' };
+    if (needGmail && !/@gmail\.com$/.test(value)) {
+      return { ok: false, value: value, msg: 'Use a Gmail address ending in @gmail.com.' };
+    }
     return { ok: true, value: value, msg: '' };
   }
 
@@ -1567,6 +1872,7 @@
     modeSwitch.hidden = next === 'signup';
     nameField.hidden = next === 'signin';
     passwordInput.setAttribute('autocomplete', next === 'signup' ? 'new-password' : 'current-password');
+    emailInput.setAttribute('autocomplete', next === 'signup' ? 'email' : 'username');
     clearErrors();
     panelNote.textContent = note || '';
   }
@@ -1576,7 +1882,7 @@
     emailInput.value = '';
     passwordInput.value = '';
     submitBtn.disabled = false;
-    setMode('signup', '');
+    setMode('signin', '');
   }
 
   function focusPanel() {
@@ -1590,7 +1896,7 @@
     event.preventDefault();
 
     var name = checkName(nameInput.value);
-    var email = checkEmail(emailInput.value);
+    var email = checkEmail(emailInput.value, mode !== 'signin');
     var password = checkPassword(passwordInput.value);
 
     setFieldState(nameField, nameError, mode === 'signin' ? '' : name.msg);
@@ -1654,6 +1960,14 @@
     });
   });
 
+  // the front page opens on the form a returning visitor needs
+  setMode('signin', '');
+
+  var continueBtn = document.getElementById('continueBtn');
+  if (continueBtn) {
+    continueBtn.addEventListener('click', function () { go('#/subjects'); });
+  }
+
   ctaStart.addEventListener('click', function (event) {
     event.preventDefault();
     if (mode !== 'signup') setMode('signup');
@@ -1677,15 +1991,33 @@
   /* one session check before the first paint, so a refresh keeps him signed in
      and his progress is already there when the lecture list renders */
   function boot() {
+    // paint from what is already on the device, before any network call
+    var cached = readCachedSession();
+    if (cached) {
+      session = cached;
+      cloud = readCachedProgress(cached.user.id);
+    }
+    render();
+
     sb.auth.getSession().then(function (res) {
-      session = (res && res.data && res.data.session) || null;
-      return loadProgress();
+      var fresh = (res && res.data && res.data.session) || null;
+      if (!fresh) {
+        session = null;
+        cloud = {};
+        render();
+        return null;
+      }
+      var sameUser = !!(session && session.user && fresh.user && session.user.id === fresh.user.id);
+      session = fresh;
+      if (!sameUser) cloud = readCachedProgress(fresh.user.id);
+      return loadProgress().then(function () { render(true); });
     }).catch(function () {
-      session = null;
+      // offline: keep whatever the device already had
     }).then(function () {
       return checkAdmin();
     }).then(function () {
-      render();
+      render(true);
+      adminEnter();
     });
 
     sb.auth.onAuthStateChange(function (event, next) {
