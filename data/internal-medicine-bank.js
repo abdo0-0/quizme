@@ -76,6 +76,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 15
  },
  {
+  "id": "med-chronic-kidney-disease-003",
+  "difficulty": "hard",
+  "q": "Why is the CKD-EPI equation preferred over MDRD for estimating GFR?",
+  "options": [
+   "It is less likely to underestimate the GFR at normal values",
+   "It works only in dialysis patients",
+   "It does not need a creatinine value",
+   "It measures albuminuria at the same time"
+  ],
+  "answer": 0,
+  "why_ar": "الـ CKD-EPI أفضل من الـ MDRD لأنه أقل عرضة لتقليل قيمة الـ GFR لما تكون طبيعية، ومعادلات cystatin-C أدق من الكرياتينين.",
+  "why_en": "CKD-EPI is less likely than MDRD to underestimate GFR at normal values, and cystatin-C based formulae perform better still.",
+  "page": 52
+ },
+ {
   "id": "med-hypertension-005",
   "difficulty": "easy",
   "q": "Before measuring blood pressure, how long should the patient be seated?",
@@ -106,6 +121,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 13
  },
  {
+  "id": "med-chronic-kidney-disease-001",
+  "difficulty": "easy",
+  "q": "Chronic kidney disease is defined as a reduced GFR below 60 and/or kidney damage lasting at least:",
+  "options": [
+   "1 year",
+   "5 years",
+   "3 months",
+   "1 week"
+  ],
+  "answer": 2,
+  "why_ar": "الـ CKD: GFR أقل من 60 و/أو تلف في الكلى لمدة 3 شهور أو أكتر.",
+  "why_en": "CKD is a GFR below 60 and/or kidney damage for 3 months or more.",
+  "page": 52
+ },
+ {
+  "id": "med-asthma-014",
+  "difficulty": "hard",
+  "q": "Which treatments belong to step 4 of the asthma guidelines?",
+  "options": [
+   "A single long-acting beta2 agonist alone",
+   "Oral prednisolone daily",
+   "Beclometasone up to 2000 micrograms a day, modified-release oral theophylline, modified-release oral beta2 agonist tablets, or an oral leukotriene antagonist",
+   "Nebulised salbutamol four times a day"
+  ],
+  "answer": 2,
+  "why_ar": "Step 4: beclometasone لحد 2000 ميكروجرام، أو theophylline ممتد المفعول، أو أقراص beta2 ممتدة، أو leukotriene antagonist فموي، مع العلاج السابق.",
+  "why_en": "Step 4 considers beclometasone up to 2000 micrograms daily, modified-release theophylline, modified-release oral beta2 agonist tablets, or an oral leukotriene antagonist alongside previous therapy.",
+  "page": 59
+ },
+ {
   "id": "med-ischemic-heart-disease-020",
   "difficulty": "medium",
   "q": "The definition of acute coronary syndrome is based on:",
@@ -119,6 +164,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ ACS بيتعرف من التاريخ المرضي للألم بخصائص الإقفار، مش من الإنزيمات أو الأنجيوجرافي.",
   "why_en": "ACS is based on a history of chest pain with features suggestive of ischemic disease, not on enzyme or angiography results.",
   "page": 28
+ },
+ {
+  "id": "med-asthma-001",
+  "difficulty": "easy",
+  "q": "What percentage of the population is affected by asthma?",
+  "options": [
+   "25%",
+   "15% to 20%",
+   "1% to 2%",
+   "5% to 8%"
+  ],
+  "answer": 3,
+  "why_ar": "الربو بيصيب من 5 لـ 8% من السكان، وبيتميز بنوبات متكررة من ضيق النفس والكحة والصفير.",
+  "why_en": "Asthma affects 5-8% of the population and causes recurrent dyspnea, cough and wheeze.",
+  "page": 57
+ },
+ {
+  "id": "med-copd-013",
+  "difficulty": "hard",
+  "q": "Which surgical treatments are listed for COPD?",
+  "options": [
+   "Bullectomy and lung transplantation",
+   "Tracheostomy and stenting",
+   "Coronary bypass and valve replacement",
+   "Lobectomy and pleurodesis"
+  ],
+  "answer": 0,
+  "why_ar": "الجراحة في الـ COPD: استئصال الـ bullae (bullectomy) أو زراعة الرئة.",
+  "why_en": "The surgical options listed are bullectomy and lung transplantation.",
+  "page": 60
  },
  {
   "id": "med-ischemic-heart-disease-033",
@@ -194,6 +269,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "طول الـ bladder لازم يكون 80% على الأقل من محيط الذراع، والقياس على ذراع مكشوفة بدون قماش.",
   "why_en": "The bladder should be at least 80% of the arm circumference, on a bare arm.",
   "page": 37
+ },
+ {
+  "id": "med-pneumonia-018",
+  "difficulty": "medium",
+  "q": "What oxygen target does the book give in pneumonia?",
+  "options": [
+   "Keep the PaO2 above 8.0 kPa and/or the saturation at 94% or more",
+   "Give oxygen only if the patient is cyanosed",
+   "Keep the saturation above 80%",
+   "Keep the PaCO2 below 4 kPa"
+  ],
+  "answer": 0,
+  "why_ar": "الهدف: PaO2 أعلى من 8.0 و/أو saturation 94% أو أكتر.",
+  "why_en": "The aim is a PaO2 above 8.0 kPa and/or a saturation of 94% or more.",
+  "page": 57
  },
  {
   "id": "med-ischemic-heart-disease-036",
@@ -301,6 +391,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 6
  },
  {
+  "id": "med-pneumonia-010",
+  "difficulty": "hard",
+  "q": "What urea level scores a point in CURB-65?",
+  "options": [
+   "Above 20 mg",
+   "Above 15 mmol/L",
+   "Above 3 mmol/L",
+   "Above 7 mmol/L, which is about 40 mg"
+  ],
+  "answer": 3,
+  "why_ar": "الـ urea أكثر من 7 mmol/L (حوالي 40 مجم) بتدي نقطة.",
+  "why_en": "A urea above 7 mmol/L, about 40 mg, scores a point.",
+  "page": 57
+ },
+ {
   "id": "med-hypertension-002",
   "difficulty": "easy",
   "q": "A blood pressure of 150/95 mmHg is classified as:",
@@ -331,6 +436,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 22
  },
  {
+  "id": "med-asthma-012",
+  "difficulty": "medium",
+  "q": "What is added at step 2 of the asthma guidelines?",
+  "options": [
+   "A standard-dose inhaled steroid such as beclometasone 200-800 micrograms a day",
+   "An oral steroid",
+   "Oral theophylline",
+   "A long-acting beta2 agonist"
+  ],
+  "answer": 0,
+  "why_ar": "Step 2: نضيف كورتيزون استنشاقي بجرعة قياسية (beclometasone من 200 لـ 800 ميكروجرام/يوم).",
+  "why_en": "Step 2 adds a standard-dose inhaled steroid such as beclometasone 200-800 micrograms daily.",
+  "page": 59
+ },
+ {
   "id": "med-rheumatic-fever-005",
   "difficulty": "medium",
   "q": "The heart involvement of rheumatic fever (pancarditis) causes valvular lesions through which layer?",
@@ -344,6 +464,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في الـ pancarditis: الـ myocarditis بتعمل heart failure وarrhythmia، والـ endocarditis بتعمل valvular lesions.",
   "why_en": "Pancarditis includes myocarditis, endocarditis (which causes the valvular lesions) and pericarditis.",
   "page": 3
+ },
+ {
+  "id": "med-chronic-kidney-disease-012",
+  "difficulty": "easy",
+  "q": "How is the metabolic acidosis of chronic kidney disease treated?",
+  "options": [
+   "Potassium chloride",
+   "Calcium carbonate with meals",
+   "A high protein diet",
+   "Sodium bicarbonate or sodium citrate when the bicarbonate is low"
+  ],
+  "answer": 3,
+  "why_ar": "الحماض الأيضي بيتعالج ببيكربونات أو سيترات الصوديوم لو الـ bicarbonate واطي.",
+  "why_en": "Metabolic acidosis is treated with sodium bicarbonate or sodium citrate when bicarbonate is low.",
+  "page": 53
  },
  {
   "id": "med-infective-endocarditis-013",
@@ -374,6 +509,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ anuria: أقل من 100 مل/يوم والمثانة فاضية، والتفريق الأساسي هو urinary retention (المثانة مليانة).",
   "why_en": "Anuria is under 100 mL a day with an empty bladder; the main differential is urinary retention, where the bladder is full.",
   "page": 49
+ },
+ {
+  "id": "med-chronic-kidney-disease-004",
+  "difficulty": "medium",
+  "q": "Which two causes account for most chronic kidney disease?",
+  "options": [
+   "Congenital disease and drugs",
+   "Interstitial disease and myeloma",
+   "Diabetes mellitus at 45% and hypertension or renal artery stenosis at 27%",
+   "Glomerular disease and polycystic kidney disease"
+  ],
+  "answer": 2,
+  "why_ar": "الأسباب: السكري 45%، وارتفاع الضغط أو ضيق الشريان الكلوي 27%، وبعدهم الأمراض الكبيبية 10%.",
+  "why_en": "Diabetes accounts for 45% and hypertension or renal artery stenosis for 27%.",
+  "page": 52
  },
  {
   "id": "med-urinalysis-proteinuria-012",
@@ -419,6 +569,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الميكانيزم هو molecular mimicry بين البكتيريا وأنسجة الجسم، فيحارب الجهاز المناعي أنسجته.",
   "why_en": "The book gives the pathogenesis as molecular mimicry between bacteria and host tissues.",
   "page": 3
+ },
+ {
+  "id": "med-pneumonia-019",
+  "difficulty": "easy",
+  "q": "When should the patient with pneumonia be reviewed after discharge?",
+  "options": [
+   "At 24 hours",
+   "At 6 weeks",
+   "At 1 year",
+   "No review is needed"
+  ],
+  "answer": 1,
+  "why_ar": "المتابعة بعد 6 أسابيع.",
+  "why_en": "Follow-up is arranged at 6 weeks.",
+  "page": 57
  },
  {
   "id": "med-hypertension-013",
@@ -661,6 +826,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 32
  },
  {
+  "id": "med-chronic-kidney-disease-002",
+  "difficulty": "easy",
+  "q": "What is the prevalence of chronic kidney disease?",
+  "options": [
+   "2%",
+   "1%",
+   "40%",
+   "15%"
+  ],
+  "answer": 3,
+  "why_ar": "الكتاب بيقول إن نسبة انتشار الـ CKD حوالي 15%.",
+  "why_en": "The book gives a prevalence of 15%.",
+  "page": 52
+ },
+ {
+  "id": "med-pneumonia-005",
+  "difficulty": "medium",
+  "q": "Which organisms are listed in immunocompromised patients with pneumonia?",
+  "options": [
+   "Only gram-negative bacilli",
+   "Only atypical organisms",
+   "Only Streptococcus pneumoniae",
+   "Streptococcus pneumoniae, Haemophilus influenzae, fungi, viruses such as CMV and HSV, and mycobacteria"
+  ],
+  "answer": 3,
+  "why_ar": "في نقص المناعة: العوامل المعتادة زي الـ pneumococcus و H. influenzae، مع الفطريات والفيروسات (CMV و HSV) والميكوباكتيريا.",
+  "why_en": "Immunocompromised patients get the usual organisms plus fungi, viruses such as CMV and HSV, and mycobacteria.",
+  "page": 56
+ },
+ {
   "id": "med-ischemic-heart-disease-013",
   "difficulty": "easy",
   "q": "How long after the start of chest pain do CK-MB and troponin begin to rise?",
@@ -706,6 +901,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 8
  },
  {
+  "id": "med-pneumonia-004",
+  "difficulty": "medium",
+  "q": "How is pneumonia classified according to the area of lung involved?",
+  "options": [
+   "Acute or chronic",
+   "Lobar, segmental or multilobular",
+   "Bacterial or viral",
+   "Typical or atypical"
+  ],
+  "answer": 1,
+  "why_ar": "حسب المنطقة: lobar، segmental، أو multilobular.",
+  "why_en": "By area it is classified as lobar, segmental or multilobular.",
+  "page": 56
+ },
+ {
   "id": "med-heart-failure-002",
   "difficulty": "medium",
   "q": "Which conditions are listed as causes of high cardiac output heart failure?",
@@ -719,6 +929,51 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "أسباب الـ high output: أنيميا، حمل، فرط نشاط الغدة الدرقية، و arteriovenous malformation.",
   "why_en": "The listed causes are anemia, pregnancy, hyperthyroidism and arteriovenous malformation.",
   "page": 17
+ },
+ {
+  "id": "med-pneumonia-001",
+  "difficulty": "easy",
+  "q": "Which organism is named as the commonest cause of community-acquired pneumonia?",
+  "options": [
+   "Streptococcus pneumoniae",
+   "Mycoplasma pneumoniae",
+   "Legionella pneumophila",
+   "Haemophilus influenzae"
+  ],
+  "answer": 0,
+  "why_ar": "الـ Streptococcus pneumoniae هو الأشهر في الـ CAP، ومعاه H. influenzae والـ atypicals زي Mycoplasma.",
+  "why_en": "Streptococcus pneumoniae is the commonest cause of community-acquired pneumonia.",
+  "page": 56
+ },
+ {
+  "id": "med-asthma-016",
+  "difficulty": "easy",
+  "q": "How do short-acting beta2 agonists such as salbutamol work?",
+  "options": [
+   "They relax bronchial smooth muscle within minutes",
+   "They reduce mucosal inflammation over weeks",
+   "They inhibit phosphodiesterase",
+   "They block leukotriene receptors"
+  ],
+  "answer": 0,
+  "why_ar": "الـ SABA بترخي العضلات الملساء في الشعب في خلال دقايق، وأفضل طريقة استنشاق.",
+  "why_en": "Short-acting beta2 agonists relax bronchial smooth muscle within minutes and are best given by inhalation.",
+  "page": 59
+ },
+ {
+  "id": "med-asthma-013",
+  "difficulty": "hard",
+  "q": "What is added at step 3, and what else may be tried if control is still inadequate?",
+  "options": [
+   "Oral prednisolone and oxygen",
+   "An anticholinergic inhaler only",
+   "A long-acting beta2 agonist such as salmeterol 50 micrograms twice daily, with a leukotriene antagonist or oral theophylline tried as well",
+   "A short-acting beta2 agonist at a higher dose"
+  ],
+  "answer": 2,
+  "why_ar": "Step 3: نضيف LABA زي salmeterol 50 ميكروجرام كل 12 ساعة، وممكن نجرب leukotriene antagonist أو theophylline فموي.",
+  "why_en": "Step 3 adds a long-acting beta2 agonist such as salmeterol 50 micrograms twice daily, and a leukotriene antagonist or oral theophylline may be tried.",
+  "page": 59
  },
  {
   "id": "med-urinalysis-proteinuria-004",
@@ -766,6 +1021,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 48
  },
  {
+  "id": "med-copd-006",
+  "difficulty": "hard",
+  "q": "Which complication of COPD results from a ruptured bulla?",
+  "options": [
+   "Pneumothorax",
+   "Cor pulmonale",
+   "Lung abscess",
+   "Pleural effusion"
+  ],
+  "answer": 0,
+  "why_ar": "من مضاعفات الـ COPD: هجمات حادة، polycythaemia، فشل تنفسي، cor pulmonale، pneumothorax من انفجار bulla، وسرطان الرئة.",
+  "why_en": "Pneumothorax from a ruptured bulla is listed among the complications of COPD.",
+  "page": 60
+ },
+ {
   "id": "med-ischemic-heart-disease-040",
   "difficulty": "hard",
   "q": "In stable angina, an ACE inhibitor or ARB is added only when the patient has:",
@@ -811,6 +1081,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 12
  },
  {
+  "id": "med-asthma-002",
+  "difficulty": "medium",
+  "q": "Which three factors cause the airway narrowing of asthma?",
+  "options": [
+   "Alveolar destruction, fibrosis and loss of elastic recoil",
+   "Bronchial wall thickening from chronic infection only",
+   "Bronchial muscle contraction, mucosal swelling with inflammation, and increased mucus production",
+   "Pulmonary edema, pleural effusion and atelectasis"
+  ],
+  "answer": 2,
+  "why_ar": "تلات عوامل: انقباض العضلات الملساء، تورم والتهاب الغشاء المخاطي، وزيادة إفراز البلغم.",
+  "why_en": "The three factors are bronchial muscle contraction, mucosal swelling with inflammation, and increased mucus production.",
+  "page": 57
+ },
+ {
   "id": "med-rheumatic-fever-026",
   "difficulty": "hard",
   "q": "When are corticosteroids used in the treatment of acute rheumatic fever?",
@@ -824,6 +1109,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الكورتيزون لـ acute rheumatic carditis بجرعة 1-2 مجم/كجم/يوم لمدة أسبوعين مع تقليل سريع، وميثيل بريدنيزولون IV لو الحالة مهددة للحياة.",
   "why_en": "Corticosteroids are for acute rheumatic carditis at 1-2 mg/kg/day for 2 weeks, tapered quickly; IV methylprednisolone is used in life-threatening carditis.",
   "page": 7
+ },
+ {
+  "id": "med-pneumonia-006",
+  "difficulty": "easy",
+  "q": "Which sign is listed in the clinical picture of pneumonia?",
+  "options": [
+   "Bradycardia with hypertension",
+   "A raised jugular venous pressure",
+   "Cyanosis, confusion, tachypnoea and hypotension",
+   "Bilateral pedal edema"
+  ],
+  "answer": 2,
+  "why_ar": "العلامات: حرارة، زرقة، تشوش، تسرع تنفس، تسرع قلب، وهبوط ضغط.",
+  "why_en": "Signs are pyrexia, cyanosis, confusion, tachypnoea, tachycardia and hypotension.",
+  "page": 56
  },
  {
   "id": "med-rheumatic-fever-006",
@@ -916,6 +1216,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 22
  },
  {
+  "id": "med-chronic-kidney-disease-018",
+  "difficulty": "medium",
+  "q": "How should phosphate binders be taken?",
+  "options": [
+   "With meals",
+   "On an empty stomach one hour before food",
+   "Once a week",
+   "Only when phosphate is above 10 mg/dL"
+  ],
+  "answer": 0,
+  "why_ar": "الـ phosphorus binders بتتاخد مع الأكل، والـ sevelamer بييجي أولاً.",
+  "why_en": "Phosphate binders are taken with meals, with sevelamer considered first.",
+  "page": 53
+ },
+ {
+  "id": "med-asthma-005",
+  "difficulty": "hard",
+  "q": "What is meant by the diurnal variation of asthma?",
+  "options": [
+   "Marked morning dipping of peak flow, which can tip the patient into a serious attack",
+   "A variation of more than 50% between the two lungs",
+   "Symptoms that occur only at night for 3 months",
+   "A rise in peak flow in the early morning"
+  ],
+  "answer": 0,
+  "why_ar": "الـ diurnal variation: نزول واضح في الـ peak flow الصبح، وممكن يقلب الحالة لهجمة شديدة حتى لو القراءات تانية طبيعية.",
+  "why_en": "Diurnal variation means a marked morning dip in peak flow that can tip the patient into a serious attack despite normal readings at other times.",
+  "page": 58
+ },
+ {
   "id": "med-ischemic-heart-disease-015",
   "difficulty": "medium",
   "q": "When is stress testing the right answer?",
@@ -929,6 +1259,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ stress test مكانه لما الحالة مش حادة والـ EKG والإنزيمات مش موضحين التشخيص.",
   "why_en": "Stress testing is used when the case is not acute and initial EKG and enzyme tests do not establish the diagnosis.",
   "page": 27
+ },
+ {
+  "id": "med-pneumonia-022",
+  "difficulty": "hard",
+  "q": "What in-hospital mortality does the book give for pneumonia?",
+  "options": [
+   "About 21%",
+   "About 50%",
+   "About 60%",
+   "About 2%"
+  ],
+  "answer": 0,
+  "why_ar": "الوفيات داخل المستشفى حوالي 21%.",
+  "why_en": "In-hospital mortality is about 21%.",
+  "page": 55
  },
  {
   "id": "med-rheumatic-fever-002",
@@ -1156,6 +1501,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 14
  },
  {
+  "id": "med-asthma-009",
+  "difficulty": "easy",
+  "q": "Why is a chest x-ray done during an acute asthma attack?",
+  "options": [
+   "To confirm the diagnosis of asthma",
+   "To measure the peak flow",
+   "To exclude infection or pneumothorax",
+   "To assess the response to steroids"
+  ],
+  "answer": 2,
+  "why_ar": "الأشعة في الهجمة الحادة لاستبعاد العدوى أو الـ pneumothorax.",
+  "why_en": "A chest x-ray in an acute attack excludes infection or pneumothorax.",
+  "page": 58
+ },
+ {
   "id": "med-acute-kidney-injury-015",
   "difficulty": "medium",
   "q": "How long does recovery from acute tubular necrosis usually take?",
@@ -1229,6 +1589,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "ألم الـ ischemia: dull، تحت القص، 15-30 دقيقة، مع المجهود، وبيمتد للفك أو الذراع الشمال.",
   "why_en": "Ischemic pain is dull, substernal, lasts 15-30 minutes, occurs on exertion and radiates to the jaw or left arm.",
   "page": 25
+ },
+ {
+  "id": "med-chronic-kidney-disease-016",
+  "difficulty": "medium",
+  "q": "Secondary hyperparathyroidism in CKD develops because of:",
+  "options": [
+   "Falling phosphate and rising calcium",
+   "Primary parathyroid adenoma",
+   "Rising phosphate, falling calcium and falling calcitriol",
+   "Rising calcium and rising calcitriol"
+  ],
+  "answer": 2,
+  "why_ar": "زيادة الفوسفات ونقص الكالسيوم والكالسيتريول بترفع الـ PTH، وده بيسبب renal osteodystrophy.",
+  "why_en": "Raised phosphate, low calcium and low calcitriol drive PTH up, causing renal osteodystrophy.",
+  "page": 53
  },
  {
   "id": "med-hypertension-027",
@@ -1411,6 +1786,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 50
  },
  {
+  "id": "med-asthma-019",
+  "difficulty": "medium",
+  "q": "How do leukotriene receptor antagonists such as montelukast act?",
+  "options": [
+   "They inhibit phosphodiesterase",
+   "They relax smooth muscle within minutes",
+   "They block the effects of cysteinyl leukotrienes in the airways",
+   "They are mast cell stabilisers"
+  ],
+  "answer": 2,
+  "why_ar": "الـ LTRA زي montelukast و zafirlukast بتمنع تأثير الـ cysteinyl leukotrienes في الشعب.",
+  "why_en": "Leukotriene receptor antagonists block the effects of cysteinyl leukotrienes in the airways.",
+  "page": 59
+ },
+ {
   "id": "med-rheumatic-fever-024",
   "difficulty": "hard",
   "q": "What salicylate dose does the book give for the anti-inflammatory treatment of acute rheumatic fever?",
@@ -1469,6 +1859,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "لو استخدمنا مدر بولي، نتشيك على الأملاح ووظائف الكلى بعد 2-4 أسابيع من البداية.",
   "why_en": "Electrolytes and renal function should be checked 2-4 weeks after starting a diuretic.",
   "page": 42
+ },
+ {
+  "id": "med-chronic-kidney-disease-006",
+  "difficulty": "hard",
+  "q": "Which CKD stage is the point at which preparation for renal replacement therapy begins?",
+  "options": [
+   "Stage 3, with a GFR of 45-59",
+   "Stage 4b, with a GFR of 15-29",
+   "Stage 5, with a GFR below 15",
+   "Stage 2, with a GFR of 60-89"
+  ],
+  "answer": 1,
+  "why_ar": "Stage 4b (GFR 15-29) هو اللي فيه بنجهز المريض للـ renal replacement therapy.",
+  "why_en": "Stage 4b, with a GFR of 15-29, is where preparation for renal replacement therapy starts.",
+  "page": 52
  },
  {
   "id": "med-hypertension-032",
@@ -1561,6 +1966,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 49
  },
  {
+  "id": "med-asthma-004",
+  "difficulty": "medium",
+  "q": "Which drugs are listed among the precipitants of an asthma attack?",
+  "options": [
+   "Antibiotics and antihistamines",
+   "NSAIDs and beta blockers",
+   "Oral iron and folic acid",
+   "Inhaled steroids and salbutamol"
+  ],
+  "answer": 1,
+  "why_ar": "من محفزات الربو: الهواء البارد، المجهود، الانفعال، المواد المسببة للحساسية، العدوى، التدخين والتلوث، الـ NSAIDs والـ beta blockers.",
+  "why_en": "Precipitants include cold air, exercise, emotion, allergens, infection, smoking, pollution, NSAIDs and beta blockers.",
+  "page": 58
+ },
+ {
   "id": "med-heart-failure-001",
   "difficulty": "medium",
   "q": "In the book's classification, high cardiac output heart failure means that cardiac output is:",
@@ -1619,6 +2039,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ definitive: 2 major، أو 1 major + 3 minor، أو 5 minor.",
   "why_en": "Definitive diagnosis is 2 major, or 1 major plus 3 minor, or 5 minor criteria.",
   "page": 14
+ },
+ {
+  "id": "med-chronic-kidney-disease-007",
+  "difficulty": "easy",
+  "q": "Albuminuria stage A2 corresponds to an albumin to creatinine ratio of:",
+  "options": [
+   "30 to 300 mg per gram",
+   "Above 1000 mg per gram",
+   "Below 30 mg per gram",
+   "Above 300 mg per gram"
+  ],
+  "answer": 0,
+  "why_ar": "A1 أقل من 30، A2 من 30 لـ 300، A3 أكثر من 300.",
+  "why_en": "A1 is below 30, A2 is 30-300 and A3 is above 300 mg per gram.",
+  "page": 52
  },
  {
   "id": "med-heart-failure-019",
@@ -1756,6 +2191,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 44
  },
  {
+  "id": "med-pneumonia-013",
+  "difficulty": "medium",
+  "q": "A CURB-65 score of 0 to 1 means the patient:",
+  "options": [
+   "Needs hospital admission",
+   "Needs intensive care",
+   "Can be treated with oral antibiotics at home",
+   "Has a mortality of 15-40%"
+  ],
+  "answer": 2,
+  "why_ar": "0-1: مضاد حيوي فموي وعلاج في البيت. 2: دخول المستشفى. 3 أو أكتر: حالة شديدة ووفيات 15-40% ونفكر في العناية.",
+  "why_en": "A score of 0-1 allows oral antibiotics and home treatment; 2 needs hospital therapy; 3 or more is severe with 15-40% mortality.",
+  "page": 57
+ },
+ {
   "id": "med-ischemic-heart-disease-034",
   "difficulty": "hard",
   "q": "A patient becomes hypotensive after an inferior myocardial infarction and the EKG shows changes in the right-sided leads. What is the treatment?",
@@ -1816,6 +2266,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 33
  },
  {
+  "id": "med-asthma-022",
+  "difficulty": "medium",
+  "q": "Which self-management measure does the book teach the patient with chronic asthma?",
+  "options": [
+   "Stopping the inhaler once symptoms settle",
+   "Measuring the pulse twice a day",
+   "Coming to hospital for every wheeze",
+   "Using a peak flow meter twice a day and adjusting medication according to symptoms or peak flow"
+  ],
+  "answer": 3,
+  "why_ar": "التعليم: قياس الـ peak flow مرتين يومياً، وتعديل الدواء حسب الأعراض أو القراءة، مع تعلم طريقة استخدام البخاخة.",
+  "why_en": "Patients learn to use a peak flow meter twice daily and adjust medication according to symptoms or peak flow readings.",
+  "page": 58
+ },
+ {
   "id": "med-infective-endocarditis-009",
   "difficulty": "medium",
   "q": "Which finding is classified among the vascular phenomena of endocarditis?",
@@ -1859,6 +2324,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ myoglobin بيرتفع من 1-4 ساعات، فهو الأول في الظهور.",
   "why_en": "Myoglobin rises as early as 1-4 hours after the start of chest pain.",
   "page": 27
+ },
+ {
+  "id": "med-asthma-007",
+  "difficulty": "medium",
+  "q": "Which findings indicate a severe asthma attack?",
+  "options": [
+   "Peak flow above 80% of predicted",
+   "Silent chest with bradycardia",
+   "Inability to complete sentences, pulse above 110, respiratory rate above 25 and peak flow 33-50% of predicted",
+   "Confusion and cyanosis"
+  ],
+  "answer": 2,
+  "why_ar": "الهجمة الشديدة: مش قادر يكمل جمل، نبض أكثر من 110، تنفس أكثر من 25، والـ PEF من 33 لـ 50% من المتوقع.",
+  "why_en": "A severe attack gives inability to complete sentences, pulse over 110, respiratory rate over 25 and peak flow at 33-50% of predicted.",
+  "page": 58
  },
  {
   "id": "med-hypertension-004",
@@ -1921,6 +2401,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 15
  },
  {
+  "id": "med-copd-002",
+  "difficulty": "medium",
+  "q": "Which features favour COPD rather than asthma?",
+  "options": [
+   "A strong family history of eczema",
+   "Wheeze that varies through the day",
+   "Age of onset in childhood, atopy and marked morning dipping of peak flow",
+   "Age of onset above 40, smoking or pollution, chronic dyspnea and minimal day-to-day FEV1 variation"
+  ],
+  "answer": 3,
+  "why_ar": "الـ COPD بيتفضل لو البداية بعد 40 سنة، مع تدخين أو تلوث، وضيق نفس مزمن، وبلغم، وتغير بسيط في الـ FEV1 من يوم ليوم.",
+  "why_en": "COPD is favoured by onset above 40 years, smoking or pollution, chronic dyspnea, sputum and minimal diurnal FEV1 variation.",
+  "page": 59
+ },
+ {
   "id": "med-hypertension-036",
   "difficulty": "hard",
   "q": "In resistant hypertension, which secondary cause is particularly common?",
@@ -1936,6 +2431,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 44
  },
  {
+  "id": "med-asthma-015",
+  "difficulty": "hard",
+  "q": "At the highest step of the asthma ladder, which drug is added to high-dose inhaled steroids?",
+  "options": [
+   "Oral antibiotics",
+   "Nebulised adrenaline",
+   "A second long-acting beta2 agonist",
+   "Regular oral prednisolone at the lowest possible dose, continuing high-dose inhaled steroids"
+  ],
+  "answer": 3,
+  "why_ar": "Step 5: بريدنيزولون فموي يومياً بأقل جرعة ممكنة مع الاستمرار على الكورتيزون الاستنشاقي بجرعة عالية.",
+  "why_en": "Step 5 adds regular oral prednisolone at the lowest possible dose while continuing high-dose inhaled steroids.",
+  "page": 59
+ },
+ {
   "id": "med-heart-failure-016",
   "difficulty": "hard",
   "q": "A patient is congested and has cold extremities with a low cardiac index. Which bedside profile is this and what does it need?",
@@ -1949,6 +2459,81 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ wet/cold محتاج diuretics + inotropes و/أو vasodilators في الـ CCU.",
   "why_en": "The wet and cold profile needs diuretics plus inotropes and/or vasodilators in the CCU.",
   "page": 19
+ },
+ {
+  "id": "med-asthma-020",
+  "difficulty": "medium",
+  "q": "Cromoglicate is classified as which type of asthma drug?",
+  "options": [
+   "It is an anti-IgE antibody",
+   "It is a mast cell stabiliser",
+   "It is an oral steroid",
+   "It is a long-acting bronchodilator"
+  ],
+  "answer": 1,
+  "why_ar": "الـ cromoglicate مثبت للخلايا البدينة (mast cell stabilizer).",
+  "why_en": "Cromoglicate is a mast cell stabiliser.",
+  "page": 59
+ },
+ {
+  "id": "med-chronic-kidney-disease-005",
+  "difficulty": "easy",
+  "q": "A GFR of 50 mL/min/1.73 m2 places the patient in which CKD stage, and what is the goal at that stage?",
+  "options": [
+   "Stage 4b, with preparation for renal replacement",
+   "Stage 1, with cardiovascular risk reduction",
+   "Stage 3, with evaluation and treatment of complications",
+   "Stage 2, with estimation of progression"
+  ],
+  "answer": 2,
+  "why_ar": "GFR من 45 لـ 59 = stage 3، والهدف تقييم وعلاج المضاعفات.",
+  "why_en": "A GFR of 45-59 is stage 3, where the goal is to evaluate and treat complications.",
+  "page": 52
+ },
+ {
+  "id": "med-asthma-011",
+  "difficulty": "medium",
+  "q": "In the BTS stepwise approach, when should treatment move from step 1 to step 2?",
+  "options": [
+   "When the peak flow falls below 80%",
+   "When the reliever is used more than once a day or there are night-time symptoms",
+   "Only if the patient is admitted to hospital",
+   "After 3 months of good control"
+  ],
+  "answer": 1,
+  "why_ar": "Step 1 موسع شعب قصير المفعول عند اللزوم، ولو بقى بيتاخد أكتر من مرة يومياً أو فيه أعراض ليلية نروح لـ step 2.",
+  "why_en": "Step 1 is an as-needed short-acting beta2 agonist, and step 2 starts when it is needed more than once daily or with night-time symptoms.",
+  "page": 59
+ },
+ {
+  "id": "med-pneumonia-021",
+  "difficulty": "medium",
+  "q": "A patient with pneumonia is not improving. What does the book advise repeating?",
+  "options": [
+   "Sputum culture every day",
+   "CRP and chest x-ray, to look for progression or complications",
+   "Nothing, just continue the same antibiotic",
+   "A bronchoscopy in every case"
+  ],
+  "answer": 1,
+  "why_ar": "لو المريض مش بيتحسن، نعيد الـ CRP والأشعة للبحث عن تطور أو مضاعفات.",
+  "why_en": "If the patient is not improving, CRP and the chest x-ray are repeated to look for progression or complications.",
+  "page": 57
+ },
+ {
+  "id": "med-chronic-kidney-disease-009",
+  "difficulty": "hard",
+  "q": "How does the nurse protect a patient's arm for a future dialysis fistula?",
+  "options": [
+   "Apply a tight bandage to the arm daily",
+   "Keep the arm immobilised at all times",
+   "Use only the subclavian route for access",
+   "Avoid blood draws, blood pressure measurements and intravenous lines in that arm"
+  ],
+  "answer": 3,
+  "why_ar": "لازم نحافظ على الذراع: ممنوع سحب دم أو قياس ضغط أو كانيولا فيها، ونتجنب الـ subclavian lines.",
+  "why_en": "Avoid blood draws, blood pressure measurements and IV lines in that arm, and avoid subclavian lines.",
+  "page": 52
  },
  {
   "id": "med-acute-kidney-injury-014",
@@ -1994,6 +2579,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في stage A الهدف للضغط أقل من 130/80.",
   "why_en": "In stage A the target blood pressure is below 130/80 mmHg.",
   "page": 21
+ },
+ {
+  "id": "med-chronic-kidney-disease-008",
+  "difficulty": "medium",
+  "q": "When does the book recommend referral to a nephrologist?",
+  "options": [
+   "Only when the potassium is raised",
+   "Only when dialysis is needed",
+   "When the GFR is below 30 or there is proteinuria",
+   "At every stage of CKD"
+  ],
+  "answer": 2,
+  "why_ar": "التحويل لطبيب الكلى لما الـ GFR يقل عن 30 أو يكون فيه proteinuria، مع التخطيط للـ access.",
+  "why_en": "Nephrology referral is advised when GFR falls below 30 or with proteinuria, along with access planning.",
+  "page": 52
  },
  {
   "id": "med-ischemic-heart-disease-008",
@@ -2056,6 +2656,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 26
  },
  {
+  "id": "med-chronic-kidney-disease-011",
+  "difficulty": "hard",
+  "q": "After starting an ACE inhibitor or ARB in CKD, when are creatinine and potassium checked and when is the drug stopped?",
+  "options": [
+   "After 6 months, stopping if creatinine doubles",
+   "After 1-2 weeks, stopping if creatinine rises 30% or potassium exceeds 5.4",
+   "Never, the drug is continued regardless",
+   "Only when the patient becomes symptomatic"
+  ],
+  "answer": 1,
+  "why_ar": "في العيادة الخارجية: كرياتينين وبوتاسيوم بعد 1-2 أسبوع، ونوقف لو الكرياتينين زاد 30% أو البوتاسيوم أكثر من 5.4.",
+  "why_en": "Creatinine and potassium are checked 1-2 weeks after starting, stopping if creatinine rises 30% or potassium exceeds 5.4.",
+  "page": 53
+ },
+ {
+  "id": "med-asthma-006",
+  "difficulty": "easy",
+  "q": "Which finding supports a diagnosis of asthma?",
+  "options": [
+   "A raised white cell count with fever",
+   "Bilateral basal crackles",
+   "Unexplained low FEV1 or peak expiratory flow with widespread wheeze on auscultation",
+   "A raised serum potassium"
+  ],
+  "answer": 2,
+  "why_ar": "من علامات الربو: صفير منتشر بالسمع، وانخفاض غير مفسر في الـ FEV1 أو الـ PEF، و eosinophilia في الدم.",
+  "why_en": "Widespread wheeze with an unexplained low FEV1 or peak flow supports asthma, as does unexplained blood eosinophilia.",
+  "page": 58
+ },
+ {
   "id": "med-rheumatic-fever-016",
   "difficulty": "hard",
   "q": "A child presents with chorea only, and serology for antecedent streptococcal infection is negative. Which antibody is most likely to be positive?",
@@ -2069,6 +2699,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ anti-DNase B هو الأطول بقاءً، فبيبقى إيجابي في حالات الـ chorea اللي بتيجي متأخرة.",
   "why_en": "Anti-DNase B is the longest lasting antibody, so it is the one most likely positive in chorea.",
   "page": 5
+ },
+ {
+  "id": "med-asthma-017",
+  "difficulty": "medium",
+  "q": "Why are corticosteroids given by inhalation in chronic asthma?",
+  "options": [
+   "Because they act faster by inhalation",
+   "To avoid the need for a reliever",
+   "To minimise systemic effects",
+   "Because oral steroids do not work"
+  ],
+  "answer": 2,
+  "why_ar": "الكورتيزون الاستنشاقي بيقلل الآثار الجانبية الجهازية، أما الفموي فبيستخدم في الهجمات الحادة.",
+  "why_en": "Inhaled steroids minimise systemic effects, while oral steroids are used acutely.",
+  "page": 59
+ },
+ {
+  "id": "med-asthma-010",
+  "difficulty": "medium",
+  "q": "Which test is used to identify the allergens that trigger asthma?",
+  "options": [
+   "Serum ACE level",
+   "Bronchoalveolar lavage",
+   "Sputum culture",
+   "Skin-prick tests"
+  ],
+  "answer": 3,
+  "why_ar": "الـ skin-prick tests بتساعد في تحديد المواد المسببة للحساسية، و histamine أو methacholine challenge للتشخيص.",
+  "why_en": "Skin-prick tests help identify allergens, and histamine or methacholine challenge supports the diagnosis.",
+  "page": 58
  },
  {
   "id": "med-heart-failure-020",
@@ -2116,6 +2776,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 41
  },
  {
+  "id": "med-chronic-kidney-disease-014",
+  "difficulty": "hard",
+  "q": "What transferrin saturation is aimed for when iron is given for the anemia of CKD?",
+  "options": [
+   "Above 20%",
+   "Above 50%",
+   "No target is needed",
+   "Between 5% and 10%"
+  ],
+  "answer": 0,
+  "why_ar": "الحديد بيتعطى للحفاظ على transferrin saturation أعلى من 20%، وغالباً IV في مرضى الغسيل.",
+  "why_en": "Iron supplementation aims to keep transferrin saturation above 20%, often given intravenously in dialysis patients.",
+  "page": 53
+ },
+ {
+  "id": "med-pneumonia-017",
+  "difficulty": "hard",
+  "q": "Which regimen does the book give for severe pneumonia with a CURB-65 above 3?",
+  "options": [
+   "Intravenous co-amoxiclav or a cephalosporin plus intravenous clarithromycin",
+   "Oral amoxicillin alone",
+   "A single dose of benzathine penicillin",
+   "Oral doxycycline alone"
+  ],
+  "answer": 0,
+  "why_ar": "الحالات الشديدة: co-amoxiclav وريدياً أو cephalosporin، مع clarithromycin وريدياً، لمدة 7 أيام.",
+  "why_en": "Severe cases get IV co-amoxiclav or a cephalosporin plus IV clarithromycin for 7 days.",
+  "page": 57
+ },
+ {
   "id": "med-ischemic-heart-disease-010",
   "difficulty": "easy",
   "q": "What is always the best initial diagnostic test for ischemic-type chest pain?",
@@ -2129,6 +2819,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ EKG هو أفضل اختبار أولي لألم الصدر الإقفاري.",
   "why_en": "An EKG is always the best initial diagnostic test for ischemic-type pain.",
   "page": 26
+ },
+ {
+  "id": "med-chronic-kidney-disease-010",
+  "difficulty": "easy",
+  "q": "Which vaccinations does the book recommend in chronic kidney disease?",
+  "options": [
+   "Influenza, pneumococcal and hepatitis B",
+   "No vaccines are recommended",
+   "Hepatitis A and yellow fever",
+   "BCG and tetanus only"
+  ],
+  "answer": 0,
+  "why_ar": "التطعيمات في الـ CKD: الإنفلونزا، الالتهاب الرئوي، والكبد الوبائي B.",
+  "why_en": "Influenza, pneumococcal and hepatitis B vaccines are recommended.",
+  "page": 52
+ },
+ {
+  "id": "med-chronic-kidney-disease-021",
+  "difficulty": "hard",
+  "q": "If anticoagulation is needed in end-stage renal disease, which anticoagulant does the book prefer?",
+  "options": [
+   "Dabigatran first",
+   "Unfractionated heparin by mouth",
+   "Warfarin in every patient",
+   "Apixaban, then rivaroxaban, then dabigatran"
+  ],
+  "answer": 3,
+  "why_ar": "في الـ ESRD خطر النزيف أعلى، فلو استخدمنا DOAC: apixaban أفضل من rivaroxaban، ودابيجاتران الأخير بسبب clearance الكلوي.",
+  "why_en": "In ESRD apixaban is preferred over rivaroxaban, with dabigatran last because of renal clearance.",
+  "page": 53
  },
  {
   "id": "med-infective-endocarditis-002",
@@ -2161,6 +2881,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 15
  },
  {
+  "id": "med-chronic-kidney-disease-019",
+  "difficulty": "hard",
+  "q": "What is the action of cinacalcet in CKD?",
+  "options": [
+   "It binds phosphate in the gut",
+   "It replaces vitamin D",
+   "It suppresses the bone marrow",
+   "It is a parathyroid calcium-sensing receptor agonist used when PTH stays high"
+  ],
+  "answer": 3,
+  "why_ar": "الـ cinacalcet ناهض لمستقبل الكالسيوم في الغدة الجار درقية، وبيستخدم لو الـ PTH فضل عالي رغم الـ binders والفيتامين د.",
+  "why_en": "Cinacalcet is a parathyroid calcium-sensing receptor agonist used when PTH remains high despite binders and vitamin D.",
+  "page": 53
+ },
+ {
   "id": "med-ischemic-heart-disease-039",
   "difficulty": "medium",
   "q": "Which two drugs are routinely indicated in chronic stable angina because they lower mortality?",
@@ -2191,6 +2926,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 50
  },
  {
+  "id": "med-chronic-kidney-disease-013",
+  "difficulty": "medium",
+  "q": "What haemoglobin target does the book give for the anemia of chronic kidney disease?",
+  "options": [
+   "13 to 14 g/dL",
+   "10 to 11.5 g/dL",
+   "As high as possible",
+   "7 to 8 g/dL"
+  ],
+  "answer": 1,
+  "why_ar": "هدف الهيموجلوبين 10-11.5 جم/دل، والنتائج بتسوء لو الهدف أعلى.",
+  "why_en": "The target haemoglobin is 10-11.5 g/dL, and higher targets give worse outcomes.",
+  "page": 53
+ },
+ {
   "id": "med-urinalysis-proteinuria-024",
   "difficulty": "medium",
   "q": "Which urine osmolality suggests complete diabetes insipidus during the workup?",
@@ -2204,6 +2954,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ Uosm أقل من 300 = complete DI، ومن 300 لـ 600 = partial.",
   "why_en": "A urine osmolality below 300 indicates complete diabetes insipidus, while 300 to 600 indicates partial.",
   "page": 49
+ },
+ {
+  "id": "med-copd-001",
+  "difficulty": "easy",
+  "q": "Which spirometry values define the airflow obstruction of COPD?",
+  "options": [
+   "FEV1 above 80% with FEV1/FVC above 0.8",
+   "FEV1 below 80% of predicted with FEV1/FVC below 0.7",
+   "A reduced FVC with a normal FEV1/FVC ratio",
+   "FEV1/FVC between 0.7 and 0.8 with full reversibility"
+  ],
+  "answer": 1,
+  "why_ar": "الـ COPD: انسداد مزمن في الشعب بـ FEV1 أقل من 80% من المتوقع و FEV1/FVC أقل من 0.7، مع قابلية ضعيفة أو معدومة للتحسن.",
+  "why_en": "COPD shows FEV1 below 80% predicted and FEV1/FVC below 0.7, with little or no reversibility.",
+  "page": 59
  },
  {
   "id": "med-hypertension-021",
@@ -2234,6 +2999,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "دواعي الغسيل في التسمم: ميثانول، إيثيلين جليكول، ميتفورمين، ليثيوم، فالبروات، ساليسيلات، باربيتورات، ثيوفيلين، ثاليوم.",
   "why_en": "Dialysis is indicated for methanol, ethylene glycol, metformin, lithium, valproic acid, salicylates, barbiturates, theophylline and thallium.",
   "page": 51
+ },
+ {
+  "id": "med-pneumonia-012",
+  "difficulty": "medium",
+  "q": "A patient with pneumonia has a blood pressure of 85/58 mmHg. How does this affect the CURB-65 score?",
+  "options": [
+   "It scores one point, because systolic is below 90 and diastolic is 60 or less",
+   "It scores no point",
+   "It scores two points",
+   "It is ignored in the score"
+  ],
+  "answer": 0,
+  "why_ar": "ضغط انقباضي أقل من 90 أو انبساطي 60 أو أقل بياخد نقطة.",
+  "why_en": "A systolic below 90 or a diastolic of 60 mmHg or less scores a point.",
+  "page": 57
  },
  {
   "id": "med-hypertension-028",
@@ -2386,6 +3166,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 3
  },
  {
+  "id": "med-asthma-003",
+  "difficulty": "medium",
+  "q": "Which cells degranulate to release the inflammatory mediators in asthma?",
+  "options": [
+   "Mast cells and basophils",
+   "Neutrophils and eosinophils",
+   "Platelets",
+   "Alveolar macrophages only"
+  ],
+  "answer": 0,
+  "why_ar": "تورم الغشاء المخاطي بيحصل من تحلل حبيبات الـ mast cells والـ basophils وإطلاق الوسائط الالتهابية.",
+  "why_en": "Mucosal swelling comes from mast cell and basophil degranulation with release of inflammatory mediators.",
+  "page": 57
+ },
+ {
   "id": "med-hypertension-020",
   "difficulty": "medium",
   "q": "A hypertensive patient snores heavily and is sleepy during the day. Which investigation do you arrange?",
@@ -2476,6 +3271,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 14
  },
  {
+  "id": "med-chronic-kidney-disease-017",
+  "difficulty": "hard",
+  "q": "Which target PTH range does the book give for a patient in CKD stage 5?",
+  "options": [
+   "70 to 110 pg/mL",
+   "150 to 600 pg/mL",
+   "Below 20 pg/mL",
+   "35 to 70 pg/mL"
+  ],
+  "answer": 1,
+  "why_ar": "أهداف الـ PTH: stage 3 من 35 لـ 70، stage 4 من 70 لـ 110، stage 5 من 150 لـ 600.",
+  "why_en": "The PTH targets are 35-70 in stage 3, 70-110 in stage 4 and 150-600 pg/mL in stage 5.",
+  "page": 53
+ },
+ {
   "id": "med-urinalysis-proteinuria-016",
   "difficulty": "medium",
   "q": "Oliguria in an adult is defined as a urine output of less than:",
@@ -2549,6 +3359,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ microscopic hematuria: 2 كريات حمراء أو أكتر في الـ high-power field في الرواسب.",
   "why_en": "Microscopic hematuria is two or more red blood cells per high-power field in the urinary sediment.",
   "page": 47
+ },
+ {
+  "id": "med-pneumonia-016",
+  "difficulty": "medium",
+  "q": "Which antibiotic regimen does the book give for mild pneumonia with a CURB-65 of 0 to 1?",
+  "options": [
+   "Oral amoxicillin 500 mg to 1 g every 8 hours, or clarithromycin, or doxycycline",
+   "Vancomycin and gentamicin",
+   "Metronidazole alone",
+   "Intravenous co-amoxiclav with clarithromycin"
+  ],
+  "answer": 0,
+  "why_ar": "الحالات الخفيفة: أموكسيسيلين فموي، أو كلاريثرومايسين، أو دوكسيسيكلين، ويتكمل 5 أيام بعد ما الحرارة ترجع طبيعية.",
+  "why_en": "Mild cases get oral amoxicillin, or clarithromycin, or doxycycline, continued for five days after the temperature returns to normal.",
+  "page": 57
  },
  {
   "id": "med-heart-failure-025",
@@ -2626,6 +3451,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 18
  },
  {
+  "id": "med-copd-014",
+  "difficulty": "medium",
+  "q": "Which long-acting bronchodilators are named for chronic stable COPD?",
+  "options": [
+   "Oral prednisolone and theophylline",
+   "A long-acting beta2 agonist and a long-acting muscarinic antagonist",
+   "Nebulised adrenaline and aminophylline",
+   "Salbutamol and ipratropium as regular treatment"
+  ],
+  "answer": 1,
+  "why_ar": "العلاج المستقر بيشمل LABA و LAMA، وممكن يتجمعوا مع الكورتيزون الاستنشاقي.",
+  "why_en": "Chronic stable COPD treatment includes a long-acting beta2 agonist and a long-acting muscarinic antagonist.",
+  "page": 60
+ },
+ {
   "id": "med-infective-endocarditis-001",
   "difficulty": "easy",
   "q": "Infective endocarditis is defined as infection of which structure?",
@@ -2656,6 +3496,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 49
  },
  {
+  "id": "med-copd-009",
+  "difficulty": "easy",
+  "q": "Which blood gas picture is expected in COPD?",
+  "options": [
+   "A normal PaO2 with a raised bicarbonate only",
+   "A low PaO2, sometimes with hypercapnia",
+   "A high PaO2 with a raised pH",
+   "A high PaO2 with a low PaCO2"
+  ],
+  "answer": 1,
+  "why_ar": "الـ ABG في الـ COPD: نقص الأكسجين، وممكن معاه ارتفاع ثاني أكسيد الكربون.",
+  "why_en": "The ABG shows a low PaO2, sometimes with hypercapnia.",
+  "page": 60
+ },
+ {
+  "id": "med-copd-007",
+  "difficulty": "medium",
+  "q": "COPD carries a higher risk of which tumour?",
+  "options": [
+   "Thyroid carcinoma",
+   "Mesothelioma only",
+   "Laryngeal polyp",
+   "Lung carcinoma"
+  ],
+  "answer": 3,
+  "why_ar": "سرطان الرئة مذكور من مضاعفات الـ COPD.",
+  "why_en": "Lung carcinoma is listed among the complications of COPD.",
+  "page": 60
+ },
+ {
   "id": "med-heart-failure-014",
   "difficulty": "hard",
   "q": "In the bedside assessment of hemodynamic profile, a narrow pulse pressure is defined as:",
@@ -2669,6 +3539,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ narrow pulse pressure يعني أقل من 25% من الـ systolic، وده من علامات ضعف الـ peripheral perfusion.",
   "why_en": "A narrow pulse pressure is under 25% of systolic pressure, a marker of inadequate peripheral perfusion.",
   "page": 19
+ },
+ {
+  "id": "med-pneumonia-003",
+  "difficulty": "medium",
+  "q": "Which patients are at risk of aspiration pneumonia with oropharyngeal anaerobes?",
+  "options": [
+   "Those with a raised eosinophil count",
+   "Those with asthma and eczema",
+   "Those with stroke, myasthenia, bulbar palsies, loss of consciousness or oesophageal disease",
+   "Those on inhaled steroids"
+  ],
+  "answer": 2,
+  "why_ar": "الـ aspiration بيحصل في أمراض الأعصاب اللي بتأثر على البلع، أو فقدان الوعي، أو أمراض المريء، أو سوء نظافة الأسنان.",
+  "why_en": "Aspiration risk comes from stroke, myasthenia, bulbar palsies, loss of consciousness, oesophageal disease and poor dental hygiene.",
+  "page": 56
  },
  {
   "id": "med-hypertension-017",
@@ -2701,6 +3586,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 51
  },
  {
+  "id": "med-asthma-018",
+  "difficulty": "hard",
+  "q": "What is the mechanism of aminophylline in asthma?",
+  "options": [
+   "It blocks cysteinyl leukotrienes",
+   "It is a monoclonal antibody against IgE",
+   "It inhibits phosphodiesterase after being metabolised to theophylline",
+   "It stabilises mast cells"
+  ],
+  "answer": 2,
+  "why_ar": "الأمينوفيلين بيتحول لثيوفيلين وبيثبط الـ phosphodiesterase.",
+  "why_en": "Aminophylline is metabolised to theophylline and acts by inhibiting phosphodiesterase.",
+  "page": 59
+ },
+ {
   "id": "med-acute-kidney-injury-010",
   "difficulty": "easy",
   "q": "What is the first imaging step in AKI, and what does it look for?",
@@ -2729,6 +3629,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "بعد ساعات الفيبرين بيتثبت بـ factor XIII، والـ plasmin مش قادر يقطعه، فالفايدة بتقل مع الوقت.",
   "why_en": "After several hours factor XIII stabilises the fibrin clot and plasmin can no longer cleave it.",
   "page": 30
+ },
+ {
+  "id": "med-copd-003",
+  "difficulty": "hard",
+  "q": "What does the book say about the prognosis of chronic bronchitis if lung function is normal?",
+  "options": [
+   "Mortality is doubled regardless of lung function",
+   "It always progresses to emphysema",
+   "Lung function cannot be normal in chronic bronchitis",
+   "Symptoms improve if smoking stops and there is no excess mortality when lung function is normal"
+  ],
+  "answer": 3,
+  "why_ar": "الأعراض بتتحسن لو المريض بطل تدخين، ومفيش زيادة في الوفيات لو وظائف الرئة طبيعية.",
+  "why_en": "Symptoms improve with smoking cessation, and there is no excess mortality when lung function is normal.",
+  "page": 60
+ },
+ {
+  "id": "med-asthma-021",
+  "difficulty": "hard",
+  "q": "Why is a long-acting beta2 agonist best taken together with an inhaled steroid?",
+  "options": [
+   "It helps nocturnal symptoms and morning dips, and the combination gives better control",
+   "It prevents the steroid from being absorbed",
+   "It shortens the action of the steroid",
+   "It reduces the steroid dose needed to zero"
+  ],
+  "answer": 0,
+  "why_ar": "الـ LABA بيساعد في الأعراض الليلية والنزول الصباحي، وأفضل استخدام مع الكورتيزون الاستنشاقي.",
+  "why_en": "A long-acting beta2 agonist helps nocturnal symptoms and morning dips and is best taken with an inhaled corticosteroid.",
+  "page": 59
  },
  {
   "id": "med-acute-kidney-injury-019",
@@ -2776,6 +3706,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 19
  },
  {
+  "id": "med-pneumonia-002",
+  "difficulty": "medium",
+  "q": "What proportion of community-acquired pneumonia is viral?",
+  "options": [
+   "About 50%",
+   "Less than 1%",
+   "Up to 60%",
+   "Up to 15%"
+  ],
+  "answer": 3,
+  "why_ar": "الفيروسات مسؤولة عن حوالي 15% من حالات الـ CAP.",
+  "why_en": "Viruses account for up to 15% of community-acquired pneumonia.",
+  "page": 56
+ },
+ {
   "id": "med-infective-endocarditis-008",
   "difficulty": "medium",
   "q": "Which symptom appears most frequently in infective endocarditis?",
@@ -2821,6 +3766,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 48
  },
  {
+  "id": "med-copd-011",
+  "difficulty": "easy",
+  "q": "Which drugs are used for oedema in chronic stable COPD?",
+  "options": [
+   "Diuretics",
+   "Inhaled steroids",
+   "Mucolytics",
+   "Antibiotics"
+  ],
+  "answer": 0,
+  "why_ar": "في الـ COPD المستقر: الإقلاع عن التدخين، mucolytics، ومدرات البول للـ oedema، مع التطعيمات والأكسجين المنزلي.",
+  "why_en": "In chronic stable COPD, oedema is treated with diuretics, alongside smoking cessation, mucolytics, vaccines and long-term oxygen.",
+  "page": 60
+ },
+ {
+  "id": "med-copd-005",
+  "difficulty": "medium",
+  "q": "Which sign is listed in the clinical picture of COPD?",
+  "options": [
+   "Use of accessory muscles with hyperinflation and quiet breath sounds over bullae",
+   "A raised jugular venous pressure with a loud S3",
+   "Bilateral basal crackles with fever",
+   "A displaced apex beat to the left"
+  ],
+  "answer": 0,
+  "why_ar": "علامات الـ COPD: تسرع تنفس، استخدام عضلات مساعدة، فرط انتفاخ، قرع رنان، وأصوات تنفس خافتة فوق الـ bullae.",
+  "why_en": "COPD shows tachypnea, accessory muscle use, hyperinflation, a resonant percussion note and quiet breath sounds over bullae.",
+  "page": 60
+ },
+ {
+  "id": "med-pneumonia-020",
+  "difficulty": "hard",
+  "q": "Which complication of pneumonia is described as cholestatic?",
+  "options": [
+   "Jaundice",
+   "Empyema",
+   "Lung abscess",
+   "Pericarditis"
+  ],
+  "answer": 0,
+  "why_ar": "من مضاعفات الـ pneumonia: انصباب بلوري، empyema، خراج رئة، فشل تنفسي، تسمم دم، خراج مخ، pericarditis، myocarditis، و cholestatic jaundice.",
+  "why_en": "Cholestatic jaundice is listed among the complications, with effusion, empyema, abscess, respiratory failure, septicaemia, brain abscess, pericarditis and myocarditis.",
+  "page": 57
+ },
+ {
   "id": "med-acute-kidney-injury-005",
   "difficulty": "easy",
   "q": "Why can glomerular filtration rate not be estimated from creatinine during AKI?",
@@ -2834,6 +3824,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "معادلات تقدير الـ GFR محتاجة حالة ثابتة (steady state)، والـ AKI مش ثابتة فمينفعش نستخدمها.",
   "why_en": "GFR estimation requires a steady state, and creatinine is changing in AKI.",
   "page": 50
+ },
+ {
+  "id": "med-copd-008",
+  "difficulty": "hard",
+  "q": "What does the ECG show in COPD with cor pulmonale?",
+  "options": [
+   "Right atrial and right ventricular hypertrophy",
+   "A short PR interval",
+   "ST elevation in the inferior leads",
+   "Left ventricular hypertrophy with strain"
+  ],
+  "answer": 0,
+  "why_ar": "الـ ECG في الـ cor pulmonale بيبين hypertrophy للأذين والبطين الأيمن.",
+  "why_en": "The ECG shows right atrial and right ventricular hypertrophy.",
+  "page": 60
  },
  {
   "id": "med-hypertension-014",
@@ -2926,6 +3931,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 49
  },
  {
+  "id": "med-asthma-008",
+  "difficulty": "hard",
+  "q": "A patient in an asthma attack now has a silent chest, is becoming confused and the pulse is slowing. What does this mean?",
+  "options": [
+   "A severe but stable attack",
+   "A life-threatening attack",
+   "A mild attack that is settling",
+   "Anxiety without airway narrowing"
+  ],
+  "answer": 1,
+  "why_ar": "الهجمة المهددة للحياة: صدر صامت، تشوش، إجهاد، زرقة، وبطء نبض.",
+  "why_en": "A life-threatening attack gives a silent chest, confusion, exhaustion, cyanosis and bradycardia.",
+  "page": 58
+ },
+ {
+  "id": "med-chronic-kidney-disease-020",
+  "difficulty": "hard",
+  "q": "Calciphylaxis in end-stage renal disease is caused by:",
+  "options": [
+   "Cholesterol emboli",
+   "Heparin-induced thrombocytopenia",
+   "Calcification of the media of dermal small and medium vessels, causing skin necrosis",
+   "Bacterial infection of the skin"
+  ],
+  "answer": 2,
+  "why_ar": "الـ calciphylaxis: تكلس جدار الأوعية الصغيرة والمتوسطة في الجلد والدهن تحت الجلد، فيحصل نقص تروية وتنكرز مؤلم.",
+  "why_en": "Calciphylaxis is calcification of the media of dermal small and medium vessels and subcutaneous fat, causing ischemia and skin necrosis.",
+  "page": 53
+ },
+ {
   "id": "med-ischemic-heart-disease-009",
   "difficulty": "medium",
   "q": "An S4 gallop is heard:",
@@ -2939,6 +3974,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ S4 هو صوت انقباض الأذين في بطين متيبس، وبيتسمع قبل S1، وبيحصل مع أي LV hypertrophy.",
   "why_en": "S4 is atrial systole into a stiff ventricle, heard just before S1, and occurs with any left ventricular hypertrophy.",
   "page": 26
+ },
+ {
+  "id": "med-pneumonia-011",
+  "difficulty": "medium",
+  "q": "Which respiratory rate scores a point in CURB-65?",
+  "options": [
+   "25 per minute or more",
+   "30 per minute or more",
+   "12 per minute or more",
+   "20 per minute or more"
+  ],
+  "answer": 1,
+  "why_ar": "معدل التنفس 30/دقيقة أو أكتر بياخد نقطة.",
+  "why_en": "A respiratory rate of 30 per minute or more scores a point.",
+  "page": 57
  },
  {
   "id": "med-hypertension-023",
@@ -2971,6 +4021,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 48
  },
  {
+  "id": "med-pneumonia-014",
+  "difficulty": "medium",
+  "q": "A CURB-65 score of 2 means the patient should be:",
+  "options": [
+   "Admitted to intensive care",
+   "Treated at home with oral antibiotics",
+   "Discharged without treatment",
+   "Treated in hospital"
+  ],
+  "answer": 3,
+  "why_ar": "الدرجة 2 معناها علاج داخل المستشفى.",
+  "why_en": "A score of 2 means hospital therapy.",
+  "page": 57
+ },
+ {
+  "id": "med-copd-004",
+  "difficulty": "easy",
+  "q": "Emphysema is defined histologically as:",
+  "options": [
+   "Chronic cough with sputum for 3 months of 2 successive years",
+   "Thickening of the bronchial wall with scarring",
+   "Enlarged air spaces distal to the terminal bronchioles with destruction of alveolar walls",
+   "Reversible narrowing of the bronchi"
+  ],
+  "answer": 2,
+  "why_ar": "الـ emphysema تعريف نسيجي: اتساع المسافات الهوائية بعد الـ terminal bronchioles مع تدمير الجدران السنخية.",
+  "why_en": "Emphysema is defined histologically as enlarged air spaces distal to the terminal bronchioles with destruction of alveolar walls.",
+  "page": 60
+ },
+ {
+  "id": "med-pneumonia-008",
+  "difficulty": "easy",
+  "q": "Which urine tests help identify the organism in pneumonia?",
+  "options": [
+   "Urine culture and sensitivity only",
+   "Urine cytology",
+   "Legionella and pneumococcal urinary antigens",
+   "Urine metanephrines"
+  ],
+  "answer": 2,
+  "why_ar": "بنشيك على الـ Legionella والـ pneumococcal urinary antigens في البول.",
+  "why_en": "The urine is checked for Legionella and pneumococcal antigens.",
+  "page": 56
+ },
+ {
   "id": "med-ischemic-heart-disease-019",
   "difficulty": "hard",
   "q": "How does the myocardium take up thallium during a nuclear stress test?",
@@ -2999,6 +4094,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ cystoscopy لاستبعاد أورام المثانة، خصوصاً لو السن 35 سنة أو أكتر.",
   "why_en": "Cystoscopy is used to exclude bladder neoplasia, especially at 35 years or older.",
   "page": 47
+ },
+ {
+  "id": "med-copd-010",
+  "difficulty": "hard",
+  "q": "Which CT findings are described in COPD?",
+  "options": [
+   "Ground glass opacities only",
+   "Bronchial wall thickening, scarring and air space enlargement",
+   "Pleural plaques and calcification",
+   "Cavitation with an air-fluid level"
+  ],
+  "answer": 1,
+  "why_ar": "الـ CT بيبين تسمك جدار الشعب، تليف، واتساع المسافات الهوائية.",
+  "why_en": "CT shows bronchial wall thickening, scarring and air space enlargement.",
+  "page": 60
  },
  {
   "id": "med-ischemic-heart-disease-005",
@@ -3059,6 +4169,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الحمى في الـ minor criteria لازم تكون أعلى من 38 درجة مئوية.",
   "why_en": "Fever is listed as a minor criterion when it is above 38.0 degrees Celsius.",
   "page": 14
+ },
+ {
+  "id": "med-chronic-kidney-disease-015",
+  "difficulty": "hard",
+  "q": "How is uremic bleeding treated in chronic kidney disease?",
+  "options": [
+   "Vitamin K by mouth",
+   "Desmopressin 0.3 micrograms per kg intravenously or 3 micrograms per kg intranasally",
+   "Platelet transfusion in every case",
+   "Heparin infusion"
+  ],
+  "answer": 1,
+  "why_ar": "النزيف اليوريمي بيتعالج بالـ desmopressin (dDAVP) وريدياً أو بالأنف.",
+  "why_en": "Uremic bleeding is treated with desmopressin, 0.3 micrograms per kg intravenously or 3 micrograms per kg intranasally.",
+  "page": 53
  },
  {
   "id": "med-rheumatic-fever-030",
@@ -3151,6 +4276,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 30
  },
  {
+  "id": "med-pneumonia-009",
+  "difficulty": "easy",
+  "q": "In the CURB-65 score, the C stands for:",
+  "options": [
+   "Cough",
+   "Confusion, with an abbreviated mental test of 8 or less",
+   "Creatinine above normal",
+   "Cyanosis"
+  ],
+  "answer": 1,
+  "why_ar": "C في CURB-65 = Confusion (اختبار ذهني مختصر 8 أو أقل).",
+  "why_en": "C stands for confusion, an abbreviated mental test score of 8 or less.",
+  "page": 57
+ },
+ {
   "id": "med-heart-failure-027",
   "difficulty": "hard",
   "q": "When does the book recommend an implantable cardioverter defibrillator in stage B?",
@@ -3211,6 +4351,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 4
  },
  {
+  "id": "med-pneumonia-015",
+  "difficulty": "hard",
+  "q": "A CURB-65 score of 3 or more carries a mortality of:",
+  "options": [
+   "50% to 70%",
+   "15% to 40%, and intensive care should be considered",
+   "Exactly 5%",
+   "Less than 1%"
+  ],
+  "answer": 1,
+  "why_ar": "3 أو أكتر = pneumonia شديد، والوفيات 15-40%، والكتاب بيقول نفكر في الـ ITU.",
+  "why_en": "Three or more indicates severe pneumonia with 15-40% mortality and consideration of intensive care.",
+  "page": 57
+ },
+ {
+  "id": "med-pneumonia-007",
+  "difficulty": "medium",
+  "q": "When should arterial blood gases be taken in pneumonia?",
+  "options": [
+   "When the oxygen saturation is below 92% or the pneumonia is severe",
+   "In every patient with a cough",
+   "Only if the chest x-ray is normal",
+   "Only after 48 hours of antibiotics"
+  ],
+  "answer": 0,
+  "why_ar": "الـ ABG بتتعمل لو الـ saturation أقل من 92% أو الحالة شديدة.",
+  "why_en": "ABGs are taken when saturation is below 92% or the pneumonia is severe.",
+  "page": 56
+ },
+ {
   "id": "med-rheumatic-fever-020",
   "difficulty": "hard",
   "q": "About what percentage of patients with acute rheumatic fever mount an ASO response?",
@@ -3239,5 +4409,20 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الكتاب بيقول إن السكري هو أسوأ وأخطر عامل خطر واحد للـ CAD.",
   "why_en": "The book calls diabetes the single worst or most dangerous factor for CAD.",
   "page": 24
+ },
+ {
+  "id": "med-copd-012",
+  "difficulty": "hard",
+  "q": "Which combination inhaler is used in COPD according to the book?",
+  "options": [
+   "A short-acting beta2 agonist with an antibiotic",
+   "An inhaled steroid with oral theophylline",
+   "A mucolytic with a diuretic",
+   "A long-acting beta2 agonist plus an inhaled corticosteroid, and a long-acting muscarinic antagonist plus a LABA/ICS combination"
+  ],
+  "answer": 3,
+  "why_ar": "من خيارات العلاج: LABA + ICS في بخاخة واحدة، و LAMA + LABA/ICS في بخاخة مركبة.",
+  "why_en": "Treatment options include a LABA plus inhaled corticosteroid inhaler and a LAMA plus LABA/ICS combination inhaler.",
+  "page": 60
  }
 ];

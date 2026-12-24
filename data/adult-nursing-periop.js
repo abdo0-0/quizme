@@ -659,5 +659,15 @@ window.QBANK["adult-nursing-periop"] = [
     why_ar: "الـ evisceration هو خروج الأعضاء من الجرح.",
     why_en: "Evisceration is protrusion of organs through the wound.",
     page: 30
+  },
+  {
+    id: "adult-nursing-periop-067",
+    difficulty: "medium",
+    q: "Which expected outcome is listed for the patient after surgery?",
+    options: ["Wound drainage that increases every shift", "A dry cough with a temperature of 38 degrees Celsius", "A urinary output of 10 ml per hour", "Breathes easily with clear lung sounds, stable vital signs and adequate pain control"],
+    answer: 3,
+    why_ar: "من النتائج المتوقعة: تنفس مريح وأصوات رئة صافية وعلامات حيوية مستقرة وتحكم كافٍ في الألم.",
+    why_en: "Expected outcomes include breathing easily, lung sounds clear to auscultation, stable vital signs, stable body temperature with minimal shivering, equal intake and output, and reports of adequate pain control.",
+    page: 27
   }
 ];

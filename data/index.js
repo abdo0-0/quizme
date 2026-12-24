@@ -135,7 +135,7 @@ window.QBANK_INDEX = {
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
           "pages": "2-250",
-          "count": 233
+          "count": 646
         }
       ]
     },
@@ -150,7 +150,7 @@ window.QBANK_INDEX = {
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
           "pages": "1-69",
-          "count": 421
+          "count": 481
         }
       ]
     },
@@ -165,7 +165,7 @@ window.QBANK_INDEX = {
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
           "pages": "2-153",
-          "count": 216
+          "count": 295
         }
       ]
     }

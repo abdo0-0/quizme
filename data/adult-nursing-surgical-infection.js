@@ -459,5 +459,15 @@ window.QBANK["adult-nursing-surgical-infection"] = [
     why_ar: "التاريخ المرضي بيشمل بداية التورم ومدته وطبيعته وأي فتق أو جراحة سابقة.",
     why_en: "The clinical history covers onset, duration and nature of the swelling, aggravating factors and any previous hernia or surgery.",
     page: 73
+  },
+  {
+    id: "adult-nursing-surgical-infection-047",
+    difficulty: "easy",
+    q: "Which desired outcomes are listed for the nursing diagnosis of anxiety in a patient with gangrene?",
+    options: ["Improved tissue perfusion and stable peripheral pulses", "Decreased anxiety, improved coping mechanisms and enhanced understanding of the condition", "Absence of infection and improved wound healing", "Improved mobility and enhanced independence"],
+    answer: 1,
+    why_ar: "نتائج القلق المطلوبة: قلق أقل وآليات تكيّف أحسن وفهم أوضح للحالة، ومعاها الدعم العاطفي وشرح الإجراءات.",
+    why_en: "The desired outcomes for anxiety are decreased anxiety levels, improved coping mechanisms and enhanced understanding of the condition.",
+    page: 67
   }
 ];
