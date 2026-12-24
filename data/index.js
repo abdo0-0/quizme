@@ -167,6 +167,21 @@ window.QBANK_INDEX = {
           "count": 66
         }
       ]
+    },
+    {
+      "id": "pathology",
+      "name_ar": "الباثولوجي",
+      "name_en": "Pathology",
+      "available": true,
+      "lectures": [
+        {
+          "id": "path-inflammation",
+          "name_ar": "الالتهاب",
+          "name_en": "Inflammation",
+          "pages": "1-10",
+          "count": 71
+        }
+      ]
     }
   ]
 };
