@@ -994,6 +994,10 @@
         var student = null;
         list.forEach(function (r) { if (r.user_id === userId) student = r; });
         box.innerHTML = adminStudentHtml(student, detail);
+        if (student && student.name) {
+          var title = document.querySelector('#view .page__title');
+          if (title) title.textContent = student.name;
+        }
       }).catch(function () {
         box.innerHTML = '<p class="empty">Could not load this student.</p>';
       });
