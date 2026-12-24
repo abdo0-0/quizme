@@ -1007,6 +1007,98 @@ main { flex: 1 0 auto; }
 
 .adm__bar-fill { display: block; block-size: 100%; border-radius: inherit; background: var(--accent); }
 
+/* ---------- moving between questions ---------- */
+
+.qfoot--nav { display: flex; gap: 8px; align-items: stretch; }
+.qfoot--nav > * { flex: 1 1 0; min-inline-size: 0; }
+.qfoot--nav .btn--jump { flex: 0 0 auto; padding-inline: 12px; font-variant-numeric: tabular-nums; }
+
+html.is-locked { overflow: hidden; }
+
+.jump {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(8, 14, 12, .38);
+  backdrop-filter: blur(2px);
+}
+
+.jump[hidden] { display: none; }
+
+.jump__panel {
+  inline-size: 100%;
+  max-inline-size: 720px;
+  max-block-size: 72vh;
+  overflow-y: auto;
+  padding: 14px 16px calc(18px + env(safe-area-inset-bottom));
+  border-start-start-radius: 20px;
+  border-start-end-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.jump__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-block-end: 12px;
+}
+
+.jump__title { font-size: 14px; font-weight: 700; }
+
+.jump__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+  gap: 8px;
+}
+
+.jump__cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  block-size: 42px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--bg-2);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+
+.jump__cell.is-done {
+  border-color: transparent;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+
+.jump__cell.is-now {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  color: var(--ink);
+}
+
+.jump__key {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-block-start: 12px;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.jump__dot {
+  inline-size: 10px;
+  block-size: 10px;
+  border-radius: 3px;
+  background: var(--accent-soft);
+  box-shadow: inset 0 0 0 1px var(--accent-ring);
+}
+
 .qfoot--split { display: flex; gap: 10px; }
 .qfoot--split > * { flex: 1 1 0; }
 .btn.is-off { opacity: .45; pointer-events: none; }
