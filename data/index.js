@@ -179,6 +179,13 @@ window.QBANK_INDEX = {
           "name_en": "Repair",
           "pages": "11-18",
           "count": 50
+        },
+        {
+          "id": "path-cell-injury",
+          "name_ar": "إصابة الخلية والتكيّفات الخلوية",
+          "name_en": "Cell injury & adaptation",
+          "pages": "19-23",
+          "count": 48
         }
       ]
     },
