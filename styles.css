@@ -2468,3 +2468,25 @@ a.mode:active { transform: scale(.996); }
 @media (min-width: 880px) {
   .hero__plate { inline-size: 196px; }
 }
+
+
+/* ================= v9: the name, then the statement =================
+   "Quizme" is the heading; the line under it is a lead that states what the
+   site is, at a size that reads as speech rather than as a second title. */
+
+.hero__lead {
+  margin-block-start: 10px;
+  max-inline-size: 22ch;
+  font-size: clamp(21px, 5.4vw, 30px);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -.006em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.hero__lead-accent { color: var(--accent-ink); }
+
+@media (min-width: 880px) {
+  .hero__lead { font-size: 32px; max-inline-size: 24ch; }
+}
