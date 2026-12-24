@@ -297,6 +297,114 @@ a { color: inherit; }
   white-space: nowrap;
 }
 
+/* the signed-in person's own avatar: initials, one colour per account */
+.idwrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-inline-size: 0;
+}
+
+.me {
+  --me-hue: 205;
+  position: relative;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  inline-size: 34px;
+  block-size: 34px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid hsl(var(--me-hue) 42% 79%);
+  background: hsl(var(--me-hue) 62% 90%);
+  color: hsl(var(--me-hue) 46% 25%);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: .03em;
+  overflow: hidden;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .14s ease, border-color .16s ease;
+}
+
+.me[hidden] { display: none; }
+
+.me:active { transform: scale(.94); }
+
+.me:focus-visible {
+  outline: 2px solid hsl(var(--me-hue) 55% 45%);
+  outline-offset: 2px;
+}
+
+.me__initials { display: block; }
+
+.me__img {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.me__img[hidden] { display: none; }
+
+/* while a photo is being saved, a thin ring spins around the avatar */
+.me.is-busy::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-block-start-color: hsl(var(--me-hue) 60% 45%);
+  border-inline-end-color: hsl(var(--me-hue) 60% 45%);
+  animation: mespin .8s linear infinite;
+}
+
+.me.is-busy .me__initials,
+.me.is-busy .me__img { opacity: .45; }
+
+@keyframes mespin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .me.is-busy::after { animation-duration: 2.4s; }
+}
+
+[data-theme="dark"] .me {
+  background: hsl(var(--me-hue) 38% 22%);
+  border-color: hsl(var(--me-hue) 32% 33%);
+  color: hsl(var(--me-hue) 72% 81%);
+}
+
+/* one short line for things that did not work, e.g. a photo that would not upload */
+.toast {
+  position: fixed;
+  inset-inline: 12px;
+  inset-block-end: calc(14px + env(safe-area-inset-bottom));
+  z-index: 60;
+  max-inline-size: 460px;
+  margin-inline: auto;
+  padding: 11px 14px;
+  border-radius: 14px;
+  background: #14201d;
+  color: #f2f7f5;
+  font-size: 13px;
+  line-height: 1.4;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .28);
+  animation: toastin .18s ease both;
+}
+
+[data-theme="dark"] .toast {
+  background: #f2f7f5;
+  color: #14201d;
+}
+
+@keyframes toastin { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
 /* theme switch: pill with a sliding knob under the active icon */
 .theme {
   position: relative;
@@ -1191,6 +1299,8 @@ html.is-locked { overflow: hidden; }
   /* signed in on a phone: the identity takes the bar, the wordmark steps aside */
   .topbar.is-signed .brand { display: none; }
 
+  .idwrap { gap: 7px; }
+  .me { inline-size: 30px; block-size: 30px; font-size: 11.5px; }
   .id { padding-block: 3px; padding-inline: 4px 10px; gap: 7px; }
   .id__avatar { inline-size: 26px; block-size: 26px; }
   .id__avatar svg { inline-size: 15px; block-size: 15px; }
