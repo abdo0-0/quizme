@@ -336,6 +336,21 @@ window.QBANK_INDEX = {
           "count": 406
         }
       ]
+    },
+    {
+      "id": "nutrition",
+      "name_ar": "التغذية",
+      "name_en": "Applied Nutrition",
+      "available": true,
+      "lectures": [
+        {
+          "id": "nutrition-bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank · whole book",
+          "pages": "1-82",
+          "count": 239
+        }
+      ]
     }
   ]
 };
