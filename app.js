@@ -1126,9 +1126,9 @@
     return '<section class="suggest">' +
       '<h2 class="suggest__title">Got a suggestion?</h2>' +
       '<p class="suggest__text">Send it to me and I will add it to the site.</p>' +
-      '<div class="chips">' +
-      '<a class="chip chip--wa" href="' + esc(CONTACTS.whatsapp) + '" target="_blank" rel="noopener">' + WA_ICON + '<span>WhatsApp</span></a>' +
-      '<a class="chip chip--tg" id="tgChip" href="' + esc(tgHref) + '"' + (CONTACTS.telegram ? ' target="_blank" rel="noopener"' : '') + '>' + TG_ICON + '<span>Telegram</span></a>' +
+      '<div class="support__row">' +
+      '<a class="support__btn support__btn--wa" href="' + esc(CONTACTS.whatsapp) + '" target="_blank" rel="noopener" aria-label="Send a suggestion on WhatsApp">' + WA_ICON + '</a>' +
+      '<a class="support__btn support__btn--tg" id="tgChip" href="' + esc(tgHref) + '"' + (CONTACTS.telegram ? ' target="_blank" rel="noopener"' : '') + ' aria-label="Send a suggestion on Telegram">' + TG_ICON + '</a>' +
       '</div></section>';
   }
 

@@ -2565,10 +2565,9 @@ a.mode:active { transform: scale(.996); }
 .mepill__chev { inline-size: 13px; block-size: 13px; flex: 0 0 auto; opacity: .6; }
 .mepill:hover { border-color: var(--accent-ring); color: var(--accent-ink); }
 
-/* on a phone the bar keeps the avatar and this chip; the support chip stays
-   for visitors and comes back on wider screens */
-@media (max-width: 560px) {
-  body .topbar.is-signed .id { display: none; }
+/* on a phone there is exactly one route to the contacts: the floating button */
+@media (max-width: 880px) {
+  body .topbar .id { display: none; }
 }
 
 .mepage { display: block; }
@@ -2662,10 +2661,9 @@ a.mode:active { transform: scale(.996); }
 .menu {
   position: absolute;
   inset-block-start: calc(100% + 8px);
-  inset-inline-start: 0;
+  inset-inline-end: 0;
   z-index: 60;
   min-inline-size: 186px;
-  max-inline-size: calc(100vw - 24px);
   padding: 6px;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -2723,6 +2721,67 @@ a.mode:active { transform: scale(.996); }
   font-size: 13px;
   color: var(--ink-2);
   font-variant-numeric: tabular-nums;
+}
+
+
+
+
+/* ================= the support buttons =================
+   Two round icon buttons at the foot of the subjects page, part of the page
+   and scrolling with it. Solid WhatsApp green, white glyph at about 55% of
+   the circle, and the same 54px target in both themes. */
+
+.support__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-block-start: 14px;
+}
+
+.support__btn {
+  display: grid;
+  place-items: center;
+  inline-size: 54px;
+  block-size: 54px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .22);
+  color: #fff;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .16s ease, background-color .16s ease;
+}
+
+.support__btn svg {
+  inline-size: 30px;
+  block-size: 30px;
+  display: block;
+  margin-block-start: -1px;
+}
+
+.support__btn--wa {
+  background: var(--wa);
+  box-shadow: 0 14px 28px -14px rgba(37, 211, 102, .7), 0 2px 8px rgba(11, 21, 18, .18), inset 0 1px 0 rgba(255, 255, 255, .3);
+}
+
+.support__btn--wa:hover { background: #1fbe59; }
+
+.support__btn--tg {
+  background: #2aabee;
+  box-shadow: 0 14px 28px -14px rgba(42, 171, 238, .7), 0 2px 8px rgba(11, 21, 18, .18), inset 0 1px 0 rgba(255, 255, 255, .3);
+}
+
+.support__btn--tg:hover { background: #1e9ad6; }
+
+.support__btn:active { transform: scale(.94); }
+
+[data-theme="dark"] .support__btn {
+  border-color: rgba(255, 255, 255, .16);
+  box-shadow: 0 16px 30px -14px rgba(0, 0, 0, .75), 0 2px 8px rgba(0, 0, 0, .4), inset 0 1px 0 rgba(255, 255, 255, .22);
+}
+
+/* one route to the contacts on a phone */
+@media (max-width: 880px) {
+  body .topbar .id { display: none; }
 }
 
 /* the admin's own row in the student list */
