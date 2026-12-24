@@ -2537,3 +2537,20 @@ a.mode:active { transform: scale(.996); }
 
 .adm__kick:hover { background: #a52d30; }
 .adm__kick:active { transform: translateY(1px); }
+
+/* the admin's own row in the student list */
+.adm__badge {
+  display: inline-block;
+  margin-inline-start: .45em;
+  padding: .08em .5em;
+  border-radius: 999px;
+  font-size: .66em;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border: 1px solid var(--accent-ring);
+}

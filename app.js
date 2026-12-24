@@ -1222,12 +1222,15 @@
       ' · ' + answered + ' answered · ' + pctOf(correct, answered) + '% right overall</p>';
 
     html += '<div class="adm__list">';
+    var meNow = currentUser();
+    var myId = meNow ? meNow.id : null;
     rows.forEach(function (r) {
       var pct = pctOf(r.correct || 0, r.answered || 0);
+      var badge = (myId && r.user_id === myId) ? ' <em class="adm__badge">Admin</em>' : '';
       html += '<a class="adm__card" href="#/admin/' + esc(r.user_id) + '">' +
         '<span class="adm__top">' +
         '<span class="adm__who">' + avatarChip(r.user_id, r.name, r.email, 'sm') +
-        '<span class="adm__name">' + esc(r.name || 'No name') + '</span></span>' +
+        '<span class="adm__name">' + esc(r.name || 'No name') + badge + '</span></span>' +
         '<span class="adm__pct">' + (r.answered ? pct + '%' : '—') + '</span>' +
         '</span>' +
         '<span class="adm__mail" dir="ltr">' + esc(r.email || '') + '</span>' +
@@ -1250,7 +1253,7 @@
       '<div class="adm__head">' +
       avatarChip(student.user_id, student.name, student.email, 'lg') +
       '<div class="adm__id">' +
-      '<p class="adm__name">' + esc(student.name || 'No name') + '</p>' +
+      '<p class="adm__name">' + esc(student.name || 'No name') + ((currentUser() && student.user_id === currentUser().id) ? ' <em class="adm__badge">Admin</em>' : '') + '</p>' +
       '<p class="adm__mail" dir="ltr">' + esc(student.email || '') + '</p>' +
       '<p class="adm__meta">Signed up ' + esc(fmtDate(student.signed_up)) + ' · active ' + esc(fmtAgo(student.last_active)) + '</p>' +
       '</div>' +
