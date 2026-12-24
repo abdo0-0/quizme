@@ -34,7 +34,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href="styles.css?v=24">
+<link rel="stylesheet" href="styles.css?v=25">
 </head>
 <body>
 
@@ -222,7 +222,7 @@
             <p class="card__hint" id="cardHint">Your email and password.</p>
           </div>
 
-          <form class="form" id="signupForm" novalidate autocomplete="on">
+          <form class="form" id="signupForm" novalidate autocomplete="on" onsubmit="return false;">
             <div class="field" id="nameField" hidden>
               <label class="field__label" for="name">Name</label>
               <input class="field__input" id="name" name="name" type="text"
@@ -382,8 +382,8 @@
 </footer>
 
 <!-- question data: one file per lecture, plain script tags -->
-<script>window.QBANK_V='24';</script>
-<script src="data/index.js?v=24"></script>
+<script>window.QBANK_V='25';</script>
+<script src="data/index.js?v=25"></script>
 <!-- lecture banks: one file per lecture, in book order.
      a lecture's file is fetched the moment that lecture is opened, so the front
      page never waits for 17 files. to add a lecture, drop data/<slug>.js next to
@@ -392,6 +392,6 @@
 
 <!-- supabase-js v2, pinned. the only external dependency on the page. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
-<script src="app.js?v=24"></script>
+<script src="app.js?v=25"></script>
 </body>
 </html>
