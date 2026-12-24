@@ -2538,6 +2538,193 @@ a.mode:active { transform: scale(.996); }
 .adm__kick:hover { background: #a52d30; }
 .adm__kick:active { transform: translateY(1px); }
 
+
+/* ================= my progress =================
+   The student's own page. Reuses the admin's card and row shapes so the two
+   read as the same system, grouped by subject, weakest first. */
+
+.mepill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 10px 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  max-inline-size: 40vw;
+  overflow: hidden;
+}
+
+.mepill[hidden] { display: none; }
+.mepill__name { overflow: hidden; text-overflow: ellipsis; }
+.mepill__chev { inline-size: 13px; block-size: 13px; flex: 0 0 auto; opacity: .6; }
+.mepill:hover { border-color: var(--accent-ring); color: var(--accent-ink); }
+
+/* on a phone the bar keeps the avatar and this chip; the support chip stays
+   for visitors and comes back on wider screens */
+@media (max-width: 560px) {
+  body .topbar.is-signed .id { display: none; }
+}
+
+.mepage { display: block; }
+
+.me__card { margin-block-end: 16px; }
+
+.me__subj {
+  margin-block-end: 18px;
+  padding: 13px 13px 11px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.me__subjhead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-block-end: 7px;
+}
+
+.me__subjname {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.me__subjname:hover { color: var(--accent-ink); }
+
+.me__subjscore {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.me__subjpct {
+  font-style: normal;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-ink);
+  margin-inline-start: 2px;
+}
+
+.me__coverage {
+  margin: 7px 0 0;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.me__bar {
+  display: block;
+  block-size: 7px;
+  border-radius: 999px;
+  background: var(--bg-2);
+  overflow: hidden;
+}
+
+.me__bar-fill {
+  display: block;
+  block-size: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.me__lecs { margin-block-start: 11px; }
+
+.me__lecs .adm__lec { padding: 9px 11px; }
+.me__lecs .adm__lecname { font-size: 13.5px; color: var(--ink); text-decoration: none; }
+.me__lecs .adm__lecname:hover { color: var(--accent-ink); }
+
+.me__empty {
+  padding: 22px 18px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 16px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.me__emptytitle { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
+.me__emptytext { margin: 0 0 14px; font-size: 13px; line-height: 1.6; color: var(--muted); }
+.me__emptybtn { display: inline-flex; }
+
+
+/* the avatar menu */
+.menu {
+  position: absolute;
+  inset-block-start: calc(100% + 8px);
+  inset-inline-start: 0;
+  z-index: 60;
+  min-inline-size: 186px;
+  max-inline-size: calc(100vw - 24px);
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 22px 48px -22px rgba(11, 21, 18, .4);
+}
+
+.menu[hidden] { display: none; }
+
+.menu__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  inline-size: 100%;
+  padding: 10px 11px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.menu__item:hover { background: var(--accent-soft); color: var(--accent-ink); }
+.menu__item--danger { color: var(--danger); }
+.menu__item--danger:hover { background: var(--danger-soft); color: var(--danger); }
+.menu__icon { inline-size: 16px; block-size: 16px; flex: 0 0 auto; opacity: .8; }
+
+.idwrap { position: relative; }
+
+/* the profile header on My progress */
+.me__profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-block-end: 10px;
+}
+
+.ava--xl { inline-size: 72px; block-size: 72px; font-size: 24px; }
+
+.me__who { min-inline-size: 0; }
+.me__name { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
+.me__mail { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
+
+.me__numbers {
+  margin: 0 0 18px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: 13px;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
 /* the admin's own row in the student list */
 .adm__badge {
   display: inline-block;

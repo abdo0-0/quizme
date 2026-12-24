@@ -34,7 +34,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href="styles.css?v=41">
+<link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
 
@@ -62,6 +62,28 @@
       <img class="me__img" id="mePhotoImg" alt="" hidden>
     </button>
     <input id="mePhotoInput" type="file" accept="image/*" hidden>
+
+    <!-- the avatar opens this: the two things a student does to their own account -->
+    <div class="menu" id="meMenu" hidden>
+      <a class="menu__item" href="#/me">
+        <svg class="menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+        My progress
+      </a>
+      <button class="menu__item" type="button" id="menuPhoto">
+        <svg class="menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>
+        Change photo
+      </button>
+      <button class="menu__item menu__item--danger" type="button" id="menuSignOut">
+        <svg class="menu__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5h4v14h-4M11 8l-4 4 4 4M7 12h9"/></svg>
+        Sign out
+      </button>
+    </div>
+
+    <!-- the student's own page: their progress, grouped by subject -->
+    <a class="mepill" id="mePill" href="#/me" hidden>
+      <span class="mepill__name" id="mePillName">My progress</span>
+      <svg class="mepill__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </a>
 
     <a class="id" id="userChip" href="https://wa.me/201068321397" target="_blank" rel="noopener"
        aria-label="Message Abdelrahman on WhatsApp" hidden>
@@ -359,8 +381,8 @@
 </footer>
 
 <!-- question data: one file per lecture, plain script tags -->
-<script>window.QBANK_V='41';</script>
-<script src="data/index.js?v=41"></script>
+<script>window.QBANK_V='14';</script>
+<script src="data/index.js?v=14"></script>
 <!-- lecture banks: one file per lecture, in book order.
      a lecture's file is fetched the moment that lecture is opened, so the front
      page never waits for 17 files. to add a lecture, drop data/<slug>.js next to
@@ -369,6 +391,6 @@
 
 <!-- supabase-js v2, pinned. the only external dependency on the page. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
-<script src="app.js?v=41"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>

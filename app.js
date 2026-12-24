@@ -450,14 +450,78 @@
     });
   }
 
+  /* the small menu under the avatar */
+  function menuEl() { return document.getElementById('meMenu'); }
+
+  function closeMenu() {
+    var m = menuEl();
+    if (m) m.hidden = true;
+    var av = document.getElementById('meAvatar');
+    if (av) av.setAttribute('aria-expanded', 'false');
+  }
+
+  function toggleMenu() {
+    var m = menuEl();
+    if (!m) return;
+    m.hidden = !m.hidden;
+    var av = document.getElementById('meAvatar');
+    if (av) av.setAttribute('aria-expanded', m.hidden ? 'false' : 'true');
+  }
+
+  function bindMenu() {
+    var m = menuEl();
+    var av = document.getElementById('meAvatar');
+    if (!m || !av) return;
+    av.setAttribute('aria-expanded', 'false');
+    av.setAttribute('aria-haspopup', 'menu');
+
+    m.addEventListener('click', function (e) {
+      if (e.target.closest('.menu__item')) closeMenu();
+    });
+
+    var photo = document.getElementById('menuPhoto');
+    if (photo) {
+      photo.addEventListener('click', function () {
+        var input = document.getElementById('mePhotoInput');
+        if (input) { input.value = ''; input.click(); }
+      });
+    }
+
+    var out = document.getElementById('menuSignOut');
+    if (out) {
+      out.addEventListener('click', function () {
+        flushAll();
+        sb.auth.signOut().then(function () {
+          session = null;
+          cloud = {};
+          dirty = {};
+          resetLandingForm();
+          go('#/');
+          render();
+        });
+      });
+    }
+
+    document.addEventListener('click', function (e) {
+      if (m.hidden) return;
+      if (e.target.closest('#meMenu') || e.target.closest('#meAvatar')) return;
+      closeMenu();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeMenu();
+    });
+
+    window.addEventListener('hashchange', closeMenu);
+  }
+
   function bindAvatarPicker() {
     var el = document.getElementById('meAvatar');
     var input = document.getElementById('mePhotoInput');
     if (!el || !input) return;
     el.addEventListener('click', function () {
       if (!signedIn()) return;
-      input.value = '';
-      input.click();
+      toggleMenu();
     });
     input.addEventListener('change', function () {
       var file = input.files && input.files[0];
@@ -837,6 +901,15 @@
     var authed = signedIn();
 
     userChip.hidden = !authed;
+    var pill = document.getElementById('mePill');
+    if (pill) {
+      pill.hidden = !authed;
+      if (authed) {
+        var pillName = document.getElementById('mePillName');
+        var nm = (displayName() || 'you').split(/\s+/)[0];
+        if (pillName) pillName.textContent = nm;
+      }
+    }
     paintAvatar(authed);
     topbar.classList.toggle('is-signed', authed);
     brandLink.setAttribute('href', authed ? '#/subjects' : '#/');
@@ -883,6 +956,8 @@
       html = viewSubject(p[1]);
     } else if (p[0] === 'l' && p[1]) {
       html = viewLecture(p[1]);
+    } else if (p[0] === 'me') {
+      html = viewMe();
     } else if (p[0] === 'admin' && p[1]) {
       html = isAdmin ? viewAdminStudent(p[1]) : notFound();
     } else if (p[0] === 'admin') {
@@ -1162,6 +1237,122 @@
     return html;
   }
 
+  /* ================= the student's own page =================
+     Built entirely from the progress this device already holds and syncs to
+     their own row: no server call, no admin function, nothing they cannot see. */
+
+  function viewMe() {
+    var html = pageHead('My progress', '', 'Everything you have answered, weakest first.',
+      { href: '#/subjects', label: 'All subjects' });
+    html += '<div class="mepage" id="meBody"><p class="empty">Loading…</p></div></div>';
+    return html;
+  }
+
+  function meRow(lecture, answered, correct) {
+    var pct = pctOf(correct, answered);
+    return {
+      id: lecture.id,
+      name: lecture.name_en || lecture.id,
+      answered: answered,
+      correct: correct,
+      pct: pct
+    };
+  }
+
+  /* one entry per subject that has anything answered in it, and inside it one
+     row per lecture, both weakest first */
+  function myProgress() {
+    var out = [];
+    subjects().forEach(function (sub) {
+      var rows = [];
+      var answered = 0;
+      var correct = 0;
+      (sub.lectures || []).forEach(function (l) {
+        var st = lectureStats(l.id);
+        if (!st.answered) return;
+        rows.push(meRow(l, st.answered, st.correct));
+        answered += st.answered;
+        correct += st.correct;
+      });
+      if (!rows.length) return;
+      rows.sort(function (a, b) { return a.pct - b.pct || a.name.localeCompare(b.name); });
+      var total = 0;
+      (sub.lectures || []).forEach(function (l) { total += l.count || 0; });
+      out.push({
+        id: sub.id,
+        name: sub.name_en || sub.id,
+        answered: answered,
+        correct: correct,
+        pct: pctOf(correct, answered),
+        total: total,
+        rows: rows
+      });
+    });
+    out.sort(function (a, b) { return a.pct - b.pct || a.name.localeCompare(b.name); });
+    return out;
+  }
+
+  function meHtml(groups) {
+    var u = currentUser();
+    var name = displayName() || 'you';
+    var totalAnswered = 0;
+    var totalCorrect = 0;
+    groups.forEach(function (g) { totalAnswered += g.answered; totalCorrect += g.correct; });
+
+    var html = '<div class="me__profile">' +
+      avatarChip((u && u.id) || name, name, u && u.email, 'xl') +
+      '<div class="me__who">' +
+      '<p class="me__name">' + esc(name) + '</p>' +
+      '<p class="me__mail" dir="ltr">' + esc((u && u.email) || '') + '</p>' +
+      '</div>' +
+      '</div>' +
+      '<p class="me__numbers">' + totalAnswered + ' answered · ' + totalCorrect + ' correct · ' +
+      (totalAnswered ? pctOf(totalCorrect, totalAnswered) + '% right' : 'nothing answered yet') + '</p>';
+
+    if (!groups.length) {
+      return html + '<div class="me__empty">' +
+        '<p class="me__emptytitle">You have not answered anything yet.</p>' +
+        '<p class="me__emptytext">Pick a lecture, answer a few questions, and this page fills up with where you are strong and where to go back to.</p>' +
+        '<a class="btn btn--primary me__emptybtn" href="#/subjects">Go to the subjects</a>' +
+        '</div>';
+    }
+
+    groups.forEach(function (g) {
+      html += '<section class="me__subj">' +
+        '<div class="me__subjhead">' +
+        '<a class="me__subjname" href="#/s/' + esc(g.id) + '">' + esc(g.name) + '</a>' +
+        '<span class="me__subjscore">' + g.correct + ' / ' + g.answered +
+        ' <em class="me__subjpct">' + g.pct + '%</em></span>' +
+        '</div>' +
+        '<span class="me__bar"><span class="me__bar-fill" style="inline-size:' + g.pct + '%"></span></span>' +
+        '<p class="me__coverage">' + g.answered + ' of ' + g.total + ' answered</p>' +
+        '<ol class="adm__lecs me__lecs">';
+
+      g.rows.forEach(function (r, i) {
+        html += '<li class="adm__lec">' +
+          '<span class="adm__lecrow">' +
+          '<a class="adm__lecname" href="#/l/' + esc(r.id) + '">' + esc(r.name) +
+          (i === 0 && r.pct < 100 ? ' <em class="adm__weak">weakest</em>' : '') + '</a>' +
+          '<span class="adm__lecnum">' + r.correct + ' / ' + r.answered + ' · ' + r.pct + '%</span>' +
+          '</span>' +
+          '<span class="adm__bar"><span class="adm__bar-fill" style="inline-size:' + r.pct + '%"></span></span>' +
+          '</li>';
+      });
+
+      html += '</ol></section>';
+    });
+
+    return html;
+  }
+
+  function bindMe() {
+    var box = document.getElementById('meBody');
+    if (!box) return;
+    var groups = myProgress();
+    box.innerHTML = meHtml(groups);
+    paintAdminAvatars(box);
+  }
+
   /* ================= admin views ================= */
 
   /* ---------- the admin sees everyone's photo ----------
@@ -1222,11 +1413,11 @@
       ' · ' + answered + ' answered · ' + pctOf(correct, answered) + '% right overall</p>';
 
     html += '<div class="adm__list">';
-    var meNow = currentUser();
-    var myId = meNow ? meNow.id : null;
+    var meRow = currentUser();
+    var myRowId = meRow ? meRow.id : null;
     rows.forEach(function (r) {
       var pct = pctOf(r.correct || 0, r.answered || 0);
-      var badge = (myId && r.user_id === myId) ? ' <em class="adm__badge">Admin</em>' : '';
+      var badge = (myRowId && r.user_id === myRowId) ? ' <em class="adm__badge">Admin</em>' : '';
       html += '<a class="adm__card" href="#/admin/' + esc(r.user_id) + '">' +
         '<span class="adm__top">' +
         '<span class="adm__who">' + avatarChip(r.user_id, r.name, r.email, 'sm') +
@@ -1291,8 +1482,8 @@
 
     // the last thing on the page, and the only action that cannot be undone.
     // never on your own account: the server refuses it, and offering it would be a lie
-    var me = currentUser();
-    var isMe = !!(me && student.user_id && me.id === student.user_id);
+    var meNow = currentUser();
+    var isMe = !!(meNow && student.user_id && meNow.id === student.user_id);
     if (!isMe) html += '<section class="adm__danger" id="kickZone" hidden>' +
       '<h2 class="adm__dangertitle">Remove this student</h2>' +
       '<p class="adm__dangertext">Deleting the account also deletes their progress and their photo, ' +
@@ -1588,6 +1779,7 @@
       tg.addEventListener('click', function (e) { e.preventDefault(); });
     }
 
+    if (p[0] === 'me') bindMe();
     if (p[0] === 'admin') bindAdmin(p[1]);
     if (p[0] === 'q' && p[1] && p[2]) bindQuiz(p[1], p[2], route.query);
     if (p[0] === 'r' && p[1] && p[2]) bindResult(p[1], p[2]);
@@ -2082,6 +2274,7 @@
   });
 
   bindAvatarPicker();
+  bindMenu();
 
   /* ================= boot ================= */
 
