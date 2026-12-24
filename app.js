@@ -1104,12 +1104,12 @@
 
     if (!s.available) {
       return '<div class="subj subj--soon">' +
-        '<span class="subj__icon" aria-hidden="true">' + bookIcon() + '</span>' +
+        '<span class="subj__icon" aria-hidden="true">' + subjectIcon(s.id) + '</span>' +
         body + '<span class="pill">Soon</span></div>';
     }
 
     return '<a class="subj" href="#/s/' + esc(s.id) + '" style="--i:' + (s.order || 0) + '">' +
-      '<span class="subj__icon" aria-hidden="true">' + bookIcon() + '</span>' +
+      '<span class="subj__icon" aria-hidden="true">' + subjectIcon(s.id) + '</span>' +
       body + chevron() + '</a>';
   }
 
@@ -1119,6 +1119,40 @@
       '<path d="M6.2 3.6h7.3L18 8.1v11.1a1.2 1.2 0 0 1-1.2 1.2H6.2A1.2 1.2 0 0 1 5 19.2V4.8a1.2 1.2 0 0 1 1.2-1.2z"/>' +
       '<path d="M13.4 3.6v4.6H18"/>' +
       '<path d="M8 15.6h1.7l1-2.4 1.6 4 1.1-2.3h1.7"/></svg>';
+  }
+
+  // one icon per subject, same line weight as the rest of the site
+  var SUBJECT_ICONS = {
+    'adult-nursing':
+      '<path d="M12 20.2s-7.1-4.3-7.1-9.5A4.15 4.15 0 0 1 12 7.6a4.15 4.15 0 0 1 7.1 3.1c0 5.2-7.1 9.5-7.1 9.5z"/>',
+    'pathology':
+      '<path d="M9.4 3.2h5.2"/>' +
+      '<path d="M10.1 3.2v4.9L6.2 16.7a2.2 2.2 0 0 0 2 3.1h7.6a2.2 2.2 0 0 0 2-3.1l-3.9-8.6V3.2"/>' +
+      '<path d="M7.6 14.2h8.8"/>',
+    'internal-medicine':
+      '<path d="M6.1 3.2v5.3a3.9 3.9 0 0 0 7.8 0V3.2"/>' +
+      '<path d="M10 12.4v3.1a3.7 3.7 0 0 0 7.4 0v-1.6"/>' +
+      '<circle cx="17.4" cy="11.6" r="2.4"/>' +
+      '<path d="M6.1 3.2H4.6"/><path d="M13.9 3.2h1.5"/>',
+    'nutrition':
+      '<path d="M12 8.9c-2.5-1.9-5.9-.8-5.9 2.9 0 3.8 2.9 7.7 4.5 7.7.6 0 1-.3 1.4-.3s.8.3 1.4.3c1.6 0 4.5-3.9 4.5-7.7 0-3.7-3.4-4.8-5.9-2.9z"/>' +
+      '<path d="M12 8.9c0-2.3 1.2-3.9 3.3-4.6"/>',
+    'cognitive':
+      '<path d="M9.2 15.1a5.35 5.35 0 1 1 5.6 0v1.5a1.4 1.4 0 0 1-1.4 1.4h-2.8a1.4 1.4 0 0 1-1.4-1.4z"/>' +
+      '<path d="M10.1 21h3.8"/>',
+    'communication':
+      '<path d="M4.6 4.6h14.8a1.6 1.6 0 0 1 1.6 1.6v7.6a1.6 1.6 0 0 1-1.6 1.6h-7.3L7 19.2v-3.8H4.6A1.6 1.6 0 0 1 3 13.8V6.2a1.6 1.6 0 0 1 1.6-1.6z"/>' +
+      '<path d="M8.5 9.9h.01"/><path d="M12 9.9h.01"/><path d="M15.5 9.9h.01"/>',
+    'english':
+      '<path d="M12 6.7C10.2 5.5 7.6 5.1 4.7 5.5v12.1c2.9-.4 5.5 0 7.3 1.2 1.8-1.2 4.4-1.6 7.3-1.2V5.5c-2.9-.4-5.5 0-7.3 1.2z"/>' +
+      '<path d="M12 6.7v12.1"/>'
+  };
+
+  function subjectIcon(id) {
+    var paths = SUBJECT_ICONS[id];
+    if (!paths) return bookIcon();
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' +
+      paths + '</svg>';
   }
 
   function suggestCard() {
