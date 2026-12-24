@@ -1528,7 +1528,8 @@ a.subj:active { transform: scale(.994); }
   color: var(--accent-ink);
 }
 
-.subj__icon svg { inline-size: 20px; block-size: 20px; }
+.subj__icon { overflow: hidden; }
+.subj__icon svg { inline-size: 100%; block-size: 100%; display: block; }
 
 .subj__body {
   flex: 1 1 auto;
