@@ -180,6 +180,13 @@ window.QBANK_INDEX = {
           "name_en": "Inflammation",
           "pages": "1-10",
           "count": 71
+        },
+        {
+          "id": "path-repair",
+          "name_ar": "الإصلاح",
+          "name_en": "Repair",
+          "pages": "11-18",
+          "count": 50
         }
       ]
     },
