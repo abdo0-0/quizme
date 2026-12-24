@@ -695,6 +695,10 @@
 
   var WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35Z"/><path d="M12.05 1.9A10.02 10.02 0 0 0 3.5 17.03L1.9 22.1l5.2-1.52A10.02 10.02 0 1 0 12.05 1.9Zm0 1.8a8.22 8.22 0 1 1-4.2 15.27l-.33-.19-3.03.88.9-2.94-.2-.33A8.22 8.22 0 0 1 12.05 3.7Z"/></svg>';
 
+  var VITALS = '<svg class="vitals" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h4.4l1.7-4 2.6 8 1.9-6 1.5 2H23"/></svg>';
+
+  var COLLAR = '<svg class="collar" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L50 11 L100 0" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>';
+
   var TG_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 4.3 18.5 19c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 12.2l-4.8-1.5c-1-.3-1-1 .2-1.5L20 3.2c.9-.3 1.6.2 1.6 1.1Z"/></svg>';
 
   /* ================= router ================= */
@@ -845,9 +849,11 @@
   }
 
   function bookIcon() {
-    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' +
-      '<path d="M4 5.5A2 2 0 0 1 6 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>' +
-      '<path d="M8.5 8.5h8M8.5 12h8M8.5 15.5h4.5"/></svg>';
+    // a chart page with a pulse across it
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M6.2 3.6h7.3L18 8.1v11.1a1.2 1.2 0 0 1-1.2 1.2H6.2A1.2 1.2 0 0 1 5 19.2V4.8a1.2 1.2 0 0 1 1.2-1.2z"/>' +
+      '<path d="M13.4 3.6v4.6H18"/>' +
+      '<path d="M8 15.6h1.7l1-2.4 1.6 4 1.1-2.3h1.7"/></svg>';
   }
 
   function suggestCard() {
@@ -1089,10 +1095,11 @@
 
     var html = '<div class="page">';
     html += backLink(back.href, back.label);
-    html += '<div class="quizbar"><span class="quizbar__count">Wrong answer ' + (index + 1) +
+    html += '<div class="quizbar"><span class="quizbar__count">' + VITALS + 'Wrong answer ' + (index + 1) +
       ' of ' + set.length + '</span><span class="quizbar__score">Review</span></div>';
 
     html += '<article class="qcard qcard--quiz">';
+    html += COLLAR;
     html += '<h2 class="qcard__question">' + rich(q.q) + '</h2>';
     html += '<ul class="options">';
     q.options.forEach(function (opt, i2) {
@@ -1157,13 +1164,14 @@
     html += backLink(backHref, backLabel);
 
     html += '<div class="quizbar">';
-    html += '<span class="quizbar__count">Question ' + (index + 1) + ' of ' + set.length + '</span>';
+    html += '<span class="quizbar__count">' + VITALS + 'Question ' + (index + 1) + ' of ' + set.length + '</span>';
     html += '<span class="quizbar__score">' + correctCount + ' correct</span>';
     html += '</div>';
     html += '<div class="progress progress--thin"><span class="progress__bar" style="inline-size:' +
       pct(index + (given ? 1 : 0), set.length) + '%"></span></div>';
 
     html += '<article class="qcard qcard--quiz">';
+    html += COLLAR;
     html += '<h2 class="qcard__question">' + rich(q.q) + '</h2>';
 
     html += '<div class="options options--live">';
@@ -1271,6 +1279,7 @@
     }
 
     html += '<section class="score">';
+    html += COLLAR;
     html += '<div class="score__top"><span class="score__big">' + correct.length + '<span class="score__slash">/</span>' + set.length + '</span>';
     html += '<span class="score__pct">' + score + '%</span></div>';
     html += '<div class="score__bar"><span class="score__fill" style="inline-size:' + score + '%"></span></div>';
