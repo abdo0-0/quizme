@@ -1,514 +1,154 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["pathology-bank"] = [
  {
-  "id": "path-cell-injury-001",
+  "id": "path-neoplasia-063",
+  "difficulty": "hard",
+  "q": "Regarding blood vessels in the microscopic picture:",
+  "options": [
+   "carcinoma has more numerous thin-walled vessels",
+   "carcinoma has fewer, better formed vessels while sarcoma has more numerous thin-walled vessels",
+   "both have equal numbers of vessels",
+   "neither contains vessels"
+  ],
+  "answer": 1,
+  "why_en": "Carcinoma vessels are less and better formed; sarcoma vessels are more numerous and thin-walled.",
+  "why_ar": "أوعية الكارتشينوما أقل وتكوينها أحسن، أما الساركوما فأوعيتها أكتر وجدرانها رقيقة.",
+  "page": 32
+ },
+ {
+  "id": "path-neoplasia-036",
+  "difficulty": "hard",
+  "q": "Which of the following is a stated cause of anaemia in malignant disease?",
+  "options": [
+   "Increased iron absorption",
+   "Excessive erythropoietin production only",
+   "Improved appetite",
+   "Recurrent hemorrhages from the tumour and bone marrow destruction by metastases"
+  ],
+  "answer": 3,
+  "why_en": "Anaemia may result from recurrent hemorrhages, marrow destruction by metastases, folate and iron deficiency, and autoimmune hemolysis.",
+  "why_ar": "الأنيميا بتحصل من نزيف متكرر من الورم، وتدمير النخاع بالنقائل، ونقص الفوليك والحديد، وانحلال دم مناعي.",
+  "page": 28
+ },
+ {
+  "id": "path-neoplasia-033",
+  "difficulty": "medium",
+  "q": "Cachexia in malignant disease is:",
+  "options": [
+   "marked wasting and weakness due to anaemia, toxemia, malnutrition and organ failure",
+   "an abnormal hormone produced by the tumour",
+   "a type of benign tumour",
+   "a form of metastasis to the liver"
+  ],
+  "answer": 0,
+  "why_en": "Cachexia is marked wasting and weakness due to anaemia, toxemia, malnutrition and organ failure, with marked weight loss, weakness, anorexia and anaemia.",
+  "why_ar": "الدنَف (cachexia) هزال وضعف شديد بسبب الأنيميا والتوكسيميا وسوء التغذية وفشل الأعضاء، مع فقد وزن وضعف وفقدان شهية.",
+  "page": 28
+ },
+ {
+  "id": "path-inflammation-005",
+  "difficulty": "medium",
+  "q": "Cellulitis is classified as:",
+  "options": [
+   "chronic specific inflammation",
+   "localized suppurative inflammation",
+   "pseudomembranous inflammation",
+   "diffuse suppurative inflammation"
+  ],
+  "answer": 3,
+  "why_en": "Cellulitis is the diffuse form of suppurative inflammation, while abscess is the localized form.",
+  "why_ar": "الـ cellulitis هو الشكل المنتشر للالتهاب القيحي، أما الخراج فهو الشكل الموضعي.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-038",
+  "difficulty": "hard",
+  "q": "Septicaemia is described as:",
+  "options": [
+   "large numbers of virulent bacteria and their toxins circulating in blood, commonly fatal",
+   "a transient invasion of blood by bacteria without toxaemia",
+   "multiple small abscesses from septic emboli",
+   "bacterial toxins only in the blood"
+  ],
+  "answer": 0,
+  "why_en": "Septicaemia is circulation of large numbers of virulent bacteria with their toxins, and it is commonly fatal.",
+  "why_ar": "السبتيسيميا أعداد كبيرة من البكتيريا الشرسة مع سمومها في الدم، وغالبًا بتبقى قاتلة.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-042",
   "difficulty": "easy",
-  "q": "The cellular response to injury depends on:",
+  "q": "A furuncle (boil) is a staphylococcal infection of:",
   "options": [
-   "the type of cell and tissue involved and the extent and type of injury",
-   "the age of the patient only",
-   "the colour of the affected organ only",
-   "the presence of fever only"
-  ],
-  "answer": 0,
-  "why_en": "The book states the cellular response varies with the type of cell and tissue and with the extent and type of injury.",
-  "why_ar": "استجابة الخلية للإصابة بتختلف حسب نوع الخلية والنسيج وكمان حسب حجم ونوع الإصابة.",
-  "page": 19
- },
- {
-  "id": "path-cell-injury-002",
-  "difficulty": "medium",
-  "q": "Which of the following is an acquired cause of cell injury?",
-  "options": [
-   "Genetic defect",
-   "Chromosomal abnormality",
-   "Hypoxia",
-   "Inherited enzyme deficiency"
-  ],
-  "answer": 2,
-  "why_en": "Hypoxia is listed among the acquired causes; genetic defect is the separate non-acquired group.",
-  "why_ar": "نقص الأكسجين (hypoxia) من الأسباب المكتسبة، أما العيب الوراثي فمجموعة منفصلة.",
-  "page": 19
- },
- {
-  "id": "path-cell-injury-003",
-  "difficulty": "medium",
-  "q": "The acquired causes of cell injury listed in the book include:",
-  "options": [
-   "only hypoxia and infection",
-   "only genetic defects",
-   "only nutritional imbalance",
-   "hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance"
-  ],
-  "answer": 3,
-  "why_en": "The acquired causes are hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance.",
-  "why_ar": "الأسباب المكتسبة: نقص الأكسجين، عوامل فيزيائية، كيميائية، ميكروبية، مناعية، وعدم توازن غذائي.",
-  "page": 19
- },
- {
-  "id": "path-cell-injury-004",
-  "difficulty": "medium",
-  "q": "After the stress is removed, a cell that adapted to injury may:",
-  "options": [
-   "always die",
-   "revert back to normal",
-   "always become a tumour cell",
-   "undergo caseous necrosis"
+   "the subcutaneous fat septa",
+   "the hair follicles",
+   "the serous membranes",
+   "the apocrine glands only"
   ],
   "answer": 1,
-  "why_en": "One response is adaptation, after which the cell reverts to normal when the stress is removed.",
-  "why_ar": "من استجابات الخلية إنها تتأقلم، ولما المهيّج يزول بترجع طبيعية تاني.",
-  "page": 19
+  "why_en": "Furuncle is a small abscess related to a hair follicle after folliculitis.",
+  "why_ar": "الدمل خراج صغير مرتبط ببصيلة الشعر بعد التهاب الجريبات (folliculitis).",
+  "page": 5
  },
  {
-  "id": "path-cell-injury-005",
-  "difficulty": "easy",
-  "q": "The commonest, earliest and mildest form of cell injury is:",
-  "options": [
-   "fatty change",
-   "cellular swelling",
-   "coagulative necrosis",
-   "apoptosis"
-  ],
-  "answer": 1,
-  "why_en": "Cellular swelling is described as the commonest, earliest and mildest form of cell injury.",
-  "why_ar": "تورم الخلية (cellular swelling) هو أشيع وأبكر وأخف شكل من أشكال إصابة الخلية.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-006",
+  "id": "path-neoplasia-058",
   "difficulty": "medium",
-  "q": "Which of the following is a synonym for cellular swelling?",
+  "q": "Regarding growth rate, sarcoma grows:",
   "options": [
-   "Signet ring change",
-   "Cloudy swelling",
-   "Fibrinoid change",
-   "Caseation"
-  ],
-  "answer": 1,
-  "why_en": "Cloudy swelling, hydropic change and vacuolar degeneration are synonyms of cellular swelling.",
-  "why_ar": "التورم الغيمي (cloudy swelling) والتغير المائي (hydropic change) والتنكس الفجوي كلها أسماء لتورم الخلية.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-007",
-  "difficulty": "medium",
-  "q": "Vacuolar degeneration is another name for:",
-  "options": [
-   "fatty change",
-   "coagulative necrosis",
-   "apoptosis",
-   "cellular swelling"
-  ],
-  "answer": 3,
-  "why_en": "Vacuolar degeneration is a synonym of cellular swelling, named for the cytoplasmic vacuolation.",
-  "why_ar": "التنكس الفجوي اسم تاني لتورم الخلية، واتسمى كده بسبب الفجوات في السيتوبلازم.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-008",
-  "difficulty": "medium",
-  "q": "Causes of cellular swelling include:",
-  "options": [
-   "only viral infections",
-   "only ischaemia of the brain",
-   "only genetic defects",
-   "bacterial toxins, chemicals, poisons, burns and high fever"
-  ],
-  "answer": 3,
-  "why_en": "The book lists bacterial toxins, chemicals, poisons, burns and high fever as causes of cellular swelling.",
-  "why_ar": "أسباب تورم الخلية: سموم البكتيريا والكيماويات والسُموم والحروق والحرارة العالية.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-009",
-  "difficulty": "medium",
-  "q": "Grossly, an organ affected by cellular swelling is:",
-  "options": [
-   "shrunken and dark",
-   "enlarged and greasy to touch",
-   "firm with a brown cut surface",
-   "enlarged with a cut surface that bulges outwards and is pale"
-  ],
-  "answer": 3,
-  "why_en": "The affected organ, such as kidney, liver or heart muscle, is enlarged with a bulging pale cut surface.",
-  "why_ar": "العضو المتأثر (كلى أو كبد أو عضلة قلب) بيكبر وسطحه المقطوع بيبرز للخارج وبيكون شاحب.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-010",
-  "difficulty": "hard",
-  "q": "Microscopically, cellular swelling shows:",
-  "options": [
-   "fat vacuoles pushing the nucleus to the periphery",
-   "loss of cellular outlines with preserved architecture",
-   "swollen cells compressing the surrounding capillaries with small clear vacuoles",
-   "chromatin condensation with blebbing"
+   "slower than carcinoma",
+   "at the same rate as carcinoma",
+   "faster than carcinoma",
+   "only after metastasis"
   ],
   "answer": 2,
-  "why_en": "The cells are swollen and compress surrounding capillaries, and small clear vacuoles are seen inside them.",
-  "why_ar": "الخلايا بتتورم وتضغط الشعيرات حوالينها، وبيظهر جواها فجوات صغيرة صافية.",
-  "page": 20
+  "why_en": "The table states sarcoma grows faster than carcinoma, although carcinoma growth is rapid.",
+  "why_ar": "الجدول بيقول إن الساركوما بتنمو أسرع من الكارتشينوما.",
+  "page": 32
  },
  {
-  "id": "path-cell-injury-011",
-  "difficulty": "medium",
-  "q": "Cloudy swelling of the renal tubules is seen in:",
+  "id": "path-inflammation-023",
+  "difficulty": "hard",
+  "q": "Staphylococcus aureus produces coagulase, which causes localization of suppuration by:",
   "options": [
-   "cirrhosis",
-   "nephritis",
-   "pulmonary embolism",
-   "gangrene"
+   "dissolving fibrin",
+   "increasing vascular permeability",
+   "fibrin deposition",
+   "destroying neutrophils"
+  ],
+  "answer": 2,
+  "why_en": "Coagulase leads to fibrin deposition, which localizes the infection, as in abscess and boil.",
+  "why_ar": "إنزيم الكواجيوليز بيعمل ترسيب للفيبرين، والفيبرين ده هو اللي بيحوّل الالتهاب لموضعي زي الخراج والدمل.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-007",
+  "difficulty": "hard",
+  "q": "Subacute inflammation is best described as:",
+  "options": [
+   "a specific granulomatous reaction",
+   "inflammation that lasts less than 24 hours",
+   "an ill-defined grade lying between acute and chronic types",
+   "inflammation with no exudate at all"
+  ],
+  "answer": 2,
+  "why_en": "The book calls subacute inflammation an ill-defined grade between the acute and chronic types.",
+  "why_ar": "الكتاب بيوصف الالتهاب تحت الحاد إنه درجة غير محددة بتقع بين الحاد والمزمن.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-019",
+  "difficulty": "medium",
+  "q": "Liquefaction of necrotic tissue and fibrin in pus is caused by:",
+  "options": [
+   "coagulase from staphylococci",
+   "proteolytic enzymes released from dead neutrophils",
+   "hyaluronidase from streptococci",
+   "fibrinogen in the exudate"
   ],
   "answer": 1,
-  "why_en": "The book gives cloudy swelling of renal tubules in nephritis and of liver cells in viral hepatitis as examples.",
-  "why_ar": "تورم أنابيب الكلى الغيمي بيحصل في التهاب الكلى، وتورم خلايا الكبد في التهاب الكبد الفيروسي.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-012",
-  "difficulty": "easy",
-  "q": "Fatty change (steatosis) is defined as:",
-  "options": [
-   "accumulation of fluid in the interstitial spaces",
-   "deposition of calcium in dead tissue",
-   "accumulation of glycogen in the nucleus",
-   "accumulation of neutral fat within parenchymal cells"
-  ],
-  "answer": 3,
-  "why_en": "Steatosis is accumulation of neutral fat within parenchymal cells.",
-  "why_ar": "التنكس الدهني هو تراكم دهون متعادلة داخل خلايا الحشوات.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-013",
-  "difficulty": "medium",
-  "q": "Fatty change is commonest in the liver but may also occur in:",
-  "options": [
-   "brain and spinal cord",
-   "bone and cartilage",
-   "peripheral nerves only",
-   "heart, skeletal muscle and kidneys"
-  ],
-  "answer": 3,
-  "why_en": "Fatty change is common in the liver but may occur in the heart, skeletal muscle and kidneys.",
-  "why_ar": "التنكس الدهني أشيع في الكبد لكن ممكن يحصل في القلب والعضلات الهيكلية والكلى.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-014",
-  "difficulty": "hard",
-  "q": "The liver is the commonest site of fat accumulation because:",
-  "options": [
-   "it has no blood supply",
-   "it plays a central role in fat metabolism",
-   "it contains no lysosomes",
-   "it cannot regenerate"
-  ],
-  "answer": 1,
-  "why_en": "The liver plays a central role in fat metabolism, which is why fatty change is commonest there.",
-  "why_ar": "الكبد بيلعب دور مركزي في تمثيل الدهون، وعشان كده التنكس الدهني أشيع فيه.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-015",
-  "difficulty": "medium",
-  "q": "The most common cause of fatty liver is:",
-  "options": [
-   "excess alcohol consumption",
-   "excess vitamin intake",
-   "iron deficiency",
-   "excessive exercise"
-  ],
-  "answer": 0,
-  "why_en": "Excess alcohol consumption is stated as the most common cause of fatty liver.",
-  "why_ar": "الإفراط في شرب الكحول هو أشيع سبب للكبد الدهني حسب الكتاب.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-016",
-  "difficulty": "hard",
-  "q": "Starvation causes fatty liver by:",
-  "options": [
-   "mobilizing fat from its stores",
-   "blocking fat synthesis in the liver",
-   "increasing protein synthesis",
-   "causing caseous necrosis"
-  ],
-  "answer": 0,
-  "why_en": "Starvation mobilizes fat from its stores, leading to fatty change in the liver.",
-  "why_ar": "الصيام بيحرك الدهون من مخازنها فبتتجمع في الكبد.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-017",
-  "difficulty": "hard",
-  "q": "Which of the following is listed as a hepatotoxin causing fatty liver?",
-  "options": [
-   "Penicillin",
-   "Insulin",
-   "Carbon tetrachloride",
-   "Vitamin C"
-  ],
-  "answer": 2,
-  "why_en": "Carbon tetrachloride, chloroform, ether and aflatoxins are the hepatotoxins listed.",
-  "why_ar": "رابع كلوريد الكربون والكلوروفورم والإيثر والأفلاتوكسينات هي سُموم الكبد المذكورة.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-018",
-  "difficulty": "hard",
-  "q": "Which group of drugs is stated to cause fatty liver?",
-  "options": [
-   "Antacids and laxatives",
-   "Diuretics only",
-   "Oestrogen, steroids and tetracycline",
-   "Iron supplements"
-  ],
-  "answer": 2,
-  "why_en": "The book lists oestrogen, steroids and tetracycline among the causes of fatty liver.",
-  "why_ar": "الكتاب بيذكر الإستروجين والستيرويدات والتتراسيكلين كأسباب للكبد الدهني.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-019",
-  "difficulty": "medium",
-  "q": "Grossly, a fatty liver is:",
-  "options": [
-   "shrunken and black",
-   "enlarged with rounded margins, a pale yellow greasy cut surface",
-   "firm and brown with a bulging cut surface",
-   "small with a capsule"
-  ],
-  "answer": 1,
-  "why_en": "The fatty liver is enlarged with rounded margins, and its cut surface bulges slightly, is pale yellow and greasy to touch.",
-  "why_ar": "الكبد الدهني بيكبر وحوافه مستديرة، وسطحه المقطوع أصفر شاحب ودهني الملمس.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-020",
-  "difficulty": "hard",
-  "q": "A mottled nutmeg appearance of the liver occurs in:",
-  "options": [
-   "severe diffuse fatty change",
-   "coagulative necrosis of the liver",
-   "mild spotty fatty change",
-   "bilharzial fibrosis"
-  ],
-  "answer": 2,
-  "why_en": "Fatty change may be diffuse in severe injury or spotty in mild injury with a mottled nutmeg appearance.",
-  "why_ar": "التغير الدهني ممكن يكون منتشر في الإصابة الشديدة أو بقعي في الخفيفة وبيدي شكل جوزة الطيب المبقع.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-021",
-  "difficulty": "medium",
-  "q": "The signet ring appearance of hepatocytes in fatty change is due to:",
-  "options": [
-   "chromatin condensation in the nucleus",
-   "accumulation of haemosiderin pigment",
-   "a large fat vacuole pushing the nucleus to the periphery",
-   "swelling of the mitochondria"
-  ],
-  "answer": 2,
-  "why_en": "As the fat vacuoles enlarge they push the nucleus to the periphery of the cell, giving a signet ring appearance.",
-  "why_ar": "لما فجوات الدهن تكبر بتدفع النواة للطرف فبيبقى شكل الخلية زي الخاتم (signet ring).",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-022",
-  "difficulty": "hard",
-  "q": "Fatty cysts in the liver form when:",
-  "options": [
-   "cells rupture and lipid vacuoles coalesce",
-   "the nucleus divides repeatedly",
-   "collagen is deposited around the fat",
-   "the fat is replaced by calcium"
-  ],
-  "answer": 0,
-  "why_en": "The cells then rupture and the lipid vacuoles coalesce to form fatty cysts.",
-  "why_ar": "الخلايا بتتقطع وفجوات الدهن بتتحد مع بعض فتكوّن أكياس دهنية.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-023",
-  "difficulty": "medium",
-  "q": "Fat in tissue can be demonstrated by special stains. Sudan III stains fat:",
-  "options": [
-   "orange",
-   "black",
-   "blue",
-   "green"
-  ],
-  "answer": 0,
-  "why_en": "Sudan III stains fat orange, while osmic acid stains fat black.",
-  "why_ar": "صبغة سودان 3 بتصبغ الدهون برتقالي، وحمض الأوزميوم بيصبغها أسود.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-024",
-  "difficulty": "medium",
-  "q": "Osmic acid stains fat:",
-  "options": [
-   "orange",
-   "red",
-   "yellow",
-   "black"
-  ],
-  "answer": 3,
-  "why_en": "Osmic acid stains fat black; Sudan III stains it orange.",
-  "why_ar": "حمض الأوزميوم بيصبغ الدهون أسود، أما سودان 3 فبرتقالي.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-025",
-  "difficulty": "hard",
-  "q": "Regarding the severity of fatty change, the book states that:",
-  "options": [
-   "it is always irreversible",
-   "it may be mild and reversible or severe producing irreversible injury and cell death",
-   "it never affects cell survival",
-   "it always progresses to cirrhosis"
-  ],
-  "answer": 1,
-  "why_en": "Depending on the cause and amount of accumulation, fatty change may be mild and reversible or severe with irreversible injury and cell death.",
-  "why_ar": "حسب السبب وكمية الدهون، التغير الدهني ممكن يكون بسيط ويرجع، أو شديد ويسبب إصابة غير قابلة للعلاج وموت الخلية.",
-  "page": 20
- },
- {
-  "id": "path-cell-injury-026",
-  "difficulty": "easy",
-  "q": "Irreversible cell injury (cell death) includes:",
-  "options": [
-   "cellular swelling and fatty change",
-   "autolysis, necrosis and apoptosis",
-   "hypertrophy and hyperplasia",
-   "resolution and organisation"
-  ],
-  "answer": 1,
-  "why_en": "Irreversible cell injury includes autolysis, necrosis and apoptosis; swelling and fatty change are reversible.",
-  "why_ar": "الإصابة غير القابلة للعلاج تشمل التحلل الذاتي والنيكروزيس والأبوبتوزيس، أما التورم والتنكس الدهني فرجعيين.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-027",
-  "difficulty": "medium",
-  "q": "Autolysis is defined as:",
-  "options": [
-   "self-digestion of the cell by its own hydrolytic enzymes liberated from lysosomes",
-   "programmed cell death of a single cell",
-   "focal death of a group of cells in a living body",
-   "accumulation of fat in the cytoplasm"
-  ],
-  "answer": 0,
-  "why_en": "Autolysis is self-digestion by the cell's own hydrolytic lysosomal enzymes.",
-  "why_ar": "التحلل الذاتي هو هضم الخلية لنفسها بإنزيماتها المحللة اللي بتتحرر من الليسوسومات.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-028",
-  "difficulty": "hard",
-  "q": "Autolysis occurring as a postmortem change is characterized by:",
-  "options": [
-   "the presence of inflammation",
-   "caseous necrosis",
-   "chromatin condensation",
-   "the absence of inflammation"
-  ],
-  "answer": 3,
-  "why_en": "Autolysis occurs in the living body with inflammation, and as a postmortem change with absence of inflammation.",
-  "why_ar": "التحلل الذاتي في الجسم الحي بيكون معاه التهاب، أما بعد الموت فبيحصل من غير التهاب.",
-  "page": 21
- },
- {
-  "id": "path-cell-injury-029",
-  "difficulty": "easy",
-  "q": "Necrosis is defined as:",
-  "options": [
-   "programmed death of a single cell",
-   "self-digestion by lysosomal enzymes",
-   "focal death of a group of cells within a living body",
-   "accumulation of neutral fat in cells"
-  ],
-  "answer": 2,
-  "why_en": "Necrosis is focal death of a group of cells within a living body.",
-  "why_ar": "النيكروزيس هو موت بؤري لمجموعة خلايا داخل الجسم الحي.",
-  "page": 22
- },
- {
-  "id": "path-cell-injury-030",
-  "difficulty": "medium",
-  "q": "Which of the following is the most common type of necrosis?",
-  "options": [
-   "Liquefactive necrosis",
-   "Caseous necrosis",
-   "Coagulative necrosis",
-   "Fat necrosis"
-  ],
-  "answer": 2,
-  "why_en": "Coagulative necrosis is stated to be the most common type of necrosis.",
-  "why_ar": "النيكروزيس التخثري (coagulative) هو أشيع أنواع النيكروزيس.",
-  "page": 22
- },
- {
-  "id": "path-cell-injury-031",
-  "difficulty": "medium",
-  "q": "Coagulative necrosis results most commonly from:",
-  "options": [
-   "ischaemia",
-   "autoimmunity",
-   "hypersensitivity",
-   "vitamin deficiency"
-  ],
-  "answer": 0,
-  "why_en": "Coagulative necrosis results from ischaemia, and less often from bacterial and chemical agents.",
-  "why_ar": "النيكروزيس التخثري بينتج أساسًا عن نقص الدم (ischaemia)، وأقل شيوعًا عن عوامل بكتيرية أو كيميائية.",
-  "page": 22
- },
- {
-  "id": "path-cell-injury-032",
-  "difficulty": "hard",
-  "q": "Coagulative necrosis occurs in infarction of all organs except the:",
-  "options": [
-   "kidney",
-   "heart",
-   "central nervous system",
-   "spleen"
-  ],
-  "answer": 2,
-  "why_en": "Coagulative necrosis occurs in infarction of liver, kidney, heart and spleen, but not in the CNS.",
-  "why_ar": "النيكروزيس التخثري بيحصل في احتشاء الكبد والكلى والقلب والطحال، لكن مش في الجهاز العصبي المركزي.",
-  "page": 22
- },
- {
-  "id": "path-cell-injury-033",
-  "difficulty": "hard",
-  "q": "The hallmark of coagulative necrosis is:",
-  "options": [
-   "complete loss of all cellular outlines",
-   "cell outlines are maintained with preservation of the general tissue architecture",
-   "chromatin condensation with blebbing",
-   "a central area of caseation"
-  ],
-  "answer": 1,
-  "why_en": "The hallmark is that cell outlines are maintained and the general tissue architecture is preserved, though cytoplasmic and nuclear details are lost.",
-  "why_ar": "العلامة المميزة إن حدود الخلايا بتفضل محفوظة والتركيب العام للنسيج بيتحفظ، مع ضياع تفاصيل السيتوبلازم والنواة.",
-  "page": 22
- },
- {
-  "id": "path-cell-injury-034",
-  "difficulty": "medium",
-  "q": "In coagulative necrosis, the necrosed cells appear:",
-  "options": [
-   "basophilic and shrunken",
-   "filled with fat vacuoles",
-   "completely calcified",
-   "more eosinophilic than normal"
-  ],
-  "answer": 3,
-  "why_en": "The necrosed cells are swollen and appear more eosinophilic than normal, with nuclear changes.",
-  "why_ar": "الخلايا الميتة بتظهر متورمة وأكتر ميلاً للون الايوسين (eosinophilic) من الطبيعي، مع تغيرات في النواة.",
-  "page": 22
+  "why_en": "Dead neutrophils release proteolytic enzymes that liquefy necrotic tissue and fibrin.",
+  "why_ar": "النيوتروفيلز الميتة بتفرز إنزيمات محللة للبروتين بتسيح النسيج الميت والفيبرين وتكوّن الصديد.",
+  "page": 3
  },
  {
   "id": "path-cell-injury-035",
@@ -526,34 +166,124 @@ window.QBANK["pathology-bank"] = [
   "page": 22
  },
  {
-  "id": "path-cell-injury-036",
-  "difficulty": "medium",
-  "q": "Caseous necrosis is characteristic of:",
+  "id": "path-cell-injury-014",
+  "difficulty": "hard",
+  "q": "The liver is the commonest site of fat accumulation because:",
   "options": [
-   "pyogenic abscess",
-   "tuberculosis",
-   "cerebral infarction",
-   "breast trauma"
+   "it has no blood supply",
+   "it plays a central role in fat metabolism",
+   "it contains no lysosomes",
+   "it cannot regenerate"
   ],
   "answer": 1,
-  "why_en": "The book lists caseous necrosis as occurring in TB.",
-  "why_ar": "النيكروزيس الجبني (caseous) بيحصل في مرض السل (TB).",
+  "why_en": "The liver plays a central role in fat metabolism, which is why fatty change is commonest there.",
+  "why_ar": "الكبد بيلعب دور مركزي في تمثيل الدهون، وعشان كده التنكس الدهني أشيع فيه.",
+  "page": 20
+ },
+ {
+  "id": "path-neoplasia-037",
+  "difficulty": "easy",
+  "q": "Metastasis is defined as:",
+  "options": [
+   "direct extension of tumour into adjacent tissue",
+   "encapsulation of a tumour by fibrous tissue",
+   "complete surgical removal of a tumour",
+   "spread of tumour by invasion forming discontinuous secondary tumour masses at the site of lodgement"
+  ],
+  "answer": 3,
+  "why_en": "Metastasis is spread by invasion forming discontinuous secondary tumour masses at the site of lodgement.",
+  "why_ar": "النقيلة هي انتشار الورم بالغزو وتكوين كتل ورمية ثانوية منفصلة في مكان استقرارها.",
+  "page": 29
+ },
+ {
+  "id": "path-repair-010",
+  "difficulty": "medium",
+  "q": "Stable cells are described as cells that:",
+  "options": [
+   "have low ability to proliferate after adolescence but retain the capacity to multiply in response to stimuli",
+   "cannot divide at any time",
+   "divide continuously throughout life",
+   "divide only during embryonic life"
+  ],
+  "answer": 0,
+  "why_en": "Stable cells proliferate poorly after adolescence but retain the ability to multiply when stimulated.",
+  "why_ar": "الخلايا المستقرة (stable) قدرتها على الانقسام ضعيفة بعد سن البلوغ لكنها بتحتفظ بالقدرة على التكاثر لو اتحفزت.",
+  "page": 12
+ },
+ {
+  "id": "path-cell-injury-032",
+  "difficulty": "hard",
+  "q": "Coagulative necrosis occurs in infarction of all organs except the:",
+  "options": [
+   "kidney",
+   "heart",
+   "central nervous system",
+   "spleen"
+  ],
+  "answer": 2,
+  "why_en": "Coagulative necrosis occurs in infarction of liver, kidney, heart and spleen, but not in the CNS.",
+  "why_ar": "النيكروزيس التخثري بيحصل في احتشاء الكبد والكلى والقلب والطحال، لكن مش في الجهاز العصبي المركزي.",
   "page": 22
  },
  {
-  "id": "path-cell-injury-037",
-  "difficulty": "medium",
-  "q": "Fat necrosis is common in the breast due to:",
+  "id": "path-inflammation-035",
+  "difficulty": "hard",
+  "q": "Hemoptysis caused by a large abscess opening into a bronchus is a complication of:",
   "options": [
-   "trauma",
-   "tuberculosis",
-   "ischaemia",
-   "autoimmunity"
+   "putrefaction",
+   "compression",
+   "hemorrhage",
+   "chronicity"
   ],
-  "answer": 0,
-  "why_en": "The book states fat necrosis is common in the breast due to trauma.",
-  "why_ar": "النيكروزيس الدهني شائع في الثدي بسبب الرضوض (trauma).",
-  "page": 22
+  "answer": 2,
+  "why_en": "Hemorrhage is one of the complications of evacuation and healing, as when a large abscess opens into a bronchus.",
+  "why_ar": "النزيف من مضاعفات التفريغ والشفاء، وزي ما بيحصل لما خراج كبير يفتح في شعبية هوائية فيطلع دم مع الكحة.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-008",
+  "difficulty": "easy",
+  "q": "Which of the following is one of the cardinal signs of inflammation?",
+  "options": [
+   "Fever",
+   "Leukocytosis",
+   "Loss of function",
+   "Weight loss"
+  ],
+  "answer": 2,
+  "why_en": "The five cardinal signs are redness, swelling, hotness, pain and loss of function.",
+  "why_ar": "العلامات الخمسة الأساسية للالتهاب هي الاحمرار والتورم والسخونة والألم وفقدان الوظيفة.",
+  "page": 2
+ },
+ {
+  "id": "path-neoplasia-035",
+  "difficulty": "hard",
+  "q": "Paraneoplastic syndromes occur in about:",
+  "options": [
+   "50% of cases and are caused by metastases",
+   "1% of cases and are always due to infection",
+   "90% of cases and are due to cachexia",
+   "10% of cases and are caused by abnormal products of the tumour"
+  ],
+  "answer": 3,
+  "why_en": "Paraneoplastic syndromes occur in 10% of cases, caused by abnormal tumour products such as ACTH causing Cushing syndrome.",
+  "why_ar": "متلازمات البارانيوبلاستيك بتحصل في حوالي 10% من الحالات بسبب مواد غير طبيعية بيفرزها الورم زي ACTH اللي بيسبب كوشينج.",
+  "page": 28
+ },
+ {
+  "id": "path-inflammation-029",
+  "difficulty": "medium",
+  "q": "The pyogenic membrane of a later abscess is:",
+  "options": [
+   "the central necrotic core",
+   "the peripheral zone of inflammation",
+   "the mid zone of pus",
+   "the fibrous capsule of a healed abscess"
+  ],
+  "answer": 1,
+  "why_en": "The peripheral zone of inflammation in an abscess is called the pyogenic membrane.",
+  "why_ar": "المنطقة المحيطية الملتهبة في الخراج بتتسمى الغشاء المقيح (pyogenic membrane).",
+  "page": 4
  },
  {
   "id": "path-cell-injury-038",
@@ -571,94 +301,64 @@ window.QBANK["pathology-bank"] = [
   "page": 22
  },
  {
-  "id": "path-cell-injury-039",
+  "id": "path-cell-injury-029",
   "difficulty": "easy",
-  "q": "Apoptosis is best described as:",
+  "q": "Necrosis is defined as:",
   "options": [
-   "programmed cell death to remove diseased and unnecessary tissue",
-   "focal death of a group of cells in a living body",
-   "self-digestion by lysosomal enzymes after death",
-   "accumulation of neutral fat in the cytoplasm"
-  ],
-  "answer": 0,
-  "why_en": "Apoptosis means 'dropping off' and is a form of programmed cell death, sometimes called cell suicide.",
-  "why_ar": "الأبوبتوزيس موت مبرمج للخلية عشان تشيل الأنسجة المريضة وغير اللازمة، وبيتسمى أحيانًا انتحار الخلية.",
-  "page": 22
- },
- {
-  "id": "path-cell-injury-040",
-  "difficulty": "medium",
-  "q": "Which of the following is a physiologic example of apoptosis?",
-  "options": [
-   "Cell death in a tumour exposed to chemotherapy",
-   "Cell death by cytotoxic T cells in rejection",
-   "Involution of the thymus in early age",
-   "Cell death in viral hepatitis"
+   "programmed death of a single cell",
+   "self-digestion by lysosomal enzymes",
+   "focal death of a group of cells within a living body",
+   "accumulation of neutral fat in cells"
   ],
   "answer": 2,
-  "why_en": "Physiologic apoptosis includes involution of the thymus in early age, endometrial shedding and normal cell turnover.",
-  "why_ar": "الأمثلة الفسيولوجية تشمل ضمور التيموس في السن المبكر وانسلاخ بطانة الرحم والتجديد الطبيعي للخلايا.",
+  "why_en": "Necrosis is focal death of a group of cells within a living body.",
+  "why_ar": "النيكروزيس هو موت بؤري لمجموعة خلايا داخل الجسم الحي.",
   "page": 22
  },
  {
-  "id": "path-cell-injury-041",
-  "difficulty": "medium",
-  "q": "Physiologic involution of hormone-dependent tissues, such as regression of the lactating breast, is an example of:",
-  "options": [
-   "apoptosis",
-   "coagulative necrosis",
-   "fat necrosis",
-   "autolysis"
-  ],
-  "answer": 0,
-  "why_en": "Physiologic involution of hormone-dependent tissues, including endometrial shedding and regression of the lactating breast, occurs by apoptosis.",
-  "why_ar": "ضمور الأنسجة المعتمدة على الهرمونات زي انسلاخ بطانة الرحم وضمور الثدي المرضع بيحصل بالأبوبتوزيس.",
-  "page": 22
- },
- {
-  "id": "path-cell-injury-042",
+  "id": "path-neoplasia-048",
   "difficulty": "hard",
-  "q": "Which of the following is a pathological example of apoptosis?",
+  "q": "Emboli from tumours of organs drained by systemic veins, such as kidney, brain and breast, cause metastases in the:",
   "options": [
-   "Normal turnover of cells",
-   "Development of the embryo",
-   "Endometrial shedding",
-   "Cell death in tumours exposed to chemotherapeutic agents"
+   "liver through the portal vein",
+   "brain through the carotid arteries",
+   "lungs through the pulmonary arteries",
+   "spleen through the splenic artery"
   ],
-  "answer": 3,
-  "why_en": "Pathological apoptosis includes cell death in tumours exposed to chemotherapy, death by cytotoxic T cells in rejection, and cell death in viral infections such as hepatitis.",
-  "why_ar": "الأمثلة المرضية تشمل موت الخلايا في الأورام المعالجة كيميائيًا، وموت الخلايا بالخلايا التائية السامة في رفض الطعم، والالتهاب الكبدي الفيروسي.",
-  "page": 23
+  "answer": 2,
+  "why_en": "Such emboli reach the pulmonary arteries and cause lung metastases.",
+  "why_ar": "الجلطات دي بتوصل للشريان الرئوي فبتعمل نقائل في الرئة.",
+  "page": 30
  },
  {
-  "id": "path-cell-injury-043",
-  "difficulty": "medium",
-  "q": "In apoptosis, the nucleus shows:",
+  "id": "path-neoplasia-010",
+  "difficulty": "hard",
+  "q": "A tumour containing both carcinomatous and sarcomatous elements is called:",
   "options": [
-   "chromatin condensation",
-   "disruption",
-   "loss of all nuclear detail with preserved outline",
-   "fat vacuoles"
-  ],
-  "answer": 0,
-  "why_en": "In apoptosis the nucleus shows chromatin condensation, while in necrosis the nucleus is disrupted.",
-  "why_ar": "في الأبوبتوزيس النواة بيحصل فيها تكثف للكروماتين، أما في النيكروزيس فالنواة بتتحلل.",
-  "page": 23
- },
- {
-  "id": "path-cell-injury-044",
-  "difficulty": "medium",
-  "q": "An inflammatory response is:",
-  "options": [
-   "absent in necrosis and present in apoptosis",
-   "present in necrosis and absent in apoptosis",
-   "present in both",
-   "absent in both"
+   "teratoma",
+   "carcinosarcoma",
+   "mixed tumour",
+   "mesothelioma"
   ],
   "answer": 1,
-  "why_en": "The necrosis-versus-apoptosis table shows an inflammatory response in necrosis but not in apoptosis.",
-  "why_ar": "الجدول بيقول إن الاستجابة الالتهابية موجودة في النيكروزيس ومش موجودة في الأبوبتوزيس.",
-  "page": 23
+  "why_en": "Rarely, combinations of carcinoma and sarcoma are called carcinosarcoma.",
+  "why_ar": "لو حصل اتحاد بين كارتشينوما وساركوما نادرًا بيتسمى كارتشينوساركوما.",
+  "page": 24
+ },
+ {
+  "id": "path-repair-017",
+  "difficulty": "medium",
+  "q": "Regeneration is carried out by:",
+  "options": [
+   "organization of a thrombus",
+   "proliferation of the surrounding living cells",
+   "deposition of collagen by fibroblasts only",
+   "migration of macrophages"
+  ],
+  "answer": 1,
+  "why_en": "Regeneration is done by proliferation of the surrounding living cells and usually restores the original tissue completely.",
+  "why_ar": "التجديد بيحصل بتكاثر الخلايا الحية المحيطة، وبيسترجع النسيج الأصلي بالكامل غالبًا.",
+  "page": 13
  },
  {
   "id": "path-cell-injury-045",
@@ -676,19 +376,394 @@ window.QBANK["pathology-bank"] = [
   "page": 23
  },
  {
-  "id": "path-cell-injury-046",
-  "difficulty": "hard",
-  "q": "The cytoplasm and mitochondria in apoptosis show:",
+  "id": "path-neoplasia-007",
+  "difficulty": "medium",
+  "q": "The word sarcoma is derived from the Greek word meaning:",
   "options": [
-   "swelling of both",
-   "shrinkage of cytoplasm and compaction of mitochondria",
-   "no change at all",
-   "rupture of both"
+   "fleshy",
+   "crab",
+   "seed",
+   "white"
+  ],
+  "answer": 0,
+  "why_en": "Sarcoma comes from 'sarcos' meaning fleshy, describing their fleshy consistency.",
+  "why_ar": "كلمة ساركوما جاية من sarcos ومعناها لحمي، وده وصف لقوامها.",
+  "page": 24
+ },
+ {
+  "id": "path-inflammation-070",
+  "difficulty": "easy",
+  "q": "Which feature distinguishes chronic from acute inflammation?",
+  "options": [
+   "Exudate is more abundant in chronic inflammation",
+   "Fibrosis occurs in chronic inflammation",
+   "Vasodilatation is more marked in chronic inflammation",
+   "Neutrophils are the main cells in chronic inflammation"
   ],
   "answer": 1,
-  "why_en": "Apoptosis shows cytoplasmic shrinkage and mitochondrial compaction, whereas necrosis shows swelling of both.",
-  "why_ar": "في الأبوبتوزيس السيتوبلازم بينكمش والميتوكوندريا بتتكثف، أما في النيكروزيس فالاتنين بيتورموا.",
-  "page": 23
+  "why_en": "Fibrosis occurs in chronic inflammation but not in acute inflammation.",
+  "why_ar": "التليف بيحصل في الالتهاب المزمن لكن مش في الحاد، وده أهم فرق في الجدول.",
+  "page": 10
+ },
+ {
+  "id": "path-inflammation-009",
+  "difficulty": "medium",
+  "q": "Elevation of body temperature in acute inflammation is mediated by:",
+  "options": [
+   "histamine released from mast cells only",
+   "complement C3b only",
+   "bradykinin alone",
+   "interleukin 1 from macrophages, PGE2 and TNF-alpha"
+  ],
+  "answer": 3,
+  "why_en": "The book states that fever is mediated by release of interleukin 1 from macrophages, PGE2 and TNF-alpha.",
+  "why_ar": "الكتاب بيقول إن ارتفاع الحرارة بيحصل بوساطة إنترلوكين 1 اللي بيتحرر من الماكروفاجات مع PGE2 وTNF-alpha.",
+  "page": 2
+ },
+ {
+  "id": "path-repair-049",
+  "difficulty": "hard",
+  "q": "Which neoplasm may rarely develop as a complication of wound healing?",
+  "options": [
+   "Basal cell carcinoma",
+   "Osteosarcoma",
+   "Squamous cell carcinoma",
+   "Lymphoma"
+  ],
+  "answer": 2,
+  "why_en": "Neoplasia, specifically squamous cell carcinoma, may develop rarely as a complication of wound healing.",
+  "why_ar": "الكتاب بيقول إن الأورام، وتحديدًا السرطان الحرشفي الخلوي، ممكن تحصل نادرًا كمضاعفة للشفاء.",
+  "page": 18
+ },
+ {
+  "id": "path-neoplasia-023",
+  "difficulty": "medium",
+  "q": "Tumour giant cells in malignant tumours contain:",
+  "options": [
+   "always one small regular nucleus",
+   "no nucleus",
+   "only fat vacuoles",
+   "a single large polypoid nucleus or multiple nuclei"
+  ],
+  "answer": 3,
+  "why_en": "Tumour giant cells contain a single large polypoid nucleus or multiple nuclei.",
+  "why_ar": "الخلايا العملاقة في الأورام الخبيثة بتحتوي على نواة كبيرة وحيدة أو عدة أنوية.",
+  "page": 26
+ },
+ {
+  "id": "path-cell-injury-021",
+  "difficulty": "medium",
+  "q": "The signet ring appearance of hepatocytes in fatty change is due to:",
+  "options": [
+   "chromatin condensation in the nucleus",
+   "accumulation of haemosiderin pigment",
+   "a large fat vacuole pushing the nucleus to the periphery",
+   "swelling of the mitochondria"
+  ],
+  "answer": 2,
+  "why_en": "As the fat vacuoles enlarge they push the nucleus to the periphery of the cell, giving a signet ring appearance.",
+  "why_ar": "لما فجوات الدهن تكبر بتدفع النواة للطرف فبيبقى شكل الخلية زي الخاتم (signet ring).",
+  "page": 21
+ },
+ {
+  "id": "path-neoplasia-041",
+  "difficulty": "medium",
+  "q": "In general, carcinomas favour spread by the lymphatic route while sarcomas favour:",
+  "options": [
+   "haematogenous spread",
+   "transcoelomic spread",
+   "spread along epithelium-lined surfaces",
+   "spread via cerebrospinal fluid"
+  ],
+  "answer": 0,
+  "why_en": "Carcinomas favour lymphatic spread and sarcomas favour haematogenous spread, though sarcomas may also spread by lymphatics.",
+  "why_ar": "الكارتشينوما بتفضل الانتشار الليمفاوي والساركوما بتفضل الانتشار الدموي، رغم إن الساركوما ممكن تنتشر ليمفاوي كمان.",
+  "page": 30
+ },
+ {
+  "id": "path-repair-008",
+  "difficulty": "medium",
+  "q": "Which of the following is an example of labile cells?",
+  "options": [
+   "Cells of the epidermis",
+   "Neurons of the nervous system",
+   "Cardiac muscle cells",
+   "Skeletal muscle cells"
+  ],
+  "answer": 0,
+  "why_en": "Epidermis is surface epithelium and is labile; neurons and muscle cells are permanent.",
+  "why_ar": "خلايا البشرة خلايا سطحية قابلة للتجدد، أما الخلايا العصبية والعضلية فدائمة لا تنقسم.",
+  "page": 12
+ },
+ {
+  "id": "path-neoplasia-016",
+  "difficulty": "hard",
+  "q": "An infiltrative malignant growth in a tubular organ such as the intestine may cause:",
+  "options": [
+   "a thin fibrous capsule",
+   "a non-capsulated polyp",
+   "complete resolution",
+   "an annular stricture"
+  ],
+  "answer": 3,
+  "why_en": "Infiltrative growth localized to a segment of a tubular organ causes an annular stricture.",
+  "why_ar": "النمو الغزّاء اللي بيتحصر في جزء من عضو أنبوبي بيعمل تضيق حلقي (annular stricture).",
+  "page": 25
+ },
+ {
+  "id": "path-inflammation-058",
+  "difficulty": "medium",
+  "q": "Which pair of diseases is given as examples of pseudomembranous inflammation?",
+  "options": [
+   "Diphtheria and bacillary dysentery",
+   "Lobar pneumonia and pleurisy",
+   "Herpes simplex and burns",
+   "Urticaria and bronchial asthma"
+  ],
+  "answer": 0,
+  "why_en": "Diphtheria and bacillary dysentery are the examples of pseudomembranous inflammation.",
+  "why_ar": "الدفتيريا والدوسنتاريا الباسيلية أمثلة الكتاب على الالتهاب الكاذب الغشائي.",
+  "page": 7
+ },
+ {
+  "id": "path-neoplasia-027",
+  "difficulty": "hard",
+  "q": "The stroma of a benign tumour is described as:",
+  "options": [
+   "rich in thin-walled vessels with frequent necrosis",
+   "absent",
+   "containing few vessels, with necrosis and hemorrhage being extremely exceptional",
+   "composed only of tumour cells"
+  ],
+  "answer": 2,
+  "why_en": "Benign tumour stroma has few vessels; myxoid or hyaline secondary changes may occur but necrosis and hemorrhage are extremely exceptional.",
+  "why_ar": "سترومة الورم الحميد فيها أوعية قليلة، وممكن يحصل تغيرات مخاطية أو هيالينية لكن النزيف والنيكروزيس نادرين جدًا.",
+  "page": 27
+ },
+ {
+  "id": "path-neoplasia-040",
+  "difficulty": "medium",
+  "q": "In local spread, malignant cells spread along:",
+  "options": [
+   "lines of least resistance",
+   "the bloodstream only",
+   "lymphatic channels only",
+   "the cerebrospinal fluid only"
+  ],
+  "answer": 0,
+  "why_en": "Malignant cells spread locally along lines of least resistance; structures such as cartilage and periosteum delay direct spread.",
+  "why_ar": "الخلايا الخبيثة بتنتشر موضعيًا على خطوط أقل مقاومة، والغضاريف والسمحاق بتأخر الانتشار المباشر.",
+  "page": 29
+ },
+ {
+  "id": "path-repair-046",
+  "difficulty": "medium",
+  "q": "A keloid is best described as:",
+  "options": [
+   "a small depressed scar",
+   "a blind-ended tract of granulation tissue",
+   "a cyst filled with keratin",
+   "a large protuberant scar covered by thin stretched epidermis"
+  ],
+  "answer": 3,
+  "why_en": "Keloid is a large bulging scar covered by thin stretched epidermis, formed by excess collagen raising the epidermis.",
+  "why_ar": "الكيلويد أثر كبير بارز مغطى ببشرة رقيقة مشدودة، وبينتج عن كولاجين زايد بيرفع البشرة.",
+  "page": 17
+ },
+ {
+  "id": "path-cell-injury-039",
+  "difficulty": "easy",
+  "q": "Apoptosis is best described as:",
+  "options": [
+   "programmed cell death to remove diseased and unnecessary tissue",
+   "focal death of a group of cells in a living body",
+   "self-digestion by lysosomal enzymes after death",
+   "accumulation of neutral fat in the cytoplasm"
+  ],
+  "answer": 0,
+  "why_en": "Apoptosis means 'dropping off' and is a form of programmed cell death, sometimes called cell suicide.",
+  "why_ar": "الأبوبتوزيس موت مبرمج للخلية عشان تشيل الأنسجة المريضة وغير اللازمة، وبيتسمى أحيانًا انتحار الخلية.",
+  "page": 22
+ },
+ {
+  "id": "path-neoplasia-065",
+  "difficulty": "hard",
+  "q": "Regarding the route and timing of spread, the table states that:",
+  "options": [
+   "carcinoma spreads early by blood then lymphatic",
+   "sarcoma spreads only by lymphatics",
+   "both spread only by blood",
+   "carcinoma spreads early by lymphatic then by blood, while sarcoma spreads early by blood then by lymphatic"
+  ],
+  "answer": 3,
+  "why_en": "Carcinoma spreads early by the lymphatic route and then by blood; sarcoma spreads early by blood and then by lymphatic.",
+  "why_ar": "الكارتشينوما بتنتشر بدري ليمفاوي وبعدها دموي، والساركوما بدري دموي وبعدها ليمفاوي.",
+  "page": 32
+ },
+ {
+  "id": "path-inflammation-068",
+  "difficulty": "hard",
+  "q": "In infection with bacilli such as typhoid, the acute inflammatory exudate shows:",
+  "options": [
+   "very numerous neutrophils",
+   "predominant plasma cells only",
+   "numerous giant cells",
+   "very few or absent neutrophils"
+  ],
+  "answer": 3,
+  "why_en": "The book remarks that neutrophils may be very few or absent in infections with bacilli such as typhoid.",
+  "why_ar": "الكتاب بيذكر إن النيوتروفيلز ممكن تقل جدًا أو تغيب في العدوى بالباسيلزي زي التيفويد.",
+  "page": 9
+ },
+ {
+  "id": "path-repair-025",
+  "difficulty": "hard",
+  "q": "In primary union, the events of day 1 (3 to 24 hours after injury) are:",
+  "options": [
+   "replacement of neutrophils by macrophages",
+   "formation of a mature scar",
+   "mild hyperaemia with a few neutrophils around the edge",
+   "wound contraction by myofibroblasts"
+  ],
+  "answer": 2,
+  "why_en": "Day 1 shows mild hyperaemia and a few neutrophils accumulating around the wound edge.",
+  "why_ar": "في أول يوم بيحصل احتقان بسيط وعدد قليل من النيوتروفيلز حوالين حواف الجرح.",
+  "page": 14
+ },
+ {
+  "id": "path-inflammation-003",
+  "difficulty": "easy",
+  "q": "Acute inflammation is characterized by:",
+  "options": [
+   "rapid onset and short duration",
+   "slow onset and long duration",
+   "gradual onset with fibrosis",
+   "chronic onset with granuloma formation"
+  ],
+  "answer": 0,
+  "why_en": "Acute inflammation has a rapid onset and a short duration, in contrast to chronic inflammation.",
+  "why_ar": "الالتهاب الحاد بيبدأ بسرعة ومدته قصيرة، وده اللي بيفرقه عن المزمن اللي بيبدأ بالتدريج ومدته طويلة.",
+  "page": 1
+ },
+ {
+  "id": "path-repair-041",
+  "difficulty": "medium",
+  "q": "An epidermoid (implantation) cyst is:",
+  "options": [
+   "a cyst filled with pus and lined by granulation tissue",
+   "a cyst lined by stratified squamous epithelium and filled with keratin",
+   "a blind tract lined by granulation tissue",
+   "a cyst lined by respiratory epithelium"
+  ],
+  "answer": 1,
+  "why_en": "It is lined by stratified squamous epithelium, filled with keratin, and formed by trapping of epidermal cells in the depth of the wound.",
+  "why_ar": "الكيس ده مبطن بظهارة حرشفية مطبقة ومليان كيراتين، وبيتكوّن من احتجاز خلايا بشرية في عمق الجرح.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-044",
+  "difficulty": "hard",
+  "q": "A chronic sinus differs from a chronic fistula in that it:",
+  "options": [
+   "has two openings",
+   "contains no granulation tissue",
+   "is lined by stratified squamous epithelium",
+   "has one opening and is blind ended"
+  ],
+  "answer": 3,
+  "why_en": "A chronic sinus is a persistent blind-ended tract of infected granulation tissue with a single opening.",
+  "why_ar": "الـ sinus المزمن قناة عمياء مستمرة من نسيج حبيبي ملتهب بفتحة واحدة بس.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-011",
+  "difficulty": "medium",
+  "q": "Which of the following is an example of stable parenchymal cells?",
+  "options": [
+   "Cells of the alimentary tract",
+   "Liver, pancreas, kidney and thyroid cells",
+   "Neurons",
+   "Cardiac muscle cells"
+  ],
+  "answer": 1,
+  "why_en": "Parenchymal cells of the liver, pancreas, kidneys and thyroid are stable cells.",
+  "why_ar": "خلايا الحشوات في الكبد والبنكرياس والكلى والغدة الدرقية خلايا مستقرة.",
+  "page": 12
+ },
+ {
+  "id": "path-inflammation-034",
+  "difficulty": "medium",
+  "q": "An ulcer is defined as:",
+  "options": [
+   "a blind tract opening on the skin",
+   "a cavity filled with pus",
+   "a protuberant scar",
+   "a local defect or excavation of the surface with discontinuity of the epithelium"
+  ],
+  "answer": 3,
+  "why_en": "An ulcer is a local defect or excavation of the surface due to discontinuity of the epithelium.",
+  "why_ar": "القرحة عيب موضعي في السطح مع انقطاع في الظهارة.",
+  "page": 4
+ },
+ {
+  "id": "path-neoplasia-087",
+  "difficulty": "hard",
+  "q": "Uterine leiomyomas may occur:",
+  "options": [
+   "within the myometrium, under the serosa or just underneath the endometrium",
+   "only under the serosa",
+   "only inside the endometrial cavity",
+   "only in the cervix"
+  ],
+  "answer": 0,
+  "why_en": "Leiomyomas may be intramural (interstitial), subserosal or submucosal.",
+  "why_ar": "الليومايوما ممكن تكون داخل عضلة الرحم (intramural)، أو تحت السيروزا (subserosal)، أو تحت بطانة الرحم (submucosal).",
+  "page": 35
+ },
+ {
+  "id": "path-neoplasia-002",
+  "difficulty": "medium",
+  "q": "According to behaviour, tumours are classified into:",
+  "options": [
+   "epithelial, mesenchymal and others",
+   "benign, malignant and locally malignant",
+   "carcinoma and sarcoma only",
+   "solid and cystic"
+  ],
+  "answer": 1,
+  "why_en": "By behaviour tumours are benign, malignant or locally malignant; by tissue of origin they are epithelial, mesenchymal or others.",
+  "why_ar": "حسب السلوك: حميد وخبيث وخبيث موضعي. وحسب النسيج المنشأ: ظهاري وضام وغيرها.",
+  "page": 24
+ },
+ {
+  "id": "path-neoplasia-080",
+  "difficulty": "medium",
+  "q": "The types of adenoma listed include:",
+  "options": [
+   "squamous, transitional and duct adenoma",
+   "lipoma and leiomyoma",
+   "tubular, villous, fibroadenoma of breast, cystadenoma and papillary adenoma",
+   "teratoma and mesothelioma"
+  ],
+  "answer": 2,
+  "why_en": "Adenoma types are tubular adenoma, villous adenoma, fibroadenoma of breast, cystadenoma and papillary adenoma.",
+  "why_ar": "أنواع الأدينوما: أنبوبية وزغابية وليفية غدية في الثدي وكيسية وحليمية.",
+  "page": 34
+ },
+ {
+  "id": "path-neoplasia-019",
+  "difficulty": "medium",
+  "q": "Cellular pleomorphism means that malignant cells:",
+  "options": [
+   "are all identical in size",
+   "have no nuclei",
+   "are always multinucleated",
+   "vary in size and shape"
+  ],
+  "answer": 3,
+  "why_en": "Cellular pleomorphism means malignant cells vary in size and shape, though some tumours are monomorphic.",
+  "why_ar": "تعدد الأشكال الخلوي معناه إن الخلايا الخبيثة بتختلف في الحجم والشكل، رغم إن بعض الأورام بتكون وحيدة الشكل.",
+  "page": 26
  },
  {
   "id": "path-cell-injury-047",
@@ -721,2284 +796,64 @@ window.QBANK["pathology-bank"] = [
   "page": 23
  },
  {
-  "id": "path-inflammation-001",
-  "difficulty": "easy",
-  "q": "Inflammation is defined as the response of:",
-  "options": [
-   "dead tissue to bacterial invasion",
-   "vascularized living tissue to an irritant",
-   "avascular tissue to injury",
-   "blood plasma to an immune stimulus"
-  ],
-  "answer": 1,
-  "why_en": "The book defines inflammation as the response of vascularized living tissue to an irritant.",
-  "why_ar": "الكتاب بيقول إن الالتهاب هو استجابة النسيج الحي اللي فيه أوعية دموية للمهيّج، عشان كده الأنسجة اللي من غير أوعية مش بتلتهب.",
-  "page": 1
- },
- {
-  "id": "path-inflammation-002",
-  "difficulty": "easy",
-  "q": "Inflammation that develops around an infarct is caused by:",
-  "options": [
-   "hypersensitivity reactions",
-   "physical agents such as radiation",
-   "immunologic Ag-Ab reaction",
-   "necrosis"
-  ],
-  "answer": 3,
-  "why_en": "Necrosis is listed among the causes of inflammation, as in inflammation around an infarct.",
-  "why_ar": "الكتاب بيذكر النيكروزيس كسبب من أسباب الالتهاب، ومثالها الالتهاب اللي بيحصل حوالين المنطقة الميتة بعد الاحتشاء.",
-  "page": 1
- },
- {
-  "id": "path-inflammation-003",
-  "difficulty": "easy",
-  "q": "Acute inflammation is characterized by:",
-  "options": [
-   "rapid onset and short duration",
-   "slow onset and long duration",
-   "gradual onset with fibrosis",
-   "chronic onset with granuloma formation"
-  ],
-  "answer": 0,
-  "why_en": "Acute inflammation has a rapid onset and a short duration, in contrast to chronic inflammation.",
-  "why_ar": "الالتهاب الحاد بيبدأ بسرعة ومدته قصيرة، وده اللي بيفرقه عن المزمن اللي بيبدأ بالتدريج ومدته طويلة.",
-  "page": 1
- },
- {
-  "id": "path-inflammation-004",
-  "difficulty": "medium",
-  "q": "Which of the following is an example of localized suppurative inflammation?",
-  "options": [
-   "Cellulitis",
-   "Catarrhal rhinitis",
-   "Lobar pneumonia",
-   "Abscess"
-  ],
-  "answer": 3,
-  "why_en": "Suppurative inflammation is localized (as in abscess) or diffuse (as in cellulitis).",
-  "why_ar": "الالتهاب القيحي إما موضعي زي الخراج أو منتشر زي الالتهاب الهللي (cellulitis).",
-  "page": 1
- },
- {
-  "id": "path-inflammation-005",
-  "difficulty": "medium",
-  "q": "Cellulitis is classified as:",
-  "options": [
-   "chronic specific inflammation",
-   "localized suppurative inflammation",
-   "pseudomembranous inflammation",
-   "diffuse suppurative inflammation"
-  ],
-  "answer": 3,
-  "why_en": "Cellulitis is the diffuse form of suppurative inflammation, while abscess is the localized form.",
-  "why_ar": "الـ cellulitis هو الشكل المنتشر للالتهاب القيحي، أما الخراج فهو الشكل الموضعي.",
-  "page": 1
- },
- {
-  "id": "path-inflammation-006",
-  "difficulty": "medium",
-  "q": "Which of the following is classified as acute non-suppurative inflammation?",
-  "options": [
-   "Carbuncle",
-   "Catarrhal inflammation",
-   "Abscess",
-   "Cellulitis"
-  ],
-  "answer": 1,
-  "why_en": "Catarrhal inflammation is one of the non-suppurative acute types; the other three are suppurative.",
-  "why_ar": "الالتهاب النزلي (catarrhal) نوع من الالتهاب الحاد غير القيحي، والتلاتة التانيين كلهم قيحي.",
-  "page": 1
- },
- {
-  "id": "path-inflammation-007",
+  "id": "path-cell-injury-033",
   "difficulty": "hard",
-  "q": "Subacute inflammation is best described as:",
+  "q": "The hallmark of coagulative necrosis is:",
   "options": [
-   "a specific granulomatous reaction",
-   "inflammation that lasts less than 24 hours",
-   "an ill-defined grade lying between acute and chronic types",
-   "inflammation with no exudate at all"
+   "complete loss of all cellular outlines",
+   "cell outlines are maintained with preservation of the general tissue architecture",
+   "chromatin condensation with blebbing",
+   "a central area of caseation"
+  ],
+  "answer": 1,
+  "why_en": "The hallmark is that cell outlines are maintained and the general tissue architecture is preserved, though cytoplasmic and nuclear details are lost.",
+  "why_ar": "العلامة المميزة إن حدود الخلايا بتفضل محفوظة والتركيب العام للنسيج بيتحفظ، مع ضياع تفاصيل السيتوبلازم والنواة.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-006",
+  "difficulty": "medium",
+  "q": "Which of the following is a synonym for cellular swelling?",
+  "options": [
+   "Signet ring change",
+   "Cloudy swelling",
+   "Fibrinoid change",
+   "Caseation"
+  ],
+  "answer": 1,
+  "why_en": "Cloudy swelling, hydropic change and vacuolar degeneration are synonyms of cellular swelling.",
+  "why_ar": "التورم الغيمي (cloudy swelling) والتغير المائي (hydropic change) والتنكس الفجوي كلها أسماء لتورم الخلية.",
+  "page": 20
+ },
+ {
+  "id": "path-repair-004",
+  "difficulty": "medium",
+  "q": "Healing by connective tissue in the central nervous system is called:",
+  "options": [
+   "fibrosis",
+   "regeneration",
+   "gliosis",
+   "organization"
   ],
   "answer": 2,
-  "why_en": "The book calls subacute inflammation an ill-defined grade between the acute and chronic types.",
-  "why_ar": "الكتاب بيوصف الالتهاب تحت الحاد إنه درجة غير محددة بتقع بين الحاد والمزمن.",
-  "page": 1
+  "why_en": "Healing by connective tissue is fibrosis anywhere except the CNS, where it is called gliosis.",
+  "why_ar": "الشفاء بالنسيج الضام اسمه تليف في كل الجسم ما عدا الجهاز العصبي المركزي، هناك اسمه gliosis.",
+  "page": 11
  },
  {
-  "id": "path-inflammation-008",
-  "difficulty": "easy",
-  "q": "Which of the following is one of the cardinal signs of inflammation?",
+  "id": "path-cell-injury-040",
+  "difficulty": "medium",
+  "q": "Which of the following is a physiologic example of apoptosis?",
   "options": [
-   "Fever",
-   "Leukocytosis",
-   "Loss of function",
-   "Weight loss"
+   "Cell death in a tumour exposed to chemotherapy",
+   "Cell death by cytotoxic T cells in rejection",
+   "Involution of the thymus in early age",
+   "Cell death in viral hepatitis"
   ],
   "answer": 2,
-  "why_en": "The five cardinal signs are redness, swelling, hotness, pain and loss of function.",
-  "why_ar": "العلامات الخمسة الأساسية للالتهاب هي الاحمرار والتورم والسخونة والألم وفقدان الوظيفة.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-009",
-  "difficulty": "medium",
-  "q": "Elevation of body temperature in acute inflammation is mediated by:",
-  "options": [
-   "histamine released from mast cells only",
-   "complement C3b only",
-   "bradykinin alone",
-   "interleukin 1 from macrophages, PGE2 and TNF-alpha"
-  ],
-  "answer": 3,
-  "why_en": "The book states that fever is mediated by release of interleukin 1 from macrophages, PGE2 and TNF-alpha.",
-  "why_ar": "الكتاب بيقول إن ارتفاع الحرارة بيحصل بوساطة إنترلوكين 1 اللي بيتحرر من الماكروفاجات مع PGE2 وTNF-alpha.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-010",
-  "difficulty": "medium",
-  "q": "Leukocytosis in acute inflammation is associated with:",
-  "options": [
-   "destruction of the bone marrow",
-   "increased release of mature cells from bone marrow and stimulation of granulopoiesis",
-   "reduced production of colony stimulating factors",
-   "loss of circulating white cells into the tissues only"
-  ],
-  "answer": 1,
-  "why_en": "Leukocytosis results from increased release of mature cells from bone marrow and stimulation of granulopoiesis.",
-  "why_ar": "زيادة الكريات البيضاء بتحصل بسبب إطلاق خلايا ناضجة أكتر من النخاع وتنشيط تكوين الحبيبات بوساطة CSF.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-011",
-  "difficulty": "hard",
-  "q": "Colony stimulating factors that stimulate granulopoiesis are released from:",
-  "options": [
-   "neutrophils and platelets",
-   "macrophages and T lymphocytes",
-   "erythrocytes and plasma cells",
-   "endothelial cells only"
-  ],
-  "answer": 1,
-  "why_en": "The book states colony stimulating factors are released from macrophages and T lymphocytes.",
-  "why_ar": "عوامل تحفيز المستعمرات (CSF) بتتفرز من الماكروفاجات والخلايا الليمفاوية التائية حسب الكتاب.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-012",
-  "difficulty": "medium",
-  "q": "The fate of acute inflammation in which the tissue returns to its normal state is called:",
-  "options": [
-   "resolution",
-   "organization",
-   "chronicity",
-   "putrefaction"
-  ],
-  "answer": 0,
-  "why_en": "Resolution is return of the tissue to its normal state without healing.",
-  "why_ar": "الـ resolution معناها رجوع النسيج لحالته الطبيعية من غير ما يحصل شفاء بتليف.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-013",
-  "difficulty": "hard",
-  "q": "Resolution of acute inflammation occurs when:",
-  "options": [
-   "there is extensive tissue destruction",
-   "the injurious agent cannot be eliminated",
-   "the inflammation is limited and tissue damage is minimal",
-   "bacteria spread into the blood stream"
-  ],
-  "answer": 2,
-  "why_en": "Resolution occurs when inflammation is limited and tissue damage is minimal, so no healing is needed.",
-  "why_ar": "الـ resolution بيحصل لما الالتهاب يكون محدود وتلف النسيج بسيط، فمش محتاج شفاء بتليف.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-014",
-  "difficulty": "medium",
-  "q": "Which condition is given in the book as an example of resolution of acute inflammation?",
-  "options": [
-   "Lobar pneumonia",
-   "Chronic lung abscess",
-   "Carbuncle of the neck",
-   "Cancrum oris"
-  ],
-  "answer": 0,
-  "why_en": "Resolution of lobar pneumonia is the book's example of inflammation ending by resolution.",
-  "why_ar": "الكتاب بيضرب مثال الالتهاب الرئوي الفصي (lobar pneumonia) على الالتهاب اللي بينتهي بالـ resolution.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-015",
-  "difficulty": "medium",
-  "q": "Lymphatic spread of acute inflammation leads to:",
-  "options": [
-   "lymphangitis and lymphadenitis",
-   "resolution without healing",
-   "dystrophic calcification",
-   "keloid formation"
-  ],
-  "answer": 0,
-  "why_en": "Lymphatic spread causes lymphangitis and lymphadenitis.",
-  "why_ar": "انتشار الالتهاب عن طريق الأوعية الليمفاوية بيسبب التهاب الأوعية الليمفاوية والغدد الليمفاوية.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-016",
-  "difficulty": "hard",
-  "q": "Acute inflammation becomes chronic when:",
-  "options": [
-   "the injurious agent could not be eliminated completely",
-   "the exudate is rich in fibrin",
-   "there is marked vasodilatation",
-   "there is an increase in body temperature"
-  ],
-  "answer": 0,
-  "why_en": "Chronicity occurs if the injurious agent could not be eliminated completely.",
-  "why_ar": "الالتهاب بيتحول لمزمن لو العامل المسبب لم يتم القضاء عليه تمامًا.",
-  "page": 2
- },
- {
-  "id": "path-inflammation-017",
-  "difficulty": "easy",
-  "q": "Suppurative inflammation is caused by pyogenic organisms such as:",
-  "options": [
-   "Mycobacterium tuberculosis",
-   "Staphylococcus aureus and Streptococcus haemolyticus",
-   "Clostridium welchii only",
-   "Corynebacterium diphtheriae"
-  ],
-  "answer": 1,
-  "why_en": "Pyogenic organisms such as Staphylococcus aureus and Streptococcus haemolyticus cause suppurative inflammation.",
-  "why_ar": "الميكروبات المقيحة زي الستافيلوكوكس أوريوس والستربتوكوكس الهيموليتيكس هي اللي بتسبب الالتهاب القيحي.",
-  "page": 3
- },
- {
-  "id": "path-inflammation-018",
-  "difficulty": "medium",
-  "q": "Pus cells are:",
-  "options": [
-   "dead neutrophils",
-   "living bacteria",
-   "necrotic fat cells",
-   "red blood cells"
-  ],
-  "answer": 0,
-  "why_en": "Pus cells are dead neutrophils that release their proteolytic enzymes.",
-  "why_ar": "خلايا الصديد هي neutrophils ميتة، وهي اللي بتفرز الإنزيمات المحللة للبروتين.",
-  "page": 3
- },
- {
-  "id": "path-inflammation-019",
-  "difficulty": "medium",
-  "q": "Liquefaction of necrotic tissue and fibrin in pus is caused by:",
-  "options": [
-   "coagulase from staphylococci",
-   "proteolytic enzymes released from dead neutrophils",
-   "hyaluronidase from streptococci",
-   "fibrinogen in the exudate"
-  ],
-  "answer": 1,
-  "why_en": "Dead neutrophils release proteolytic enzymes that liquefy necrotic tissue and fibrin.",
-  "why_ar": "النيوتروفيلز الميتة بتفرز إنزيمات محللة للبروتين بتسيح النسيج الميت والفيبرين وتكوّن الصديد.",
-  "page": 3
- },
- {
-  "id": "path-inflammation-020",
-  "difficulty": "hard",
-  "q": "Pus is non-coagulable because it:",
-  "options": [
-   "contains excess fibrin",
-   "has an acidic pH",
-   "contains no neutrophils",
-   "contains no fibrinogen"
-  ],
-  "answer": 3,
-  "why_en": "Pus is non-coagulable because it has no fibrinogen.",
-  "why_ar": "الصديد مش بيتجلط لأنه مافيهوش فيبرينوجين.",
-  "page": 3
- },
- {
-  "id": "path-inflammation-021",
-  "difficulty": "medium",
-  "q": "Pus is described as:",
-  "options": [
-   "a clear acidic serous fluid",
-   "a creamy alkaline yellowish fluid",
-   "a coagulable fibrinous mass",
-   "a thin blood-stained fluid"
-  ],
-  "answer": 1,
-  "why_en": "Pus is a non-coagulable creamy alkaline yellowish or yellowish green fluid.",
-  "why_ar": "الصديد سائل كريمي قلوي مائل للأصفر أو الأخضر المصفر ومش بيتجلط.",
-  "page": 3
- },
- {
-  "id": "path-inflammation-022",
-  "difficulty": "medium",
-  "q": "Greenish pus is characteristic of infections caused by:",
-  "options": [
-   "pyocyaneous organisms",
-   "staphylococci",
-   "streptococci",
-   "Mycobacterium bovis"
-  ],
-  "answer": 0,
-  "why_en": "Bacterial pigments give yellowish pus in staphylococcal infection and greenish pus in pyocyaneous infection.",
-  "why_ar": "صبغات البكتيريا بتخلي الصديد أصفر في العدوى الستافيلوكوكية وأخضر في العدوى البيروسيانس (الزائفة).",
-  "page": 3
- },
- {
-  "id": "path-inflammation-023",
-  "difficulty": "hard",
-  "q": "Staphylococcus aureus produces coagulase, which causes localization of suppuration by:",
-  "options": [
-   "dissolving fibrin",
-   "increasing vascular permeability",
-   "fibrin deposition",
-   "destroying neutrophils"
-  ],
-  "answer": 2,
-  "why_en": "Coagulase leads to fibrin deposition, which localizes the infection, as in abscess and boil.",
-  "why_ar": "إنزيم الكواجيوليز بيعمل ترسيب للفيبرين، والفيبرين ده هو اللي بيحوّل الالتهاب لموضعي زي الخراج والدمل.",
-  "page": 3
- },
- {
-  "id": "path-inflammation-024",
-  "difficulty": "medium",
-  "q": "Hyaluronidase produced by Streptococcus haemolyticus is known as:",
-  "options": [
-   "the coagulase factor",
-   "fibrinolysin",
-   "the spreading factor",
-   "the pyogenic membrane"
-  ],
-  "answer": 2,
-  "why_en": "Hyaluronidase is the spreading factor, and streptokinase is the fibrinolysin.",
-  "why_ar": "الهيالورونيديز هو عامل الانتشار، والستربتوكينيز هو الفيبرينوليزين اللي بيحلل الفيبرين.",
-  "page": 3
- },
- {
-  "id": "path-inflammation-025",
-  "difficulty": "medium",
-  "q": "Streptokinase is also called:",
-  "options": [
-   "hyaluronidase",
-   "coagulase",
-   "collagenase",
-   "fibrinolysin"
-  ],
-  "answer": 3,
-  "why_en": "The book names streptokinase as fibrinolysin, which dissolves fibrin and allows spread.",
-  "why_ar": "الكتاب بيسمي الستربتوكينيز فيبرينوليزين، وده بيسيح الفيبرين فيسمح للالتهاب ينتشر.",
-  "page": 3
- },
- {
-  "id": "path-inflammation-026",
-  "difficulty": "easy",
-  "q": "An abscess is best defined as:",
-  "options": [
-   "a diffuse spreading inflammation of loose tissue",
-   "a blind-ended tract opening on the surface",
-   "a localized suppurative inflammation with a cavity containing pus",
-   "a false membrane on a mucous surface"
-  ],
-  "answer": 2,
-  "why_en": "An abscess is a localized suppurative inflammation forming a cavity containing pus.",
-  "why_ar": "الخراج التهاب قيحي موضعي بيكوّن تجويف فيه صديد.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-027",
-  "difficulty": "easy",
-  "q": "An abscess can occur in any organ but is most common in the:",
-  "options": [
-   "brain",
-   "liver",
-   "subcutaneous tissue",
-   "lung"
-  ],
-  "answer": 2,
-  "why_en": "The book states abscess is most common in the subcutaneous tissues.",
-  "why_ar": "الخراج ممكن يحصل في أي عضو لكن أكتر مكان بيحصل فيه هو الأنسجة تحت الجلد.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-028",
-  "difficulty": "medium",
-  "q": "Early in its formation, an abscess consists of:",
-  "options": [
-   "a central zone of necrosis and a peripheral zone of inflammation",
-   "a central core of pus and a peripheral fibrous capsule",
-   "three zones including a pyogenic membrane",
-   "granulation tissue only"
-  ],
-  "answer": 0,
-  "why_en": "Early abscess has two zones: a central necrotic zone and a peripheral zone of inflammation.",
-  "why_ar": "في البداية الخراج بيتكوّن من منطقتين: مركز نيكروزيس ومنطقة التهاب محيطية.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-029",
-  "difficulty": "medium",
-  "q": "The pyogenic membrane of a later abscess is:",
-  "options": [
-   "the central necrotic core",
-   "the peripheral zone of inflammation",
-   "the mid zone of pus",
-   "the fibrous capsule of a healed abscess"
-  ],
-  "answer": 1,
-  "why_en": "The peripheral zone of inflammation in an abscess is called the pyogenic membrane.",
-  "why_ar": "المنطقة المحيطية الملتهبة في الخراج بتتسمى الغشاء المقيح (pyogenic membrane).",
-  "page": 4
- },
- {
-  "id": "path-inflammation-030",
-  "difficulty": "medium",
-  "q": "The fate of a small abscess is usually:",
-  "options": [
-   "pointing and rupture",
-   "dystrophic calcification",
-   "absorption of pus followed by healing",
-   "progression to a carbuncle"
-  ],
-  "answer": 2,
-  "why_en": "In a small abscess the pus may be absorbed, followed by healing.",
-  "why_ar": "الخراج الصغير الصديد بيتشرب منه وبعدها بيشفى، أما الكبير فبيعمل pointing وينفجر.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-031",
-  "difficulty": "hard",
-  "q": "A large abscess undergoes pointing and rupture because:",
-  "options": [
-   "absorption of pus occurs at a very slow rate",
-   "the pus is absorbed very rapidly",
-   "the surrounding tissue is loose",
-   "the bacteria produce hyaluronidase"
-  ],
-  "answer": 0,
-  "why_en": "Because absorption of pus is very slow, a large abscess points and ruptures spontaneously, then heals.",
-  "why_ar": "امتصاص الصديد بطيء جدًا، فبالتي الخراج الكبير بيعمل pointing وينفجر لوحده وبعدها بيشفى.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-032",
-  "difficulty": "medium",
-  "q": "A sinus is:",
-  "options": [
-   "a tract with two openings between two hollow organs",
-   "a local defect of the surface epithelium",
-   "a cyst lined by squamous epithelium",
-   "a blind-ended tract between a deep abscess and the surface"
-  ],
-  "answer": 3,
-  "why_en": "A sinus is a blind-ended tract between a deep abscess and the surface; a fistula has two openings.",
-  "why_ar": "الناسور الأعمى (sinus) قناة مفتوحة من ناحية واحدة بين خراج عميق والسطح، أما الناسور (fistula) فله فتحتين.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-033",
-  "difficulty": "medium",
-  "q": "An ano-rectal fistula complicating a perianal abscess is an example of:",
-  "options": [
-   "a fistula",
-   "a sinus",
-   "an ulcer",
-   "a keloid"
-  ],
-  "answer": 0,
-  "why_en": "A fistula is a tract with two openings between two surfaces, as in ano-rectal fistula after a perianal abscess.",
-  "why_ar": "الفيستولا قناة بفتحتين بين سطحين، وده زي الناسور الشرجي العصعصي بعد خراج حول الشرج.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-034",
-  "difficulty": "medium",
-  "q": "An ulcer is defined as:",
-  "options": [
-   "a blind tract opening on the skin",
-   "a cavity filled with pus",
-   "a protuberant scar",
-   "a local defect or excavation of the surface with discontinuity of the epithelium"
-  ],
-  "answer": 3,
-  "why_en": "An ulcer is a local defect or excavation of the surface due to discontinuity of the epithelium.",
-  "why_ar": "القرحة عيب موضعي في السطح مع انقطاع في الظهارة.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-035",
-  "difficulty": "hard",
-  "q": "Hemoptysis caused by a large abscess opening into a bronchus is a complication of:",
-  "options": [
-   "putrefaction",
-   "compression",
-   "hemorrhage",
-   "chronicity"
-  ],
-  "answer": 2,
-  "why_en": "Hemorrhage is one of the complications of evacuation and healing, as when a large abscess opens into a bronchus.",
-  "why_ar": "النزيف من مضاعفات التفريغ والشفاء، وزي ما بيحصل لما خراج كبير يفتح في شعبية هوائية فيطلع دم مع الكحة.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-036",
-  "difficulty": "hard",
-  "q": "Putrefaction of a lung abscess by saprophytes leads to:",
-  "options": [
-   "resolution",
-   "keloid formation",
-   "gangrene",
-   "caseous necrosis"
-  ],
-  "answer": 2,
-  "why_en": "The book gives putrefaction of a lung abscess by saprophytes as a complication leading to gangrene.",
-  "why_ar": "تعفن خراج الرئة بالبكتيريا الرمية بيدي غرغرينا، وده مذكور في مضاعفات الخراج.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-037",
-  "difficulty": "medium",
-  "q": "Toxaemia is:",
-  "options": [
-   "bacterial toxins circulating in the blood",
-   "large numbers of virulent bacteria circulating in the blood",
-   "multiple small abscesses in the organs",
-   "bacteria in the blood without toxaemia"
-  ],
-  "answer": 0,
-  "why_en": "Toxaemia means bacterial toxins circulating in the blood, while septicaemia means bacteria and toxins.",
-  "why_ar": "التوكسيميا معناها سير toxins البكتيريا في الدم، أما السبتيسيميا فبكتيريا وtoxins مع بعض.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-038",
-  "difficulty": "hard",
-  "q": "Septicaemia is described as:",
-  "options": [
-   "large numbers of virulent bacteria and their toxins circulating in blood, commonly fatal",
-   "a transient invasion of blood by bacteria without toxaemia",
-   "multiple small abscesses from septic emboli",
-   "bacterial toxins only in the blood"
-  ],
-  "answer": 0,
-  "why_en": "Septicaemia is circulation of large numbers of virulent bacteria with their toxins, and it is commonly fatal.",
-  "why_ar": "السبتيسيميا أعداد كبيرة من البكتيريا الشرسة مع سمومها في الدم، وغالبًا بتبقى قاتلة.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-039",
-  "difficulty": "hard",
-  "q": "Pyaemia means:",
-  "options": [
-   "toxins circulating in blood",
-   "a single large abscess in the lung",
-   "transient bacteraemia after tooth extraction",
-   "multiple small abscesses caused by septic emboli from septic thrombi"
-  ],
-  "answer": 3,
-  "why_en": "Pyaemia is multiple small abscesses produced by septic emboli derived from septic thrombi.",
-  "why_ar": "البيايميا معناها خراريج صغيرة متعددة ناتجة عن جُلطات قيحية (septic emboli) من أوردة ملتهبة قيحيًا.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-040",
-  "difficulty": "medium",
-  "q": "If an abscess is neither evacuated spontaneously nor surgically, it becomes:",
-  "options": [
-   "a carbuncle",
-   "a keloid",
-   "a chronic abscess surrounded by fibrosis with dystrophic calcification",
-   "a fistula"
-  ],
-  "answer": 2,
-  "why_en": "An un evacuated abscess gets surrounded by fibrosis and becomes chronic; pus dries and dystrophic calcification may occur.",
-  "why_ar": "الخراج اللي مش بيتفرغ بيحيط بيه تليف ويبقى خراج مزمن، والصديد بيجف وممكن يحصل تكلس ضموري.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-041",
-  "difficulty": "hard",
-  "q": "A chronic breast abscess is clinically important because it:",
-  "options": [
-   "always turns malignant",
-   "causes pyaemia in all cases",
-   "heals by resolution",
-   "may be clinically mistaken for a tumor"
-  ],
-  "answer": 3,
-  "why_en": "The book notes that a chronic breast abscess may be clinically mistaken for a tumor.",
-  "why_ar": "الكتاب بينبّه إن الخراج المزمن في الثدي ممكن يتشخّص غلط كورم.",
-  "page": 4
- },
- {
-  "id": "path-inflammation-042",
-  "difficulty": "easy",
-  "q": "A furuncle (boil) is a staphylococcal infection of:",
-  "options": [
-   "the subcutaneous fat septa",
-   "the hair follicles",
-   "the serous membranes",
-   "the apocrine glands only"
-  ],
-  "answer": 1,
-  "why_en": "Furuncle is a small abscess related to a hair follicle after folliculitis.",
-  "why_ar": "الدمل خراج صغير مرتبط ببصيلة الشعر بعد التهاب الجريبات (folliculitis).",
-  "page": 5
- },
- {
-  "id": "path-inflammation-043",
-  "difficulty": "medium",
-  "q": "Folliculitis is stated to be common in:",
-  "options": [
-   "the back of the neck in children",
-   "the buttocks in the elderly",
-   "the face of males and the axilla of females",
-   "the scalp in neonates"
-  ],
-  "answer": 2,
-  "why_en": "The book states folliculitis is common in the face of males and the axilla of females.",
-  "why_ar": "التهاب الجريبات شائع في وش الرجالة والإبط عند الستات حسب الكتاب.",
-  "page": 5
- },
- {
-  "id": "path-inflammation-044",
-  "difficulty": "medium",
-  "q": "A carbuncle is characterized by:",
-  "options": [
-   "a single deep abscess with one opening",
-   "a diffuse spreading inflammation of loose tissue",
-   "multiple communicating deep subcutaneous abscesses each opening by a sinus",
-   "a blind tract with no opening"
-  ],
-  "answer": 2,
-  "why_en": "Carbuncle is a special localized suppurative inflammation of multiple communicating deep subcutaneous abscesses, each opening by a sinus.",
-  "why_ar": "الدمّل الكبير (carbuncle) عبارة عن خراريج عميقة متعددة متواصلة، كل واحد منها بيفتح على السطح بناسور.",
-  "page": 5
- },
- {
-  "id": "path-inflammation-045",
-  "difficulty": "hard",
-  "q": "A carbuncle occurs only in sites where:",
-  "options": [
-   "the skin is thin and loose",
-   "the skin and subcutaneous tissue are thick and tough with dense fibrous septa",
-   "there is no subcutaneous fat",
-   "the area is highly vascular like the lip"
-  ],
-  "answer": 1,
-  "why_en": "Carbuncle occurs where dense fibrous septa divide the subcutaneous fat into compartments, giving multiple suppurative foci.",
-  "why_ar": "الدمّل الكبير بيحصل في الأماكن اللي فيها حواجز ليفية كثيفة تقسّم الدهن تحت الجلد لحجرات، فبتتكوّن بؤر قيحية متعددة.",
-  "page": 6
- },
- {
-  "id": "path-inflammation-046",
-  "difficulty": "medium",
-  "q": "Sites of carbuncle include:",
-  "options": [
-   "the back of the neck, scalp and buttocks",
-   "the palm and sole",
-   "the lip and eyelid",
-   "the anterior abdominal wall"
-  ],
-  "answer": 0,
-  "why_en": "The book lists back of neck, scalp and buttocks as sites of carbuncle.",
-  "why_ar": "أماكن الدمّل الكبير: مؤخرة الرقبة وفروة الرأس والأرداف.",
-  "page": 6
- },
- {
-  "id": "path-inflammation-047",
-  "difficulty": "medium",
-  "q": "Carbuncle and cellulitis are both stated to be more common in:",
-  "options": [
-   "children under five",
-   "pregnant women",
-   "patients on steroids only",
-   "diabetics"
-  ],
-  "answer": 3,
-  "why_en": "Both are more common in diabetics because of low immunity.",
-  "why_ar": "الاتنين أكتر شيوعًا في مرضى السكري بسبب ضعف المناعة.",
-  "page": 6
- },
- {
-  "id": "path-inflammation-048",
-  "difficulty": "medium",
-  "q": "Cellulitis is caused by:",
-  "options": [
-   "Staphylococcus aureus",
-   "Streptococcus haemolyticus",
-   "Clostridium welchii",
-   "Mycobacterium tuberculosis"
-  ],
-  "answer": 1,
-  "why_en": "Cellulitis is caused by Streptococcus haemolyticus, while abscess is caused by Staphylococcus aureus.",
-  "why_ar": "الـ cellulitis بسببه الستربتوكوكس الهيموليتيكس، أما الخراج فسببه الستافيلوكوكس أوريوس.",
-  "page": 6
- },
- {
-  "id": "path-inflammation-049",
-  "difficulty": "medium",
-  "q": "Cellulitis occurs typically in:",
-  "options": [
-   "solid organs such as the kidney",
-   "the centre of pyogenic abscesses",
-   "the central nervous system",
-   "loose connective tissue such as subcutaneous tissue and areolar tissue of the orbit"
-  ],
-  "answer": 3,
-  "why_en": "Cellulitis occurs in loose connective tissues such as subcutaneous tissue, areolar tissue of the orbit, scrotum and pelvis.",
-  "why_ar": "الـ cellulitis بيحصل في الأنسجة الضامة الرخوة زي تحت الجلد والنسيج الحول محجر العين وكيس الصفن والحوض.",
-  "page": 6
- },
- {
-  "id": "path-inflammation-050",
-  "difficulty": "hard",
-  "q": "Pus in cellulitis is thin because:",
-  "options": [
-   "the bacteria secrete coagulase",
-   "there are no neutrophils in the exudate",
-   "the tissue is solid and compact",
-   "fibrinolysin antagonizes fibrin deposition"
-  ],
-  "answer": 3,
-  "why_en": "In cellulitis, fibrinolysin antagonizes fibrin deposition, so the amount of liquefied fibrin in pus is small and the pus is thin.",
-  "why_ar": "في الـ cellulitis الفيبرينوليزين بيمنع ترسيب الفيبرين، فالصديد بيبقى قليل الفيبرين ورقيق.",
-  "page": 6
- },
- {
-  "id": "path-inflammation-051",
-  "difficulty": "hard",
-  "q": "Compared with abscess pus, cellulitis pus contains:",
-  "options": [
-   "more liquefied fibrin and few erythrocytes",
-   "numerous erythrocytes and many sloughs",
-   "no cells at all",
-   "a thick fibrinous core"
-  ],
-  "answer": 1,
-  "why_en": "Cellulitis pus is sanguineous with numerous erythrocytes and contains many sloughs because necrosis is more extensive.",
-  "why_ar": "صديد الـ cellulitis دموي فيه كرات حمراء كتير وsloughs كتير لأن النيكروزيس أوسع، عكس الخراج.",
-  "page": 6
- },
- {
-  "id": "path-inflammation-052",
-  "difficulty": "hard",
-  "q": "Spread of infection is more common in:",
-  "options": [
-   "cellulitis",
-   "abscess",
-   "carbuncle",
-   "chronic abscess"
-  ],
-  "answer": 0,
-  "why_en": "Spread (direct, lymphatic and blood) is more common in cellulitis than in abscess.",
-  "why_ar": "انتشار العدوى (مباشر وليمفاوي ودموي) أكتر في الـ cellulitis منه في الخراج.",
-  "page": 6
- },
- {
-  "id": "path-inflammation-053",
-  "difficulty": "medium",
-  "q": "Skin blisters due to burns are the example given for:",
-  "options": [
-   "fibrinous inflammation",
-   "catarrhal inflammation",
-   "serous inflammation",
-   "necrotizing inflammation"
-  ],
-  "answer": 2,
-  "why_en": "Serous inflammation is characterized by excessive serous fluid poor in fibrin, as in skin blisters due to burns.",
-  "why_ar": "الالتهاب المصلي فيه سوائل مصلية كتيرة وفقيرة في الفيبرين، ومثاله الفقاعات اللي بتطلع بعد الحروق.",
-  "page": 7
- },
- {
-  "id": "path-inflammation-054",
-  "difficulty": "medium",
-  "q": "Lobar pneumonia is the example given for:",
-  "options": [
-   "serous inflammation",
-   "pseudomembranous inflammation",
-   "fibrinous inflammation",
-   "allergic inflammation"
-  ],
-  "answer": 2,
-  "why_en": "Fibrinous inflammation has an exudate rich in fibrin with little fluid, as in lobar pneumonia.",
-  "why_ar": "الالتهاب الفيبريني بيبقى فيه exudate غني بالفيبرين وسائل قليل، ومثاله الالتهاب الرئوي الفصي.",
-  "page": 7
- },
- {
-  "id": "path-inflammation-055",
-  "difficulty": "medium",
-  "q": "Catarrhal inflammation is best described as:",
-  "options": [
-   "a severe inflammation with mucosal necrosis and a false membrane",
-   "a mild acute inflammation of mucous membranes with an exudate mixed with mucus",
-   "an exudate rich in fibrin over serous membranes",
-   "an inflammation with excessive erythrocytes in the exudate"
-  ],
-  "answer": 1,
-  "why_en": "Catarrhal inflammation is a mild acute inflammation of mucous membranes whose exudate is mixed with mucus, as in the common cold.",
-  "why_ar": "الالتهاب النزلي التهاب حاد بسيط في الأغشية المخاطية والإفراز بيبقى مختلط بالمخاط، زي البرد.",
-  "page": 7
- },
- {
-  "id": "path-inflammation-056",
-  "difficulty": "medium",
-  "q": "Catarrhal rhinitis (common cold) and catarrhal appendicitis are examples of:",
-  "options": [
-   "pseudomembranous inflammation",
-   "catarrhal inflammation",
-   "serofibrinous inflammation",
-   "suppurative inflammation"
-  ],
-  "answer": 1,
-  "why_en": "Both are the book's examples of catarrhal inflammation.",
-  "why_ar": "الاتنين أمثلة الكتاب على الالتهاب النزلي.",
-  "page": 7
- },
- {
-  "id": "path-inflammation-057",
-  "difficulty": "hard",
-  "q": "Pseudomembranous inflammation is characterized by:",
-  "options": [
-   "excessive serous fluid poor in fibrin",
-   "mucosal necrosis and marked submucosal inflammation forming a false membrane",
-   "a cavity containing pus",
-   "fibrosis and endarteritis obliterans"
-  ],
-  "answer": 1,
-  "why_en": "It is a severe acute inflammation of mucous membranes with mucosal necrosis and marked submucosal inflammation, giving a false membrane.",
-  "why_ar": "الالتهاب الكاذب الغشائي شديد، فيه نيكروزيس للغشاء المخاطي والتهاب شديد تحت المخاطية، وده بيكوّن غشاء كاذب.",
-  "page": 7
- },
- {
-  "id": "path-inflammation-058",
-  "difficulty": "medium",
-  "q": "Which pair of diseases is given as examples of pseudomembranous inflammation?",
-  "options": [
-   "Diphtheria and bacillary dysentery",
-   "Lobar pneumonia and pleurisy",
-   "Herpes simplex and burns",
-   "Urticaria and bronchial asthma"
-  ],
-  "answer": 0,
-  "why_en": "Diphtheria and bacillary dysentery are the examples of pseudomembranous inflammation.",
-  "why_ar": "الدفتيريا والدوسنتاريا الباسيلية أمثلة الكتاب على الالتهاب الكاذب الغشائي.",
-  "page": 7
- },
- {
-  "id": "path-inflammation-059",
-  "difficulty": "medium",
-  "q": "Haemorrhagic inflammation is characterized by:",
-  "options": [
-   "a false membrane on the mucosa",
-   "an exudate mixed with mucus",
-   "excessive erythrocytes in the exudate due to vascular damage",
-   "a cavity filled with pus"
-  ],
-  "answer": 2,
-  "why_en": "Haemorrhagic inflammation shows excessive erythrocytes in the exudate because of associated vascular damage, as in small pox.",
-  "why_ar": "الالتهاب النزفي فيه كرات حمراء كتير في الـ exudate بسبب تلف الأوعية، ومثاله الجدري.",
-  "page": 8
- },
- {
-  "id": "path-inflammation-060",
-  "difficulty": "hard",
-  "q": "Cancrum oris is the example given for:",
-  "options": [
-   "necrotizing inflammation",
-   "allergic inflammation",
-   "serous inflammation",
-   "chronic specific inflammation"
-  ],
-  "answer": 0,
-  "why_en": "Necrotizing inflammation has extensive necrosis with inflammation, as in cancrum oris.",
-  "why_ar": "الالتهاب المُنخّر فيه نيكروزيس واسع مع الالتهاب، ومثاله كانكريم أوريس (تآكل الفم).",
-  "page": 8
- },
- {
-  "id": "path-inflammation-061",
-  "difficulty": "medium",
-  "q": "Allergic inflammation is characterized by the presence of many:",
-  "options": [
-   "neutrophils",
-   "plasma cells",
-   "eosinophils",
-   "giant cells"
-  ],
-  "answer": 2,
-  "why_en": "In allergic inflammation the cause is hypersensitivity and eosinophils are usually numerous.",
-  "why_ar": "في الالتهاب التحسسي السبب فرط حساسية وبيبقى فيه إيزينوفيلز كتير.",
-  "page": 8
- },
- {
-  "id": "path-inflammation-062",
-  "difficulty": "medium",
-  "q": "Which group of diseases is given as examples of allergic inflammation?",
-  "options": [
-   "Diphtheria and bacillary dysentery",
-   "Lobar pneumonia and pleurisy",
-   "Small pox and cancrum oris",
-   "Urticaria, allergic rhinitis and bronchial asthma"
-  ],
-  "answer": 3,
-  "why_en": "Urticaria, allergic rhinitis and bronchial asthma are the book's examples of allergic inflammation.",
-  "why_ar": "الأرتيكاريا والتهاب الأنف التحسسي والربو أمثلة الكتاب على الالتهاب التحسسي.",
-  "page": 8
- },
- {
-  "id": "path-inflammation-063",
-  "difficulty": "easy",
-  "q": "The main inflammatory cells of chronic inflammation are:",
-  "options": [
-   "neutrophils and eosinophils",
-   "macrophages, lymphocytes, plasma cells and giant cells",
-   "erythrocytes and platelets",
-   "mast cells only"
-  ],
-  "answer": 1,
-  "why_en": "Chronic inflammation is dominated by macrophages, lymphocytes, plasma cells and giant cells.",
-  "why_ar": "الخلايا الأساسية في الالتهاب المزمن هي الماكروفاجات والليمفاويات والبلازما خلايا والخلايا العملاقة.",
-  "page": 9
- },
- {
-  "id": "path-inflammation-064",
-  "difficulty": "hard",
-  "q": "Which vascular change is described in chronic inflammation?",
-  "options": [
-   "Mild vasodilatation with endarteritis obliterans",
-   "Marked vasodilatation",
-   "No vascular change at all",
-   "Hemorrhagic vasculitis"
-  ],
-  "answer": 0,
-  "why_en": "Chronic inflammation shows mild vasodilatation and endarteritis obliterans, with scanty fluid exudate.",
-  "why_ar": "في الالتهاب المزمن توسع وعائي بسيط مع endarteritis obliterans وإفراز سائل قليل.",
-  "page": 9
- },
- {
-  "id": "path-inflammation-065",
-  "difficulty": "hard",
-  "q": "Chronic inflammation may arise from the start because of:",
-  "options": [
-   "a single short exposure to heat",
-   "an exudate rich in fibrin",
-   "marked vasodilatation",
-   "infection with resistant organisms such as tuberculosis"
-  ],
-  "answer": 3,
-  "why_en": "Chronic inflammation from the start occurs with resistant organisms such as TB, non-living irritants such as foreign bodies, and autoimmunity.",
-  "why_ar": "الالتهاب المزمن من البداية بيحصل مع ميكروبات مقاومة زي السل، أو أجسام غريبة، أو أمراض المناعة الذاتية.",
-  "page": 9
- },
- {
-  "id": "path-inflammation-066",
-  "difficulty": "medium",
-  "q": "Chronic non-specific inflammation is called non-specific because:",
-  "options": [
-   "it shows the same microscopic features irrespective of the cause",
-   "it always follows acute inflammation",
-   "it contains no inflammatory cells",
-   "it never causes fibrosis"
-  ],
-  "answer": 0,
-  "why_en": "It shows the same microscopic picture whatever the cause: chronic inflammatory cells, fibrosis and vascular thickening.",
-  "why_ar": "بنتسميه غير نوعي لأنه بيدي نفس الصورة الميكروسكوبية مهما كان السبب: خلايا مزمنة وتليف وتخانة في الأوعية.",
-  "page": 9
- },
- {
-  "id": "path-inflammation-067",
-  "difficulty": "medium",
-  "q": "Chronic specific (granulomatous) inflammation usually:",
-  "options": [
-   "follows a previous acute inflammation",
-   "starts chronic without pre-existing acute inflammation",
-   "heals by resolution",
-   "contains only neutrophils"
-  ],
-  "answer": 1,
-  "why_en": "Chronic specific inflammation usually starts chronic without a preceding acute inflammation, and mostly takes the form of granuloma.",
-  "why_ar": "الالتهاب المزمن النوعي بيبدأ مزمن من غير التهاب حاد قبل كده، وأغلبه بيبقى في شكل granuloma.",
-  "page": 9
- },
- {
-  "id": "path-inflammation-068",
-  "difficulty": "hard",
-  "q": "In infection with bacilli such as typhoid, the acute inflammatory exudate shows:",
-  "options": [
-   "very numerous neutrophils",
-   "predominant plasma cells only",
-   "numerous giant cells",
-   "very few or absent neutrophils"
-  ],
-  "answer": 3,
-  "why_en": "The book remarks that neutrophils may be very few or absent in infections with bacilli such as typhoid.",
-  "why_ar": "الكتاب بيذكر إن النيوتروفيلز ممكن تقل جدًا أو تغيب في العدوى بالباسيلزي زي التيفويد.",
-  "page": 9
- },
- {
-  "id": "path-inflammation-069",
-  "difficulty": "hard",
-  "q": "Lymphocytes and plasma cells may be the predominant cells in:",
-  "options": [
-   "staphylococcal abscess",
-   "cellulitis",
-   "fibrinous inflammation",
-   "acute viral hepatitis"
-  ],
-  "answer": 3,
-  "why_en": "The book remarks that lymphocytes and plasma cells may predominate in viral infections such as acute viral hepatitis.",
-  "why_ar": "في العدوى الفيروسية زي التهاب الكبد الوبائي الحاد ممكن الليمفاويات والبلازما خلايا تبقى هي السائدة.",
-  "page": 9
- },
- {
-  "id": "path-inflammation-070",
-  "difficulty": "easy",
-  "q": "Which feature distinguishes chronic from acute inflammation?",
-  "options": [
-   "Exudate is more abundant in chronic inflammation",
-   "Fibrosis occurs in chronic inflammation",
-   "Vasodilatation is more marked in chronic inflammation",
-   "Neutrophils are the main cells in chronic inflammation"
-  ],
-  "answer": 1,
-  "why_en": "Fibrosis occurs in chronic inflammation but not in acute inflammation.",
-  "why_ar": "التليف بيحصل في الالتهاب المزمن لكن مش في الحاد، وده أهم فرق في الجدول.",
-  "page": 10
- },
- {
-  "id": "path-inflammation-071",
-  "difficulty": "hard",
-  "q": "Regarding the fluid exudate, the book states that:",
-  "options": [
-   "it is scanty in acute and abundant in chronic",
-   "it is absent in both",
-   "it is more abundant in acute inflammation and scanty in chronic inflammation",
-   "it is equal in both"
-  ],
-  "answer": 2,
-  "why_en": "Acute inflammation has a more abundant fluid exudate; chronic inflammation has a usually scanty one.",
-  "why_ar": "الإفراز السائلي في الالتهاب الحاد أوفر، وفي المزمن عادة قليل.",
-  "page": 10
- },
- {
-  "id": "path-neoplasia-001",
-  "difficulty": "easy",
-  "q": "A neoplasm is defined as a mass of tissue formed as a result of:",
-  "options": [
-   "controlled proliferation of cells in response to injury",
-   "abnormal, excessive, uncoordinated, autonomous and purposeless proliferation of cells",
-   "accumulation of fluid in a cavity",
-   "replacement of damaged tissue by fibrous tissue"
-  ],
-  "answer": 1,
-  "why_en": "The definition lists abnormal, excessive, uncoordinated, autonomous and purposeless proliferation.",
-  "why_ar": "تعريف الورم: تكاثر غير طبيعي ومفرط وغير متناسق ومستقل وعديم الهدف للخلايا.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-002",
-  "difficulty": "medium",
-  "q": "According to behaviour, tumours are classified into:",
-  "options": [
-   "epithelial, mesenchymal and others",
-   "benign, malignant and locally malignant",
-   "carcinoma and sarcoma only",
-   "solid and cystic"
-  ],
-  "answer": 1,
-  "why_en": "By behaviour tumours are benign, malignant or locally malignant; by tissue of origin they are epithelial, mesenchymal or others.",
-  "why_ar": "حسب السلوك: حميد وخبيث وخبيث موضعي. وحسب النسيج المنشأ: ظهاري وضام وغيرها.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-003",
-  "difficulty": "medium",
-  "q": "The parenchyma of a tumour:",
-  "options": [
-   "is composed of fibrous tissue and blood vessels",
-   "is always composed of lymphocytes",
-   "provides only the blood supply",
-   "is comprised of the proliferating tumour cells and determines the nature of the tumour"
-  ],
-  "answer": 3,
-  "why_en": "The parenchyma is the proliferating tumour cells and determines the nature of the tumour; the stroma is the supporting framework.",
-  "why_ar": "الحشوة (parenchyma) هي الخلايا المتكاثرة وهي اللي بتحدد طبيعة الورم، أما السترومة فهي الهيكل الداعم.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-004",
-  "difficulty": "medium",
-  "q": "The supportive stroma of a tumour is composed of:",
-  "options": [
-   "tumour cells only",
-   "necrotic tissue only",
-   "fibrous connective tissue and blood vessels",
-   "adipose tissue only"
-  ],
-  "answer": 2,
-  "why_en": "The stroma is fibrous connective tissue and blood vessels, providing the framework for tumour cells.",
-  "why_ar": "السترومة بتتكوّن من نسيج ضام ليفي وأوعية دموية، وهي اللي بتوفر الهيكل اللي بينمو عليه الورم.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-005",
-  "difficulty": "easy",
-  "q": "The suffix '-oma' is added to denote:",
-  "options": [
-   "malignant epithelial tumours",
-   "benign tumours",
-   "malignant mesenchymal tumours",
-   "metastatic tumours"
-  ],
-  "answer": 1,
-  "why_en": "The suffix '-oma' denotes a benign tumour, though there are exceptions such as melanoma and lymphoma.",
-  "why_ar": "اللاحقة -oma بتدل على ورم حميد، مع وجود استثناءات زي الميلانوما والليمفوما.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-006",
-  "difficulty": "easy",
-  "q": "Malignant tumours of epithelial origin are called:",
-  "options": [
-   "carcinomas",
-   "sarcomas",
-   "lymphomas",
-   "teratomas"
-  ],
-  "answer": 0,
-  "why_en": "Malignant epithelial tumours are carcinomas; malignant mesenchymal tumours are sarcomas.",
-  "why_ar": "الأورام الظهارية الخبيثة اسمها كارتشينوما، والضامية الخبيثة اسمها ساركوما.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-007",
-  "difficulty": "medium",
-  "q": "The word sarcoma is derived from the Greek word meaning:",
-  "options": [
-   "fleshy",
-   "crab",
-   "seed",
-   "white"
-  ],
-  "answer": 0,
-  "why_en": "Sarcoma comes from 'sarcos' meaning fleshy, describing their fleshy consistency.",
-  "why_ar": "كلمة ساركوما جاية من sarcos ومعناها لحمي، وده وصف لقوامها.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-008",
-  "difficulty": "hard",
-  "q": "Which of the following is an exception to the rule that '-oma' means a benign tumour?",
-  "options": [
-   "Lipoma",
-   "Fibroma",
-   "Melanoma",
-   "Osteoma"
-  ],
-  "answer": 2,
-  "why_en": "Melanoma is a carcinoma of melanocytes, hepatoma a carcinoma of hepatocytes, lymphoma a malignant lymphoid tumour, and seminoma a malignant testicular tumour.",
-  "why_ar": "الميلانوما سرطان خلايا الميلانين، والهيباتوما سرطان خلايا الكبد، والليمفوما ورم خبيث في الأنسجة الليمفاوية، والسيمينوما ورم خبيث في الخصية.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-009",
-  "difficulty": "hard",
-  "q": "Hepatoma is the term used for:",
-  "options": [
-   "benign tumour of the liver",
-   "metastatic tumour in the liver",
-   "carcinoma of the hepatocytes",
-   "hepatic abscess"
-  ],
-  "answer": 2,
-  "why_en": "Hepatoma is given as a contrary example: it means carcinoma of the hepatocytes, not a benign tumour.",
-  "why_ar": "الهيباتوما مثال مخالف للقاعدة: معناها سرطان خلايا الكبد مش ورم حميد.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-010",
-  "difficulty": "hard",
-  "q": "A tumour containing both carcinomatous and sarcomatous elements is called:",
-  "options": [
-   "teratoma",
-   "carcinosarcoma",
-   "mixed tumour",
-   "mesothelioma"
-  ],
-  "answer": 1,
-  "why_en": "Rarely, combinations of carcinoma and sarcoma are called carcinosarcoma.",
-  "why_ar": "لو حصل اتحاد بين كارتشينوما وساركوما نادرًا بيتسمى كارتشينوساركوما.",
-  "page": 24
- },
- {
-  "id": "path-neoplasia-011",
-  "difficulty": "medium",
-  "q": "Regarding the rate of growth, benign tumours are often slow while malignant tumours are often:",
-  "options": [
-   "slower than benign",
-   "equal in rate",
-   "rapid",
-   "not growing at all"
-  ],
-  "answer": 2,
-  "why_en": "Benign tumours often grow slowly and malignant tumours often grow rapidly.",
-  "why_ar": "الأورام الحميدة غالبًا بتنمو ببطء والخبيثة بسرعة.",
-  "page": 25
- },
- {
-  "id": "path-neoplasia-012",
-  "difficulty": "medium",
-  "q": "The mode of growth of a benign tumour is:",
-  "options": [
-   "invasive and infiltrating",
-   "expansile, compressing surrounding tissues without invasion",
-   "always metastatic",
-   "ulcerative"
-  ],
-  "answer": 1,
-  "why_en": "Benign tumours grow by expansion and compress surrounding tissue without invasion; malignant tumours are invasive.",
-  "why_ar": "الورم الحميد بينمو بالتوسع وبيضغط الأنسجة حواليه من غير ما يغزوها، أما الخبيث فغزّاء.",
-  "page": 25
- },
- {
-  "id": "path-neoplasia-013",
-  "difficulty": "medium",
-  "q": "The margins of a benign tumour are:",
-  "options": [
-   "well defined",
-   "irregular and ill-defined",
-   "always ulcerated",
-   "always necrotic"
-  ],
-  "answer": 0,
-  "why_en": "Benign tumours have well-defined margins and a uniform cut section without hemorrhage or necrosis.",
-  "why_ar": "الورم الحميد حوافه محددة وسطحه المقطوع متجانس من غير نزيف أو نيكروزيس.",
-  "page": 25
- },
- {
-  "id": "path-neoplasia-014",
-  "difficulty": "medium",
-  "q": "A benign tumour arising from surface epithelium forms:",
-  "options": [
-   "an ulcer with everted edges",
-   "a non-capsulated polyp (papilloma)",
-   "an annular stricture",
-   "a fungating cauliflower mass"
-  ],
-  "answer": 1,
-  "why_en": "Benign surface epithelial tumours form a non-capsulated polyp, as in papilloma; the malignant patterns are fungating, ulcerative and infiltrative.",
-  "why_ar": "الورم الحميد من الظهارة السطحية بيعمل زائدة لحمية غير مغلفة (papilloma)، أما الأشكال التقرحية والغزّاء فخبيثة.",
-  "page": 25
- },
- {
-  "id": "path-neoplasia-015",
-  "difficulty": "hard",
-  "q": "A malignant ulcer is described as having:",
-  "options": [
-   "smooth edges and a clean floor",
-   "a thin capsule around it",
-   "raised everted edges, a rough necrotic floor and an indurated fixed base",
-   "a uniform cut surface"
-  ],
-  "answer": 2,
-  "why_en": "The malignant ulcerative pattern has an irregular ulcer with raised everted edges, a rough necrotic floor and an indurated base fixed to surrounding tissue.",
-  "why_ar": "القرحة الخبيثة حوافها مقلوبة ومرتفعة وقاعها خشن متنيّح وقاعدتها متصلبة وثابتة في الأنسجة حوالينها.",
-  "page": 25
- },
- {
-  "id": "path-neoplasia-016",
-  "difficulty": "hard",
-  "q": "An infiltrative malignant growth in a tubular organ such as the intestine may cause:",
-  "options": [
-   "a thin fibrous capsule",
-   "a non-capsulated polyp",
-   "complete resolution",
-   "an annular stricture"
-  ],
-  "answer": 3,
-  "why_en": "Infiltrative growth localized to a segment of a tubular organ causes an annular stricture.",
-  "why_ar": "النمو الغزّاء اللي بيتحصر في جزء من عضو أنبوبي بيعمل تضيق حلقي (annular stricture).",
-  "page": 25
- },
- {
-  "id": "path-neoplasia-017",
-  "difficulty": "medium",
-  "q": "Cellular differentiation in a benign tumour means:",
-  "options": [
-   "the cells show marked pleomorphism",
-   "the cells are perfectly differentiated and closely mimic the corresponding normal cells",
-   "the cells have a high nucleo-cytoplasmic ratio",
-   "the cells have abnormal mitotic figures"
-  ],
-  "answer": 1,
-  "why_en": "In benign tumours cells are perfectly differentiated and closely resemble normal cells, with rare mitoses.",
-  "why_ar": "في الأورام الحميدة الخلايا متمايزة تمامًا وبتشبه الخلايا الطبيعية، والانقسامات نادرة.",
-  "page": 26
- },
- {
-  "id": "path-neoplasia-018",
-  "difficulty": "easy",
-  "q": "Anaplasia means:",
-  "options": [
-   "abnormal differentiation",
-   "perfect differentiation",
-   "complete encapsulation",
-   "absence of a stroma"
-  ],
-  "answer": 0,
-  "why_en": "Anaplasia is abnormal differentiation, and malignant cells show grades of cellular atypia called anaplasia.",
-  "why_ar": "الأنابلازيا معناها تمايز غير طبيعي، والخلايا الخبيثة بتبين درجات من اللانمطية الخلوية.",
-  "page": 26
- },
- {
-  "id": "path-neoplasia-019",
-  "difficulty": "medium",
-  "q": "Cellular pleomorphism means that malignant cells:",
-  "options": [
-   "are all identical in size",
-   "have no nuclei",
-   "are always multinucleated",
-   "vary in size and shape"
-  ],
-  "answer": 3,
-  "why_en": "Cellular pleomorphism means malignant cells vary in size and shape, though some tumours are monomorphic.",
-  "why_ar": "تعدد الأشكال الخلوي معناه إن الخلايا الخبيثة بتختلف في الحجم والشكل، رغم إن بعض الأورام بتكون وحيدة الشكل.",
-  "page": 26
- },
- {
-  "id": "path-neoplasia-020",
-  "difficulty": "hard",
-  "q": "Hyperchromatism of malignant nuclei is due to:",
-  "options": [
-   "loss of DNA",
-   "accumulation of fat",
-   "calcification of the nucleus",
-   "increased synthesis of DNA"
-  ],
-  "answer": 3,
-  "why_en": "Nuclear enlargement and hyperchromatism are due to increased DNA synthesis, making nuclei dark.",
-  "why_ar": "كبر النواة وزيادة تصبغها (hyperchromatism) بسبب زيادة تصنيع الـ DNA فالنواة بتبان غامقة.",
-  "page": 26
- },
- {
-  "id": "path-neoplasia-021",
-  "difficulty": "hard",
-  "q": "The nucleo-cytoplasmic ratio in malignant cells approaches:",
-  "options": [
-   "1:5, compared with a normal ratio of 1:1",
-   "1:1, compared with a normal ratio of about 1:5",
-   "1:10 in both",
-   "0:1 in malignant cells"
-  ],
-  "answer": 1,
-  "why_en": "The N/C ratio in malignant cells increases towards 1:1, whereas normally it is about 1:5.",
-  "why_ar": "نسبة النواة للسيتوبلازم في الخلايا الخبيثة بتقرب من 1:1، بينما الطبيعي حوالي 1:5.",
-  "page": 26
- },
- {
-  "id": "path-neoplasia-022",
-  "difficulty": "medium",
-  "q": "Abnormal mitotic figures in malignant tumours include:",
-  "options": [
-   "normal bipolar spindles only",
-   "absent mitoses",
-   "tripolar spindles",
-   "mitoses confined to benign tumours"
-  ],
-  "answer": 2,
-  "why_en": "Malignant tumours show abundant mitoses and sometimes abnormal figures such as tripolar spindles.",
-  "why_ar": "الأورام الخبيثة فيها انقسامات كتير وأحيانًا أشكال غير طبيعية زي المغازل ثلاثية القطب.",
-  "page": 26
- },
- {
-  "id": "path-neoplasia-023",
-  "difficulty": "medium",
-  "q": "Tumour giant cells in malignant tumours contain:",
-  "options": [
-   "always one small regular nucleus",
-   "no nucleus",
-   "only fat vacuoles",
-   "a single large polypoid nucleus or multiple nuclei"
-  ],
-  "answer": 3,
-  "why_en": "Tumour giant cells contain a single large polypoid nucleus or multiple nuclei.",
-  "why_ar": "الخلايا العملاقة في الأورام الخبيثة بتحتوي على نواة كبيرة وحيدة أو عدة أنوية.",
-  "page": 26
- },
- {
-  "id": "path-neoplasia-024",
-  "difficulty": "medium",
-  "q": "A well-differentiated carcinoma is graded as:",
-  "options": [
-   "grade 2",
-   "grade 3",
-   "grade 4",
-   "grade 1"
-  ],
-  "answer": 3,
-  "why_en": "Grading runs: well-differentiated (grade 1), moderately (grade 2), poorly (grade 3), undifferentiated (grade 4).",
-  "why_ar": "الدرجات: متمايز جيدًا (1)، متوسط (2)، ضعيف التمايز (3)، غير متمايز (4).",
-  "page": 26
- },
- {
-  "id": "path-neoplasia-025",
-  "difficulty": "hard",
-  "q": "An undifferentiated (grade 4) carcinoma is sometimes termed:",
-  "options": [
-   "papillary carcinoma",
-   "in situ carcinoma",
-   "locally malignant",
-   "anaplastic carcinoma"
-  ],
-  "answer": 3,
-  "why_en": "Undifferentiated (grade 4) carcinoma is sometimes called anaplastic carcinoma.",
-  "why_ar": "الكارتشينوما غير المتمايزة (درجة 4) بتتسمى أحيانًا أنابلازية.",
-  "page": 27
- },
- {
-  "id": "path-neoplasia-026",
-  "difficulty": "hard",
-  "q": "Regarding differentiation and growth, the book states that:",
-  "options": [
-   "better differentiated tumours grow faster",
-   "better differentiated tumours show less anaplasia and grow slower",
-   "undifferentiated tumours grow slower",
-   "differentiation has no relation to growth rate"
-  ],
-  "answer": 1,
-  "why_en": "Better differentiated tumours show less anaplasia and grow more slowly; undifferentiated ones grow faster.",
-  "why_ar": "الأورام الأفضل تمايزًا فيها أنابلازيا أقل وبتنمو أبطأ، وغير المتمايزة بتنمو أسرع.",
-  "page": 27
- },
- {
-  "id": "path-neoplasia-027",
-  "difficulty": "hard",
-  "q": "The stroma of a benign tumour is described as:",
-  "options": [
-   "rich in thin-walled vessels with frequent necrosis",
-   "absent",
-   "containing few vessels, with necrosis and hemorrhage being extremely exceptional",
-   "composed only of tumour cells"
-  ],
-  "answer": 2,
-  "why_en": "Benign tumour stroma has few vessels; myxoid or hyaline secondary changes may occur but necrosis and hemorrhage are extremely exceptional.",
-  "why_ar": "سترومة الورم الحميد فيها أوعية قليلة، وممكن يحصل تغيرات مخاطية أو هيالينية لكن النزيف والنيكروزيس نادرين جدًا.",
-  "page": 27
- },
- {
-  "id": "path-neoplasia-028",
-  "difficulty": "medium",
-  "q": "In malignant tumours, the stroma is:",
-  "options": [
-   "rich in vessels which may be thin-walled, with hemorrhage and necrosis common",
-   "poor in vessels with no necrosis",
-   "always calcified",
-   "replaced by fat"
-  ],
-  "answer": 0,
-  "why_en": "Malignant tumour stroma is rich in vessels, sometimes thin-walled as in sarcoma, and hemorrhage and necrosis are common.",
-  "why_ar": "سترومة الورم الخبيث غنية بالأوعية، وأحيانًا جدرانها رقيقة زي الساركوما، والنزيف والنيكروزيس شائعين.",
-  "page": 27
- },
- {
-  "id": "path-neoplasia-029",
-  "difficulty": "easy",
-  "q": "Regarding metastases, benign tumours:",
-  "options": [
-   "metastasize to the lung only",
-   "metastasize to lymph nodes only",
-   "do not metastasize",
-   "metastasize as often as malignant tumours"
-  ],
-  "answer": 2,
-  "why_en": "Benign tumours do not metastasize, while malignant tumours do, with few exceptions.",
-  "why_ar": "الأورام الحميدة مش بتعمل نقائل، أما الخبيثة فبتعمل، مع استثناءات قليلة.",
-  "page": 27
- },
- {
-  "id": "path-neoplasia-030",
-  "difficulty": "hard",
-  "q": "A benign tumour may be dangerous if it:",
-  "options": [
-   "is completely encapsulated",
-   "arises in a vital organ such as the brain, or in a hollow organ causing obstruction, or produces hormones",
-   "grows slowly for many years",
-   "contains few blood vessels"
-  ],
-  "answer": 1,
-  "why_en": "Benign tumours are dangerous if they arise in vital organs, in hollow organs causing obstruction, produce hormones, or change to malignant.",
-  "why_ar": "الورم الحميد بيبقى خطير لو ظهر في عضو حيوي زي المخ، أو في عضو مجوف وسبب انسداد، أو أفرز هرمونات، أو تحول لخبيث.",
-  "page": 27
- },
- {
-  "id": "path-neoplasia-031",
-  "difficulty": "hard",
-  "q": "Which change suggests that a benign tumour has become malignant?",
-  "options": [
-   "Slower growth with a thick capsule",
-   "Elevated rate of growth with capsular invasion and necrosis",
-   "Reduction in tumour size",
-   "Absence of mitoses"
-  ],
-  "answer": 1,
-  "why_en": "Malignant change may be evident clinically by elevated growth rate and pathologically by capsular invasion, necrosis, hemorrhage and loss of differentiation.",
-  "why_ar": "التحول لخبيث بيبان سريريًا بزيادة سرعة النمو، وباثولوجيًا بغزو المحفظة والنيكروزيس والنزيف وفقدان التمايز.",
-  "page": 27
- },
- {
-  "id": "path-neoplasia-032",
-  "difficulty": "medium",
-  "q": "Which of the following is listed as a cause of death in malignant tumours?",
-  "options": [
-   "Local organ destruction due to direct spread",
-   "Complete encapsulation of the tumour",
-   "Absence of metastases",
-   "Slow growth over decades"
-  ],
-  "answer": 0,
-  "why_en": "Causes of death include local organ destruction, distant metastases, cerebral tumours destroying vital centres, obstruction and organ failure.",
-  "why_ar": "أسباب الوفاة تشمل تدمير العضو موضعيًا، والنقائل البعيدة، وأورام المخ اللي بتدمر المراكز الحيوية، والانسداد، وفشل الأعضاء.",
-  "page": 27
- },
- {
-  "id": "path-neoplasia-033",
-  "difficulty": "medium",
-  "q": "Cachexia in malignant disease is:",
-  "options": [
-   "marked wasting and weakness due to anaemia, toxemia, malnutrition and organ failure",
-   "an abnormal hormone produced by the tumour",
-   "a type of benign tumour",
-   "a form of metastasis to the liver"
-  ],
-  "answer": 0,
-  "why_en": "Cachexia is marked wasting and weakness due to anaemia, toxemia, malnutrition and organ failure, with marked weight loss, weakness, anorexia and anaemia.",
-  "why_ar": "الدنَف (cachexia) هزال وضعف شديد بسبب الأنيميا والتوكسيميا وسوء التغذية وفشل الأعضاء، مع فقد وزن وضعف وفقدان شهية.",
-  "page": 28
- },
- {
-  "id": "path-neoplasia-034",
-  "difficulty": "hard",
-  "q": "TNF released from activated macrophages is important in cachexia because it:",
-  "options": [
-   "increases appetite and fat storage",
-   "causes direct tumour cell death",
-   "suppresses appetite and interferes with fat metabolism",
-   "stimulates bone marrow"
-  ],
-  "answer": 2,
-  "why_en": "The book states TNF both suppresses the patient's appetite and interferes with fat metabolism.",
-  "why_ar": "الـ TNF بيثبط شهية المريض وبيتدخل في تمثيل الدهون، وعشان كده ليه دور في الدنَف.",
-  "page": 28
- },
- {
-  "id": "path-neoplasia-035",
-  "difficulty": "hard",
-  "q": "Paraneoplastic syndromes occur in about:",
-  "options": [
-   "50% of cases and are caused by metastases",
-   "1% of cases and are always due to infection",
-   "90% of cases and are due to cachexia",
-   "10% of cases and are caused by abnormal products of the tumour"
-  ],
-  "answer": 3,
-  "why_en": "Paraneoplastic syndromes occur in 10% of cases, caused by abnormal tumour products such as ACTH causing Cushing syndrome.",
-  "why_ar": "متلازمات البارانيوبلاستيك بتحصل في حوالي 10% من الحالات بسبب مواد غير طبيعية بيفرزها الورم زي ACTH اللي بيسبب كوشينج.",
-  "page": 28
- },
- {
-  "id": "path-neoplasia-036",
-  "difficulty": "hard",
-  "q": "Which of the following is a stated cause of anaemia in malignant disease?",
-  "options": [
-   "Increased iron absorption",
-   "Excessive erythropoietin production only",
-   "Improved appetite",
-   "Recurrent hemorrhages from the tumour and bone marrow destruction by metastases"
-  ],
-  "answer": 3,
-  "why_en": "Anaemia may result from recurrent hemorrhages, marrow destruction by metastases, folate and iron deficiency, and autoimmune hemolysis.",
-  "why_ar": "الأنيميا بتحصل من نزيف متكرر من الورم، وتدمير النخاع بالنقائل، ونقص الفوليك والحديد، وانحلال دم مناعي.",
-  "page": 28
- },
- {
-  "id": "path-neoplasia-037",
-  "difficulty": "easy",
-  "q": "Metastasis is defined as:",
-  "options": [
-   "direct extension of tumour into adjacent tissue",
-   "encapsulation of a tumour by fibrous tissue",
-   "complete surgical removal of a tumour",
-   "spread of tumour by invasion forming discontinuous secondary tumour masses at the site of lodgement"
-  ],
-  "answer": 3,
-  "why_en": "Metastasis is spread by invasion forming discontinuous secondary tumour masses at the site of lodgement.",
-  "why_ar": "النقيلة هي انتشار الورم بالغزو وتكوين كتل ورمية ثانوية منفصلة في مكان استقرارها.",
-  "page": 29
- },
- {
-  "id": "path-neoplasia-038",
-  "difficulty": "medium",
-  "q": "The most important feature that distinguishes malignant from benign tumours is:",
-  "options": [
-   "rate of growth",
-   "presence of a capsule",
-   "size of the tumour",
-   "metastasis"
-  ],
-  "answer": 3,
-  "why_en": "Metastasis is stated to be the most important feature distinguishing malignant from benign tumours.",
-  "why_ar": "النقائل هي أهم صفة بتميز الورم الخبيث عن الحميد.",
-  "page": 29
- },
- {
-  "id": "path-neoplasia-039",
-  "difficulty": "hard",
-  "q": "Which malignant tumours are stated not to metastasize?",
-  "options": [
-   "Carcinomas of the breast",
-   "Gliomas of the central nervous system and locally malignant tumours",
-   "Sarcomas of bone",
-   "Melanomas of the skin"
-  ],
-  "answer": 1,
-  "why_en": "All malignant tumours can metastasize with a few exceptions such as gliomas of the CNS and locally malignant tumours.",
-  "why_ar": "كل الأورام الخبيثة ممكن تعمل نقائل ما عدا استثناءات قليلة زي أورام المخ الدبقية والأورام الخبيثة موضعيًا.",
-  "page": 29
- },
- {
-  "id": "path-neoplasia-040",
-  "difficulty": "medium",
-  "q": "In local spread, malignant cells spread along:",
-  "options": [
-   "lines of least resistance",
-   "the bloodstream only",
-   "lymphatic channels only",
-   "the cerebrospinal fluid only"
-  ],
-  "answer": 0,
-  "why_en": "Malignant cells spread locally along lines of least resistance; structures such as cartilage and periosteum delay direct spread.",
-  "why_ar": "الخلايا الخبيثة بتنتشر موضعيًا على خطوط أقل مقاومة، والغضاريف والسمحاق بتأخر الانتشار المباشر.",
-  "page": 29
- },
- {
-  "id": "path-neoplasia-041",
-  "difficulty": "medium",
-  "q": "In general, carcinomas favour spread by the lymphatic route while sarcomas favour:",
-  "options": [
-   "haematogenous spread",
-   "transcoelomic spread",
-   "spread along epithelium-lined surfaces",
-   "spread via cerebrospinal fluid"
-  ],
-  "answer": 0,
-  "why_en": "Carcinomas favour lymphatic spread and sarcomas favour haematogenous spread, though sarcomas may also spread by lymphatics.",
-  "why_ar": "الكارتشينوما بتفضل الانتشار الليمفاوي والساركوما بتفضل الانتشار الدموي، رغم إن الساركوما ممكن تنتشر ليمفاوي كمان.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-042",
-  "difficulty": "hard",
-  "q": "Lymphatic permeation means:",
-  "options": [
-   "detachment of tumour cells to form emboli",
-   "spread through the thoracic duct only",
-   "implantation of tumour cells on serosal surfaces",
-   "invasion of lymphatic walls by malignant cells forming a continuous growth in the lymphatic channels"
-  ],
-  "answer": 3,
-  "why_en": "In lymphatic permeation the walls of lymphatics are invaded and a continuous growth forms in the lymphatic channels; the other method is tumour emboli.",
-  "why_ar": "الانتشار النفاذي في الليمفاوية معناه غزو جدران الأوعية الليمفاوية ونمو متصل جواها، والطريقة التانية هي الجلطات الورمية.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-043",
-  "difficulty": "hard",
-  "q": "Tumour emboli travelling in lymph enter the lymph node at:",
-  "options": [
-   "the hilum and lodge in the medulla",
-   "the cortex and lodge in the germinal centre",
-   "its convex surface and lodge in the subcapsular sinus",
-   "the efferent vessel"
-  ],
-  "answer": 2,
-  "why_en": "Tumour emboli enter the lymph node at its convex surface and lodge in the subcapsular sinus.",
-  "why_ar": "الجلطات الورمية بتدخل الغدة الليمفاوية من سطحها المحدب وبتستقر في الجيب تحت المحفظة.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-044",
-  "difficulty": "medium",
-  "q": "Lymph nodes with metastatic tumour are grossly:",
-  "options": [
-   "enlarged, firm, with a grayish white cut surface and an adherent capsule",
-   "small and soft with a red cut surface",
-   "cystic and fluctuant",
-   "black and calcified"
-  ],
-  "answer": 0,
-  "why_en": "Affected lymph nodes are enlarged, firm, with a grayish white cut surface and an adherent capsule.",
-  "why_ar": "الغدد الليمفاوية المصابة بتكبر وتتصلب وسطحها المقطوع رمادي أبيض ومحفظتها ملتصقة.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-045",
-  "difficulty": "medium",
-  "q": "Microscopically, a metastatic deposit in a lymph node:",
-  "options": [
-   "resembles the primary tumour",
-   "always shows squamous differentiation",
-   "cannot be identified",
-   "consists only of fibrous tissue"
-  ],
-  "answer": 0,
-  "why_en": "The metastatic deposit microscopically resembles the primary tumour.",
-  "why_ar": "النقيلة ميكروسكوبيًا بتشبه الورم الأساسي.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-046",
-  "difficulty": "medium",
-  "q": "The common sites for blood-borne metastasis are:",
-  "options": [
-   "liver, lungs, brain, bones and kidneys",
-   "spleen and skeletal muscles",
-   "skin and subcutaneous tissue",
-   "cartilage and periosteum"
-  ],
-  "answer": 0,
-  "why_en": "The common sites are liver, lungs, brain, bones and kidneys; the spleen and muscles are unfavourable sites.",
-  "why_ar": "الأماكن الشائعة للنقائل الدموية: الكبد والرئتين والمخ والعظام والكلى، أما الطحال والعضلات فأماكن غير مفضلة.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-047",
-  "difficulty": "hard",
-  "q": "Cancer cells invade capillaries, venules and veins more than arteries because arteries:",
-  "options": [
-   "have thick walls containing elastic tissue resistant to invasion",
-   "carry oxygenated blood",
-   "have no endothelium",
-   "are always thrombosed"
-  ],
-  "answer": 0,
-  "why_en": "Arteries have thick walls containing elastic tissue that resists invasion, so veins and capillaries are invaded more.",
-  "why_ar": "الشرايين جدرانها سميكة وفيها نسيج مطاطي بيقاوم الغزو، فالأوردة والشعيرات بتتغزى أكتر.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-048",
-  "difficulty": "hard",
-  "q": "Emboli from tumours of organs drained by systemic veins, such as kidney, brain and breast, cause metastases in the:",
-  "options": [
-   "liver through the portal vein",
-   "brain through the carotid arteries",
-   "lungs through the pulmonary arteries",
-   "spleen through the splenic artery"
-  ],
-  "answer": 2,
-  "why_en": "Such emboli reach the pulmonary arteries and cause lung metastases.",
-  "why_ar": "الجلطات دي بتوصل للشريان الرئوي فبتعمل نقائل في الرئة.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-049",
-  "difficulty": "hard",
-  "q": "Emboli detached from tumours of the lungs reach other organs through:",
-  "options": [
-   "the pulmonary veins, left side of the heart and then the systemic circulation",
-   "the portal vein directly",
-   "the thoracic duct only",
-   "the cerebrospinal fluid"
-  ],
-  "answer": 0,
-  "why_en": "Lung tumour emboli travel via pulmonary veins to the left heart and then the systemic circulation.",
-  "why_ar": "جلطات أورام الرئة بتمشي في الأوردة الرئوية للقلب الأيسر وبعدها للدورة الجهازية.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-050",
-  "difficulty": "medium",
-  "q": "Tumours of the gastrointestinal tract, drained by portal veins, metastasize mainly to the:",
-  "options": [
-   "lung",
-   "brain",
-   "bone",
-   "liver"
-  ],
-  "answer": 3,
-  "why_en": "Emboli from GIT tumours are carried by portal veins to the liver, causing liver metastases.",
-  "why_ar": "جلطات أورام الجهاز الهضمي بتتحمل بالوريد البابي للكبد فبتعمل نقائل كبدية.",
-  "page": 30
- },
- {
-  "id": "path-neoplasia-051",
-  "difficulty": "medium",
-  "q": "Transperitoneal spread from carcinoma of the GIT causes:",
-  "options": [
-   "lung metastases with hemoptysis",
-   "peritoneal and omental nodules with hemorrhagic ascites",
-   "brain metastases",
-   "bone metastases"
-  ],
-  "answer": 1,
-  "why_en": "Transperitoneal spread from GIT carcinoma produces peritoneal and omental nodules with hemorrhagic ascites.",
-  "why_ar": "الانتشار عبر البريتون من سرطان الجهاز الهضمي بيعمل عقيدات في البريتون والثرب مع استسقاء نزفي.",
-  "page": 31
- },
- {
-  "id": "path-neoplasia-052",
-  "difficulty": "hard",
-  "q": "Transpleural and transpericardial spread from lung and breast carcinoma causes:",
-  "options": [
-   "metastases in the liver only",
-   "metastases on the diaphragm with hemorrhagic pleural or pericardial effusion",
-   "metastases in the kidney only",
-   "metastases in bone only"
-  ],
-  "answer": 1,
-  "why_en": "Such spread gives metastases on the diaphragm with hemorrhagic pleural or pericardial effusion.",
-  "why_ar": "الانتشار عبر الجنبة والتامور بيعمل نقائل على الحجاب الحاجز مع انصباب جنبي أو تاموري نزفي.",
-  "page": 31
- },
- {
-  "id": "path-neoplasia-053",
-  "difficulty": "hard",
-  "q": "Spread along epithelium-lined surfaces is illustrated by a tumour spreading:",
-  "options": [
-   "through the portal vein to the liver",
-   "through the thoracic duct to the lungs",
-   "through the CSF to the meninges",
-   "through the fallopian tube from the endometrium to the ovaries"
-  ],
-  "answer": 3,
-  "why_en": "Spread along epithelium-lined surfaces occurs through the fallopian tube, the bronchus into alveoli, and the ureters from kidney to bladder.",
-  "why_ar": "الانتشار على الأسطح المبطنة بالظهارة بيحصل عبر قناة فالوب، والشعب الهوائية للسنخيات، والحالب من الكلى للمثانة.",
-  "page": 31
- },
- {
-  "id": "path-neoplasia-054",
-  "difficulty": "medium",
-  "q": "Malignant tumours of the ependyma and leptomeninges may spread:",
-  "options": [
-   "via the portal vein",
-   "along the fallopian tube",
-   "via the cerebrospinal fluid",
-   "by implantation during surgery"
-  ],
-  "answer": 2,
-  "why_en": "Tumours of the ependyma and leptomeninges release cells into the CSF and produce metastases elsewhere in the CNS.",
-  "why_ar": "أورام البطانة العصبية والسحايا بتطلق خلايا في السائل النخاعي فبتعمل نقائل في أماكن تانية في الجهاز العصبي المركزي.",
-  "page": 31
- },
- {
-  "id": "path-neoplasia-055",
-  "difficulty": "medium",
-  "q": "Implantation as a route of tumour spread occurs by:",
-  "options": [
-   "a surgeon's scalpel, needles or sutures, or transfer of cancer of the lower lip to the upper lip",
-   "the thoracic duct",
-   "the cerebrospinal fluid",
-   "the portal vein"
-  ],
-  "answer": 0,
-  "why_en": "Implantation is rare and occurs by surgical instruments or by direct contact, such as lower lip cancer transferring to the opposing upper lip.",
-  "why_ar": "الزرع نادر وبيحصل بأدوات الجراحة أو بالملامسة المباشرة، زي انتقال سرطان الشفة السفلى للشفة العليا.",
-  "page": 31
- },
- {
-  "id": "path-neoplasia-056",
-  "difficulty": "easy",
-  "q": "A sarcoma is:",
-  "options": [
-   "a malignant tumour of the epithelium",
-   "a malignant tumour of the mesenchyme",
-   "a benign tumour of the mesenchyme",
-   "a benign tumour of surface epithelium"
-  ],
-  "answer": 1,
-  "why_en": "Carcinoma is a malignant tumour of epithelium and sarcoma a malignant tumour of mesenchyme.",
-  "why_ar": "الكارتشينوما ورم خبيث من الظهارة، والساركوما ورم خبيث من النسيج الضام (mesenchyme).",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-057",
-  "difficulty": "medium",
-  "q": "Regarding incidence, which statement is correct?",
-  "options": [
-   "Sarcoma is the most common",
-   "Both are equally common",
-   "Carcinoma is the most common and sarcoma is less common",
-   "Carcinoma occurs only in children"
-  ],
-  "answer": 2,
-  "why_en": "The comparison table states carcinoma is the most common and sarcoma less common.",
-  "why_ar": "الجدول بيقول إن الكارتشينوما هي الأكثر شيوعًا والساركوما أقل شيوعًا.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-058",
-  "difficulty": "medium",
-  "q": "Regarding growth rate, sarcoma grows:",
-  "options": [
-   "slower than carcinoma",
-   "at the same rate as carcinoma",
-   "faster than carcinoma",
-   "only after metastasis"
-  ],
-  "answer": 2,
-  "why_en": "The table states sarcoma grows faster than carcinoma, although carcinoma growth is rapid.",
-  "why_ar": "الجدول بيقول إن الساركوما بتنمو أسرع من الكارتشينوما.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-059",
-  "difficulty": "hard",
-  "q": "Regarding the mode of growth, carcinoma is:",
-  "options": [
-   "more infiltrative than sarcoma",
-   "less infiltrative than sarcoma",
-   "always expansile",
-   "never infiltrative"
-  ],
-  "answer": 0,
-  "why_en": "Carcinoma is more infiltrative than sarcoma, which is less infiltrative.",
-  "why_ar": "الكارتشينوما أكثر غزوًا للأنسجة من الساركوما.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-060",
-  "difficulty": "hard",
-  "q": "Grossly, compared with carcinoma, sarcoma is:",
-  "options": [
-   "more bulky, softer and pink in colour",
-   "less bulky, harder and greyish",
-   "always ulcerative on a surface",
-   "always cystic"
-  ],
-  "answer": 0,
-  "why_en": "Sarcoma is bulky, soft and pink with marked hemorrhage and necrosis; carcinoma is less bulky, hard and greyish.",
-  "why_ar": "الساركوما حجمها أكبر وأطرى ولونها وردي، أما الكارتشينوما فأصغر وأصلب ولونها رمادي.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-061",
-  "difficulty": "medium",
-  "q": "The term carcinoma is derived from the Greek word 'carcinos' meaning:",
-  "options": [
-   "a crab, describing the infiltrative mode",
-   "flesh",
-   "a seed",
-   "a gland"
-  ],
-  "answer": 0,
-  "why_en": "Carcinoma comes from 'carcinos' meaning a crab, describing its infiltrative mode; sarcoma comes from 'sarc' meaning flesh.",
-  "why_ar": "كلمة كارتشينوما جاية من carcinos ومعناها السلطعون، وده وصف لنمط نموها الغزّاء، أما ساركوما فمن sarc ومعناها لحم.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-062",
-  "difficulty": "medium",
-  "q": "Regarding cellular anaplasia, the table states that:",
-  "options": [
-   "it is marked in carcinoma and absent in sarcoma",
-   "it is equal in both",
-   "it is less marked in carcinoma and marked in sarcoma",
-   "it is absent in both"
-  ],
-  "answer": 2,
-  "why_en": "Cellular anaplasia is less marked in carcinoma and marked in sarcoma.",
-  "why_ar": "الأنابلازيا الخلوية أقل وضوحًا في الكارتشينوما وواضحة في الساركوما.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-063",
-  "difficulty": "hard",
-  "q": "Regarding blood vessels in the microscopic picture:",
-  "options": [
-   "carcinoma has more numerous thin-walled vessels",
-   "carcinoma has fewer, better formed vessels while sarcoma has more numerous thin-walled vessels",
-   "both have equal numbers of vessels",
-   "neither contains vessels"
-  ],
-  "answer": 1,
-  "why_en": "Carcinoma vessels are less and better formed; sarcoma vessels are more numerous and thin-walled.",
-  "why_ar": "أوعية الكارتشينوما أقل وتكوينها أحسن، أما الساركوما فأوعيتها أكتر وجدرانها رقيقة.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-064",
-  "difficulty": "hard",
-  "q": "Cell cohesion in sarcoma is described as:",
-  "options": [
-   "always strong",
-   "present only in undifferentiated tumours",
-   "the same as in well-differentiated carcinoma",
-   "often absent, with tumour cells lying singly"
-  ],
-  "answer": 3,
-  "why_en": "In sarcoma cell cohesion is often absent and tumour cells lie singly; carcinoma shows variable grades of cohesion.",
-  "why_ar": "في الساركوما الترابط الخلوي غالبًا غائب والخلايا بتظهر منفردة، أما الكارتشينوما فترابطها متغير.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-065",
-  "difficulty": "hard",
-  "q": "Regarding the route and timing of spread, the table states that:",
-  "options": [
-   "carcinoma spreads early by blood then lymphatic",
-   "sarcoma spreads only by lymphatics",
-   "both spread only by blood",
-   "carcinoma spreads early by lymphatic then by blood, while sarcoma spreads early by blood then by lymphatic"
-  ],
-  "answer": 3,
-  "why_en": "Carcinoma spreads early by the lymphatic route and then by blood; sarcoma spreads early by blood and then by lymphatic.",
-  "why_ar": "الكارتشينوما بتنتشر بدري ليمفاوي وبعدها دموي، والساركوما بدري دموي وبعدها ليمفاوي.",
-  "page": 32
- },
- {
-  "id": "path-neoplasia-066",
-  "difficulty": "medium",
-  "q": "The malignant counterpart of a fibroma is:",
-  "options": [
-   "fibroadenoma",
-   "fibroma malignant",
-   "sarcoma fibrosum",
-   "fibrosarcoma"
-  ],
-  "answer": 3,
-  "why_en": "Fibrous tissue gives fibroma (benign) and fibrosarcoma (malignant).",
-  "why_ar": "النسيج الليفي بيدي فيبروما حميد وفيبروساركوما خبيث.",
-  "page": 33
- },
- {
-  "id": "path-neoplasia-067",
-  "difficulty": "medium",
-  "q": "The benign and malignant tumours of cartilage are:",
-  "options": [
-   "osteoma and osteosarcoma",
-   "lipoma and liposarcoma",
-   "myxoma and myxosarcoma",
-   "chondroma and chondrosarcoma"
-  ],
-  "answer": 3,
-  "why_en": "Cartilage gives chondroma (benign) and chondrosarcoma (malignant); bone gives osteoma/osteoblastoma and osteosarcoma.",
-  "why_ar": "الغضروف بيدي كوندروما حميد وكوندروساركوما خبيث، أما العظم فبيدي أوستيوما وأوستيوساركوما.",
-  "page": 33
- },
- {
-  "id": "path-neoplasia-068",
-  "difficulty": "medium",
-  "q": "The malignant tumour of striated muscle is called:",
-  "options": [
-   "leiomyosarcoma",
-   "rhabdomyosarcoma",
-   "fibrosarcoma",
-   "synovial sarcoma"
-  ],
-  "answer": 1,
-  "why_en": "Striated muscle gives rhabdomyoma (benign) and rhabdomyosarcoma (malignant); smooth muscle gives leiomyoma and leiomyosarcoma.",
-  "why_ar": "العضلة المخططة بيدي رابدوميوما حميد ورابدوميوساركوما خبيث، والعضلة الملساء ليومايوما وليوميوساركوما.",
-  "page": 33
- },
- {
-  "id": "path-neoplasia-069",
-  "difficulty": "medium",
-  "q": "Angioma and angiosarcoma are tumours of:",
-  "options": [
-   "endothelium",
-   "mesothelium",
-   "synovium",
-   "trophoblast"
-  ],
-  "answer": 0,
-  "why_en": "Endothelium gives angioma (benign) and angiosarcoma (malignant); mesothelium gives mesothelioma and synovium gives synovial sarcoma.",
-  "why_ar": "الاندوثيليوم بيدي أنجيوم حميد وأنجيوساركوما خبيث، والمسوثيليوم ميزوثيليوما، والسينوفيوم سينوفيال ساركوما.",
-  "page": 33
- },
- {
-  "id": "path-neoplasia-070",
-  "difficulty": "hard",
-  "q": "The benign and malignant tumours arising from trophoblast are:",
-  "options": [
-   "nevus and malignant melanoma",
-   "mature and immature teratoma",
-   "vesicular mole and choriocarcinoma",
-   "adenoma and adenocarcinoma"
-  ],
-  "answer": 2,
-  "why_en": "Trophoblast gives vesicular mole (benign) and choriocarcinoma (malignant).",
-  "why_ar": "التروفوبلاست بيدي الرحم العنقودي (vesicular mole) حميد وكوريو كارسينوما خبيث.",
-  "page": 33
- },
- {
-  "id": "path-neoplasia-071",
-  "difficulty": "hard",
-  "q": "Mature and immature teratomas arise from:",
-  "options": [
-   "pigmented cells",
-   "embryonic cells",
-   "synovium",
-   "mesothelium"
-  ],
-  "answer": 1,
-  "why_en": "Embryonic cells give mature teratoma (benign) and immature teratoma (malignant).",
-  "why_ar": "الخلايا الجنينية بتدي تيراتوما ناضجة حميدة وتيراتوما غير ناضجة خبيثة.",
-  "page": 33
- },
- {
-  "id": "path-neoplasia-072",
-  "difficulty": "medium",
-  "q": "The currently used classification of tumours is based on:",
-  "options": [
-   "histogenesis (tissue of origin) and anticipated behaviour",
-   "size and colour of the tumour",
-   "site of the tumour only",
-   "the patient's age only"
-  ],
-  "answer": 0,
-  "why_en": "The current classification is based on histogenesis and anticipated behaviour.",
-  "why_ar": "التصنيف الحالي للأورام مبني على النسيج المنشأ (histogenesis) والسلوك المتوقع.",
-  "page": 33
- },
- {
-  "id": "path-neoplasia-073",
-  "difficulty": "easy",
-  "q": "Squamous cell papilloma is a benign tumour of:",
-  "options": [
-   "transitional epithelium",
-   "glandular epithelium",
-   "stratified squamous epithelium",
-   "smooth muscle"
-  ],
-  "answer": 2,
-  "why_en": "Squamous cell papilloma is a benign tumour of stratified squamous epithelium.",
-  "why_ar": "البابيلوما الحرشفية ورم حميد من الظهارة الحرشفية المطبقة.",
-  "page": 34
- },
- {
-  "id": "path-neoplasia-074",
-  "difficulty": "medium",
-  "q": "Sites of squamous cell papilloma include:",
-  "options": [
-   "liver, kidney and pancreas",
-   "lung alveoli only",
-   "skin, lip, oral mucosa, tongue, pharynx, larynx, oesophagus, anal canal, vagina and ectocervix",
-   "bone and cartilage"
-  ],
-  "answer": 2,
-  "why_en": "The book lists skin, lip, oral mucosa, tongue, pharynx, larynx, oesophagus, anal canal, vagina and ectocervix.",
-  "why_ar": "الأماكن: الجلد والشفة والغشاء المخاطي للفم واللسان والبلعوم والحنجرة والمريء والقناة الشرجية والمهبل وعنق الرحم الظاهر.",
-  "page": 34
- },
- {
-  "id": "path-neoplasia-075",
-  "difficulty": "medium",
-  "q": "Grossly, a squamous cell papilloma appears as:",
-  "options": [
-   "an ulcer with everted edges",
-   "a capsulated globular mass",
-   "a deeply infiltrative mass",
-   "a small sessile or pedunculated projection from the surface epithelium"
-  ],
-  "answer": 3,
-  "why_en": "It is a small sessile or pedunculated projection arising from the surface epithelium.",
-  "why_ar": "البابيلوما الحرشفية نتوء صغير إما جالس أو على ساق بيطلع من الظهارة السطحية.",
-  "page": 34
- },
- {
-  "id": "path-neoplasia-076",
-  "difficulty": "hard",
-  "q": "Microscopically, squamous cell papilloma consists of:",
-  "options": [
-   "proliferated glands lined by columnar cells",
-   "a connective tissue core covered by hyperplastic stratified squamous epithelium",
-   "lobules of mature adipose cells",
-   "bundles of smooth muscle"
-  ],
-  "answer": 1,
-  "why_en": "It has a connective tissue core covered by hyperplastic stratified squamous epithelium showing papillomatosis, acanthosis, hyperkeratosis and parakeratosis.",
-  "why_ar": "البابيلوما عبارة عن نواة من نسيج ضام مغطاة بظهارة حرشفية متضخمة فيها بابيلوماتوزيس وأكانثوزيس وفرط تقرن.",
-  "page": 34
- },
- {
-  "id": "path-neoplasia-077",
-  "difficulty": "hard",
-  "q": "Acanthosis means:",
-  "options": [
-   "excess keratin formation",
-   "nucleated keratin",
-   "increased prickle cell layers",
-   "papillary projections"
-  ],
-  "answer": 2,
-  "why_en": "Acanthosis is increased prickle cell layers; hyperkeratosis is excess keratin and parakeratosis is nucleated keratin.",
-  "why_ar": "الأكانثوزيس زيادة طبقات الخلايا الشوكية، وفرط التقرن زيادة الكيراتين، والباراكيراتوزيس كيراتين بنوى.",
-  "page": 34
- },
- {
-  "id": "path-neoplasia-078",
-  "difficulty": "hard",
-  "q": "Parakeratosis means:",
-  "options": [
-   "nucleated keratin",
-   "absence of keratin",
-   "increased prickle cell layers",
-   "connective tissue core formation"
-  ],
-  "answer": 0,
-  "why_en": "Parakeratosis is nucleated keratin; hyperkeratosis is excess keratin.",
-  "why_ar": "الباراكيراتوزيس كيراتين بيفضل فيه نوى، أما فرط التقرن فزيادة في الكيراتين.",
-  "page": 34
- },
- {
-  "id": "path-neoplasia-079",
-  "difficulty": "medium",
-  "q": "Malignant change of a squamous cell papilloma into squamous cell carcinoma is:",
-  "options": [
-   "the usual outcome",
-   "rare",
-   "certain within one year",
-   "seen only in the larynx"
-  ],
-  "answer": 1,
-  "why_en": "The book states malignant change into squamous cell carcinoma is rare.",
-  "why_ar": "الكتاب بيقول إن التحول الخبيث للكارتشينوما الحرشفية نادر.",
-  "page": 34
- },
- {
-  "id": "path-neoplasia-080",
-  "difficulty": "medium",
-  "q": "The types of adenoma listed include:",
-  "options": [
-   "squamous, transitional and duct adenoma",
-   "lipoma and leiomyoma",
-   "tubular, villous, fibroadenoma of breast, cystadenoma and papillary adenoma",
-   "teratoma and mesothelioma"
-  ],
-  "answer": 2,
-  "why_en": "Adenoma types are tubular adenoma, villous adenoma, fibroadenoma of breast, cystadenoma and papillary adenoma.",
-  "why_ar": "أنواع الأدينوما: أنبوبية وزغابية وليفية غدية في الثدي وكيسية وحليمية.",
-  "page": 34
- },
- {
-  "id": "path-neoplasia-081",
-  "difficulty": "hard",
-  "q": "Tubular adenoma arises from endocrine and exocrine glands and microscopically consists of:",
-  "options": [
-   "a connective tissue core covered by squamous epithelium",
-   "proliferated glands lined by cuboidal or columnar epithelium separated by delicate fibrovascular stroma",
-   "lobules of mature fat cells",
-   "bundles of smooth muscle"
-  ],
-  "answer": 1,
-  "why_en": "It consists of proliferated glands lined by cuboidal or columnar epithelium separated by delicate fibrovascular stroma, as in pancreatic adenoma.",
-  "why_ar": "الأدينوما الأنبوبية عبارة عن غدد متكاثرة مبطنة بظهارة مكعبة أو عمودية يفصلها ستروما ليفية وعائية رقيقة، زي أدينوما البنكرياس.",
-  "page": 34
+  "why_en": "Physiologic apoptosis includes involution of the thymus in early age, endometrial shedding and normal cell turnover.",
+  "why_ar": "الأمثلة الفسيولوجية تشمل ضمور التيموس في السن المبكر وانسلاخ بطانة الرحم والتجديد الطبيعي للخلايا.",
+  "page": 22
  },
  {
   "id": "path-neoplasia-082",
@@ -3016,6 +871,381 @@ window.QBANK["pathology-bank"] = [
   "page": 34
  },
  {
+  "id": "path-repair-016",
+  "difficulty": "medium",
+  "q": "In stable cells, the type of repair depends on the size of damage:",
+  "options": [
+   "small damage heals by fibrosis and large damage by regeneration",
+   "both heal only by regeneration",
+   "small damage heals by regeneration and large damage by fibrosis",
+   "both heal only by fibrosis"
+  ],
+  "answer": 2,
+  "why_en": "Stable cells regenerate after small damage but heal by fibrosis when the damage is large.",
+  "why_ar": "الخلايا المستقرة بتتجدد لو التلف صغير، وبتشفى بتليف لو التلف كبير.",
+  "page": 13
+ },
+ {
+  "id": "path-neoplasia-056",
+  "difficulty": "easy",
+  "q": "A sarcoma is:",
+  "options": [
+   "a malignant tumour of the epithelium",
+   "a malignant tumour of the mesenchyme",
+   "a benign tumour of the mesenchyme",
+   "a benign tumour of surface epithelium"
+  ],
+  "answer": 1,
+  "why_en": "Carcinoma is a malignant tumour of epithelium and sarcoma a malignant tumour of mesenchyme.",
+  "why_ar": "الكارتشينوما ورم خبيث من الظهارة، والساركوما ورم خبيث من النسيج الضام (mesenchyme).",
+  "page": 32
+ },
+ {
+  "id": "path-inflammation-011",
+  "difficulty": "hard",
+  "q": "Colony stimulating factors that stimulate granulopoiesis are released from:",
+  "options": [
+   "neutrophils and platelets",
+   "macrophages and T lymphocytes",
+   "erythrocytes and plasma cells",
+   "endothelial cells only"
+  ],
+  "answer": 1,
+  "why_en": "The book states colony stimulating factors are released from macrophages and T lymphocytes.",
+  "why_ar": "عوامل تحفيز المستعمرات (CSF) بتتفرز من الماكروفاجات والخلايا الليمفاوية التائية حسب الكتاب.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-066",
+  "difficulty": "medium",
+  "q": "Chronic non-specific inflammation is called non-specific because:",
+  "options": [
+   "it shows the same microscopic features irrespective of the cause",
+   "it always follows acute inflammation",
+   "it contains no inflammatory cells",
+   "it never causes fibrosis"
+  ],
+  "answer": 0,
+  "why_en": "It shows the same microscopic picture whatever the cause: chronic inflammatory cells, fibrosis and vascular thickening.",
+  "why_ar": "بنتسميه غير نوعي لأنه بيدي نفس الصورة الميكروسكوبية مهما كان السبب: خلايا مزمنة وتليف وتخانة في الأوعية.",
+  "page": 9
+ },
+ {
+  "id": "path-neoplasia-021",
+  "difficulty": "hard",
+  "q": "The nucleo-cytoplasmic ratio in malignant cells approaches:",
+  "options": [
+   "1:5, compared with a normal ratio of 1:1",
+   "1:1, compared with a normal ratio of about 1:5",
+   "1:10 in both",
+   "0:1 in malignant cells"
+  ],
+  "answer": 1,
+  "why_en": "The N/C ratio in malignant cells increases towards 1:1, whereas normally it is about 1:5.",
+  "why_ar": "نسبة النواة للسيتوبلازم في الخلايا الخبيثة بتقرب من 1:1، بينما الطبيعي حوالي 1:5.",
+  "page": 26
+ },
+ {
+  "id": "path-cell-injury-012",
+  "difficulty": "easy",
+  "q": "Fatty change (steatosis) is defined as:",
+  "options": [
+   "accumulation of fluid in the interstitial spaces",
+   "deposition of calcium in dead tissue",
+   "accumulation of glycogen in the nucleus",
+   "accumulation of neutral fat within parenchymal cells"
+  ],
+  "answer": 3,
+  "why_en": "Steatosis is accumulation of neutral fat within parenchymal cells.",
+  "why_ar": "التنكس الدهني هو تراكم دهون متعادلة داخل خلايا الحشوات.",
+  "page": 20
+ },
+ {
+  "id": "path-neoplasia-034",
+  "difficulty": "hard",
+  "q": "TNF released from activated macrophages is important in cachexia because it:",
+  "options": [
+   "increases appetite and fat storage",
+   "causes direct tumour cell death",
+   "suppresses appetite and interferes with fat metabolism",
+   "stimulates bone marrow"
+  ],
+  "answer": 2,
+  "why_en": "The book states TNF both suppresses the patient's appetite and interferes with fat metabolism.",
+  "why_ar": "الـ TNF بيثبط شهية المريض وبيتدخل في تمثيل الدهون، وعشان كده ليه دور في الدنَف.",
+  "page": 28
+ },
+ {
+  "id": "path-neoplasia-064",
+  "difficulty": "hard",
+  "q": "Cell cohesion in sarcoma is described as:",
+  "options": [
+   "always strong",
+   "present only in undifferentiated tumours",
+   "the same as in well-differentiated carcinoma",
+   "often absent, with tumour cells lying singly"
+  ],
+  "answer": 3,
+  "why_en": "In sarcoma cell cohesion is often absent and tumour cells lie singly; carcinoma shows variable grades of cohesion.",
+  "why_ar": "في الساركوما الترابط الخلوي غالبًا غائب والخلايا بتظهر منفردة، أما الكارتشينوما فترابطها متغير.",
+  "page": 32
+ },
+ {
+  "id": "path-neoplasia-031",
+  "difficulty": "hard",
+  "q": "Which change suggests that a benign tumour has become malignant?",
+  "options": [
+   "Slower growth with a thick capsule",
+   "Elevated rate of growth with capsular invasion and necrosis",
+   "Reduction in tumour size",
+   "Absence of mitoses"
+  ],
+  "answer": 1,
+  "why_en": "Malignant change may be evident clinically by elevated growth rate and pathologically by capsular invasion, necrosis, hemorrhage and loss of differentiation.",
+  "why_ar": "التحول لخبيث بيبان سريريًا بزيادة سرعة النمو، وباثولوجيًا بغزو المحفظة والنيكروزيس والنزيف وفقدان التمايز.",
+  "page": 27
+ },
+ {
+  "id": "path-inflammation-039",
+  "difficulty": "hard",
+  "q": "Pyaemia means:",
+  "options": [
+   "toxins circulating in blood",
+   "a single large abscess in the lung",
+   "transient bacteraemia after tooth extraction",
+   "multiple small abscesses caused by septic emboli from septic thrombi"
+  ],
+  "answer": 3,
+  "why_en": "Pyaemia is multiple small abscesses produced by septic emboli derived from septic thrombi.",
+  "why_ar": "البيايميا معناها خراريج صغيرة متعددة ناتجة عن جُلطات قيحية (septic emboli) من أوردة ملتهبة قيحيًا.",
+  "page": 4
+ },
+ {
+  "id": "path-neoplasia-028",
+  "difficulty": "medium",
+  "q": "In malignant tumours, the stroma is:",
+  "options": [
+   "rich in vessels which may be thin-walled, with hemorrhage and necrosis common",
+   "poor in vessels with no necrosis",
+   "always calcified",
+   "replaced by fat"
+  ],
+  "answer": 0,
+  "why_en": "Malignant tumour stroma is rich in vessels, sometimes thin-walled as in sarcoma, and hemorrhage and necrosis are common.",
+  "why_ar": "سترومة الورم الخبيث غنية بالأوعية، وأحيانًا جدرانها رقيقة زي الساركوما، والنزيف والنيكروزيس شائعين.",
+  "page": 27
+ },
+ {
+  "id": "path-neoplasia-022",
+  "difficulty": "medium",
+  "q": "Abnormal mitotic figures in malignant tumours include:",
+  "options": [
+   "normal bipolar spindles only",
+   "absent mitoses",
+   "tripolar spindles",
+   "mitoses confined to benign tumours"
+  ],
+  "answer": 2,
+  "why_en": "Malignant tumours show abundant mitoses and sometimes abnormal figures such as tripolar spindles.",
+  "why_ar": "الأورام الخبيثة فيها انقسامات كتير وأحيانًا أشكال غير طبيعية زي المغازل ثلاثية القطب.",
+  "page": 26
+ },
+ {
+  "id": "path-cell-injury-015",
+  "difficulty": "medium",
+  "q": "The most common cause of fatty liver is:",
+  "options": [
+   "excess alcohol consumption",
+   "excess vitamin intake",
+   "iron deficiency",
+   "excessive exercise"
+  ],
+  "answer": 0,
+  "why_en": "Excess alcohol consumption is stated as the most common cause of fatty liver.",
+  "why_ar": "الإفراط في شرب الكحول هو أشيع سبب للكبد الدهني حسب الكتاب.",
+  "page": 20
+ },
+ {
+  "id": "path-repair-026",
+  "difficulty": "medium",
+  "q": "Within 2 days of primary union, epidermal regeneration occurs by:",
+  "options": [
+   "epidermal cells proliferating from both edges and growing across the clot",
+   "fibroblasts laying down collagen across the gap",
+   "macrophages phagocytosing the clot",
+   "myofibroblasts contracting the wound"
+  ],
+  "answer": 0,
+  "why_en": "Epidermal cells proliferate from both sides of the edges and grow across the clot to form the whole thickness of epidermis.",
+  "why_ar": "خلايا البشرة بتتكاثر من ناحيتين الحواف وبتعدي على الجلطة لحد ما تكوّن سماكة البشرة بالكامل.",
+  "page": 15
+ },
+ {
+  "id": "path-inflammation-032",
+  "difficulty": "medium",
+  "q": "A sinus is:",
+  "options": [
+   "a tract with two openings between two hollow organs",
+   "a local defect of the surface epithelium",
+   "a cyst lined by squamous epithelium",
+   "a blind-ended tract between a deep abscess and the surface"
+  ],
+  "answer": 3,
+  "why_en": "A sinus is a blind-ended tract between a deep abscess and the surface; a fistula has two openings.",
+  "why_ar": "الناسور الأعمى (sinus) قناة مفتوحة من ناحية واحدة بين خراج عميق والسطح، أما الناسور (fistula) فله فتحتين.",
+  "page": 4
+ },
+ {
+  "id": "path-neoplasia-072",
+  "difficulty": "medium",
+  "q": "The currently used classification of tumours is based on:",
+  "options": [
+   "histogenesis (tissue of origin) and anticipated behaviour",
+   "size and colour of the tumour",
+   "site of the tumour only",
+   "the patient's age only"
+  ],
+  "answer": 0,
+  "why_en": "The current classification is based on histogenesis and anticipated behaviour.",
+  "why_ar": "التصنيف الحالي للأورام مبني على النسيج المنشأ (histogenesis) والسلوك المتوقع.",
+  "page": 33
+ },
+ {
+  "id": "path-neoplasia-044",
+  "difficulty": "medium",
+  "q": "Lymph nodes with metastatic tumour are grossly:",
+  "options": [
+   "enlarged, firm, with a grayish white cut surface and an adherent capsule",
+   "small and soft with a red cut surface",
+   "cystic and fluctuant",
+   "black and calcified"
+  ],
+  "answer": 0,
+  "why_en": "Affected lymph nodes are enlarged, firm, with a grayish white cut surface and an adherent capsule.",
+  "why_ar": "الغدد الليمفاوية المصابة بتكبر وتتصلب وسطحها المقطوع رمادي أبيض ومحفظتها ملتصقة.",
+  "page": 30
+ },
+ {
+  "id": "path-repair-022",
+  "difficulty": "medium",
+  "q": "Healing of skin wounds is a classical example of:",
+  "options": [
+   "regeneration of the epidermis and repair by fibrosis of the dermis",
+   "regeneration of both epidermis and dermis",
+   "fibrosis of both epidermis and dermis",
+   "regeneration of the dermis only"
+  ],
+  "answer": 0,
+  "why_en": "Skin wound healing combines regeneration of the epidermis with repair by fibrosis of the dermis.",
+  "why_ar": "شفاء جرح الجلد بيجمع بين تجديد البشرة وشفاء الأدمة بالتليف.",
+  "page": 14
+ },
+ {
+  "id": "path-neoplasia-079",
+  "difficulty": "medium",
+  "q": "Malignant change of a squamous cell papilloma into squamous cell carcinoma is:",
+  "options": [
+   "the usual outcome",
+   "rare",
+   "certain within one year",
+   "seen only in the larynx"
+  ],
+  "answer": 1,
+  "why_en": "The book states malignant change into squamous cell carcinoma is rare.",
+  "why_ar": "الكتاب بيقول إن التحول الخبيث للكارتشينوما الحرشفية نادر.",
+  "page": 34
+ },
+ {
+  "id": "path-repair-032",
+  "difficulty": "medium",
+  "q": "Healing by second intention is characterized by a wound that is:",
+  "options": [
+   "a clean sutured incision",
+   "limited to the epidermis",
+   "free of any granulation tissue",
+   "widely gapped with extensive tissue loss and infection"
+  ],
+  "answer": 3,
+  "why_en": "Second intention heals wounds that are widely apart, with extensive cell and tissue loss and infection, as in abscesses and septic wounds.",
+  "why_ar": "النية الثانية بتشفى جروح واسعة الفتحة، فيها فقد كبير للأنسجة وعدوى، زي الخراريج والجروح الملوثة.",
+  "page": 15
+ },
+ {
+  "id": "path-cell-injury-024",
+  "difficulty": "medium",
+  "q": "Osmic acid stains fat:",
+  "options": [
+   "orange",
+   "red",
+   "yellow",
+   "black"
+  ],
+  "answer": 3,
+  "why_en": "Osmic acid stains fat black; Sudan III stains it orange.",
+  "why_ar": "حمض الأوزميوم بيصبغ الدهون أسود، أما سودان 3 فبرتقالي.",
+  "page": 21
+ },
+ {
+  "id": "path-inflammation-010",
+  "difficulty": "medium",
+  "q": "Leukocytosis in acute inflammation is associated with:",
+  "options": [
+   "destruction of the bone marrow",
+   "increased release of mature cells from bone marrow and stimulation of granulopoiesis",
+   "reduced production of colony stimulating factors",
+   "loss of circulating white cells into the tissues only"
+  ],
+  "answer": 1,
+  "why_en": "Leukocytosis results from increased release of mature cells from bone marrow and stimulation of granulopoiesis.",
+  "why_ar": "زيادة الكريات البيضاء بتحصل بسبب إطلاق خلايا ناضجة أكتر من النخاع وتنشيط تكوين الحبيبات بوساطة CSF.",
+  "page": 2
+ },
+ {
+  "id": "path-repair-039",
+  "difficulty": "medium",
+  "q": "Which complication is stated to be possible in healing by second intention but not in first intention?",
+  "options": [
+   "Scab formation",
+   "Keloid formation",
+   "Neutrophil infiltration",
+   "Epidermal regeneration"
+  ],
+  "answer": 1,
+  "why_en": "The comparison table states a large scar, and keloid may occur, in second intention; the first intention scar is small.",
+  "why_ar": "جدول المقارنة بيقول إن النية الثانية بيعمل أثر كبير وممكن يحصل keloid، أما الأولى فأثرها صغير.",
+  "page": 16
+ },
+ {
+  "id": "path-repair-043",
+  "difficulty": "hard",
+  "q": "A chronic fistula is defined as:",
+  "options": [
+   "a persistent blind-ended tract with one opening",
+   "a persistent double-ended tract of infected granulation tissue opening at both ends",
+   "a cyst lined by squamous epithelium",
+   "a weak scar causing a hernia"
+  ],
+  "answer": 1,
+  "why_en": "A chronic fistula is a persistent double-ended tract of infected granulation tissue between two surfaces or two hollow organs, with both ends open.",
+  "why_ar": "الفيستولا المزمنة قناة مستمرة بطرفين من نسيج حبيبي ملتهب بين سطحين أو عضوين مجوفين، والفتحتين مفتوحتين.",
+  "page": 17
+ },
+ {
+  "id": "path-neoplasia-061",
+  "difficulty": "medium",
+  "q": "The term carcinoma is derived from the Greek word 'carcinos' meaning:",
+  "options": [
+   "a crab, describing the infiltrative mode",
+   "flesh",
+   "a seed",
+   "a gland"
+  ],
+  "answer": 0,
+  "why_en": "Carcinoma comes from 'carcinos' meaning a crab, describing its infiltrative mode; sarcoma comes from 'sarc' meaning flesh.",
+  "why_ar": "كلمة كارتشينوما جاية من carcinos ومعناها السلطعون، وده وصف لنمط نموها الغزّاء، أما ساركوما فمن sarc ومعناها لحم.",
+  "page": 32
+ },
+ {
   "id": "path-neoplasia-083",
   "difficulty": "medium",
   "q": "The most common sites of lipoma are:",
@@ -3031,64 +1261,619 @@ window.QBANK["pathology-bank"] = [
   "page": 34
  },
  {
-  "id": "path-neoplasia-084",
-  "difficulty": "hard",
-  "q": "Microscopically, a lipoma is composed of:",
+  "id": "path-cell-injury-019",
+  "difficulty": "medium",
+  "q": "Grossly, a fatty liver is:",
   "options": [
-   "proliferated glands with a fibrovascular stroma",
-   "bundles of smooth muscle with fibrous tissue",
-   "stratified squamous epithelium over a core",
-   "lobules of mature adipose cells separated by delicate fibrous septa, surrounded by a thin fibrous capsule"
+   "shrunken and black",
+   "enlarged with rounded margins, a pale yellow greasy cut surface",
+   "firm and brown with a bulging cut surface",
+   "small with a capsule"
+  ],
+  "answer": 1,
+  "why_en": "The fatty liver is enlarged with rounded margins, and its cut surface bulges slightly, is pale yellow and greasy to touch.",
+  "why_ar": "الكبد الدهني بيكبر وحوافه مستديرة، وسطحه المقطوع أصفر شاحب ودهني الملمس.",
+  "page": 21
+ },
+ {
+  "id": "path-neoplasia-075",
+  "difficulty": "medium",
+  "q": "Grossly, a squamous cell papilloma appears as:",
+  "options": [
+   "an ulcer with everted edges",
+   "a capsulated globular mass",
+   "a deeply infiltrative mass",
+   "a small sessile or pedunculated projection from the surface epithelium"
   ],
   "answer": 3,
-  "why_en": "It consists of lobules of mature adipose cells separated by delicate fibrous septa, with a thin fibrous capsule.",
-  "why_ar": "الليبوما فصيصات من خلايا دهنية ناضجة يفصلها حواجز ليفية رقيقة، وحواليها محفظة ليفية رقيقة.",
+  "why_en": "It is a small sessile or pedunculated projection arising from the surface epithelium.",
+  "why_ar": "البابيلوما الحرشفية نتوء صغير إما جالس أو على ساق بيطلع من الظهارة السطحية.",
   "page": 34
  },
  {
-  "id": "path-neoplasia-085",
+  "id": "path-inflammation-040",
   "difficulty": "medium",
-  "q": "The most common site of leiomyoma is the:",
+  "q": "If an abscess is neither evacuated spontaneously nor surgically, it becomes:",
   "options": [
-   "stomach",
-   "uterus",
-   "small intestine",
-   "skin"
-  ],
-  "answer": 1,
-  "why_en": "The uterus is the most common site of leiomyoma, which is commonly called a fibroid.",
-  "why_ar": "الرحم هو أشيع مكان للليومايوما، واللي بيتسمى عادة fibroid.",
-  "page": 35
- },
- {
-  "id": "path-neoplasia-086",
-  "difficulty": "hard",
-  "q": "About 20% of women above 30 years have uterine myomas, and the possible stimulus to their proliferation is:",
-  "options": [
-   "progesterone",
-   "testosterone",
-   "oestrogen",
-   "prolactin"
+   "a carbuncle",
+   "a keloid",
+   "a chronic abscess surrounded by fibrosis with dystrophic calcification",
+   "a fistula"
   ],
   "answer": 2,
-  "why_en": "The cause is unknown but the possible stimulus to proliferation is oestrogen.",
-  "why_ar": "السبب غير معروف لكن المحفز المحتمل لتكاثرها هو الإستروجين.",
-  "page": 35
+  "why_en": "An un evacuated abscess gets surrounded by fibrosis and becomes chronic; pus dries and dystrophic calcification may occur.",
+  "why_ar": "الخراج اللي مش بيتفرغ بيحيط بيه تليف ويبقى خراج مزمن، والصديد بيجف وممكن يحصل تكلس ضموري.",
+  "page": 4
  },
  {
-  "id": "path-neoplasia-087",
-  "difficulty": "hard",
-  "q": "Uterine leiomyomas may occur:",
+  "id": "path-inflammation-067",
+  "difficulty": "medium",
+  "q": "Chronic specific (granulomatous) inflammation usually:",
   "options": [
-   "within the myometrium, under the serosa or just underneath the endometrium",
-   "only under the serosa",
-   "only inside the endometrial cavity",
-   "only in the cervix"
+   "follows a previous acute inflammation",
+   "starts chronic without pre-existing acute inflammation",
+   "heals by resolution",
+   "contains only neutrophils"
+  ],
+  "answer": 1,
+  "why_en": "Chronic specific inflammation usually starts chronic without a preceding acute inflammation, and mostly takes the form of granuloma.",
+  "why_ar": "الالتهاب المزمن النوعي بيبدأ مزمن من غير التهاب حاد قبل كده، وأغلبه بيبقى في شكل granuloma.",
+  "page": 9
+ },
+ {
+  "id": "path-neoplasia-039",
+  "difficulty": "hard",
+  "q": "Which malignant tumours are stated not to metastasize?",
+  "options": [
+   "Carcinomas of the breast",
+   "Gliomas of the central nervous system and locally malignant tumours",
+   "Sarcomas of bone",
+   "Melanomas of the skin"
+  ],
+  "answer": 1,
+  "why_en": "All malignant tumours can metastasize with a few exceptions such as gliomas of the CNS and locally malignant tumours.",
+  "why_ar": "كل الأورام الخبيثة ممكن تعمل نقائل ما عدا استثناءات قليلة زي أورام المخ الدبقية والأورام الخبيثة موضعيًا.",
+  "page": 29
+ },
+ {
+  "id": "path-inflammation-045",
+  "difficulty": "hard",
+  "q": "A carbuncle occurs only in sites where:",
+  "options": [
+   "the skin is thin and loose",
+   "the skin and subcutaneous tissue are thick and tough with dense fibrous septa",
+   "there is no subcutaneous fat",
+   "the area is highly vascular like the lip"
+  ],
+  "answer": 1,
+  "why_en": "Carbuncle occurs where dense fibrous septa divide the subcutaneous fat into compartments, giving multiple suppurative foci.",
+  "why_ar": "الدمّل الكبير بيحصل في الأماكن اللي فيها حواجز ليفية كثيفة تقسّم الدهن تحت الجلد لحجرات، فبتتكوّن بؤر قيحية متعددة.",
+  "page": 6
+ },
+ {
+  "id": "path-repair-050",
+  "difficulty": "medium",
+  "q": "Pigmentation and cosmetic deformities are listed as:",
+  "options": [
+   "complications of wound healing",
+   "types of wound healing",
+   "stages of primary union",
+   "causes of delayed healing"
   ],
   "answer": 0,
-  "why_en": "Leiomyomas may be intramural (interstitial), subserosal or submucosal.",
-  "why_ar": "الليومايوما ممكن تكون داخل عضلة الرحم (intramural)، أو تحت السيروزا (subserosal)، أو تحت بطانة الرحم (submucosal).",
-  "page": 35
+  "why_en": "Pigmentation, cosmetic deformities and functional troubles from excessive scar contraction are all complications of wound healing.",
+  "why_ar": "التصبغ والتشوهات الجمالية والمشاكل الوظيفية من انقباض الأثر الزايد كلها من مضاعفات شفاء الجروح.",
+  "page": 17
+ },
+ {
+  "id": "path-cell-injury-037",
+  "difficulty": "medium",
+  "q": "Fat necrosis is common in the breast due to:",
+  "options": [
+   "trauma",
+   "tuberculosis",
+   "ischaemia",
+   "autoimmunity"
+  ],
+  "answer": 0,
+  "why_en": "The book states fat necrosis is common in the breast due to trauma.",
+  "why_ar": "النيكروزيس الدهني شائع في الثدي بسبب الرضوض (trauma).",
+  "page": 22
+ },
+ {
+  "id": "path-inflammation-020",
+  "difficulty": "hard",
+  "q": "Pus is non-coagulable because it:",
+  "options": [
+   "contains excess fibrin",
+   "has an acidic pH",
+   "contains no neutrophils",
+   "contains no fibrinogen"
+  ],
+  "answer": 3,
+  "why_en": "Pus is non-coagulable because it has no fibrinogen.",
+  "why_ar": "الصديد مش بيتجلط لأنه مافيهوش فيبرينوجين.",
+  "page": 3
+ },
+ {
+  "id": "path-neoplasia-029",
+  "difficulty": "easy",
+  "q": "Regarding metastases, benign tumours:",
+  "options": [
+   "metastasize to the lung only",
+   "metastasize to lymph nodes only",
+   "do not metastasize",
+   "metastasize as often as malignant tumours"
+  ],
+  "answer": 2,
+  "why_en": "Benign tumours do not metastasize, while malignant tumours do, with few exceptions.",
+  "why_ar": "الأورام الحميدة مش بتعمل نقائل، أما الخبيثة فبتعمل، مع استثناءات قليلة.",
+  "page": 27
+ },
+ {
+  "id": "path-cell-injury-003",
+  "difficulty": "medium",
+  "q": "The acquired causes of cell injury listed in the book include:",
+  "options": [
+   "only hypoxia and infection",
+   "only genetic defects",
+   "only nutritional imbalance",
+   "hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance"
+  ],
+  "answer": 3,
+  "why_en": "The acquired causes are hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance.",
+  "why_ar": "الأسباب المكتسبة: نقص الأكسجين، عوامل فيزيائية، كيميائية، ميكروبية، مناعية، وعدم توازن غذائي.",
+  "page": 19
+ },
+ {
+  "id": "path-neoplasia-032",
+  "difficulty": "medium",
+  "q": "Which of the following is listed as a cause of death in malignant tumours?",
+  "options": [
+   "Local organ destruction due to direct spread",
+   "Complete encapsulation of the tumour",
+   "Absence of metastases",
+   "Slow growth over decades"
+  ],
+  "answer": 0,
+  "why_en": "Causes of death include local organ destruction, distant metastases, cerebral tumours destroying vital centres, obstruction and organ failure.",
+  "why_ar": "أسباب الوفاة تشمل تدمير العضو موضعيًا، والنقائل البعيدة، وأورام المخ اللي بتدمر المراكز الحيوية، والانسداد، وفشل الأعضاء.",
+  "page": 27
+ },
+ {
+  "id": "path-neoplasia-011",
+  "difficulty": "medium",
+  "q": "Regarding the rate of growth, benign tumours are often slow while malignant tumours are often:",
+  "options": [
+   "slower than benign",
+   "equal in rate",
+   "rapid",
+   "not growing at all"
+  ],
+  "answer": 2,
+  "why_en": "Benign tumours often grow slowly and malignant tumours often grow rapidly.",
+  "why_ar": "الأورام الحميدة غالبًا بتنمو ببطء والخبيثة بسرعة.",
+  "page": 25
+ },
+ {
+  "id": "path-neoplasia-018",
+  "difficulty": "easy",
+  "q": "Anaplasia means:",
+  "options": [
+   "abnormal differentiation",
+   "perfect differentiation",
+   "complete encapsulation",
+   "absence of a stroma"
+  ],
+  "answer": 0,
+  "why_en": "Anaplasia is abnormal differentiation, and malignant cells show grades of cellular atypia called anaplasia.",
+  "why_ar": "الأنابلازيا معناها تمايز غير طبيعي، والخلايا الخبيثة بتبين درجات من اللانمطية الخلوية.",
+  "page": 26
+ },
+ {
+  "id": "path-repair-007",
+  "difficulty": "easy",
+  "q": "Labile cells are cells that:",
+  "options": [
+   "cannot proliferate at all after birth",
+   "divide only after adolescence",
+   "continue to divide throughout life under normal physiologic conditions",
+   "divide only in response to injury"
+  ],
+  "answer": 2,
+  "why_en": "Labile cells continue to divide throughout life to replace aging cells and cell loss.",
+  "why_ar": "الخلايا القابلة للتجدد (labile) بتفضل تنقسم طول الحياة عشان تعوّض الخلايا اللي بتقدم وبتضيع.",
+  "page": 12
+ },
+ {
+  "id": "path-neoplasia-060",
+  "difficulty": "hard",
+  "q": "Grossly, compared with carcinoma, sarcoma is:",
+  "options": [
+   "more bulky, softer and pink in colour",
+   "less bulky, harder and greyish",
+   "always ulcerative on a surface",
+   "always cystic"
+  ],
+  "answer": 0,
+  "why_en": "Sarcoma is bulky, soft and pink with marked hemorrhage and necrosis; carcinoma is less bulky, hard and greyish.",
+  "why_ar": "الساركوما حجمها أكبر وأطرى ولونها وردي، أما الكارتشينوما فأصغر وأصلب ولونها رمادي.",
+  "page": 32
+ },
+ {
+  "id": "path-inflammation-016",
+  "difficulty": "hard",
+  "q": "Acute inflammation becomes chronic when:",
+  "options": [
+   "the injurious agent could not be eliminated completely",
+   "the exudate is rich in fibrin",
+   "there is marked vasodilatation",
+   "there is an increase in body temperature"
+  ],
+  "answer": 0,
+  "why_en": "Chronicity occurs if the injurious agent could not be eliminated completely.",
+  "why_ar": "الالتهاب بيتحول لمزمن لو العامل المسبب لم يتم القضاء عليه تمامًا.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-057",
+  "difficulty": "hard",
+  "q": "Pseudomembranous inflammation is characterized by:",
+  "options": [
+   "excessive serous fluid poor in fibrin",
+   "mucosal necrosis and marked submucosal inflammation forming a false membrane",
+   "a cavity containing pus",
+   "fibrosis and endarteritis obliterans"
+  ],
+  "answer": 1,
+  "why_en": "It is a severe acute inflammation of mucous membranes with mucosal necrosis and marked submucosal inflammation, giving a false membrane.",
+  "why_ar": "الالتهاب الكاذب الغشائي شديد، فيه نيكروزيس للغشاء المخاطي والتهاب شديد تحت المخاطية، وده بيكوّن غشاء كاذب.",
+  "page": 7
+ },
+ {
+  "id": "path-inflammation-063",
+  "difficulty": "easy",
+  "q": "The main inflammatory cells of chronic inflammation are:",
+  "options": [
+   "neutrophils and eosinophils",
+   "macrophages, lymphocytes, plasma cells and giant cells",
+   "erythrocytes and platelets",
+   "mast cells only"
+  ],
+  "answer": 1,
+  "why_en": "Chronic inflammation is dominated by macrophages, lymphocytes, plasma cells and giant cells.",
+  "why_ar": "الخلايا الأساسية في الالتهاب المزمن هي الماكروفاجات والليمفاويات والبلازما خلايا والخلايا العملاقة.",
+  "page": 9
+ },
+ {
+  "id": "path-cell-injury-013",
+  "difficulty": "medium",
+  "q": "Fatty change is commonest in the liver but may also occur in:",
+  "options": [
+   "brain and spinal cord",
+   "bone and cartilage",
+   "peripheral nerves only",
+   "heart, skeletal muscle and kidneys"
+  ],
+  "answer": 3,
+  "why_en": "Fatty change is common in the liver but may occur in the heart, skeletal muscle and kidneys.",
+  "why_ar": "التنكس الدهني أشيع في الكبد لكن ممكن يحصل في القلب والعضلات الهيكلية والكلى.",
+  "page": 20
+ },
+ {
+  "id": "path-neoplasia-062",
+  "difficulty": "medium",
+  "q": "Regarding cellular anaplasia, the table states that:",
+  "options": [
+   "it is marked in carcinoma and absent in sarcoma",
+   "it is equal in both",
+   "it is less marked in carcinoma and marked in sarcoma",
+   "it is absent in both"
+  ],
+  "answer": 2,
+  "why_en": "Cellular anaplasia is less marked in carcinoma and marked in sarcoma.",
+  "why_ar": "الأنابلازيا الخلوية أقل وضوحًا في الكارتشينوما وواضحة في الساركوما.",
+  "page": 32
+ },
+ {
+  "id": "path-repair-034",
+  "difficulty": "hard",
+  "q": "Wound contraction in secondary union starts at the edges and is completed by the end of the:",
+  "options": [
+   "fourteenth day",
+   "third day",
+   "seventh day",
+   "second month"
+  ],
+  "answer": 0,
+  "why_en": "The wound starts contracting and the process is completed by the end of the 14th day.",
+  "why_ar": "انقباض الجرح بيبدأ من الحواف وبيخلص بنهاية اليوم الـ14.",
+  "page": 16
+ },
+ {
+  "id": "path-cell-injury-010",
+  "difficulty": "hard",
+  "q": "Microscopically, cellular swelling shows:",
+  "options": [
+   "fat vacuoles pushing the nucleus to the periphery",
+   "loss of cellular outlines with preserved architecture",
+   "swollen cells compressing the surrounding capillaries with small clear vacuoles",
+   "chromatin condensation with blebbing"
+  ],
+  "answer": 2,
+  "why_en": "The cells are swollen and compress surrounding capillaries, and small clear vacuoles are seen inside them.",
+  "why_ar": "الخلايا بتتورم وتضغط الشعيرات حوالينها، وبيظهر جواها فجوات صغيرة صافية.",
+  "page": 20
+ },
+ {
+  "id": "path-inflammation-028",
+  "difficulty": "medium",
+  "q": "Early in its formation, an abscess consists of:",
+  "options": [
+   "a central zone of necrosis and a peripheral zone of inflammation",
+   "a central core of pus and a peripheral fibrous capsule",
+   "three zones including a pyogenic membrane",
+   "granulation tissue only"
+  ],
+  "answer": 0,
+  "why_en": "Early abscess has two zones: a central necrotic zone and a peripheral zone of inflammation.",
+  "why_ar": "في البداية الخراج بيتكوّن من منطقتين: مركز نيكروزيس ومنطقة التهاب محيطية.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-071",
+  "difficulty": "hard",
+  "q": "Regarding the fluid exudate, the book states that:",
+  "options": [
+   "it is scanty in acute and abundant in chronic",
+   "it is absent in both",
+   "it is more abundant in acute inflammation and scanty in chronic inflammation",
+   "it is equal in both"
+  ],
+  "answer": 2,
+  "why_en": "Acute inflammation has a more abundant fluid exudate; chronic inflammation has a usually scanty one.",
+  "why_ar": "الإفراز السائلي في الالتهاب الحاد أوفر، وفي المزمن عادة قليل.",
+  "page": 10
+ },
+ {
+  "id": "path-neoplasia-025",
+  "difficulty": "hard",
+  "q": "An undifferentiated (grade 4) carcinoma is sometimes termed:",
+  "options": [
+   "papillary carcinoma",
+   "in situ carcinoma",
+   "locally malignant",
+   "anaplastic carcinoma"
+  ],
+  "answer": 3,
+  "why_en": "Undifferentiated (grade 4) carcinoma is sometimes called anaplastic carcinoma.",
+  "why_ar": "الكارتشينوما غير المتمايزة (درجة 4) بتتسمى أحيانًا أنابلازية.",
+  "page": 27
+ },
+ {
+  "id": "path-inflammation-041",
+  "difficulty": "hard",
+  "q": "A chronic breast abscess is clinically important because it:",
+  "options": [
+   "always turns malignant",
+   "causes pyaemia in all cases",
+   "heals by resolution",
+   "may be clinically mistaken for a tumor"
+  ],
+  "answer": 3,
+  "why_en": "The book notes that a chronic breast abscess may be clinically mistaken for a tumor.",
+  "why_ar": "الكتاب بينبّه إن الخراج المزمن في الثدي ممكن يتشخّص غلط كورم.",
+  "page": 4
+ },
+ {
+  "id": "path-cell-injury-005",
+  "difficulty": "easy",
+  "q": "The commonest, earliest and mildest form of cell injury is:",
+  "options": [
+   "fatty change",
+   "cellular swelling",
+   "coagulative necrosis",
+   "apoptosis"
+  ],
+  "answer": 1,
+  "why_en": "Cellular swelling is described as the commonest, earliest and mildest form of cell injury.",
+  "why_ar": "تورم الخلية (cellular swelling) هو أشيع وأبكر وأخف شكل من أشكال إصابة الخلية.",
+  "page": 20
+ },
+ {
+  "id": "path-inflammation-022",
+  "difficulty": "medium",
+  "q": "Greenish pus is characteristic of infections caused by:",
+  "options": [
+   "pyocyaneous organisms",
+   "staphylococci",
+   "streptococci",
+   "Mycobacterium bovis"
+  ],
+  "answer": 0,
+  "why_en": "Bacterial pigments give yellowish pus in staphylococcal infection and greenish pus in pyocyaneous infection.",
+  "why_ar": "صبغات البكتيريا بتخلي الصديد أصفر في العدوى الستافيلوكوكية وأخضر في العدوى البيروسيانس (الزائفة).",
+  "page": 3
+ },
+ {
+  "id": "path-cell-injury-011",
+  "difficulty": "medium",
+  "q": "Cloudy swelling of the renal tubules is seen in:",
+  "options": [
+   "cirrhosis",
+   "nephritis",
+   "pulmonary embolism",
+   "gangrene"
+  ],
+  "answer": 1,
+  "why_en": "The book gives cloudy swelling of renal tubules in nephritis and of liver cells in viral hepatitis as examples.",
+  "why_ar": "تورم أنابيب الكلى الغيمي بيحصل في التهاب الكلى، وتورم خلايا الكبد في التهاب الكبد الفيروسي.",
+  "page": 20
+ },
+ {
+  "id": "path-repair-045",
+  "difficulty": "medium",
+  "q": "An incisional hernia after abdominal surgery is a complication of wound healing due to:",
+  "options": [
+   "excess collagen in the scar",
+   "implantation of epidermal cells",
+   "persistent infection of the wound",
+   "a weak scar"
+  ],
+  "answer": 3,
+  "why_en": "Incisional hernia is listed as a complication caused by the presence of a weak scar.",
+  "why_ar": "الفتق الجراحي من مضاعفات الشفاء بسبب ضعف الأثر (الندبة).",
+  "page": 17
+ },
+ {
+  "id": "path-inflammation-004",
+  "difficulty": "medium",
+  "q": "Which of the following is an example of localized suppurative inflammation?",
+  "options": [
+   "Cellulitis",
+   "Catarrhal rhinitis",
+   "Lobar pneumonia",
+   "Abscess"
+  ],
+  "answer": 3,
+  "why_en": "Suppurative inflammation is localized (as in abscess) or diffuse (as in cellulitis).",
+  "why_ar": "الالتهاب القيحي إما موضعي زي الخراج أو منتشر زي الالتهاب الهللي (cellulitis).",
+  "page": 1
+ },
+ {
+  "id": "path-cell-injury-041",
+  "difficulty": "medium",
+  "q": "Physiologic involution of hormone-dependent tissues, such as regression of the lactating breast, is an example of:",
+  "options": [
+   "apoptosis",
+   "coagulative necrosis",
+   "fat necrosis",
+   "autolysis"
+  ],
+  "answer": 0,
+  "why_en": "Physiologic involution of hormone-dependent tissues, including endometrial shedding and regression of the lactating breast, occurs by apoptosis.",
+  "why_ar": "ضمور الأنسجة المعتمدة على الهرمونات زي انسلاخ بطانة الرحم وضمور الثدي المرضع بيحصل بالأبوبتوزيس.",
+  "page": 22
+ },
+ {
+  "id": "path-neoplasia-030",
+  "difficulty": "hard",
+  "q": "A benign tumour may be dangerous if it:",
+  "options": [
+   "is completely encapsulated",
+   "arises in a vital organ such as the brain, or in a hollow organ causing obstruction, or produces hormones",
+   "grows slowly for many years",
+   "contains few blood vessels"
+  ],
+  "answer": 1,
+  "why_en": "Benign tumours are dangerous if they arise in vital organs, in hollow organs causing obstruction, produce hormones, or change to malignant.",
+  "why_ar": "الورم الحميد بيبقى خطير لو ظهر في عضو حيوي زي المخ، أو في عضو مجوف وسبب انسداد، أو أفرز هرمونات، أو تحول لخبيث.",
+  "page": 27
+ },
+ {
+  "id": "path-neoplasia-052",
+  "difficulty": "hard",
+  "q": "Transpleural and transpericardial spread from lung and breast carcinoma causes:",
+  "options": [
+   "metastases in the liver only",
+   "metastases on the diaphragm with hemorrhagic pleural or pericardial effusion",
+   "metastases in the kidney only",
+   "metastases in bone only"
+  ],
+  "answer": 1,
+  "why_en": "Such spread gives metastases on the diaphragm with hemorrhagic pleural or pericardial effusion.",
+  "why_ar": "الانتشار عبر الجنبة والتامور بيعمل نقائل على الحجاب الحاجز مع انصباب جنبي أو تاموري نزفي.",
+  "page": 31
+ },
+ {
+  "id": "path-inflammation-049",
+  "difficulty": "medium",
+  "q": "Cellulitis occurs typically in:",
+  "options": [
+   "solid organs such as the kidney",
+   "the centre of pyogenic abscesses",
+   "the central nervous system",
+   "loose connective tissue such as subcutaneous tissue and areolar tissue of the orbit"
+  ],
+  "answer": 3,
+  "why_en": "Cellulitis occurs in loose connective tissues such as subcutaneous tissue, areolar tissue of the orbit, scrotum and pelvis.",
+  "why_ar": "الـ cellulitis بيحصل في الأنسجة الضامة الرخوة زي تحت الجلد والنسيج الحول محجر العين وكيس الصفن والحوض.",
+  "page": 6
+ },
+ {
+  "id": "path-cell-injury-031",
+  "difficulty": "medium",
+  "q": "Coagulative necrosis results most commonly from:",
+  "options": [
+   "ischaemia",
+   "autoimmunity",
+   "hypersensitivity",
+   "vitamin deficiency"
+  ],
+  "answer": 0,
+  "why_en": "Coagulative necrosis results from ischaemia, and less often from bacterial and chemical agents.",
+  "why_ar": "النيكروزيس التخثري بينتج أساسًا عن نقص الدم (ischaemia)، وأقل شيوعًا عن عوامل بكتيرية أو كيميائية.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-001",
+  "difficulty": "easy",
+  "q": "The cellular response to injury depends on:",
+  "options": [
+   "the type of cell and tissue involved and the extent and type of injury",
+   "the age of the patient only",
+   "the colour of the affected organ only",
+   "the presence of fever only"
+  ],
+  "answer": 0,
+  "why_en": "The book states the cellular response varies with the type of cell and tissue and with the extent and type of injury.",
+  "why_ar": "استجابة الخلية للإصابة بتختلف حسب نوع الخلية والنسيج وكمان حسب حجم ونوع الإصابة.",
+  "page": 19
+ },
+ {
+  "id": "path-cell-injury-044",
+  "difficulty": "medium",
+  "q": "An inflammatory response is:",
+  "options": [
+   "absent in necrosis and present in apoptosis",
+   "present in necrosis and absent in apoptosis",
+   "present in both",
+   "absent in both"
+  ],
+  "answer": 1,
+  "why_en": "The necrosis-versus-apoptosis table shows an inflammatory response in necrosis but not in apoptosis.",
+  "why_ar": "الجدول بيقول إن الاستجابة الالتهابية موجودة في النيكروزيس ومش موجودة في الأبوبتوزيس.",
+  "page": 23
+ },
+ {
+  "id": "path-neoplasia-038",
+  "difficulty": "medium",
+  "q": "The most important feature that distinguishes malignant from benign tumours is:",
+  "options": [
+   "rate of growth",
+   "presence of a capsule",
+   "size of the tumour",
+   "metastasis"
+  ],
+  "answer": 3,
+  "why_en": "Metastasis is stated to be the most important feature distinguishing malignant from benign tumours.",
+  "why_ar": "النقائل هي أهم صفة بتميز الورم الخبيث عن الحميد.",
+  "page": 29
+ },
+ {
+  "id": "path-cell-injury-004",
+  "difficulty": "medium",
+  "q": "After the stress is removed, a cell that adapted to injury may:",
+  "options": [
+   "always die",
+   "revert back to normal",
+   "always become a tumour cell",
+   "undergo caseous necrosis"
+  ],
+  "answer": 1,
+  "why_en": "One response is adaptation, after which the cell reverts to normal when the stress is removed.",
+  "why_ar": "من استجابات الخلية إنها تتأقلم، ولما المهيّج يزول بترجع طبيعية تاني.",
+  "page": 19
  },
  {
   "id": "path-repair-001",
@@ -3106,18 +1891,633 @@ window.QBANK["pathology-bank"] = [
   "page": 11
  },
  {
-  "id": "path-repair-002",
-  "difficulty": "easy",
-  "q": "The two types of repair are:",
+  "id": "path-repair-019",
+  "difficulty": "hard",
+  "q": "In the skin, epidermal cells regenerate easily, but damage of the dermis heals by:",
   "options": [
-   "necrosis and apoptosis",
-   "regeneration and healing by connective tissue",
-   "resolution and organization",
-   "hypertrophy and hyperplasia"
+   "regeneration of dermal adnexa",
+   "gliosis",
+   "resolution",
+   "fibrosis"
+  ],
+  "answer": 3,
+  "why_en": "Epidermal cells are labile and regenerate, but damaged dermis is repaired by fibrosis.",
+  "why_ar": "خلايا البشرة قابلة للتجدد فبتترمم، لكن الأدمة لما تتلف بتشفى بتليف.",
+  "page": 13
+ },
+ {
+  "id": "path-cell-injury-030",
+  "difficulty": "medium",
+  "q": "Which of the following is the most common type of necrosis?",
+  "options": [
+   "Liquefactive necrosis",
+   "Caseous necrosis",
+   "Coagulative necrosis",
+   "Fat necrosis"
+  ],
+  "answer": 2,
+  "why_en": "Coagulative necrosis is stated to be the most common type of necrosis.",
+  "why_ar": "النيكروزيس التخثري (coagulative) هو أشيع أنواع النيكروزيس.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-036",
+  "difficulty": "medium",
+  "q": "Caseous necrosis is characteristic of:",
+  "options": [
+   "pyogenic abscess",
+   "tuberculosis",
+   "cerebral infarction",
+   "breast trauma"
   ],
   "answer": 1,
-  "why_en": "Repair is either regeneration or healing by connective tissue (fibrosis or gliosis).",
-  "why_ar": "الإصلاح نوعين: تجديد (regeneration) أو شفاء بالنسيج الضام (تليف أو gliosis في المخ).",
+  "why_en": "The book lists caseous necrosis as occurring in TB.",
+  "why_ar": "النيكروزيس الجبني (caseous) بيحصل في مرض السل (TB).",
+  "page": 22
+ },
+ {
+  "id": "path-inflammation-054",
+  "difficulty": "medium",
+  "q": "Lobar pneumonia is the example given for:",
+  "options": [
+   "serous inflammation",
+   "pseudomembranous inflammation",
+   "fibrinous inflammation",
+   "allergic inflammation"
+  ],
+  "answer": 2,
+  "why_en": "Fibrinous inflammation has an exudate rich in fibrin with little fluid, as in lobar pneumonia.",
+  "why_ar": "الالتهاب الفيبريني بيبقى فيه exudate غني بالفيبرين وسائل قليل، ومثاله الالتهاب الرئوي الفصي.",
+  "page": 7
+ },
+ {
+  "id": "path-neoplasia-001",
+  "difficulty": "easy",
+  "q": "A neoplasm is defined as a mass of tissue formed as a result of:",
+  "options": [
+   "controlled proliferation of cells in response to injury",
+   "abnormal, excessive, uncoordinated, autonomous and purposeless proliferation of cells",
+   "accumulation of fluid in a cavity",
+   "replacement of damaged tissue by fibrous tissue"
+  ],
+  "answer": 1,
+  "why_en": "The definition lists abnormal, excessive, uncoordinated, autonomous and purposeless proliferation.",
+  "why_ar": "تعريف الورم: تكاثر غير طبيعي ومفرط وغير متناسق ومستقل وعديم الهدف للخلايا.",
+  "page": 24
+ },
+ {
+  "id": "path-inflammation-047",
+  "difficulty": "medium",
+  "q": "Carbuncle and cellulitis are both stated to be more common in:",
+  "options": [
+   "children under five",
+   "pregnant women",
+   "patients on steroids only",
+   "diabetics"
+  ],
+  "answer": 3,
+  "why_en": "Both are more common in diabetics because of low immunity.",
+  "why_ar": "الاتنين أكتر شيوعًا في مرضى السكري بسبب ضعف المناعة.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-069",
+  "difficulty": "hard",
+  "q": "Lymphocytes and plasma cells may be the predominant cells in:",
+  "options": [
+   "staphylococcal abscess",
+   "cellulitis",
+   "fibrinous inflammation",
+   "acute viral hepatitis"
+  ],
+  "answer": 3,
+  "why_en": "The book remarks that lymphocytes and plasma cells may predominate in viral infections such as acute viral hepatitis.",
+  "why_ar": "في العدوى الفيروسية زي التهاب الكبد الوبائي الحاد ممكن الليمفاويات والبلازما خلايا تبقى هي السائدة.",
+  "page": 9
+ },
+ {
+  "id": "path-inflammation-030",
+  "difficulty": "medium",
+  "q": "The fate of a small abscess is usually:",
+  "options": [
+   "pointing and rupture",
+   "dystrophic calcification",
+   "absorption of pus followed by healing",
+   "progression to a carbuncle"
+  ],
+  "answer": 2,
+  "why_en": "In a small abscess the pus may be absorbed, followed by healing.",
+  "why_ar": "الخراج الصغير الصديد بيتشرب منه وبعدها بيشفى، أما الكبير فبيعمل pointing وينفجر.",
+  "page": 4
+ },
+ {
+  "id": "path-neoplasia-067",
+  "difficulty": "medium",
+  "q": "The benign and malignant tumours of cartilage are:",
+  "options": [
+   "osteoma and osteosarcoma",
+   "lipoma and liposarcoma",
+   "myxoma and myxosarcoma",
+   "chondroma and chondrosarcoma"
+  ],
+  "answer": 3,
+  "why_en": "Cartilage gives chondroma (benign) and chondrosarcoma (malignant); bone gives osteoma/osteoblastoma and osteosarcoma.",
+  "why_ar": "الغضروف بيدي كوندروما حميد وكوندروساركوما خبيث، أما العظم فبيدي أوستيوما وأوستيوساركوما.",
+  "page": 33
+ },
+ {
+  "id": "path-inflammation-046",
+  "difficulty": "medium",
+  "q": "Sites of carbuncle include:",
+  "options": [
+   "the back of the neck, scalp and buttocks",
+   "the palm and sole",
+   "the lip and eyelid",
+   "the anterior abdominal wall"
+  ],
+  "answer": 0,
+  "why_en": "The book lists back of neck, scalp and buttocks as sites of carbuncle.",
+  "why_ar": "أماكن الدمّل الكبير: مؤخرة الرقبة وفروة الرأس والأرداف.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-055",
+  "difficulty": "medium",
+  "q": "Catarrhal inflammation is best described as:",
+  "options": [
+   "a severe inflammation with mucosal necrosis and a false membrane",
+   "a mild acute inflammation of mucous membranes with an exudate mixed with mucus",
+   "an exudate rich in fibrin over serous membranes",
+   "an inflammation with excessive erythrocytes in the exudate"
+  ],
+  "answer": 1,
+  "why_en": "Catarrhal inflammation is a mild acute inflammation of mucous membranes whose exudate is mixed with mucus, as in the common cold.",
+  "why_ar": "الالتهاب النزلي التهاب حاد بسيط في الأغشية المخاطية والإفراز بيبقى مختلط بالمخاط، زي البرد.",
+  "page": 7
+ },
+ {
+  "id": "path-inflammation-036",
+  "difficulty": "hard",
+  "q": "Putrefaction of a lung abscess by saprophytes leads to:",
+  "options": [
+   "resolution",
+   "keloid formation",
+   "gangrene",
+   "caseous necrosis"
+  ],
+  "answer": 2,
+  "why_en": "The book gives putrefaction of a lung abscess by saprophytes as a complication leading to gangrene.",
+  "why_ar": "تعفن خراج الرئة بالبكتيريا الرمية بيدي غرغرينا، وده مذكور في مضاعفات الخراج.",
+  "page": 4
+ },
+ {
+  "id": "path-neoplasia-074",
+  "difficulty": "medium",
+  "q": "Sites of squamous cell papilloma include:",
+  "options": [
+   "liver, kidney and pancreas",
+   "lung alveoli only",
+   "skin, lip, oral mucosa, tongue, pharynx, larynx, oesophagus, anal canal, vagina and ectocervix",
+   "bone and cartilage"
+  ],
+  "answer": 2,
+  "why_en": "The book lists skin, lip, oral mucosa, tongue, pharynx, larynx, oesophagus, anal canal, vagina and ectocervix.",
+  "why_ar": "الأماكن: الجلد والشفة والغشاء المخاطي للفم واللسان والبلعوم والحنجرة والمريء والقناة الشرجية والمهبل وعنق الرحم الظاهر.",
+  "page": 34
+ },
+ {
+  "id": "path-neoplasia-003",
+  "difficulty": "medium",
+  "q": "The parenchyma of a tumour:",
+  "options": [
+   "is composed of fibrous tissue and blood vessels",
+   "is always composed of lymphocytes",
+   "provides only the blood supply",
+   "is comprised of the proliferating tumour cells and determines the nature of the tumour"
+  ],
+  "answer": 3,
+  "why_en": "The parenchyma is the proliferating tumour cells and determines the nature of the tumour; the stroma is the supporting framework.",
+  "why_ar": "الحشوة (parenchyma) هي الخلايا المتكاثرة وهي اللي بتحدد طبيعة الورم، أما السترومة فهي الهيكل الداعم.",
+  "page": 24
+ },
+ {
+  "id": "path-cell-injury-018",
+  "difficulty": "hard",
+  "q": "Which group of drugs is stated to cause fatty liver?",
+  "options": [
+   "Antacids and laxatives",
+   "Diuretics only",
+   "Oestrogen, steroids and tetracycline",
+   "Iron supplements"
+  ],
+  "answer": 2,
+  "why_en": "The book lists oestrogen, steroids and tetracycline among the causes of fatty liver.",
+  "why_ar": "الكتاب بيذكر الإستروجين والستيرويدات والتتراسيكلين كأسباب للكبد الدهني.",
+  "page": 21
+ },
+ {
+  "id": "path-inflammation-006",
+  "difficulty": "medium",
+  "q": "Which of the following is classified as acute non-suppurative inflammation?",
+  "options": [
+   "Carbuncle",
+   "Catarrhal inflammation",
+   "Abscess",
+   "Cellulitis"
+  ],
+  "answer": 1,
+  "why_en": "Catarrhal inflammation is one of the non-suppurative acute types; the other three are suppurative.",
+  "why_ar": "الالتهاب النزلي (catarrhal) نوع من الالتهاب الحاد غير القيحي، والتلاتة التانيين كلهم قيحي.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-065",
+  "difficulty": "hard",
+  "q": "Chronic inflammation may arise from the start because of:",
+  "options": [
+   "a single short exposure to heat",
+   "an exudate rich in fibrin",
+   "marked vasodilatation",
+   "infection with resistant organisms such as tuberculosis"
+  ],
+  "answer": 3,
+  "why_en": "Chronic inflammation from the start occurs with resistant organisms such as TB, non-living irritants such as foreign bodies, and autoimmunity.",
+  "why_ar": "الالتهاب المزمن من البداية بيحصل مع ميكروبات مقاومة زي السل، أو أجسام غريبة، أو أمراض المناعة الذاتية.",
+  "page": 9
+ },
+ {
+  "id": "path-repair-033",
+  "difficulty": "hard",
+  "q": "In secondary union, epidermal cells grow at the wound margins but:",
+  "options": [
+   "cover the wound immediately",
+   "fail to cover the wound until the gap is filled with granulation tissue",
+   "do not grow at all",
+   "form a scab instead of epithelium"
+  ],
+  "answer": 1,
+  "why_en": "In secondary union the epidermal cells fail to cover the wound until the gap has been filled with granulation tissue.",
+  "why_ar": "في النية الثانية خلايا البشرة بتفضل تتكاثر على الحواف لكن مش بتقدر تغطي الجرح غير لما الفراغ يتملي بنسيج حبيبي.",
+  "page": 15
+ },
+ {
+  "id": "path-neoplasia-055",
+  "difficulty": "medium",
+  "q": "Implantation as a route of tumour spread occurs by:",
+  "options": [
+   "a surgeon's scalpel, needles or sutures, or transfer of cancer of the lower lip to the upper lip",
+   "the thoracic duct",
+   "the cerebrospinal fluid",
+   "the portal vein"
+  ],
+  "answer": 0,
+  "why_en": "Implantation is rare and occurs by surgical instruments or by direct contact, such as lower lip cancer transferring to the opposing upper lip.",
+  "why_ar": "الزرع نادر وبيحصل بأدوات الجراحة أو بالملامسة المباشرة، زي انتقال سرطان الشفة السفلى للشفة العليا.",
+  "page": 31
+ },
+ {
+  "id": "path-neoplasia-014",
+  "difficulty": "medium",
+  "q": "A benign tumour arising from surface epithelium forms:",
+  "options": [
+   "an ulcer with everted edges",
+   "a non-capsulated polyp (papilloma)",
+   "an annular stricture",
+   "a fungating cauliflower mass"
+  ],
+  "answer": 1,
+  "why_en": "Benign surface epithelial tumours form a non-capsulated polyp, as in papilloma; the malignant patterns are fungating, ulcerative and infiltrative.",
+  "why_ar": "الورم الحميد من الظهارة السطحية بيعمل زائدة لحمية غير مغلفة (papilloma)، أما الأشكال التقرحية والغزّاء فخبيثة.",
+  "page": 25
+ },
+ {
+  "id": "path-cell-injury-023",
+  "difficulty": "medium",
+  "q": "Fat in tissue can be demonstrated by special stains. Sudan III stains fat:",
+  "options": [
+   "orange",
+   "black",
+   "blue",
+   "green"
+  ],
+  "answer": 0,
+  "why_en": "Sudan III stains fat orange, while osmic acid stains fat black.",
+  "why_ar": "صبغة سودان 3 بتصبغ الدهون برتقالي، وحمض الأوزميوم بيصبغها أسود.",
+  "page": 21
+ },
+ {
+  "id": "path-neoplasia-081",
+  "difficulty": "hard",
+  "q": "Tubular adenoma arises from endocrine and exocrine glands and microscopically consists of:",
+  "options": [
+   "a connective tissue core covered by squamous epithelium",
+   "proliferated glands lined by cuboidal or columnar epithelium separated by delicate fibrovascular stroma",
+   "lobules of mature fat cells",
+   "bundles of smooth muscle"
+  ],
+  "answer": 1,
+  "why_en": "It consists of proliferated glands lined by cuboidal or columnar epithelium separated by delicate fibrovascular stroma, as in pancreatic adenoma.",
+  "why_ar": "الأدينوما الأنبوبية عبارة عن غدد متكاثرة مبطنة بظهارة مكعبة أو عمودية يفصلها ستروما ليفية وعائية رقيقة، زي أدينوما البنكرياس.",
+  "page": 34
+ },
+ {
+  "id": "path-repair-021",
+  "difficulty": "hard",
+  "q": "Organization (invasion by granulation tissue) of a thrombus is an example of:",
+  "options": [
+   "regeneration",
+   "healing by fibrosis",
+   "resolution",
+   "apoptosis"
+  ],
+  "answer": 1,
+  "why_en": "Organization of a thrombus is listed among the common examples of healing by fibrosis.",
+  "why_ar": "تنظيم الجلطة (دخول النسيج الحبيبي فيها) من أمثلة الشفاء بالتليف.",
+  "page": 14
+ },
+ {
+  "id": "path-inflammation-017",
+  "difficulty": "easy",
+  "q": "Suppurative inflammation is caused by pyogenic organisms such as:",
+  "options": [
+   "Mycobacterium tuberculosis",
+   "Staphylococcus aureus and Streptococcus haemolyticus",
+   "Clostridium welchii only",
+   "Corynebacterium diphtheriae"
+  ],
+  "answer": 1,
+  "why_en": "Pyogenic organisms such as Staphylococcus aureus and Streptococcus haemolyticus cause suppurative inflammation.",
+  "why_ar": "الميكروبات المقيحة زي الستافيلوكوكس أوريوس والستربتوكوكس الهيموليتيكس هي اللي بتسبب الالتهاب القيحي.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-048",
+  "difficulty": "medium",
+  "q": "Cellulitis is caused by:",
+  "options": [
+   "Staphylococcus aureus",
+   "Streptococcus haemolyticus",
+   "Clostridium welchii",
+   "Mycobacterium tuberculosis"
+  ],
+  "answer": 1,
+  "why_en": "Cellulitis is caused by Streptococcus haemolyticus, while abscess is caused by Staphylococcus aureus.",
+  "why_ar": "الـ cellulitis بسببه الستربتوكوكس الهيموليتيكس، أما الخراج فسببه الستافيلوكوكس أوريوس.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-026",
+  "difficulty": "easy",
+  "q": "An abscess is best defined as:",
+  "options": [
+   "a diffuse spreading inflammation of loose tissue",
+   "a blind-ended tract opening on the surface",
+   "a localized suppurative inflammation with a cavity containing pus",
+   "a false membrane on a mucous surface"
+  ],
+  "answer": 2,
+  "why_en": "An abscess is a localized suppurative inflammation forming a cavity containing pus.",
+  "why_ar": "الخراج التهاب قيحي موضعي بيكوّن تجويف فيه صديد.",
+  "page": 4
+ },
+ {
+  "id": "path-neoplasia-008",
+  "difficulty": "hard",
+  "q": "Which of the following is an exception to the rule that '-oma' means a benign tumour?",
+  "options": [
+   "Lipoma",
+   "Fibroma",
+   "Melanoma",
+   "Osteoma"
+  ],
+  "answer": 2,
+  "why_en": "Melanoma is a carcinoma of melanocytes, hepatoma a carcinoma of hepatocytes, lymphoma a malignant lymphoid tumour, and seminoma a malignant testicular tumour.",
+  "why_ar": "الميلانوما سرطان خلايا الميلانين، والهيباتوما سرطان خلايا الكبد، والليمفوما ورم خبيث في الأنسجة الليمفاوية، والسيمينوما ورم خبيث في الخصية.",
+  "page": 24
+ },
+ {
+  "id": "path-neoplasia-051",
+  "difficulty": "medium",
+  "q": "Transperitoneal spread from carcinoma of the GIT causes:",
+  "options": [
+   "lung metastases with hemoptysis",
+   "peritoneal and omental nodules with hemorrhagic ascites",
+   "brain metastases",
+   "bone metastases"
+  ],
+  "answer": 1,
+  "why_en": "Transperitoneal spread from GIT carcinoma produces peritoneal and omental nodules with hemorrhagic ascites.",
+  "why_ar": "الانتشار عبر البريتون من سرطان الجهاز الهضمي بيعمل عقيدات في البريتون والثرب مع استسقاء نزفي.",
+  "page": 31
+ },
+ {
+  "id": "path-repair-009",
+  "difficulty": "hard",
+  "q": "Regarding their relation to the cell cycle, labile cells:",
+  "options": [
+   "have a short G0 phase and continuously enter the cell cycle",
+   "remain in G0 for long times without dividing",
+   "have no capacity for mitotic division",
+   "stay in G2 permanently"
+  ],
+  "answer": 0,
+  "why_en": "Labile cells have a short G0 phase and continuously divide, entering the cell cycle and undergoing mitosis.",
+  "why_ar": "الخلايا القابلة للتجدد مرحلة G0 عندها قصيرة وبتفضل تدخل دورة الخلية وتنقسم باستمرار.",
+  "page": 12
+ },
+ {
+  "id": "path-neoplasia-024",
+  "difficulty": "medium",
+  "q": "A well-differentiated carcinoma is graded as:",
+  "options": [
+   "grade 2",
+   "grade 3",
+   "grade 4",
+   "grade 1"
+  ],
+  "answer": 3,
+  "why_en": "Grading runs: well-differentiated (grade 1), moderately (grade 2), poorly (grade 3), undifferentiated (grade 4).",
+  "why_ar": "الدرجات: متمايز جيدًا (1)، متوسط (2)، ضعيف التمايز (3)، غير متمايز (4).",
+  "page": 26
+ },
+ {
+  "id": "path-neoplasia-005",
+  "difficulty": "easy",
+  "q": "The suffix '-oma' is added to denote:",
+  "options": [
+   "malignant epithelial tumours",
+   "benign tumours",
+   "malignant mesenchymal tumours",
+   "metastatic tumours"
+  ],
+  "answer": 1,
+  "why_en": "The suffix '-oma' denotes a benign tumour, though there are exceptions such as melanoma and lymphoma.",
+  "why_ar": "اللاحقة -oma بتدل على ورم حميد، مع وجود استثناءات زي الميلانوما والليمفوما.",
+  "page": 24
+ },
+ {
+  "id": "path-inflammation-043",
+  "difficulty": "medium",
+  "q": "Folliculitis is stated to be common in:",
+  "options": [
+   "the back of the neck in children",
+   "the buttocks in the elderly",
+   "the face of males and the axilla of females",
+   "the scalp in neonates"
+  ],
+  "answer": 2,
+  "why_en": "The book states folliculitis is common in the face of males and the axilla of females.",
+  "why_ar": "التهاب الجريبات شائع في وش الرجالة والإبط عند الستات حسب الكتاب.",
+  "page": 5
+ },
+ {
+  "id": "path-neoplasia-084",
+  "difficulty": "hard",
+  "q": "Microscopically, a lipoma is composed of:",
+  "options": [
+   "proliferated glands with a fibrovascular stroma",
+   "bundles of smooth muscle with fibrous tissue",
+   "stratified squamous epithelium over a core",
+   "lobules of mature adipose cells separated by delicate fibrous septa, surrounded by a thin fibrous capsule"
+  ],
+  "answer": 3,
+  "why_en": "It consists of lobules of mature adipose cells separated by delicate fibrous septa, with a thin fibrous capsule.",
+  "why_ar": "الليبوما فصيصات من خلايا دهنية ناضجة يفصلها حواجز ليفية رقيقة، وحواليها محفظة ليفية رقيقة.",
+  "page": 34
+ },
+ {
+  "id": "path-repair-024",
+  "difficulty": "medium",
+  "q": "Healing by first intention occurs in a wound that is:",
+  "options": [
+   "gapped with extensive tissue loss and infection",
+   "a burn with a large tissue defect",
+   "a clean incision with minimal cell loss and approximated edges",
+   "an abscess cavity"
+  ],
+  "answer": 2,
+  "why_en": "First intention heals a clean, non-infected incision with minimal tissue loss and edges approximated, as by sutures.",
+  "why_ar": "النية الأولى بتحصل في جرح نظيف غير ملتهب، فقده للأنسجة بسيط وحوافه متقاربة بالخيوط.",
+  "page": 14
+ },
+ {
+  "id": "path-neoplasia-045",
+  "difficulty": "medium",
+  "q": "Microscopically, a metastatic deposit in a lymph node:",
+  "options": [
+   "resembles the primary tumour",
+   "always shows squamous differentiation",
+   "cannot be identified",
+   "consists only of fibrous tissue"
+  ],
+  "answer": 0,
+  "why_en": "The metastatic deposit microscopically resembles the primary tumour.",
+  "why_ar": "النقيلة ميكروسكوبيًا بتشبه الورم الأساسي.",
+  "page": 30
+ },
+ {
+  "id": "path-repair-013",
+  "difficulty": "easy",
+  "q": "Permanent cells include:",
+  "options": [
+   "epidermal cells and cells of the alimentary tract",
+   "liver and pancreatic cells",
+   "fibroblasts and endothelium",
+   "neurons and skeletal and cardiac muscle cells"
+  ],
+  "answer": 3,
+  "why_en": "Neurons, skeletal muscle cells and cardiac muscle cells are permanent cells.",
+  "why_ar": "الخلايا العصبية وخلايا العضلات الهيكلية والقلبية خلايا دائمة لا تنقسم بعد الولادة.",
+  "page": 12
+ },
+ {
+  "id": "path-cell-injury-026",
+  "difficulty": "easy",
+  "q": "Irreversible cell injury (cell death) includes:",
+  "options": [
+   "cellular swelling and fatty change",
+   "autolysis, necrosis and apoptosis",
+   "hypertrophy and hyperplasia",
+   "resolution and organisation"
+  ],
+  "answer": 1,
+  "why_en": "Irreversible cell injury includes autolysis, necrosis and apoptosis; swelling and fatty change are reversible.",
+  "why_ar": "الإصابة غير القابلة للعلاج تشمل التحلل الذاتي والنيكروزيس والأبوبتوزيس، أما التورم والتنكس الدهني فرجعيين.",
+  "page": 21
+ },
+ {
+  "id": "path-repair-015",
+  "difficulty": "hard",
+  "q": "When permanent cells are damaged, repair occurs by:",
+  "options": [
+   "regeneration",
+   "fibrosis, or gliosis in the brain and spinal cord",
+   "resolution",
+   "hyperplasia of the same cells"
+  ],
+  "answer": 1,
+  "why_en": "Permanent cells cannot regenerate, so the defect heals by fibrosis or by gliosis in brain and spinal cord.",
+  "why_ar": "الخلايا الدائمة مش بتتجدد، فالعيب بيشفى بتليف، أو gliosis في المخ والحبل الشوكي.",
+  "page": 13
+ },
+ {
+  "id": "path-cell-injury-016",
+  "difficulty": "hard",
+  "q": "Starvation causes fatty liver by:",
+  "options": [
+   "mobilizing fat from its stores",
+   "blocking fat synthesis in the liver",
+   "increasing protein synthesis",
+   "causing caseous necrosis"
+  ],
+  "answer": 0,
+  "why_en": "Starvation mobilizes fat from its stores, leading to fatty change in the liver.",
+  "why_ar": "الصيام بيحرك الدهون من مخازنها فبتتجمع في الكبد.",
+  "page": 20
+ },
+ {
+  "id": "path-inflammation-033",
+  "difficulty": "medium",
+  "q": "An ano-rectal fistula complicating a perianal abscess is an example of:",
+  "options": [
+   "a fistula",
+   "a sinus",
+   "an ulcer",
+   "a keloid"
+  ],
+  "answer": 0,
+  "why_en": "A fistula is a tract with two openings between two surfaces, as in ano-rectal fistula after a perianal abscess.",
+  "why_ar": "الفيستولا قناة بفتحتين بين سطحين، وده زي الناسور الشرجي العصعصي بعد خراج حول الشرج.",
+  "page": 4
+ },
+ {
+  "id": "path-neoplasia-017",
+  "difficulty": "medium",
+  "q": "Cellular differentiation in a benign tumour means:",
+  "options": [
+   "the cells show marked pleomorphism",
+   "the cells are perfectly differentiated and closely mimic the corresponding normal cells",
+   "the cells have a high nucleo-cytoplasmic ratio",
+   "the cells have abnormal mitotic figures"
+  ],
+  "answer": 1,
+  "why_en": "In benign tumours cells are perfectly differentiated and closely resemble normal cells, with rare mitoses.",
+  "why_ar": "في الأورام الحميدة الخلايا متمايزة تمامًا وبتشبه الخلايا الطبيعية، والانقسامات نادرة.",
+  "page": 26
+ },
+ {
+  "id": "path-repair-006",
+  "difficulty": "medium",
+  "q": "The type of repair that follows cell damage is determined by:",
+  "options": [
+   "the amount of fluid exudate",
+   "the presence of neutrophils",
+   "the type of damaged cells and their capacity to divide",
+   "the colour of the affected organ"
+  ],
+  "answer": 2,
+  "why_en": "The book states the type of repair is determined by the type of damaged cells and their capacity to proliferate.",
+  "why_ar": "نوع الإصلاح بيتحدد حسب نوع الخلايا التالفة وقدرتها على الانقسام.",
   "page": 11
  },
  {
@@ -3136,289 +2536,49 @@ window.QBANK["pathology-bank"] = [
   "page": 11
  },
  {
-  "id": "path-repair-004",
-  "difficulty": "medium",
-  "q": "Healing by connective tissue in the central nervous system is called:",
-  "options": [
-   "fibrosis",
-   "regeneration",
-   "gliosis",
-   "organization"
-  ],
-  "answer": 2,
-  "why_en": "Healing by connective tissue is fibrosis anywhere except the CNS, where it is called gliosis.",
-  "why_ar": "الشفاء بالنسيج الضام اسمه تليف في كل الجسم ما عدا الجهاز العصبي المركزي، هناك اسمه gliosis.",
-  "page": 11
- },
- {
-  "id": "path-repair-005",
+  "id": "path-cell-injury-046",
   "difficulty": "hard",
-  "q": "Fibrosis as a form of healing occurs in:",
+  "q": "The cytoplasm and mitochondria in apoptosis show:",
   "options": [
-   "any part of the body including the CNS",
-   "the CNS only",
-   "epithelial surfaces only",
-   "any part of the body except the CNS"
-  ],
-  "answer": 3,
-  "why_en": "Fibrosis occurs anywhere except the CNS, where healing is by gliosis.",
-  "why_ar": "التليف بيحصل في أي مكان في الجسم ما عدا الجهاز العصبي المركزي، لأنه بيشفى بـ gliosis.",
-  "page": 11
- },
- {
-  "id": "path-repair-006",
-  "difficulty": "medium",
-  "q": "The type of repair that follows cell damage is determined by:",
-  "options": [
-   "the amount of fluid exudate",
-   "the presence of neutrophils",
-   "the type of damaged cells and their capacity to divide",
-   "the colour of the affected organ"
-  ],
-  "answer": 2,
-  "why_en": "The book states the type of repair is determined by the type of damaged cells and their capacity to proliferate.",
-  "why_ar": "نوع الإصلاح بيتحدد حسب نوع الخلايا التالفة وقدرتها على الانقسام.",
-  "page": 11
- },
- {
-  "id": "path-repair-007",
-  "difficulty": "easy",
-  "q": "Labile cells are cells that:",
-  "options": [
-   "cannot proliferate at all after birth",
-   "divide only after adolescence",
-   "continue to divide throughout life under normal physiologic conditions",
-   "divide only in response to injury"
-  ],
-  "answer": 2,
-  "why_en": "Labile cells continue to divide throughout life to replace aging cells and cell loss.",
-  "why_ar": "الخلايا القابلة للتجدد (labile) بتفضل تنقسم طول الحياة عشان تعوّض الخلايا اللي بتقدم وبتضيع.",
-  "page": 12
- },
- {
-  "id": "path-repair-008",
-  "difficulty": "medium",
-  "q": "Which of the following is an example of labile cells?",
-  "options": [
-   "Cells of the epidermis",
-   "Neurons of the nervous system",
-   "Cardiac muscle cells",
-   "Skeletal muscle cells"
-  ],
-  "answer": 0,
-  "why_en": "Epidermis is surface epithelium and is labile; neurons and muscle cells are permanent.",
-  "why_ar": "خلايا البشرة خلايا سطحية قابلة للتجدد، أما الخلايا العصبية والعضلية فدائمة لا تنقسم.",
-  "page": 12
- },
- {
-  "id": "path-repair-009",
-  "difficulty": "hard",
-  "q": "Regarding their relation to the cell cycle, labile cells:",
-  "options": [
-   "have a short G0 phase and continuously enter the cell cycle",
-   "remain in G0 for long times without dividing",
-   "have no capacity for mitotic division",
-   "stay in G2 permanently"
-  ],
-  "answer": 0,
-  "why_en": "Labile cells have a short G0 phase and continuously divide, entering the cell cycle and undergoing mitosis.",
-  "why_ar": "الخلايا القابلة للتجدد مرحلة G0 عندها قصيرة وبتفضل تدخل دورة الخلية وتنقسم باستمرار.",
-  "page": 12
- },
- {
-  "id": "path-repair-010",
-  "difficulty": "medium",
-  "q": "Stable cells are described as cells that:",
-  "options": [
-   "have low ability to proliferate after adolescence but retain the capacity to multiply in response to stimuli",
-   "cannot divide at any time",
-   "divide continuously throughout life",
-   "divide only during embryonic life"
-  ],
-  "answer": 0,
-  "why_en": "Stable cells proliferate poorly after adolescence but retain the ability to multiply when stimulated.",
-  "why_ar": "الخلايا المستقرة (stable) قدرتها على الانقسام ضعيفة بعد سن البلوغ لكنها بتحتفظ بالقدرة على التكاثر لو اتحفزت.",
-  "page": 12
- },
- {
-  "id": "path-repair-011",
-  "difficulty": "medium",
-  "q": "Which of the following is an example of stable parenchymal cells?",
-  "options": [
-   "Cells of the alimentary tract",
-   "Liver, pancreas, kidney and thyroid cells",
-   "Neurons",
-   "Cardiac muscle cells"
+   "swelling of both",
+   "shrinkage of cytoplasm and compaction of mitochondria",
+   "no change at all",
+   "rupture of both"
   ],
   "answer": 1,
-  "why_en": "Parenchymal cells of the liver, pancreas, kidneys and thyroid are stable cells.",
-  "why_ar": "خلايا الحشوات في الكبد والبنكرياس والكلى والغدة الدرقية خلايا مستقرة.",
-  "page": 12
+  "why_en": "Apoptosis shows cytoplasmic shrinkage and mitochondrial compaction, whereas necrosis shows swelling of both.",
+  "why_ar": "في الأبوبتوزيس السيتوبلازم بينكمش والميتوكوندريا بتتكثف، أما في النيكروزيس فالاتنين بيتورموا.",
+  "page": 23
  },
  {
-  "id": "path-repair-012",
+  "id": "path-cell-injury-017",
   "difficulty": "hard",
-  "q": "Which group contains only stable mesenchymal cells?",
+  "q": "Which of the following is listed as a hepatotoxin causing fatty liver?",
   "options": [
-   "Neurons, skeletal muscle and cardiac muscle",
-   "Epidermis, alimentary tract and urinary tract",
-   "Bone marrow and lymph node cells",
-   "Smooth muscle, fibroblasts, endothelium, bone and cartilage"
-  ],
-  "answer": 3,
-  "why_en": "Smooth muscle, fibroblasts, endothelium, bone and cartilage are the mesenchymal stable cells listed.",
-  "why_ar": "العضلات الملساء والفيبروبلاستس والاندوثيليوم والعظم والغضاريف هي الخلايا الضامة المستقرة في الكتاب.",
-  "page": 12
- },
- {
-  "id": "path-repair-013",
-  "difficulty": "easy",
-  "q": "Permanent cells include:",
-  "options": [
-   "epidermal cells and cells of the alimentary tract",
-   "liver and pancreatic cells",
-   "fibroblasts and endothelium",
-   "neurons and skeletal and cardiac muscle cells"
-  ],
-  "answer": 3,
-  "why_en": "Neurons, skeletal muscle cells and cardiac muscle cells are permanent cells.",
-  "why_ar": "الخلايا العصبية وخلايا العضلات الهيكلية والقلبية خلايا دائمة لا تنقسم بعد الولادة.",
-  "page": 12
- },
- {
-  "id": "path-repair-014",
-  "difficulty": "medium",
-  "q": "Permanent cells are characterized by:",
-  "options": [
-   "no capacity to proliferate at all after birth",
-   "continuous division throughout life",
-   "a short G0 phase",
-   "division only in response to injury"
-  ],
-  "answer": 0,
-  "why_en": "Permanent cells cannot proliferate at all; they lose the ability to divide after birth.",
-  "why_ar": "الخلايا الدائمة مش بتقدر تنقسم خالص، وبتفقد القدرة على الانقسام بعد الولادة.",
-  "page": 12
- },
- {
-  "id": "path-repair-015",
-  "difficulty": "hard",
-  "q": "When permanent cells are damaged, repair occurs by:",
-  "options": [
-   "regeneration",
-   "fibrosis, or gliosis in the brain and spinal cord",
-   "resolution",
-   "hyperplasia of the same cells"
-  ],
-  "answer": 1,
-  "why_en": "Permanent cells cannot regenerate, so the defect heals by fibrosis or by gliosis in brain and spinal cord.",
-  "why_ar": "الخلايا الدائمة مش بتتجدد، فالعيب بيشفى بتليف، أو gliosis في المخ والحبل الشوكي.",
-  "page": 13
- },
- {
-  "id": "path-repair-016",
-  "difficulty": "medium",
-  "q": "In stable cells, the type of repair depends on the size of damage:",
-  "options": [
-   "small damage heals by fibrosis and large damage by regeneration",
-   "both heal only by regeneration",
-   "small damage heals by regeneration and large damage by fibrosis",
-   "both heal only by fibrosis"
+   "Penicillin",
+   "Insulin",
+   "Carbon tetrachloride",
+   "Vitamin C"
   ],
   "answer": 2,
-  "why_en": "Stable cells regenerate after small damage but heal by fibrosis when the damage is large.",
-  "why_ar": "الخلايا المستقرة بتتجدد لو التلف صغير، وبتشفى بتليف لو التلف كبير.",
-  "page": 13
+  "why_en": "Carbon tetrachloride, chloroform, ether and aflatoxins are the hepatotoxins listed.",
+  "why_ar": "رابع كلوريد الكربون والكلوروفورم والإيثر والأفلاتوكسينات هي سُموم الكبد المذكورة.",
+  "page": 21
  },
  {
-  "id": "path-repair-017",
+  "id": "path-neoplasia-050",
   "difficulty": "medium",
-  "q": "Regeneration is carried out by:",
+  "q": "Tumours of the gastrointestinal tract, drained by portal veins, metastasize mainly to the:",
   "options": [
-   "organization of a thrombus",
-   "proliferation of the surrounding living cells",
-   "deposition of collagen by fibroblasts only",
-   "migration of macrophages"
-  ],
-  "answer": 1,
-  "why_en": "Regeneration is done by proliferation of the surrounding living cells and usually restores the original tissue completely.",
-  "why_ar": "التجديد بيحصل بتكاثر الخلايا الحية المحيطة، وبيسترجع النسيج الأصلي بالكامل غالبًا.",
-  "page": 13
- },
- {
-  "id": "path-repair-018",
-  "difficulty": "medium",
-  "q": "Which of the following is given as an example of repair by regeneration?",
-  "options": [
-   "Healing of an infarction",
-   "Organization of a thrombus",
-   "Repair of a bone fracture",
-   "Healing of tuberculosis"
-  ],
-  "answer": 2,
-  "why_en": "Repair of bone fracture is one of the book's examples of repair by regeneration, with epidermis, liver cells and peripheral nerves.",
-  "why_ar": "إصلاح كسر العظم من أمثلة الإصلاح بالتجديد في الكتاب، مع البشرة وخلايا الكبد والأعصاب الطرفية.",
-  "page": 13
- },
- {
-  "id": "path-repair-019",
-  "difficulty": "hard",
-  "q": "In the skin, epidermal cells regenerate easily, but damage of the dermis heals by:",
-  "options": [
-   "regeneration of dermal adnexa",
-   "gliosis",
-   "resolution",
-   "fibrosis"
+   "lung",
+   "brain",
+   "bone",
+   "liver"
   ],
   "answer": 3,
-  "why_en": "Epidermal cells are labile and regenerate, but damaged dermis is repaired by fibrosis.",
-  "why_ar": "خلايا البشرة قابلة للتجدد فبتترمم، لكن الأدمة لما تتلف بتشفى بتليف.",
-  "page": 13
- },
- {
-  "id": "path-repair-020",
-  "difficulty": "medium",
-  "q": "Healing by fibrosis is defined as replacement of damaged tissue by:",
-  "options": [
-   "granulation tissue which matures into fibrous tissue",
-   "epithelium of the same type",
-   "adipose tissue",
-   "bone and cartilage"
-  ],
-  "answer": 0,
-  "why_en": "Healing by fibrosis replaces the damaged tissue with granulation tissue that matures into fibrous tissue.",
-  "why_ar": "الشفاء بالتليف بيستبدل النسيج التالف بنسيج حبيبي (granulation tissue) بيستوي بعد كده لنسيج ليفي.",
-  "page": 14
- },
- {
-  "id": "path-repair-021",
-  "difficulty": "hard",
-  "q": "Organization (invasion by granulation tissue) of a thrombus is an example of:",
-  "options": [
-   "regeneration",
-   "healing by fibrosis",
-   "resolution",
-   "apoptosis"
-  ],
-  "answer": 1,
-  "why_en": "Organization of a thrombus is listed among the common examples of healing by fibrosis.",
-  "why_ar": "تنظيم الجلطة (دخول النسيج الحبيبي فيها) من أمثلة الشفاء بالتليف.",
-  "page": 14
- },
- {
-  "id": "path-repair-022",
-  "difficulty": "medium",
-  "q": "Healing of skin wounds is a classical example of:",
-  "options": [
-   "regeneration of the epidermis and repair by fibrosis of the dermis",
-   "regeneration of both epidermis and dermis",
-   "fibrosis of both epidermis and dermis",
-   "regeneration of the dermis only"
-  ],
-  "answer": 0,
-  "why_en": "Skin wound healing combines regeneration of the epidermis with repair by fibrosis of the dermis.",
-  "why_ar": "شفاء جرح الجلد بيجمع بين تجديد البشرة وشفاء الأدمة بالتليف.",
-  "page": 14
+  "why_en": "Emboli from GIT tumours are carried by portal veins to the liver, causing liver metastases.",
+  "why_ar": "جلطات أورام الجهاز الهضمي بتتحمل بالوريد البابي للكبد فبتعمل نقائل كبدية.",
+  "page": 30
  },
  {
   "id": "path-repair-023",
@@ -3436,64 +2596,184 @@ window.QBANK["pathology-bank"] = [
   "page": 14
  },
  {
-  "id": "path-repair-024",
-  "difficulty": "medium",
-  "q": "Healing by first intention occurs in a wound that is:",
-  "options": [
-   "gapped with extensive tissue loss and infection",
-   "a burn with a large tissue defect",
-   "a clean incision with minimal cell loss and approximated edges",
-   "an abscess cavity"
-  ],
-  "answer": 2,
-  "why_en": "First intention heals a clean, non-infected incision with minimal tissue loss and edges approximated, as by sutures.",
-  "why_ar": "النية الأولى بتحصل في جرح نظيف غير ملتهب، فقده للأنسجة بسيط وحوافه متقاربة بالخيوط.",
-  "page": 14
- },
- {
-  "id": "path-repair-025",
+  "id": "path-repair-048",
   "difficulty": "hard",
-  "q": "In primary union, the events of day 1 (3 to 24 hours after injury) are:",
+  "q": "A keloid may form as a complication of healing in:",
   "options": [
-   "replacement of neutrophils by macrophages",
-   "formation of a mature scar",
-   "mild hyperaemia with a few neutrophils around the edge",
-   "wound contraction by myofibroblasts"
+   "clean sutured incisions only",
+   "healing of bone fractures",
+   "burns and healing by second intention",
+   "regeneration of the liver"
   ],
   "answer": 2,
-  "why_en": "Day 1 shows mild hyperaemia and a few neutrophils accumulating around the wound edge.",
-  "why_ar": "في أول يوم بيحصل احتقان بسيط وعدد قليل من النيوتروفيلز حوالين حواف الجرح.",
-  "page": 14
+  "why_en": "The book states keloid may occur in healing of burns and in healing by second intention.",
+  "why_ar": "الكيلويد ممكن يحصل في شفاء الحروق وفي الشفاء بالنية الثانية.",
+  "page": 17
  },
  {
-  "id": "path-repair-026",
-  "difficulty": "medium",
-  "q": "Within 2 days of primary union, epidermal regeneration occurs by:",
+  "id": "path-neoplasia-020",
+  "difficulty": "hard",
+  "q": "Hyperchromatism of malignant nuclei is due to:",
   "options": [
-   "epidermal cells proliferating from both edges and growing across the clot",
-   "fibroblasts laying down collagen across the gap",
-   "macrophages phagocytosing the clot",
-   "myofibroblasts contracting the wound"
+   "loss of DNA",
+   "accumulation of fat",
+   "calcification of the nucleus",
+   "increased synthesis of DNA"
+  ],
+  "answer": 3,
+  "why_en": "Nuclear enlargement and hyperchromatism are due to increased DNA synthesis, making nuclei dark.",
+  "why_ar": "كبر النواة وزيادة تصبغها (hyperchromatism) بسبب زيادة تصنيع الـ DNA فالنواة بتبان غامقة.",
+  "page": 26
+ },
+ {
+  "id": "path-inflammation-060",
+  "difficulty": "hard",
+  "q": "Cancrum oris is the example given for:",
+  "options": [
+   "necrotizing inflammation",
+   "allergic inflammation",
+   "serous inflammation",
+   "chronic specific inflammation"
   ],
   "answer": 0,
-  "why_en": "Epidermal cells proliferate from both sides of the edges and grow across the clot to form the whole thickness of epidermis.",
-  "why_ar": "خلايا البشرة بتتكاثر من ناحيتين الحواف وبتعدي على الجلطة لحد ما تكوّن سماكة البشرة بالكامل.",
-  "page": 15
+  "why_en": "Necrotizing inflammation has extensive necrosis with inflammation, as in cancrum oris.",
+  "why_ar": "الالتهاب المُنخّر فيه نيكروزيس واسع مع الالتهاب، ومثاله كانكريم أوريس (تآكل الفم).",
+  "page": 8
  },
  {
-  "id": "path-repair-027",
-  "difficulty": "medium",
-  "q": "The scab in a healing wound is:",
+  "id": "path-neoplasia-049",
+  "difficulty": "hard",
+  "q": "Emboli detached from tumours of the lungs reach other organs through:",
   "options": [
-   "the newly formed collagen in the dermis",
-   "the remnant of the clot at the surface of the growing epidermis",
-   "the granulation tissue filling the gap",
-   "the mature fibrous scar"
+   "the pulmonary veins, left side of the heart and then the systemic circulation",
+   "the portal vein directly",
+   "the thoracic duct only",
+   "the cerebrospinal fluid"
+  ],
+  "answer": 0,
+  "why_en": "Lung tumour emboli travel via pulmonary veins to the left heart and then the systemic circulation.",
+  "why_ar": "جلطات أورام الرئة بتمشي في الأوردة الرئوية للقلب الأيسر وبعدها للدورة الجهازية.",
+  "page": 30
+ },
+ {
+  "id": "path-inflammation-021",
+  "difficulty": "medium",
+  "q": "Pus is described as:",
+  "options": [
+   "a clear acidic serous fluid",
+   "a creamy alkaline yellowish fluid",
+   "a coagulable fibrinous mass",
+   "a thin blood-stained fluid"
   ],
   "answer": 1,
-  "why_en": "The scab is the remnant of the clot lying at the surface of the growing epidermis.",
-  "why_ar": "القشرة (scab) هي بقايا الجلطة اللي بتفضل على سطح البشرة الجديدة اللي بتنمو.",
-  "page": 15
+  "why_en": "Pus is a non-coagulable creamy alkaline yellowish or yellowish green fluid.",
+  "why_ar": "الصديد سائل كريمي قلوي مائل للأصفر أو الأخضر المصفر ومش بيتجلط.",
+  "page": 3
+ },
+ {
+  "id": "path-neoplasia-059",
+  "difficulty": "hard",
+  "q": "Regarding the mode of growth, carcinoma is:",
+  "options": [
+   "more infiltrative than sarcoma",
+   "less infiltrative than sarcoma",
+   "always expansile",
+   "never infiltrative"
+  ],
+  "answer": 0,
+  "why_en": "Carcinoma is more infiltrative than sarcoma, which is less infiltrative.",
+  "why_ar": "الكارتشينوما أكثر غزوًا للأنسجة من الساركوما.",
+  "page": 32
+ },
+ {
+  "id": "path-repair-005",
+  "difficulty": "hard",
+  "q": "Fibrosis as a form of healing occurs in:",
+  "options": [
+   "any part of the body including the CNS",
+   "the CNS only",
+   "epithelial surfaces only",
+   "any part of the body except the CNS"
+  ],
+  "answer": 3,
+  "why_en": "Fibrosis occurs anywhere except the CNS, where healing is by gliosis.",
+  "why_ar": "التليف بيحصل في أي مكان في الجسم ما عدا الجهاز العصبي المركزي، لأنه بيشفى بـ gliosis.",
+  "page": 11
+ },
+ {
+  "id": "path-inflammation-059",
+  "difficulty": "medium",
+  "q": "Haemorrhagic inflammation is characterized by:",
+  "options": [
+   "a false membrane on the mucosa",
+   "an exudate mixed with mucus",
+   "excessive erythrocytes in the exudate due to vascular damage",
+   "a cavity filled with pus"
+  ],
+  "answer": 2,
+  "why_en": "Haemorrhagic inflammation shows excessive erythrocytes in the exudate because of associated vascular damage, as in small pox.",
+  "why_ar": "الالتهاب النزفي فيه كرات حمراء كتير في الـ exudate بسبب تلف الأوعية، ومثاله الجدري.",
+  "page": 8
+ },
+ {
+  "id": "path-neoplasia-077",
+  "difficulty": "hard",
+  "q": "Acanthosis means:",
+  "options": [
+   "excess keratin formation",
+   "nucleated keratin",
+   "increased prickle cell layers",
+   "papillary projections"
+  ],
+  "answer": 2,
+  "why_en": "Acanthosis is increased prickle cell layers; hyperkeratosis is excess keratin and parakeratosis is nucleated keratin.",
+  "why_ar": "الأكانثوزيس زيادة طبقات الخلايا الشوكية، وفرط التقرن زيادة الكيراتين، والباراكيراتوزيس كيراتين بنوى.",
+  "page": 34
+ },
+ {
+  "id": "path-neoplasia-054",
+  "difficulty": "medium",
+  "q": "Malignant tumours of the ependyma and leptomeninges may spread:",
+  "options": [
+   "via the portal vein",
+   "along the fallopian tube",
+   "via the cerebrospinal fluid",
+   "by implantation during surgery"
+  ],
+  "answer": 2,
+  "why_en": "Tumours of the ependyma and leptomeninges release cells into the CSF and produce metastases elsewhere in the CNS.",
+  "why_ar": "أورام البطانة العصبية والسحايا بتطلق خلايا في السائل النخاعي فبتعمل نقائل في أماكن تانية في الجهاز العصبي المركزي.",
+  "page": 31
+ },
+ {
+  "id": "path-inflammation-025",
+  "difficulty": "medium",
+  "q": "Streptokinase is also called:",
+  "options": [
+   "hyaluronidase",
+   "coagulase",
+   "collagenase",
+   "fibrinolysin"
+  ],
+  "answer": 3,
+  "why_en": "The book names streptokinase as fibrinolysin, which dissolves fibrin and allows spread.",
+  "why_ar": "الكتاب بيسمي الستربتوكينيز فيبرينوليزين، وده بيسيح الفيبرين فيسمح للالتهاب ينتشر.",
+  "page": 3
+ },
+ {
+  "id": "path-neoplasia-046",
+  "difficulty": "medium",
+  "q": "The common sites for blood-borne metastasis are:",
+  "options": [
+   "liver, lungs, brain, bones and kidneys",
+   "spleen and skeletal muscles",
+   "skin and subcutaneous tissue",
+   "cartilage and periosteum"
+  ],
+  "answer": 0,
+  "why_en": "The common sites are liver, lungs, brain, bones and kidneys; the spleen and muscles are unfavourable sites.",
+  "why_ar": "الأماكن الشائعة للنقائل الدموية: الكبد والرئتين والمخ والعظام والكلى، أما الطحال والعضلات فأماكن غير مفضلة.",
+  "page": 30
  },
  {
   "id": "path-repair-028",
@@ -3511,94 +2791,199 @@ window.QBANK["pathology-bank"] = [
   "page": 15
  },
  {
-  "id": "path-repair-029",
+  "id": "path-neoplasia-053",
   "difficulty": "hard",
-  "q": "On day 4 to 5 of primary union:",
+  "q": "Spread along epithelium-lined surfaces is illustrated by a tumour spreading:",
   "options": [
-   "the wound is fully contracted",
-   "epidermal cells first begin to migrate",
-   "the gap under the epidermis fills with granulation tissue and collagen fibres begin to appear",
-   "a keloid starts to form"
-  ],
-  "answer": 2,
-  "why_en": "On days 4-5 the small gap under the epidermis is filled with granulation tissue and collagen fibres begin to appear.",
-  "why_ar": "في اليوم الرابع والخامس الفراغ تحت البشرة بيتغيّر بنسيج حبيبي وتبدأ ألياف الكولاجين تظهر.",
-  "page": 15
- },
- {
-  "id": "path-repair-030",
-  "difficulty": "hard",
-  "q": "During the second to fourth week of primary union:",
-  "options": [
-   "the wound contracts for the first time",
-   "neutrophils first appear at the edge",
-   "the dermal adnexa regenerate fully",
-   "granulation tissue matures into fibrous tissue and the scab separates within 2 weeks"
+   "through the portal vein to the liver",
+   "through the thoracic duct to the lungs",
+   "through the CSF to the meninges",
+   "through the fallopian tube from the endometrium to the ovaries"
   ],
   "answer": 3,
-  "why_en": "The granulation tissue matures into fibrous tissue, and the scab becomes loose and separates within two weeks.",
-  "why_ar": "النسيج الحبيبي بيستوي لنسيج ليفي، والقشرة بتبقى سايبة وبتفصل خلال أسبوعين.",
-  "page": 15
+  "why_en": "Spread along epithelium-lined surfaces occurs through the fallopian tube, the bronchus into alveoli, and the ureters from kidney to bladder.",
+  "why_ar": "الانتشار على الأسطح المبطنة بالظهارة بيحصل عبر قناة فالوب، والشعب الهوائية للسنخيات، والحالب من الكلى للمثانة.",
+  "page": 31
  },
  {
-  "id": "path-repair-031",
-  "difficulty": "hard",
-  "q": "In a healed skin wound, the dermal adnexa:",
+  "id": "path-neoplasia-073",
+  "difficulty": "easy",
+  "q": "Squamous cell papilloma is a benign tumour of:",
   "options": [
-   "regenerate completely",
-   "regenerate only in children",
-   "do not regenerate, so healing occurs by fibrosis",
-   "are replaced by epidermis"
+   "transitional epithelium",
+   "glandular epithelium",
+   "stratified squamous epithelium",
+   "smooth muscle"
   ],
   "answer": 2,
-  "why_en": "The dermal adnexa do not regenerate, which is why the dermis heals by fibrosis.",
-  "why_ar": "ملحقات الأدمة مش بتتجدد، وعشان كده الأدمة بتشفى بالتليف.",
-  "page": 15
+  "why_en": "Squamous cell papilloma is a benign tumour of stratified squamous epithelium.",
+  "why_ar": "البابيلوما الحرشفية ورم حميد من الظهارة الحرشفية المطبقة.",
+  "page": 34
  },
  {
-  "id": "path-repair-032",
-  "difficulty": "medium",
-  "q": "Healing by second intention is characterized by a wound that is:",
+  "id": "path-inflammation-001",
+  "difficulty": "easy",
+  "q": "Inflammation is defined as the response of:",
   "options": [
-   "a clean sutured incision",
-   "limited to the epidermis",
-   "free of any granulation tissue",
-   "widely gapped with extensive tissue loss and infection"
-  ],
-  "answer": 3,
-  "why_en": "Second intention heals wounds that are widely apart, with extensive cell and tissue loss and infection, as in abscesses and septic wounds.",
-  "why_ar": "النية الثانية بتشفى جروح واسعة الفتحة، فيها فقد كبير للأنسجة وعدوى، زي الخراريج والجروح الملوثة.",
-  "page": 15
- },
- {
-  "id": "path-repair-033",
-  "difficulty": "hard",
-  "q": "In secondary union, epidermal cells grow at the wound margins but:",
-  "options": [
-   "cover the wound immediately",
-   "fail to cover the wound until the gap is filled with granulation tissue",
-   "do not grow at all",
-   "form a scab instead of epithelium"
+   "dead tissue to bacterial invasion",
+   "vascularized living tissue to an irritant",
+   "avascular tissue to injury",
+   "blood plasma to an immune stimulus"
   ],
   "answer": 1,
-  "why_en": "In secondary union the epidermal cells fail to cover the wound until the gap has been filled with granulation tissue.",
-  "why_ar": "في النية الثانية خلايا البشرة بتفضل تتكاثر على الحواف لكن مش بتقدر تغطي الجرح غير لما الفراغ يتملي بنسيج حبيبي.",
-  "page": 15
+  "why_en": "The book defines inflammation as the response of vascularized living tissue to an irritant.",
+  "why_ar": "الكتاب بيقول إن الالتهاب هو استجابة النسيج الحي اللي فيه أوعية دموية للمهيّج، عشان كده الأنسجة اللي من غير أوعية مش بتلتهب.",
+  "page": 1
  },
  {
-  "id": "path-repair-034",
-  "difficulty": "hard",
-  "q": "Wound contraction in secondary union starts at the edges and is completed by the end of the:",
+  "id": "path-repair-014",
+  "difficulty": "medium",
+  "q": "Permanent cells are characterized by:",
   "options": [
-   "fourteenth day",
-   "third day",
-   "seventh day",
-   "second month"
+   "no capacity to proliferate at all after birth",
+   "continuous division throughout life",
+   "a short G0 phase",
+   "division only in response to injury"
   ],
   "answer": 0,
-  "why_en": "The wound starts contracting and the process is completed by the end of the 14th day.",
-  "why_ar": "انقباض الجرح بيبدأ من الحواف وبيخلص بنهاية اليوم الـ14.",
-  "page": 16
+  "why_en": "Permanent cells cannot proliferate at all; they lose the ability to divide after birth.",
+  "why_ar": "الخلايا الدائمة مش بتقدر تنقسم خالص، وبتفقد القدرة على الانقسام بعد الولادة.",
+  "page": 12
+ },
+ {
+  "id": "path-cell-injury-008",
+  "difficulty": "medium",
+  "q": "Causes of cellular swelling include:",
+  "options": [
+   "only viral infections",
+   "only ischaemia of the brain",
+   "only genetic defects",
+   "bacterial toxins, chemicals, poisons, burns and high fever"
+  ],
+  "answer": 3,
+  "why_en": "The book lists bacterial toxins, chemicals, poisons, burns and high fever as causes of cellular swelling.",
+  "why_ar": "أسباب تورم الخلية: سموم البكتيريا والكيماويات والسُموم والحروق والحرارة العالية.",
+  "page": 20
+ },
+ {
+  "id": "path-neoplasia-009",
+  "difficulty": "hard",
+  "q": "Hepatoma is the term used for:",
+  "options": [
+   "benign tumour of the liver",
+   "metastatic tumour in the liver",
+   "carcinoma of the hepatocytes",
+   "hepatic abscess"
+  ],
+  "answer": 2,
+  "why_en": "Hepatoma is given as a contrary example: it means carcinoma of the hepatocytes, not a benign tumour.",
+  "why_ar": "الهيباتوما مثال مخالف للقاعدة: معناها سرطان خلايا الكبد مش ورم حميد.",
+  "page": 24
+ },
+ {
+  "id": "path-cell-injury-043",
+  "difficulty": "medium",
+  "q": "In apoptosis, the nucleus shows:",
+  "options": [
+   "chromatin condensation",
+   "disruption",
+   "loss of all nuclear detail with preserved outline",
+   "fat vacuoles"
+  ],
+  "answer": 0,
+  "why_en": "In apoptosis the nucleus shows chromatin condensation, while in necrosis the nucleus is disrupted.",
+  "why_ar": "في الأبوبتوزيس النواة بيحصل فيها تكثف للكروماتين، أما في النيكروزيس فالنواة بتتحلل.",
+  "page": 23
+ },
+ {
+  "id": "path-repair-002",
+  "difficulty": "easy",
+  "q": "The two types of repair are:",
+  "options": [
+   "necrosis and apoptosis",
+   "regeneration and healing by connective tissue",
+   "resolution and organization",
+   "hypertrophy and hyperplasia"
+  ],
+  "answer": 1,
+  "why_en": "Repair is either regeneration or healing by connective tissue (fibrosis or gliosis).",
+  "why_ar": "الإصلاح نوعين: تجديد (regeneration) أو شفاء بالنسيج الضام (تليف أو gliosis في المخ).",
+  "page": 11
+ },
+ {
+  "id": "path-neoplasia-013",
+  "difficulty": "medium",
+  "q": "The margins of a benign tumour are:",
+  "options": [
+   "well defined",
+   "irregular and ill-defined",
+   "always ulcerated",
+   "always necrotic"
+  ],
+  "answer": 0,
+  "why_en": "Benign tumours have well-defined margins and a uniform cut section without hemorrhage or necrosis.",
+  "why_ar": "الورم الحميد حوافه محددة وسطحه المقطوع متجانس من غير نزيف أو نيكروزيس.",
+  "page": 25
+ },
+ {
+  "id": "path-cell-injury-027",
+  "difficulty": "medium",
+  "q": "Autolysis is defined as:",
+  "options": [
+   "self-digestion of the cell by its own hydrolytic enzymes liberated from lysosomes",
+   "programmed cell death of a single cell",
+   "focal death of a group of cells in a living body",
+   "accumulation of fat in the cytoplasm"
+  ],
+  "answer": 0,
+  "why_en": "Autolysis is self-digestion by the cell's own hydrolytic lysosomal enzymes.",
+  "why_ar": "التحلل الذاتي هو هضم الخلية لنفسها بإنزيماتها المحللة اللي بتتحرر من الليسوسومات.",
+  "page": 21
+ },
+ {
+  "id": "path-inflammation-002",
+  "difficulty": "easy",
+  "q": "Inflammation that develops around an infarct is caused by:",
+  "options": [
+   "hypersensitivity reactions",
+   "physical agents such as radiation",
+   "immunologic Ag-Ab reaction",
+   "necrosis"
+  ],
+  "answer": 3,
+  "why_en": "Necrosis is listed among the causes of inflammation, as in inflammation around an infarct.",
+  "why_ar": "الكتاب بيذكر النيكروزيس كسبب من أسباب الالتهاب، ومثالها الالتهاب اللي بيحصل حوالين المنطقة الميتة بعد الاحتشاء.",
+  "page": 1
+ },
+ {
+  "id": "path-cell-injury-009",
+  "difficulty": "medium",
+  "q": "Grossly, an organ affected by cellular swelling is:",
+  "options": [
+   "shrunken and dark",
+   "enlarged and greasy to touch",
+   "firm with a brown cut surface",
+   "enlarged with a cut surface that bulges outwards and is pale"
+  ],
+  "answer": 3,
+  "why_en": "The affected organ, such as kidney, liver or heart muscle, is enlarged with a bulging pale cut surface.",
+  "why_ar": "العضو المتأثر (كلى أو كبد أو عضلة قلب) بيكبر وسطحه المقطوع بيبرز للخارج وبيكون شاحب.",
+  "page": 20
+ },
+ {
+  "id": "path-inflammation-062",
+  "difficulty": "medium",
+  "q": "Which group of diseases is given as examples of allergic inflammation?",
+  "options": [
+   "Diphtheria and bacillary dysentery",
+   "Lobar pneumonia and pleurisy",
+   "Small pox and cancrum oris",
+   "Urticaria, allergic rhinitis and bronchial asthma"
+  ],
+  "answer": 3,
+  "why_en": "Urticaria, allergic rhinitis and bronchial asthma are the book's examples of allergic inflammation.",
+  "why_ar": "الأرتيكاريا والتهاب الأنف التحسسي والربو أمثلة الكتاب على الالتهاب التحسسي.",
+  "page": 8
  },
  {
   "id": "path-repair-035",
@@ -3616,6 +3001,156 @@ window.QBANK["pathology-bank"] = [
   "page": 16
  },
  {
+  "id": "path-neoplasia-086",
+  "difficulty": "hard",
+  "q": "About 20% of women above 30 years have uterine myomas, and the possible stimulus to their proliferation is:",
+  "options": [
+   "progesterone",
+   "testosterone",
+   "oestrogen",
+   "prolactin"
+  ],
+  "answer": 2,
+  "why_en": "The cause is unknown but the possible stimulus to proliferation is oestrogen.",
+  "why_ar": "السبب غير معروف لكن المحفز المحتمل لتكاثرها هو الإستروجين.",
+  "page": 35
+ },
+ {
+  "id": "path-inflammation-061",
+  "difficulty": "medium",
+  "q": "Allergic inflammation is characterized by the presence of many:",
+  "options": [
+   "neutrophils",
+   "plasma cells",
+   "eosinophils",
+   "giant cells"
+  ],
+  "answer": 2,
+  "why_en": "In allergic inflammation the cause is hypersensitivity and eosinophils are usually numerous.",
+  "why_ar": "في الالتهاب التحسسي السبب فرط حساسية وبيبقى فيه إيزينوفيلز كتير.",
+  "page": 8
+ },
+ {
+  "id": "path-neoplasia-069",
+  "difficulty": "medium",
+  "q": "Angioma and angiosarcoma are tumours of:",
+  "options": [
+   "endothelium",
+   "mesothelium",
+   "synovium",
+   "trophoblast"
+  ],
+  "answer": 0,
+  "why_en": "Endothelium gives angioma (benign) and angiosarcoma (malignant); mesothelium gives mesothelioma and synovium gives synovial sarcoma.",
+  "why_ar": "الاندوثيليوم بيدي أنجيوم حميد وأنجيوساركوما خبيث، والمسوثيليوم ميزوثيليوما، والسينوفيوم سينوفيال ساركوما.",
+  "page": 33
+ },
+ {
+  "id": "path-inflammation-053",
+  "difficulty": "medium",
+  "q": "Skin blisters due to burns are the example given for:",
+  "options": [
+   "fibrinous inflammation",
+   "catarrhal inflammation",
+   "serous inflammation",
+   "necrotizing inflammation"
+  ],
+  "answer": 2,
+  "why_en": "Serous inflammation is characterized by excessive serous fluid poor in fibrin, as in skin blisters due to burns.",
+  "why_ar": "الالتهاب المصلي فيه سوائل مصلية كتيرة وفقيرة في الفيبرين، ومثاله الفقاعات اللي بتطلع بعد الحروق.",
+  "page": 7
+ },
+ {
+  "id": "path-cell-injury-002",
+  "difficulty": "medium",
+  "q": "Which of the following is an acquired cause of cell injury?",
+  "options": [
+   "Genetic defect",
+   "Chromosomal abnormality",
+   "Hypoxia",
+   "Inherited enzyme deficiency"
+  ],
+  "answer": 2,
+  "why_en": "Hypoxia is listed among the acquired causes; genetic defect is the separate non-acquired group.",
+  "why_ar": "نقص الأكسجين (hypoxia) من الأسباب المكتسبة، أما العيب الوراثي فمجموعة منفصلة.",
+  "page": 19
+ },
+ {
+  "id": "path-repair-030",
+  "difficulty": "hard",
+  "q": "During the second to fourth week of primary union:",
+  "options": [
+   "the wound contracts for the first time",
+   "neutrophils first appear at the edge",
+   "the dermal adnexa regenerate fully",
+   "granulation tissue matures into fibrous tissue and the scab separates within 2 weeks"
+  ],
+  "answer": 3,
+  "why_en": "The granulation tissue matures into fibrous tissue, and the scab becomes loose and separates within two weeks.",
+  "why_ar": "النسيج الحبيبي بيستوي لنسيج ليفي، والقشرة بتبقى سايبة وبتفصل خلال أسبوعين.",
+  "page": 15
+ },
+ {
+  "id": "path-inflammation-064",
+  "difficulty": "hard",
+  "q": "Which vascular change is described in chronic inflammation?",
+  "options": [
+   "Mild vasodilatation with endarteritis obliterans",
+   "Marked vasodilatation",
+   "No vascular change at all",
+   "Hemorrhagic vasculitis"
+  ],
+  "answer": 0,
+  "why_en": "Chronic inflammation shows mild vasodilatation and endarteritis obliterans, with scanty fluid exudate.",
+  "why_ar": "في الالتهاب المزمن توسع وعائي بسيط مع endarteritis obliterans وإفراز سائل قليل.",
+  "page": 9
+ },
+ {
+  "id": "path-repair-027",
+  "difficulty": "medium",
+  "q": "The scab in a healing wound is:",
+  "options": [
+   "the newly formed collagen in the dermis",
+   "the remnant of the clot at the surface of the growing epidermis",
+   "the granulation tissue filling the gap",
+   "the mature fibrous scar"
+  ],
+  "answer": 1,
+  "why_en": "The scab is the remnant of the clot lying at the surface of the growing epidermis.",
+  "why_ar": "القشرة (scab) هي بقايا الجلطة اللي بتفضل على سطح البشرة الجديدة اللي بتنمو.",
+  "page": 15
+ },
+ {
+  "id": "path-inflammation-051",
+  "difficulty": "hard",
+  "q": "Compared with abscess pus, cellulitis pus contains:",
+  "options": [
+   "more liquefied fibrin and few erythrocytes",
+   "numerous erythrocytes and many sloughs",
+   "no cells at all",
+   "a thick fibrinous core"
+  ],
+  "answer": 1,
+  "why_en": "Cellulitis pus is sanguineous with numerous erythrocytes and contains many sloughs because necrosis is more extensive.",
+  "why_ar": "صديد الـ cellulitis دموي فيه كرات حمراء كتير وsloughs كتير لأن النيكروزيس أوسع، عكس الخراج.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-027",
+  "difficulty": "easy",
+  "q": "An abscess can occur in any organ but is most common in the:",
+  "options": [
+   "brain",
+   "liver",
+   "subcutaneous tissue",
+   "lung"
+  ],
+  "answer": 2,
+  "why_en": "The book states abscess is most common in the subcutaneous tissues.",
+  "why_ar": "الخراج ممكن يحصل في أي عضو لكن أكتر مكان بيحصل فيه هو الأنسجة تحت الجلد.",
+  "page": 4
+ },
+ {
   "id": "path-repair-036",
   "difficulty": "hard",
   "q": "Which of the following is a mechanism of wound contraction?",
@@ -3629,6 +3164,51 @@ window.QBANK["pathology-bank"] = [
   "why_en": "The book gives three mechanisms: dehydration from fluid removal, contraction of collagen, and the presence of myofibroblasts.",
   "why_ar": "آليات انقباض الجرح عند الكتاب تلاتة: الجفاف بسبب سحب السائل، وانقباض الكولاجين، ووجود الميوفايبروبلاستس.",
   "page": 16
+ },
+ {
+  "id": "path-cell-injury-020",
+  "difficulty": "hard",
+  "q": "A mottled nutmeg appearance of the liver occurs in:",
+  "options": [
+   "severe diffuse fatty change",
+   "coagulative necrosis of the liver",
+   "mild spotty fatty change",
+   "bilharzial fibrosis"
+  ],
+  "answer": 2,
+  "why_en": "Fatty change may be diffuse in severe injury or spotty in mild injury with a mottled nutmeg appearance.",
+  "why_ar": "التغير الدهني ممكن يكون منتشر في الإصابة الشديدة أو بقعي في الخفيفة وبيدي شكل جوزة الطيب المبقع.",
+  "page": 21
+ },
+ {
+  "id": "path-neoplasia-047",
+  "difficulty": "hard",
+  "q": "Cancer cells invade capillaries, venules and veins more than arteries because arteries:",
+  "options": [
+   "have thick walls containing elastic tissue resistant to invasion",
+   "carry oxygenated blood",
+   "have no endothelium",
+   "are always thrombosed"
+  ],
+  "answer": 0,
+  "why_en": "Arteries have thick walls containing elastic tissue that resists invasion, so veins and capillaries are invaded more.",
+  "why_ar": "الشرايين جدرانها سميكة وفيها نسيج مطاطي بيقاوم الغزو، فالأوردة والشعيرات بتتغزى أكتر.",
+  "page": 30
+ },
+ {
+  "id": "path-inflammation-014",
+  "difficulty": "medium",
+  "q": "Which condition is given in the book as an example of resolution of acute inflammation?",
+  "options": [
+   "Lobar pneumonia",
+   "Chronic lung abscess",
+   "Carbuncle of the neck",
+   "Cancrum oris"
+  ],
+  "answer": 0,
+  "why_en": "Resolution of lobar pneumonia is the book's example of inflammation ending by resolution.",
+  "why_ar": "الكتاب بيضرب مثال الالتهاب الرئوي الفصي (lobar pneumonia) على الالتهاب اللي بينتهي بالـ resolution.",
+  "page": 2
  },
  {
   "id": "path-repair-037",
@@ -3646,34 +3226,34 @@ window.QBANK["pathology-bank"] = [
   "page": 16
  },
  {
-  "id": "path-repair-038",
+  "id": "path-inflammation-015",
   "difficulty": "medium",
-  "q": "In secondary union, the amount of granulation tissue is:",
+  "q": "Lymphatic spread of acute inflammation leads to:",
   "options": [
-   "large",
-   "small",
-   "absent",
-   "the same as in primary union"
+   "lymphangitis and lymphadenitis",
+   "resolution without healing",
+   "dystrophic calcification",
+   "keloid formation"
   ],
   "answer": 0,
-  "why_en": "A large amount of granulation tissue fills the wide gap in secondary union.",
-  "why_ar": "في النية الثانية كمية النسيج الحبيبي كبيرة لأنها بتملا فراغ واسع.",
-  "page": 16
+  "why_en": "Lymphatic spread causes lymphangitis and lymphadenitis.",
+  "why_ar": "انتشار الالتهاب عن طريق الأوعية الليمفاوية بيسبب التهاب الأوعية الليمفاوية والغدد الليمفاوية.",
+  "page": 2
  },
  {
-  "id": "path-repair-039",
-  "difficulty": "medium",
-  "q": "Which complication is stated to be possible in healing by second intention but not in first intention?",
+  "id": "path-cell-injury-028",
+  "difficulty": "hard",
+  "q": "Autolysis occurring as a postmortem change is characterized by:",
   "options": [
-   "Scab formation",
-   "Keloid formation",
-   "Neutrophil infiltration",
-   "Epidermal regeneration"
+   "the presence of inflammation",
+   "caseous necrosis",
+   "chromatin condensation",
+   "the absence of inflammation"
   ],
-  "answer": 1,
-  "why_en": "The comparison table states a large scar, and keloid may occur, in second intention; the first intention scar is small.",
-  "why_ar": "جدول المقارنة بيقول إن النية الثانية بيعمل أثر كبير وممكن يحصل keloid، أما الأولى فأثرها صغير.",
-  "page": 16
+  "answer": 3,
+  "why_en": "Autolysis occurs in the living body with inflammation, and as a postmortem change with absence of inflammation.",
+  "why_ar": "التحلل الذاتي في الجسم الحي بيكون معاه التهاب، أما بعد الموت فبيحصل من غير التهاب.",
+  "page": 21
  },
  {
   "id": "path-repair-040",
@@ -3691,19 +3271,274 @@ window.QBANK["pathology-bank"] = [
   "page": 17
  },
  {
-  "id": "path-repair-041",
+  "id": "path-inflammation-018",
   "difficulty": "medium",
-  "q": "An epidermoid (implantation) cyst is:",
+  "q": "Pus cells are:",
   "options": [
-   "a cyst filled with pus and lined by granulation tissue",
-   "a cyst lined by stratified squamous epithelium and filled with keratin",
-   "a blind tract lined by granulation tissue",
-   "a cyst lined by respiratory epithelium"
+   "dead neutrophils",
+   "living bacteria",
+   "necrotic fat cells",
+   "red blood cells"
+  ],
+  "answer": 0,
+  "why_en": "Pus cells are dead neutrophils that release their proteolytic enzymes.",
+  "why_ar": "خلايا الصديد هي neutrophils ميتة، وهي اللي بتفرز الإنزيمات المحللة للبروتين.",
+  "page": 3
+ },
+ {
+  "id": "path-neoplasia-068",
+  "difficulty": "medium",
+  "q": "The malignant tumour of striated muscle is called:",
+  "options": [
+   "leiomyosarcoma",
+   "rhabdomyosarcoma",
+   "fibrosarcoma",
+   "synovial sarcoma"
   ],
   "answer": 1,
-  "why_en": "It is lined by stratified squamous epithelium, filled with keratin, and formed by trapping of epidermal cells in the depth of the wound.",
-  "why_ar": "الكيس ده مبطن بظهارة حرشفية مطبقة ومليان كيراتين، وبيتكوّن من احتجاز خلايا بشرية في عمق الجرح.",
-  "page": 17
+  "why_en": "Striated muscle gives rhabdomyoma (benign) and rhabdomyosarcoma (malignant); smooth muscle gives leiomyoma and leiomyosarcoma.",
+  "why_ar": "العضلة المخططة بيدي رابدوميوما حميد ورابدوميوساركوما خبيث، والعضلة الملساء ليومايوما وليوميوساركوما.",
+  "page": 33
+ },
+ {
+  "id": "path-inflammation-056",
+  "difficulty": "medium",
+  "q": "Catarrhal rhinitis (common cold) and catarrhal appendicitis are examples of:",
+  "options": [
+   "pseudomembranous inflammation",
+   "catarrhal inflammation",
+   "serofibrinous inflammation",
+   "suppurative inflammation"
+  ],
+  "answer": 1,
+  "why_en": "Both are the book's examples of catarrhal inflammation.",
+  "why_ar": "الاتنين أمثلة الكتاب على الالتهاب النزلي.",
+  "page": 7
+ },
+ {
+  "id": "path-repair-020",
+  "difficulty": "medium",
+  "q": "Healing by fibrosis is defined as replacement of damaged tissue by:",
+  "options": [
+   "granulation tissue which matures into fibrous tissue",
+   "epithelium of the same type",
+   "adipose tissue",
+   "bone and cartilage"
+  ],
+  "answer": 0,
+  "why_en": "Healing by fibrosis replaces the damaged tissue with granulation tissue that matures into fibrous tissue.",
+  "why_ar": "الشفاء بالتليف بيستبدل النسيج التالف بنسيج حبيبي (granulation tissue) بيستوي بعد كده لنسيج ليفي.",
+  "page": 14
+ },
+ {
+  "id": "path-neoplasia-066",
+  "difficulty": "medium",
+  "q": "The malignant counterpart of a fibroma is:",
+  "options": [
+   "fibroadenoma",
+   "fibroma malignant",
+   "sarcoma fibrosum",
+   "fibrosarcoma"
+  ],
+  "answer": 3,
+  "why_en": "Fibrous tissue gives fibroma (benign) and fibrosarcoma (malignant).",
+  "why_ar": "النسيج الليفي بيدي فيبروما حميد وفيبروساركوما خبيث.",
+  "page": 33
+ },
+ {
+  "id": "path-neoplasia-070",
+  "difficulty": "hard",
+  "q": "The benign and malignant tumours arising from trophoblast are:",
+  "options": [
+   "nevus and malignant melanoma",
+   "mature and immature teratoma",
+   "vesicular mole and choriocarcinoma",
+   "adenoma and adenocarcinoma"
+  ],
+  "answer": 2,
+  "why_en": "Trophoblast gives vesicular mole (benign) and choriocarcinoma (malignant).",
+  "why_ar": "التروفوبلاست بيدي الرحم العنقودي (vesicular mole) حميد وكوريو كارسينوما خبيث.",
+  "page": 33
+ },
+ {
+  "id": "path-inflammation-013",
+  "difficulty": "hard",
+  "q": "Resolution of acute inflammation occurs when:",
+  "options": [
+   "there is extensive tissue destruction",
+   "the injurious agent cannot be eliminated",
+   "the inflammation is limited and tissue damage is minimal",
+   "bacteria spread into the blood stream"
+  ],
+  "answer": 2,
+  "why_en": "Resolution occurs when inflammation is limited and tissue damage is minimal, so no healing is needed.",
+  "why_ar": "الـ resolution بيحصل لما الالتهاب يكون محدود وتلف النسيج بسيط، فمش محتاج شفاء بتليف.",
+  "page": 2
+ },
+ {
+  "id": "path-cell-injury-007",
+  "difficulty": "medium",
+  "q": "Vacuolar degeneration is another name for:",
+  "options": [
+   "fatty change",
+   "coagulative necrosis",
+   "apoptosis",
+   "cellular swelling"
+  ],
+  "answer": 3,
+  "why_en": "Vacuolar degeneration is a synonym of cellular swelling, named for the cytoplasmic vacuolation.",
+  "why_ar": "التنكس الفجوي اسم تاني لتورم الخلية، واتسمى كده بسبب الفجوات في السيتوبلازم.",
+  "page": 20
+ },
+ {
+  "id": "path-repair-031",
+  "difficulty": "hard",
+  "q": "In a healed skin wound, the dermal adnexa:",
+  "options": [
+   "regenerate completely",
+   "regenerate only in children",
+   "do not regenerate, so healing occurs by fibrosis",
+   "are replaced by epidermis"
+  ],
+  "answer": 2,
+  "why_en": "The dermal adnexa do not regenerate, which is why the dermis heals by fibrosis.",
+  "why_ar": "ملحقات الأدمة مش بتتجدد، وعشان كده الأدمة بتشفى بالتليف.",
+  "page": 15
+ },
+ {
+  "id": "path-neoplasia-071",
+  "difficulty": "hard",
+  "q": "Mature and immature teratomas arise from:",
+  "options": [
+   "pigmented cells",
+   "embryonic cells",
+   "synovium",
+   "mesothelium"
+  ],
+  "answer": 1,
+  "why_en": "Embryonic cells give mature teratoma (benign) and immature teratoma (malignant).",
+  "why_ar": "الخلايا الجنينية بتدي تيراتوما ناضجة حميدة وتيراتوما غير ناضجة خبيثة.",
+  "page": 33
+ },
+ {
+  "id": "path-inflammation-050",
+  "difficulty": "hard",
+  "q": "Pus in cellulitis is thin because:",
+  "options": [
+   "the bacteria secrete coagulase",
+   "there are no neutrophils in the exudate",
+   "the tissue is solid and compact",
+   "fibrinolysin antagonizes fibrin deposition"
+  ],
+  "answer": 3,
+  "why_en": "In cellulitis, fibrinolysin antagonizes fibrin deposition, so the amount of liquefied fibrin in pus is small and the pus is thin.",
+  "why_ar": "في الـ cellulitis الفيبرينوليزين بيمنع ترسيب الفيبرين، فالصديد بيبقى قليل الفيبرين ورقيق.",
+  "page": 6
+ },
+ {
+  "id": "path-neoplasia-042",
+  "difficulty": "hard",
+  "q": "Lymphatic permeation means:",
+  "options": [
+   "detachment of tumour cells to form emboli",
+   "spread through the thoracic duct only",
+   "implantation of tumour cells on serosal surfaces",
+   "invasion of lymphatic walls by malignant cells forming a continuous growth in the lymphatic channels"
+  ],
+  "answer": 3,
+  "why_en": "In lymphatic permeation the walls of lymphatics are invaded and a continuous growth forms in the lymphatic channels; the other method is tumour emboli.",
+  "why_ar": "الانتشار النفاذي في الليمفاوية معناه غزو جدران الأوعية الليمفاوية ونمو متصل جواها، والطريقة التانية هي الجلطات الورمية.",
+  "page": 30
+ },
+ {
+  "id": "path-neoplasia-015",
+  "difficulty": "hard",
+  "q": "A malignant ulcer is described as having:",
+  "options": [
+   "smooth edges and a clean floor",
+   "a thin capsule around it",
+   "raised everted edges, a rough necrotic floor and an indurated fixed base",
+   "a uniform cut surface"
+  ],
+  "answer": 2,
+  "why_en": "The malignant ulcerative pattern has an irregular ulcer with raised everted edges, a rough necrotic floor and an indurated base fixed to surrounding tissue.",
+  "why_ar": "القرحة الخبيثة حوافها مقلوبة ومرتفعة وقاعها خشن متنيّح وقاعدتها متصلبة وثابتة في الأنسجة حوالينها.",
+  "page": 25
+ },
+ {
+  "id": "path-inflammation-012",
+  "difficulty": "medium",
+  "q": "The fate of acute inflammation in which the tissue returns to its normal state is called:",
+  "options": [
+   "resolution",
+   "organization",
+   "chronicity",
+   "putrefaction"
+  ],
+  "answer": 0,
+  "why_en": "Resolution is return of the tissue to its normal state without healing.",
+  "why_ar": "الـ resolution معناها رجوع النسيج لحالته الطبيعية من غير ما يحصل شفاء بتليف.",
+  "page": 2
+ },
+ {
+  "id": "path-repair-029",
+  "difficulty": "hard",
+  "q": "On day 4 to 5 of primary union:",
+  "options": [
+   "the wound is fully contracted",
+   "epidermal cells first begin to migrate",
+   "the gap under the epidermis fills with granulation tissue and collagen fibres begin to appear",
+   "a keloid starts to form"
+  ],
+  "answer": 2,
+  "why_en": "On days 4-5 the small gap under the epidermis is filled with granulation tissue and collagen fibres begin to appear.",
+  "why_ar": "في اليوم الرابع والخامس الفراغ تحت البشرة بيتغيّر بنسيج حبيبي وتبدأ ألياف الكولاجين تظهر.",
+  "page": 15
+ },
+ {
+  "id": "path-inflammation-037",
+  "difficulty": "medium",
+  "q": "Toxaemia is:",
+  "options": [
+   "bacterial toxins circulating in the blood",
+   "large numbers of virulent bacteria circulating in the blood",
+   "multiple small abscesses in the organs",
+   "bacteria in the blood without toxaemia"
+  ],
+  "answer": 0,
+  "why_en": "Toxaemia means bacterial toxins circulating in the blood, while septicaemia means bacteria and toxins.",
+  "why_ar": "التوكسيميا معناها سير toxins البكتيريا في الدم، أما السبتيسيميا فبكتيريا وtoxins مع بعض.",
+  "page": 4
+ },
+ {
+  "id": "path-neoplasia-012",
+  "difficulty": "medium",
+  "q": "The mode of growth of a benign tumour is:",
+  "options": [
+   "invasive and infiltrating",
+   "expansile, compressing surrounding tissues without invasion",
+   "always metastatic",
+   "ulcerative"
+  ],
+  "answer": 1,
+  "why_en": "Benign tumours grow by expansion and compress surrounding tissue without invasion; malignant tumours are invasive.",
+  "why_ar": "الورم الحميد بينمو بالتوسع وبيضغط الأنسجة حواليه من غير ما يغزوها، أما الخبيث فغزّاء.",
+  "page": 25
+ },
+ {
+  "id": "path-cell-injury-034",
+  "difficulty": "medium",
+  "q": "In coagulative necrosis, the necrosed cells appear:",
+  "options": [
+   "basophilic and shrunken",
+   "filled with fat vacuoles",
+   "completely calcified",
+   "more eosinophilic than normal"
+  ],
+  "answer": 3,
+  "why_en": "The necrosed cells are swollen and appear more eosinophilic than normal, with nuclear changes.",
+  "why_ar": "الخلايا الميتة بتظهر متورمة وأكتر ميلاً للون الايوسين (eosinophilic) من الطبيعي، مع تغيرات في النواة.",
+  "page": 22
  },
  {
   "id": "path-repair-042",
@@ -3721,64 +3556,49 @@ window.QBANK["pathology-bank"] = [
   "page": 17
  },
  {
-  "id": "path-repair-043",
+  "id": "path-inflammation-052",
   "difficulty": "hard",
-  "q": "A chronic fistula is defined as:",
+  "q": "Spread of infection is more common in:",
   "options": [
-   "a persistent blind-ended tract with one opening",
-   "a persistent double-ended tract of infected granulation tissue opening at both ends",
-   "a cyst lined by squamous epithelium",
-   "a weak scar causing a hernia"
+   "cellulitis",
+   "abscess",
+   "carbuncle",
+   "chronic abscess"
   ],
-  "answer": 1,
-  "why_en": "A chronic fistula is a persistent double-ended tract of infected granulation tissue between two surfaces or two hollow organs, with both ends open.",
-  "why_ar": "الفيستولا المزمنة قناة مستمرة بطرفين من نسيج حبيبي ملتهب بين سطحين أو عضوين مجوفين، والفتحتين مفتوحتين.",
-  "page": 17
+  "answer": 0,
+  "why_en": "Spread (direct, lymphatic and blood) is more common in cellulitis than in abscess.",
+  "why_ar": "انتشار العدوى (مباشر وليمفاوي ودموي) أكتر في الـ cellulitis منه في الخراج.",
+  "page": 6
  },
  {
-  "id": "path-repair-044",
+  "id": "path-repair-038",
+  "difficulty": "medium",
+  "q": "In secondary union, the amount of granulation tissue is:",
+  "options": [
+   "large",
+   "small",
+   "absent",
+   "the same as in primary union"
+  ],
+  "answer": 0,
+  "why_en": "A large amount of granulation tissue fills the wide gap in secondary union.",
+  "why_ar": "في النية الثانية كمية النسيج الحبيبي كبيرة لأنها بتملا فراغ واسع.",
+  "page": 16
+ },
+ {
+  "id": "path-inflammation-031",
   "difficulty": "hard",
-  "q": "A chronic sinus differs from a chronic fistula in that it:",
+  "q": "A large abscess undergoes pointing and rupture because:",
   "options": [
-   "has two openings",
-   "contains no granulation tissue",
-   "is lined by stratified squamous epithelium",
-   "has one opening and is blind ended"
+   "absorption of pus occurs at a very slow rate",
+   "the pus is absorbed very rapidly",
+   "the surrounding tissue is loose",
+   "the bacteria produce hyaluronidase"
   ],
-  "answer": 3,
-  "why_en": "A chronic sinus is a persistent blind-ended tract of infected granulation tissue with a single opening.",
-  "why_ar": "الـ sinus المزمن قناة عمياء مستمرة من نسيج حبيبي ملتهب بفتحة واحدة بس.",
-  "page": 17
- },
- {
-  "id": "path-repair-045",
-  "difficulty": "medium",
-  "q": "An incisional hernia after abdominal surgery is a complication of wound healing due to:",
-  "options": [
-   "excess collagen in the scar",
-   "implantation of epidermal cells",
-   "persistent infection of the wound",
-   "a weak scar"
-  ],
-  "answer": 3,
-  "why_en": "Incisional hernia is listed as a complication caused by the presence of a weak scar.",
-  "why_ar": "الفتق الجراحي من مضاعفات الشفاء بسبب ضعف الأثر (الندبة).",
-  "page": 17
- },
- {
-  "id": "path-repair-046",
-  "difficulty": "medium",
-  "q": "A keloid is best described as:",
-  "options": [
-   "a small depressed scar",
-   "a blind-ended tract of granulation tissue",
-   "a cyst filled with keratin",
-   "a large protuberant scar covered by thin stretched epidermis"
-  ],
-  "answer": 3,
-  "why_en": "Keloid is a large bulging scar covered by thin stretched epidermis, formed by excess collagen raising the epidermis.",
-  "why_ar": "الكيلويد أثر كبير بارز مغطى ببشرة رقيقة مشدودة، وبينتج عن كولاجين زايد بيرفع البشرة.",
-  "page": 17
+  "answer": 0,
+  "why_en": "Because absorption of pus is very slow, a large abscess points and ruptures spontaneously, then heals.",
+  "why_ar": "امتصاص الصديد بطيء جدًا، فبالتي الخراج الكبير بيعمل pointing وينفجر لوحده وبعدها بيشفى.",
+  "page": 4
  },
  {
   "id": "path-repair-047",
@@ -3796,48 +3616,228 @@ window.QBANK["pathology-bank"] = [
   "page": 17
  },
  {
-  "id": "path-repair-048",
+  "id": "path-neoplasia-043",
   "difficulty": "hard",
-  "q": "A keloid may form as a complication of healing in:",
+  "q": "Tumour emboli travelling in lymph enter the lymph node at:",
   "options": [
-   "clean sutured incisions only",
-   "healing of bone fractures",
-   "burns and healing by second intention",
-   "regeneration of the liver"
+   "the hilum and lodge in the medulla",
+   "the cortex and lodge in the germinal centre",
+   "its convex surface and lodge in the subcapsular sinus",
+   "the efferent vessel"
   ],
   "answer": 2,
-  "why_en": "The book states keloid may occur in healing of burns and in healing by second intention.",
-  "why_ar": "الكيلويد ممكن يحصل في شفاء الحروق وفي الشفاء بالنية الثانية.",
-  "page": 17
+  "why_en": "Tumour emboli enter the lymph node at its convex surface and lodge in the subcapsular sinus.",
+  "why_ar": "الجلطات الورمية بتدخل الغدة الليمفاوية من سطحها المحدب وبتستقر في الجيب تحت المحفظة.",
+  "page": 30
  },
  {
-  "id": "path-repair-049",
+  "id": "path-cell-injury-025",
   "difficulty": "hard",
-  "q": "Which neoplasm may rarely develop as a complication of wound healing?",
+  "q": "Regarding the severity of fatty change, the book states that:",
   "options": [
-   "Basal cell carcinoma",
-   "Osteosarcoma",
-   "Squamous cell carcinoma",
-   "Lymphoma"
+   "it is always irreversible",
+   "it may be mild and reversible or severe producing irreversible injury and cell death",
+   "it never affects cell survival",
+   "it always progresses to cirrhosis"
   ],
-  "answer": 2,
-  "why_en": "Neoplasia, specifically squamous cell carcinoma, may develop rarely as a complication of wound healing.",
-  "why_ar": "الكتاب بيقول إن الأورام، وتحديدًا السرطان الحرشفي الخلوي، ممكن تحصل نادرًا كمضاعفة للشفاء.",
-  "page": 18
+  "answer": 1,
+  "why_en": "Depending on the cause and amount of accumulation, fatty change may be mild and reversible or severe with irreversible injury and cell death.",
+  "why_ar": "حسب السبب وكمية الدهون، التغير الدهني ممكن يكون بسيط ويرجع، أو شديد ويسبب إصابة غير قابلة للعلاج وموت الخلية.",
+  "page": 20
  },
  {
-  "id": "path-repair-050",
-  "difficulty": "medium",
-  "q": "Pigmentation and cosmetic deformities are listed as:",
+  "id": "path-repair-012",
+  "difficulty": "hard",
+  "q": "Which group contains only stable mesenchymal cells?",
   "options": [
-   "complications of wound healing",
-   "types of wound healing",
-   "stages of primary union",
-   "causes of delayed healing"
+   "Neurons, skeletal muscle and cardiac muscle",
+   "Epidermis, alimentary tract and urinary tract",
+   "Bone marrow and lymph node cells",
+   "Smooth muscle, fibroblasts, endothelium, bone and cartilage"
+  ],
+  "answer": 3,
+  "why_en": "Smooth muscle, fibroblasts, endothelium, bone and cartilage are the mesenchymal stable cells listed.",
+  "why_ar": "العضلات الملساء والفيبروبلاستس والاندوثيليوم والعظم والغضاريف هي الخلايا الضامة المستقرة في الكتاب.",
+  "page": 12
+ },
+ {
+  "id": "path-neoplasia-006",
+  "difficulty": "easy",
+  "q": "Malignant tumours of epithelial origin are called:",
+  "options": [
+   "carcinomas",
+   "sarcomas",
+   "lymphomas",
+   "teratomas"
   ],
   "answer": 0,
-  "why_en": "Pigmentation, cosmetic deformities and functional troubles from excessive scar contraction are all complications of wound healing.",
-  "why_ar": "التصبغ والتشوهات الجمالية والمشاكل الوظيفية من انقباض الأثر الزايد كلها من مضاعفات شفاء الجروح.",
-  "page": 17
+  "why_en": "Malignant epithelial tumours are carcinomas; malignant mesenchymal tumours are sarcomas.",
+  "why_ar": "الأورام الظهارية الخبيثة اسمها كارتشينوما، والضامية الخبيثة اسمها ساركوما.",
+  "page": 24
+ },
+ {
+  "id": "path-neoplasia-078",
+  "difficulty": "hard",
+  "q": "Parakeratosis means:",
+  "options": [
+   "nucleated keratin",
+   "absence of keratin",
+   "increased prickle cell layers",
+   "connective tissue core formation"
+  ],
+  "answer": 0,
+  "why_en": "Parakeratosis is nucleated keratin; hyperkeratosis is excess keratin.",
+  "why_ar": "الباراكيراتوزيس كيراتين بيفضل فيه نوى، أما فرط التقرن فزيادة في الكيراتين.",
+  "page": 34
+ },
+ {
+  "id": "path-neoplasia-057",
+  "difficulty": "medium",
+  "q": "Regarding incidence, which statement is correct?",
+  "options": [
+   "Sarcoma is the most common",
+   "Both are equally common",
+   "Carcinoma is the most common and sarcoma is less common",
+   "Carcinoma occurs only in children"
+  ],
+  "answer": 2,
+  "why_en": "The comparison table states carcinoma is the most common and sarcoma less common.",
+  "why_ar": "الجدول بيقول إن الكارتشينوما هي الأكثر شيوعًا والساركوما أقل شيوعًا.",
+  "page": 32
+ },
+ {
+  "id": "path-neoplasia-026",
+  "difficulty": "hard",
+  "q": "Regarding differentiation and growth, the book states that:",
+  "options": [
+   "better differentiated tumours grow faster",
+   "better differentiated tumours show less anaplasia and grow slower",
+   "undifferentiated tumours grow slower",
+   "differentiation has no relation to growth rate"
+  ],
+  "answer": 1,
+  "why_en": "Better differentiated tumours show less anaplasia and grow more slowly; undifferentiated ones grow faster.",
+  "why_ar": "الأورام الأفضل تمايزًا فيها أنابلازيا أقل وبتنمو أبطأ، وغير المتمايزة بتنمو أسرع.",
+  "page": 27
+ },
+ {
+  "id": "path-neoplasia-085",
+  "difficulty": "medium",
+  "q": "The most common site of leiomyoma is the:",
+  "options": [
+   "stomach",
+   "uterus",
+   "small intestine",
+   "skin"
+  ],
+  "answer": 1,
+  "why_en": "The uterus is the most common site of leiomyoma, which is commonly called a fibroid.",
+  "why_ar": "الرحم هو أشيع مكان للليومايوما، واللي بيتسمى عادة fibroid.",
+  "page": 35
+ },
+ {
+  "id": "path-neoplasia-076",
+  "difficulty": "hard",
+  "q": "Microscopically, squamous cell papilloma consists of:",
+  "options": [
+   "proliferated glands lined by columnar cells",
+   "a connective tissue core covered by hyperplastic stratified squamous epithelium",
+   "lobules of mature adipose cells",
+   "bundles of smooth muscle"
+  ],
+  "answer": 1,
+  "why_en": "It has a connective tissue core covered by hyperplastic stratified squamous epithelium showing papillomatosis, acanthosis, hyperkeratosis and parakeratosis.",
+  "why_ar": "البابيلوما عبارة عن نواة من نسيج ضام مغطاة بظهارة حرشفية متضخمة فيها بابيلوماتوزيس وأكانثوزيس وفرط تقرن.",
+  "page": 34
+ },
+ {
+  "id": "path-neoplasia-004",
+  "difficulty": "medium",
+  "q": "The supportive stroma of a tumour is composed of:",
+  "options": [
+   "tumour cells only",
+   "necrotic tissue only",
+   "fibrous connective tissue and blood vessels",
+   "adipose tissue only"
+  ],
+  "answer": 2,
+  "why_en": "The stroma is fibrous connective tissue and blood vessels, providing the framework for tumour cells.",
+  "why_ar": "السترومة بتتكوّن من نسيج ضام ليفي وأوعية دموية، وهي اللي بتوفر الهيكل اللي بينمو عليه الورم.",
+  "page": 24
+ },
+ {
+  "id": "path-cell-injury-042",
+  "difficulty": "hard",
+  "q": "Which of the following is a pathological example of apoptosis?",
+  "options": [
+   "Normal turnover of cells",
+   "Development of the embryo",
+   "Endometrial shedding",
+   "Cell death in tumours exposed to chemotherapeutic agents"
+  ],
+  "answer": 3,
+  "why_en": "Pathological apoptosis includes cell death in tumours exposed to chemotherapy, death by cytotoxic T cells in rejection, and cell death in viral infections such as hepatitis.",
+  "why_ar": "الأمثلة المرضية تشمل موت الخلايا في الأورام المعالجة كيميائيًا، وموت الخلايا بالخلايا التائية السامة في رفض الطعم، والالتهاب الكبدي الفيروسي.",
+  "page": 23
+ },
+ {
+  "id": "path-repair-018",
+  "difficulty": "medium",
+  "q": "Which of the following is given as an example of repair by regeneration?",
+  "options": [
+   "Healing of an infarction",
+   "Organization of a thrombus",
+   "Repair of a bone fracture",
+   "Healing of tuberculosis"
+  ],
+  "answer": 2,
+  "why_en": "Repair of bone fracture is one of the book's examples of repair by regeneration, with epidermis, liver cells and peripheral nerves.",
+  "why_ar": "إصلاح كسر العظم من أمثلة الإصلاح بالتجديد في الكتاب، مع البشرة وخلايا الكبد والأعصاب الطرفية.",
+  "page": 13
+ },
+ {
+  "id": "path-inflammation-024",
+  "difficulty": "medium",
+  "q": "Hyaluronidase produced by Streptococcus haemolyticus is known as:",
+  "options": [
+   "the coagulase factor",
+   "fibrinolysin",
+   "the spreading factor",
+   "the pyogenic membrane"
+  ],
+  "answer": 2,
+  "why_en": "Hyaluronidase is the spreading factor, and streptokinase is the fibrinolysin.",
+  "why_ar": "الهيالورونيديز هو عامل الانتشار، والستربتوكينيز هو الفيبرينوليزين اللي بيحلل الفيبرين.",
+  "page": 3
+ },
+ {
+  "id": "path-cell-injury-022",
+  "difficulty": "hard",
+  "q": "Fatty cysts in the liver form when:",
+  "options": [
+   "cells rupture and lipid vacuoles coalesce",
+   "the nucleus divides repeatedly",
+   "collagen is deposited around the fat",
+   "the fat is replaced by calcium"
+  ],
+  "answer": 0,
+  "why_en": "The cells then rupture and the lipid vacuoles coalesce to form fatty cysts.",
+  "why_ar": "الخلايا بتتقطع وفجوات الدهن بتتحد مع بعض فتكوّن أكياس دهنية.",
+  "page": 21
+ },
+ {
+  "id": "path-inflammation-044",
+  "difficulty": "medium",
+  "q": "A carbuncle is characterized by:",
+  "options": [
+   "a single deep abscess with one opening",
+   "a diffuse spreading inflammation of loose tissue",
+   "multiple communicating deep subcutaneous abscesses each opening by a sinus",
+   "a blind tract with no opening"
+  ],
+  "answer": 2,
+  "why_en": "Carbuncle is a special localized suppurative inflammation of multiple communicating deep subcutaneous abscesses, each opening by a sinus.",
+  "why_ar": "الدمّل الكبير (carbuncle) عبارة عن خراريج عميقة متعددة متواصلة، كل واحد منها بيفتح على السطح بناسور.",
+  "page": 5
  }
 ];

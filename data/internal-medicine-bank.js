@@ -1,124 +1,139 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["internal-medicine-bank"] = [
  {
-  "id": "med-heart-failure-001",
-  "difficulty": "medium",
-  "q": "In the book's classification, high cardiac output heart failure means that cardiac output is:",
-  "options": [
-   "Normal or increased in the face of increased needs",
-   "Low only during exercise",
-   "Always below 2 litres per minute",
-   "Low at rest and falls further with exertion"
-  ],
-  "answer": 0,
-  "why_ar": "الـ high cardiac output failure: النتاج طبيعي أو زايد في مواجهة احتياجات أعلى، زي الأنيميا والحمل والتسمم الدرقي.",
-  "why_en": "High output failure means output is normal or increased in the face of increased needs.",
-  "page": 17
- },
- {
-  "id": "med-heart-failure-002",
-  "difficulty": "medium",
-  "q": "Which conditions are listed as causes of high cardiac output heart failure?",
-  "options": [
-   "Ischemic heart disease and dilated cardiomyopathy",
-   "Anemia, pregnancy, hyperthyroidism and arteriovenous malformation",
-   "Mitral stenosis and aortic stenosis",
-   "Constrictive pericarditis and tamponade"
-  ],
-  "answer": 1,
-  "why_ar": "أسباب الـ high output: أنيميا، حمل، فرط نشاط الغدة الدرقية، و arteriovenous malformation.",
-  "why_en": "The listed causes are anemia, pregnancy, hyperthyroidism and arteriovenous malformation.",
-  "page": 17
- },
- {
-  "id": "med-heart-failure-003",
-  "difficulty": "easy",
-  "q": "Systolic heart failure (HFrEF) is defined by an ejection fraction of:",
-  "options": [
-   "Less than 40%",
-   "More than 50%",
-   "Between 50% and 60%",
-   "Exactly 45%"
-  ],
-  "answer": 0,
-  "why_ar": "الـ systolic failure (HFrEF): البطين مش قادر ينقبض كويس، والـ EF أقل من 40%.",
-  "why_en": "Systolic failure (HFrEF) is the inability of the ventricle to contract normally, with EF below 40%.",
-  "page": 17
- },
- {
-  "id": "med-heart-failure-004",
-  "difficulty": "medium",
-  "q": "Diastolic heart failure (HFpEF) is best described as:",
-  "options": [
-   "Failure of the right ventricle only",
-   "Inability of the ventricle to relax and fill normally, with EF above 50%",
-   "Failure caused by a high cardiac output",
-   "Inability of the ventricle to contract, with EF below 40%"
-  ],
-  "answer": 1,
-  "why_ar": "الـ diastolic failure (HFpEF): البطين مش قادر يرتخي ويتعمر بشكل طبيعي، والـ EF أعلى من 50%.",
-  "why_en": "Diastolic failure is the inability of the ventricle to relax and fill normally, with EF above 50%.",
-  "page": 17
- },
- {
-  "id": "med-heart-failure-005",
+  "id": "med-ischemic-heart-disease-016",
   "difficulty": "hard",
-  "q": "Which group of conditions is listed as causing diastolic heart failure?",
+  "q": "Which patients need a pharmacological stress test rather than an exercise test?",
   "options": [
-   "Hypertension, restrictive cardiomyopathy, constrictive pericarditis and pericardial tamponade",
-   "Valvular stenosis and pulmonary stenosis",
-   "Ischemic heart disease and dilated cardiomyopathy",
-   "Anemia and hyperthyroidism"
+   "Patients who can run on a treadmill",
+   "Patients with a raised troponin",
+   "Patients with a normal resting EKG",
+   "Patients who cannot reach 85% of their maximum heart rate, such as those with COPD, amputation or dementia"
   ],
-  "answer": 0,
-  "why_ar": "أسباب الـ diastolic failure: ارتفاع الضغط، restrictive cardiomyopathy، constrictive pericarditis، و pericardial tamponade.",
-  "why_en": "Diastolic failure is caused by hypertension, restrictive cardiomyopathy, constrictive pericarditis and pericardial tamponade.",
-  "page": 17
+  "answer": 3,
+  "why_ar": "اللي مش قادر يوصل لـ 85% من أقصى معدل نبض (COPD، بتر، ضعف، سمنة، خرف) بيعمل pharmacological stress.",
+  "why_en": "Patients unable to reach 85% of maximum heart rate, such as those with COPD, amputation, weakness or dementia, need pharmacological stress testing.",
+  "page": 27
  },
  {
-  "id": "med-heart-failure-006",
+  "id": "med-rheumatic-fever-013",
   "difficulty": "medium",
-  "q": "Which set of features belongs to left-sided heart failure in the book's classification?",
+  "q": "A patient has both polyarthritis and arthralgia. How does the book say arthralgia should be counted?",
   "options": [
-   "Edema, ascites, hepatomegaly and anorexia",
-   "Dyspnea, poor exercise tolerance, orthopnea, paroxysmal nocturnal dyspnea, wheeze and nocturnal cough",
-   "Nausea, anorexia and raised JVP only",
-   "Claudication and cold extremities only"
+   "It replaces the need for streptococcal evidence",
+   "It is not counted as a minor criterion when the same manifestation is present as a major criterion",
+   "It counts as a major criterion",
+   "It counts twice because two joints are involved"
   ],
   "answer": 1,
-  "why_ar": "الـ left-sided: dyspnea، ضعف تحمل المجهود، orthopnea، PND، wheeze، وكحة ليلية ممكن معاها بلغم رغوي وردي.",
-  "why_en": "Left-sided failure gives dyspnea, poor exercise tolerance, orthopnea, PND, wheeze and nocturnal cough, sometimes with pink frothy sputum.",
-  "page": 17
+  "why_ar": "القاعدة: الـ minor criterion مينفعش تتحسب لو نفس المظهر موجود كـ major عند نفس المريض.",
+  "why_en": "A minor criterion should not be counted if the patient exhibits that manifestation as a major criterion.",
+  "page": 5
  },
  {
-  "id": "med-heart-failure-007",
-  "difficulty": "medium",
-  "q": "A patient has ascites, hepatomegaly, nausea and anorexia. Which side of the heart is failing?",
+  "id": "med-rheumatic-fever-027",
+  "difficulty": "hard",
+  "q": "Which drugs does the book mention as beneficial for Sydenham chorea?",
   "options": [
-   "The right side",
-   "The left side",
-   "Both sides are unaffected",
-   "The left side only, with systemic congestion"
+   "Penicillin and sulfadiazine",
+   "Aspirin and codeine",
+   "Haloperidol and IV immunoglobulin",
+   "Digoxin and furosemide"
   ],
-  "answer": 0,
-  "why_ar": "الـ right-sided: تورم، ascites، تضخم الكبد، غثيان وفقدان شهية.",
-  "why_en": "Right-sided failure is listed with edema, ascites, hepatomegaly, nausea and anorexia.",
-  "page": 17
+  "answer": 2,
+  "why_ar": "الـ chorea بيتحسن مع haloperidol والـ IVIG.",
+  "why_en": "Haloperidol and IVIG appear to be beneficial for chorea.",
+  "page": 7
  },
  {
-  "id": "med-heart-failure-008",
-  "difficulty": "medium",
-  "q": "When should cardiomyopathy be suspected as the cause of heart failure?",
+  "id": "med-infective-endocarditis-028",
+  "difficulty": "hard",
+  "q": "A patient is allergic to penicillin and cannot take oral medication. Which prophylaxis does the book give?",
   "options": [
-   "When it follows a myocardial infarction",
-   "When it occurs without any obvious cause",
-   "When there is a loud murmur",
-   "Only in patients older than 70 years"
+   "Amoxicillin 2 g orally",
+   "Erythromycin 250 mg twice daily for 10 days",
+   "Vancomycin 2 g orally",
+   "Cefazolin or ceftriaxone 1 g IM or IV 30 minutes before, or clindamycin 600 mg IM or IV"
+  ],
+  "answer": 3,
+  "why_ar": "لو عنده حساسية للبنسلين ومش قادر ياخد فموي: cefazolin أو ceftriaxone 1 جم، أو clindamycin 600 مجم IM/IV قبل الإجراء بنص ساعة.",
+  "why_en": "For penicillin allergy without oral intake: cefazolin or ceftriaxone 1 g IM/IV, or clindamycin 600 mg IM/IV, 30 minutes before.",
+  "page": 15
+ },
+ {
+  "id": "med-infective-endocarditis-017",
+  "difficulty": "medium",
+  "q": "Blood cultures grow Streptococcus bovis in a patient with endocarditis. What is the most appropriate next step?",
+  "options": [
+   "Transesophageal echocardiogram",
+   "Colonoscopy",
+   "CT of the abdomen",
+   "Repeat the blood cultures"
   ],
   "answer": 1,
-  "why_ar": "الكتاب بيقول: اشك في cardiomyopathy لو حصلت من غير سبب واضح.",
-  "why_en": "The book notes you should suspect cardiomyopathy when it occurs without any obvious cause.",
-  "page": 17
+  "why_ar": "الـ S. bovis (وزيها Clostridium septicum) مرتبطة بأمراض القولون، فلازم colonoscopy.",
+  "why_en": "S. bovis, like Clostridium septicum, is associated with colonic pathology, so colonoscopy is the next step.",
+  "page": 13
+ },
+ {
+  "id": "med-ischemic-heart-disease-020",
+  "difficulty": "medium",
+  "q": "The definition of acute coronary syndrome is based on:",
+  "options": [
+   "Angiography results",
+   "Enzyme levels",
+   "A history of chest pain with features suggestive of ischemic disease",
+   "Stress test results"
+  ],
+  "answer": 2,
+  "why_ar": "الـ ACS بيتعرف من التاريخ المرضي للألم بخصائص الإقفار، مش من الإنزيمات أو الأنجيوجرافي.",
+  "why_en": "ACS is based on a history of chest pain with features suggestive of ischemic disease, not on enzyme or angiography results.",
+  "page": 28
+ },
+ {
+  "id": "med-ischemic-heart-disease-033",
+  "difficulty": "hard",
+  "q": "Which patients have a higher bleeding risk with prasugrel?",
+  "options": [
+   "Those with diabetes",
+   "Those with a raised troponin",
+   "Those older than 75 years or weighing less than 60 kg",
+   "Those with hypertension"
+  ],
+  "answer": 2,
+  "why_ar": "الـ prasugrel أقوى من clopidogrel بس بينزف أكتر، خصوصاً لو السن أكبر من 75 أو الوزن أقل من 60 كجم.",
+  "why_en": "Prasugrel is more effective than clopidogrel but bleeds more, especially with age over 75 or weight under 60 kg.",
+  "page": 32
+ },
+ {
+  "id": "med-infective-endocarditis-006",
+  "difficulty": "medium",
+  "q": "Gram-negative organisms cause endocarditis most often in which situation?",
+  "options": [
+   "After urinary procedures",
+   "After dental extraction",
+   "In patients with a prosthetic valve only",
+   "In untreated rheumatic fever"
+  ],
+  "answer": 0,
+  "why_ar": "الـ Gm-negative organisms بتيجي بعد إجراءات على المسالك البولية.",
+  "why_en": "Gram-negative organisms are listed after urinary procedures.",
+  "page": 10
+ },
+ {
+  "id": "med-ischemic-heart-disease-036",
+  "difficulty": "medium",
+  "q": "Which drugs should every patient go home on after a myocardial infarction?",
+  "options": [
+   "Warfarin and a calcium channel blocker",
+   "Digoxin and a diuretic",
+   "Aspirin and a nitrate only",
+   "Aspirin, clopidogrel or prasugrel, a beta blocker, a statin and an ACE inhibitor"
+  ],
+  "answer": 3,
+  "why_ar": "بعد الـ MI: أسبرين + clopidogrel أو prasugrel + بيتا بلوكر + statin + ACE inhibitor.",
+  "why_en": "Post-MI discharge therapy is aspirin, clopidogrel or prasugrel, a beta blocker, a statin and an ACE inhibitor.",
+  "page": 33
  },
  {
   "id": "med-heart-failure-009",
@@ -136,169 +151,49 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 18
  },
  {
-  "id": "med-heart-failure-010",
+  "id": "med-ischemic-heart-disease-002",
   "difficulty": "medium",
-  "q": "Which renal symptom is listed among the effects of low cardiac output?",
+  "q": "A family history counts as a significant risk factor for CAD when the affected relatives are:",
   "options": [
-   "Oliguria with nocturnal enuresis",
-   "Polyuria with glycosuria",
-   "Hematuria with flank pain",
-   "Dysuria with urgency"
+   "Female relatives under 40 and male relatives under 70",
+   "Any relative at any age",
+   "Female relatives under 65 and male relatives under 55",
+   "Only first-degree relatives over 70"
   ],
-  "answer": 0,
-  "why_ar": "قلة النتاج بتقلل تدفق الدم للكلى، فتظهر oliguria مع nocturnal enuresis.",
-  "why_en": "Low cardiac output reduces renal perfusion, giving oliguria with nocturnal enuresis.",
-  "page": 18
+  "answer": 2,
+  "why_ar": "الـ family history بتتحسب لو الأقارب صغيرين: أنثى أقل من 65 وسني الذكر أقل من 55.",
+  "why_en": "For family history to be significant the relative must be young: female under 65, male under 55.",
+  "page": 24
  },
  {
-  "id": "med-heart-failure-011",
+  "id": "med-infective-endocarditis-007",
   "difficulty": "hard",
-  "q": "Why does a patient with low cardiac output complain of abdominal pain after meals, distension and constipation?",
+  "q": "Which organism is given as an example of a rickettsial cause of endocarditis?",
   "options": [
-   "Reduced blood supply to the intestine",
-   "Gastrointestinal bleeding",
-   "Congestion of the liver with jaundice",
-   "Loss of bowel reflexes from neuropathy"
-  ],
-  "answer": 0,
-  "why_ar": "نقص النتاج بيقلل تروية الأمعاء، فيظهر ألم بطني بعد الأكل وانتفاخ وإمساك.",
-  "why_en": "Low cardiac output reduces intestinal perfusion, giving post-meal abdominal pain, distension and constipation.",
-  "page": 18
- },
- {
-  "id": "med-heart-failure-012",
-  "difficulty": "medium",
-  "q": "A patient with left-sided heart failure coughs up pink frothy sputum. This indicates:",
-  "options": [
-   "Pulmonary venous congestion",
-   "A chest infection only",
-   "A pulmonary embolus",
-   "Systemic venous congestion"
-  ],
-  "answer": 0,
-  "why_ar": "البلغم الرغوي الوردي من علامات pulmonary venous congestion، ومعاه dyspnea و orthopnea و basal crackles.",
-  "why_en": "Pink frothy sputum belongs to pulmonary venous congestion, along with dyspnea, orthopnea and basal crackles.",
-  "page": 18
- },
- {
-  "id": "med-heart-failure-013",
-  "difficulty": "medium",
-  "q": "How does the book describe the bilateral pitting edema of systemic venous congestion?",
-  "options": [
-   "It affects the face and is worse in the morning",
-   "It affects the upper limbs only",
-   "It is non-pitting and confined to the sacrum",
-   "It affects the lower limbs and is less in the morning"
-  ],
-  "answer": 3,
-  "why_ar": "الـ bilateral pitting edema في الأطراف السفلية وبيقل الصبح.",
-  "why_en": "The edema is bilateral and pitting in the lower limbs and is less in the morning.",
-  "page": 18
- },
- {
-  "id": "med-heart-failure-014",
-  "difficulty": "hard",
-  "q": "In the bedside assessment of hemodynamic profile, a narrow pulse pressure is defined as:",
-  "options": [
-   "Less than 25% of the systolic pressure",
-   "Less than 50% of the diastolic pressure",
-   "A systolic pressure below 100 mmHg",
-   "More than 40 mmHg"
-  ],
-  "answer": 0,
-  "why_ar": "الـ narrow pulse pressure يعني أقل من 25% من الـ systolic، وده من علامات ضعف الـ peripheral perfusion.",
-  "why_en": "A narrow pulse pressure is under 25% of systolic pressure, a marker of inadequate peripheral perfusion.",
-  "page": 19
- },
- {
-  "id": "med-heart-failure-015",
-  "difficulty": "medium",
-  "q": "How is pulse pressure calculated?",
-  "options": [
-   "Diastolic pressure divided by systolic pressure",
-   "Systolic pressure minus diastolic pressure",
-   "Mean arterial pressure minus systolic pressure",
-   "Systolic pressure plus diastolic pressure"
+   "Brucella melitensis",
+   "Coxiella burnetii (Q fever)",
+   "Chlamydia trachomatis",
+   "Mycoplasma pneumoniae"
   ],
   "answer": 1,
-  "why_ar": "الـ pulse pressure = systolic − diastolic.",
-  "why_en": "Pulse pressure is systolic pressure minus diastolic pressure.",
-  "page": 19
+  "why_ar": "الـ rickettsial infections زي Q fever (Coxiella burnetii) مذكورة كسبب.",
+  "why_en": "Rickettsial infections such as Q fever are listed among the causes.",
+  "page": 10
  },
  {
-  "id": "med-heart-failure-016",
+  "id": "med-rheumatic-fever-017",
   "difficulty": "hard",
-  "q": "A patient is congested and has cold extremities with a low cardiac index. Which bedside profile is this and what does it need?",
+  "q": "Why can rheumatic fever be diagnosed in some patients without strictly fulfilling the Jones criteria?",
   "options": [
-   "Dry and warm, needing outpatient treatment",
-   "Wet and warm, needing diuresis only",
-   "Dry and cold, needing inotropes only",
-   "Wet and cold, needing diuretics plus inotropes and/or vasodilators in a coronary care unit"
-  ],
-  "answer": 3,
-  "why_ar": "الـ wet/cold محتاج diuretics + inotropes و/أو vasodilators في الـ CCU.",
-  "why_en": "The wet and cold profile needs diuretics plus inotropes and/or vasodilators in the CCU.",
-  "page": 19
- },
- {
-  "id": "med-heart-failure-017",
-  "difficulty": "medium",
-  "q": "In the bedside profile, what does a 'wet' patient mean?",
-  "options": [
-   "The patient has adequate perfusion but no congestion",
-   "The patient has signs of congestion",
-   "The patient has a low cardiac index with warm extremities",
-   "The patient is hypovolemic"
+   "The criteria apply only to adults",
+   "The latent period after infection may leave no documented evidence of the streptococcal infection",
+   "The ESR is always normal in rheumatic fever",
+   "Echocardiography replaces all clinical criteria"
   ],
   "answer": 1,
-  "why_ar": "الـ wet معناها وجود congestion (JVP عالي، hepatomegaly، ascites، edema، rales، S3)، والـ dry معناها مفيش احتباس.",
-  "why_en": "Wet means congestion is present; dry means it is absent.",
-  "page": 19
- },
- {
-  "id": "med-heart-failure-018",
-  "difficulty": "medium",
-  "q": "A patient in heart failure has a persistently slow pulse. Which three conditions should you look for?",
-  "options": [
-   "Anemia, pregnancy and fever",
-   "Hyperthyroidism, atrial fibrillation and sepsis",
-   "Aortic stenosis and hypertension",
-   "Hypothyroidism, complete heart block and digitalis use"
-  ],
-  "answer": 3,
-  "why_ar": "الـ heart failure مع bradycardia بيحصل في: hypothyroidism، CHB، والمرضى اللي بياخدوا digitalis.",
-  "why_en": "Heart failure with bradycardia is seen in hypothyroidism, complete heart block and patients on digitalis.",
-  "page": 20
- },
- {
-  "id": "med-heart-failure-019",
-  "difficulty": "medium",
-  "q": "How does ACC/AHA stage B differ from stage A heart failure?",
-  "options": [
-   "Stage B has symptoms at rest",
-   "Stage B has structural heart disease but no symptoms or signs of failure",
-   "Stage B is end-stage disease",
-   "Stage B has no structural disease at all"
-  ],
-  "answer": 1,
-  "why_ar": "Stage A: معرض للخطر من غير مرض هيكلي ومن غير أعراض. Stage B: فيه مرض هيكلي لكن من غير أعراض أو علامات.",
-  "why_en": "Stage A is at risk with no structural disease and no symptoms; stage B has structural disease without symptoms or signs.",
-  "page": 20
- },
- {
-  "id": "med-heart-failure-020",
-  "difficulty": "easy",
-  "q": "What is the main use of plasma BNP in the emergency department?",
-  "options": [
-   "Distinguishing cardiac from noncardiac causes of dyspnea",
-   "Diagnosing pulmonary embolism",
-   "Confirming a myocardial infarction",
-   "Measuring the ejection fraction"
-  ],
-  "answer": 0,
-  "why_ar": "الـ BNP بيفرق بين ضيق النفس القلبي وغير القلبي في الطوارئ، ومستوياته العالية بتتوقع نتائج أسوأ في الـ ACS.",
-  "why_en": "BNP distinguishes cardiac from noncardiac dyspnea in the emergency department.",
-  "page": 21
+  "why_ar": "الفترة الكامنة الطويلة بين العدوى وظهور الأعراض بتخلي توثيق العدوى صعب، زي في الـ chorea أو الـ indolent carditis.",
+  "why_en": "The prolonged latent period between infection and presentation may make documentation of antecedent streptococcal infection difficult.",
+  "page": 5
  },
  {
   "id": "med-heart-failure-021",
@@ -316,6 +211,111 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 21
  },
  {
+  "id": "med-rheumatic-fever-019",
+  "difficulty": "hard",
+  "q": "When do streptococcal antibodies peak after the acute infection?",
+  "options": [
+   "After 6 months",
+   "Only after 1 year",
+   "Within 12 hours",
+   "About 2 to 3 weeks"
+  ],
+  "answer": 3,
+  "why_ar": "الأجسام المضادة بتوصل لأعلى مستوى بعد حوالي 2-3 أسابيع من العدوى الحادة.",
+  "why_en": "Antibodies peak about 2 to 3 weeks after the acute infection.",
+  "page": 6
+ },
+ {
+  "id": "med-heart-failure-024",
+  "difficulty": "medium",
+  "q": "Which drug class is recommended for all patients in stage B heart failure?",
+  "options": [
+   "ACE inhibitors or ARBs",
+   "Digoxin",
+   "Calcium channel blockers",
+   "Loop diuretics"
+  ],
+  "answer": 0,
+  "why_ar": "في stage B: ACEI أو ARB لكل المرضى، وبيتا بلوكر لكل مريض عنده تاريخ MI أو EF منخفض.",
+  "why_en": "Stage B recommends ACE inhibitors or ARBs for all patients.",
+  "page": 22
+ },
+ {
+  "id": "med-rheumatic-fever-005",
+  "difficulty": "medium",
+  "q": "The heart involvement of rheumatic fever (pancarditis) causes valvular lesions through which layer?",
+  "options": [
+   "Myocarditis",
+   "Epicarditis",
+   "Pericarditis",
+   "Endocarditis"
+  ],
+  "answer": 3,
+  "why_ar": "في الـ pancarditis: الـ myocarditis بتعمل heart failure وarrhythmia، والـ endocarditis بتعمل valvular lesions.",
+  "why_en": "Pancarditis includes myocarditis, endocarditis (which causes the valvular lesions) and pericarditis.",
+  "page": 3
+ },
+ {
+  "id": "med-infective-endocarditis-013",
+  "difficulty": "medium",
+  "q": "Which investigation is described as the most important in infective endocarditis?",
+  "options": [
+   "Chest x-ray",
+   "Positive blood cultures",
+   "Throat swab",
+   "Serum creatinine"
+  ],
+  "answer": 1,
+  "why_ar": "الـ positive blood culture هي أهم investigation في الـ SBE.",
+  "why_en": "A positive blood culture is marked as the most important investigation.",
+  "page": 12
+ },
+ {
+  "id": "med-infective-endocarditis-010",
+  "difficulty": "medium",
+  "q": "Roth spots, glomerulonephritis and a positive rheumatoid factor are grouped in the Duke criteria as which type of finding?",
+  "options": [
+   "Splinter hemorrhages",
+   "Osler nodes",
+   "Splenomegaly",
+   "Janeway lesions"
+  ],
+  "answer": 1,
+  "why_ar": "الـ immunological findings: Roth spots، Osler nodes، glomerulonephritis، rheumatoid factor.",
+  "why_en": "Immunological findings include Roth spots, Osler nodes, glomerulonephritis and rheumatoid factor.",
+  "page": 11
+ },
+ {
+  "id": "med-rheumatic-fever-003",
+  "difficulty": "medium",
+  "q": "By which mechanism does a streptococcal throat infection lead to rheumatic fever?",
+  "options": [
+   "Toxin-mediated destruction of myocardial fibres",
+   "Molecular mimicry between bacterial and host tissue antigens",
+   "Immune complex deposition in the joints only",
+   "Direct bacterial invasion of the heart valves"
+  ],
+  "answer": 1,
+  "why_ar": "الميكانيزم هو molecular mimicry بين البكتيريا وأنسجة الجسم، فيحارب الجهاز المناعي أنسجته.",
+  "why_en": "The book gives the pathogenesis as molecular mimicry between bacteria and host tissues.",
+  "page": 3
+ },
+ {
+  "id": "med-infective-endocarditis-029",
+  "difficulty": "medium",
+  "q": "What is the best empiric antibiotic therapy for infective endocarditis?",
+  "options": [
+   "Metronidazole and ciprofloxacin",
+   "Fluconazole and rifampicin",
+   "Vancomycin and gentamicin in combination",
+   "Amoxicillin alone"
+  ],
+  "answer": 2,
+  "why_ar": "أفضل علاج تجريبي هو فانكومايسين + جنتاميسين، لأنهم يغطوا S. aureus و MRSA والـ viridans streptococci.",
+  "why_en": "Vancomycin plus gentamicin covers S. aureus, MRSA and viridans group streptococci.",
+  "page": 15
+ },
+ {
   "id": "med-heart-failure-022",
   "difficulty": "hard",
   "q": "When proBNP is cleaved, what is NT-proBNP?",
@@ -329,6 +329,966 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ proBNP بيتقسم لـ NT-proBNP غير نشط بيولوجياً، و BNP النشط.",
   "why_en": "ProBNP is cleaved into the biologically inactive N-terminal proBNP and the biologically active BNP.",
   "page": 21
+ },
+ {
+  "id": "med-ischemic-heart-disease-029",
+  "difficulty": "medium",
+  "q": "Which group of drugs always lowers mortality in acute coronary syndrome?",
+  "options": [
+   "Aspirin, statins, metoprolol, and clopidogrel or ticagrelor",
+   "Oxygen, morphine and nitrates",
+   "Digoxin and furosemide",
+   "Calcium channel blockers and lidocaine"
+  ],
+  "answer": 0,
+  "why_ar": "اللي بيقلل الوفيات دايماً: أسبرين، thrombolytics، angioplasty، metoprolol، statins، و clopidogrel/prasugrel/ticagrelor.",
+  "why_en": "Aspirin, thrombolytics, primary angioplasty, metoprolol, statins and the P2Y12 agents always lower mortality.",
+  "page": 31
+ },
+ {
+  "id": "med-infective-endocarditis-011",
+  "difficulty": "hard",
+  "q": "A patient with known valvular heart disease develops fever of unknown origin and a murmur of aortic regurgitation. What does the book say you should suspect?",
+  "options": [
+   "Acute rheumatic fever",
+   "Pericardial effusion",
+   "Myocardial infarction",
+   "Subacute bacterial endocarditis"
+  ],
+  "answer": 3,
+  "why_ar": "أي مريض عنده cardiac lesion ويجيله FUO مع murmur of AR لازم نشك في SBE.",
+  "why_en": "Any patient with an underlying cardiac lesion who develops FUO plus a murmur of AR should be suspected of SBE.",
+  "page": 12
+ },
+ {
+  "id": "med-ischemic-heart-disease-006",
+  "difficulty": "medium",
+  "q": "Which cause accounts for most chest pain that is not cardiac?",
+  "options": [
+   "Pulmonary embolism",
+   "A gastrointestinal cause such as acid reflux",
+   "Costochondritis",
+   "Pneumothorax"
+  ],
+  "answer": 1,
+  "why_ar": "أكثر سبب غير قلبي لألم الصدر هو سبب معوي زي الارتجاع الحمضي.",
+  "why_en": "The most common noncardiac cause of chest pain is gastrointestinal, such as acid reflux.",
+  "page": 24
+ },
+ {
+  "id": "med-ischemic-heart-disease-021",
+  "difficulty": "easy",
+  "q": "What is the best initial therapy for every case of acute coronary syndrome?",
+  "options": [
+   "Oxygen",
+   "A calcium channel blocker",
+   "Morphine",
+   "Aspirin"
+  ],
+  "answer": 3,
+  "why_ar": "الأسبرين هو أفضل علاج أولي لكل حالات الـ ACS، وبيقلل الوفيات.",
+  "why_en": "Aspirin is the best initial therapy for all cases of ACS and lowers mortality.",
+  "page": 29
+ },
+ {
+  "id": "med-infective-endocarditis-032",
+  "difficulty": "hard",
+  "q": "Which finding is among the strongest indications for valve replacement in infective endocarditis?",
+  "options": [
+   "Fever that persists for 3 days",
+   "A vegetation seen only on transesophageal echo",
+   "A positive rheumatoid factor",
+   "Recurrent emboli while on antibiotics"
+  ],
+  "answer": 3,
+  "why_ar": "أقوى دواعي الجراحة: heart failure أو انفجار الصمام، الصمامات الصناعية، الخراج، AV block، الفطريات، والتجلطات المتكررة رغم المضاد الحيوي.",
+  "why_en": "Strong indications are CHF or a ruptured valve, prosthetic valves, abscess, AV block, fungal endocarditis, and recurrent emboli on antibiotics.",
+  "page": 16
+ },
+ {
+  "id": "med-rheumatic-fever-025",
+  "difficulty": "medium",
+  "q": "How quickly does the fever and joint pain of acute rheumatic fever respond to salicylates?",
+  "options": [
+   "It does not respond at all",
+   "After 6 weeks",
+   "After 2 weeks",
+   "Within 1 to 2 days"
+  ],
+  "answer": 3,
+  "why_ar": "الاستجابة للساليسيلات سريعة، في خلال 1-2 يوم.",
+  "why_en": "The response to salicylates is rapid, within 1-2 days.",
+  "page": 7
+ },
+ {
+  "id": "med-infective-endocarditis-014",
+  "difficulty": "medium",
+  "q": "Circulating immune complexes in infective endocarditis produce which laboratory findings?",
+  "options": [
+   "A raised ESR and a positive rheumatoid factor",
+   "A raised platelet count and low CRP",
+   "A normal ESR with high complement",
+   "A low ESR and a negative rheumatoid factor"
+  ],
+  "answer": 0,
+  "why_ar": "الـ immune complexes بترفع الـ ESR وتخلي الـ rheumatoid factor إيجابي.",
+  "why_en": "Immune complexes are shown raising the ESR and giving a positive rheumatoid factor.",
+  "page": 12
+ },
+ {
+  "id": "med-rheumatic-fever-004",
+  "difficulty": "medium",
+  "q": "How does the book describe the joint involvement (the J of the major criteria) in acute rheumatic fever?",
+  "options": [
+   "Small joints, fixed and deforming, with permanent erosion",
+   "Spinal joints only, with morning stiffness",
+   "Big joints, fleeting, responding to salicylates, leaving no consequences",
+   "One joint with purulent effusion that needs drainage"
+  ],
+  "answer": 2,
+  "why_ar": "Joints: مفاصل كبيرة، مؤقتة (fleeting)، تستجيب للساليسيلات، وبدون مضاعفات.",
+  "why_en": "Joints means big joints, fleeting, responding to salicylates, with no consequences.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-018",
+  "difficulty": "medium",
+  "q": "Which investigation documents recent group A streptococcal infection?",
+  "options": [
+   "Streptococcal antibody tests such as ASO",
+   "Serum complement C3",
+   "Blood culture for streptococci",
+   "Troponin level"
+  ],
+  "answer": 0,
+  "why_ar": "توثيق العدوى بيتم باختبارات الأجسام المضادة زي ASO و anti-DNase B، مش بالـ blood culture.",
+  "why_en": "Recent infection is documented with streptococcal antibody tests such as ASO, antistreptokinase, antihyaluronidase and anti-DNase B.",
+  "page": 6
+ },
+ {
+  "id": "med-ischemic-heart-disease-031",
+  "difficulty": "hard",
+  "q": "Which conduction problems after acute myocardial infarction are indications for a pacemaker?",
+  "options": [
+   "Sinus tachycardia",
+   "Atrial fibrillation with a fast rate",
+   "First-degree AV block only",
+   "Third-degree AV block, Mobitz II, bifascicular block, new left bundle branch block and symptomatic bradycardia"
+  ],
+  "answer": 3,
+  "why_ar": "الـ pacemaker في الـ MI: complete heart block، Mobitz II، bifascicular block، LBBB جديد، و bradycardia بأعراض.",
+  "why_en": "Pacemaker indications are third-degree AV block, Mobitz II, bifascicular block, new left bundle branch block and symptomatic bradycardia.",
+  "page": 32
+ },
+ {
+  "id": "med-ischemic-heart-disease-013",
+  "difficulty": "easy",
+  "q": "How long after the start of chest pain do CK-MB and troponin begin to rise?",
+  "options": [
+   "12 to 24 hours",
+   "30 minutes",
+   "3 to 6 hours",
+   "2 to 3 days"
+  ],
+  "answer": 2,
+  "why_ar": "الـ CK-MB والـ troponin بيرتفعوا بعد 3-6 ساعات من بداية الألم.",
+  "why_en": "CK-MB and troponin both rise 3-6 hours after the start of chest pain.",
+  "page": 26
+ },
+ {
+  "id": "med-rheumatic-fever-031",
+  "difficulty": "medium",
+  "q": "Which patients need life-long secondary prophylaxis?",
+  "options": [
+   "All patients older than 25 years",
+   "Those with a raised ASO titre",
+   "Those who had arthralgia only",
+   "Those with more severe valvular disease or after valve surgery"
+  ],
+  "answer": 3,
+  "why_ar": "الوقاية مدى الحياة للحالات الأشد في الصمامات أو بعد جراحة الصمام.",
+  "why_en": "Life-long prophylaxis is for more severe valvular disease and after valve surgery.",
+  "page": 8
+ },
+ {
+  "id": "med-heart-failure-002",
+  "difficulty": "medium",
+  "q": "Which conditions are listed as causes of high cardiac output heart failure?",
+  "options": [
+   "Ischemic heart disease and dilated cardiomyopathy",
+   "Anemia, pregnancy, hyperthyroidism and arteriovenous malformation",
+   "Mitral stenosis and aortic stenosis",
+   "Constrictive pericarditis and tamponade"
+  ],
+  "answer": 1,
+  "why_ar": "أسباب الـ high output: أنيميا، حمل، فرط نشاط الغدة الدرقية، و arteriovenous malformation.",
+  "why_en": "The listed causes are anemia, pregnancy, hyperthyroidism and arteriovenous malformation.",
+  "page": 17
+ },
+ {
+  "id": "med-ischemic-heart-disease-040",
+  "difficulty": "hard",
+  "q": "In stable angina, an ACE inhibitor or ARB is added only when the patient has:",
+  "options": [
+   "Asthma",
+   "A normal ejection fraction",
+   "A history of gout",
+   "Congestive failure, systolic dysfunction or a low ejection fraction"
+  ],
+  "answer": 3,
+  "why_ar": "ACEI/ARB في الـ stable angina بتتضاف لو فيه heart failure أو systolic dysfunction أو EF منخفض، والـ ARB لو فيه كحة من الـ ACEI.",
+  "why_en": "ACE inhibitors or ARBs are used in stable angina only with congestive failure, systolic dysfunction or a low ejection fraction.",
+  "page": 34
+ },
+ {
+  "id": "med-infective-endocarditis-012",
+  "difficulty": "hard",
+  "q": "Which feature points to fungal endocarditis rather than bacterial endocarditis?",
+  "options": [
+   "Positive blood cultures growing viridans streptococci",
+   "A vegetation smaller than 2 mm on the aortic valve",
+   "Large vegetations that may obstruct the tricuspid valve, with negative cultures",
+   "A history of dental extraction"
+  ],
+  "answer": 2,
+  "why_ar": "الفطريات: culture-negative، وبتعمل big vegetations ممكن تسد الـ tricuspid valve، وبتتشك فيها لو الـ heart failure مقاومة للعلاج.",
+  "why_en": "Fungal endocarditis is culture-negative, produces big vegetations that may obstruct the tricuspid valve, and is suspected when heart failure resists treatment.",
+  "page": 12
+ },
+ {
+  "id": "med-rheumatic-fever-026",
+  "difficulty": "hard",
+  "q": "When are corticosteroids used in the treatment of acute rheumatic fever?",
+  "options": [
+   "For every patient with arthritis",
+   "For acute rheumatic carditis, at 1-2 mg/kg/day for 2 weeks then tapered quickly",
+   "For patients who cannot take penicillin",
+   "For chorea alone"
+  ],
+  "answer": 1,
+  "why_ar": "الكورتيزون لـ acute rheumatic carditis بجرعة 1-2 مجم/كجم/يوم لمدة أسبوعين مع تقليل سريع، وميثيل بريدنيزولون IV لو الحالة مهددة للحياة.",
+  "why_en": "Corticosteroids are for acute rheumatic carditis at 1-2 mg/kg/day for 2 weeks, tapered quickly; IV methylprednisolone is used in life-threatening carditis.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-006",
+  "difficulty": "medium",
+  "q": "Where are the subcutaneous nodules of rheumatic fever typically found?",
+  "options": [
+   "Behind the mastoid and the olecranon process",
+   "Along the anterior chest wall",
+   "In the popliteal fossa only",
+   "Over the shins and the sacrum"
+  ],
+  "answer": 0,
+  "why_ar": "الـ nodules subcutaneous وغير مؤلمة، وبتظهر خلف الـ mastoid وعند الـ olecranon.",
+  "why_en": "The nodules are subcutaneous and painless, behind the mastoid and the olecranon process.",
+  "page": 3
+ },
+ {
+  "id": "med-ischemic-heart-disease-037",
+  "difficulty": "medium",
+  "q": "How does the management of NSTEMI differ from STEMI?",
+  "options": [
+   "Thrombolytics are given earlier",
+   "Heparin is never used",
+   "No thrombolytics, routine heparin, with low molecular weight heparin preferred over unfractionated",
+   "Aspirin is avoided"
+  ],
+  "answer": 2,
+  "why_ar": "في الـ NSTEMI مفيش thrombolytics، والهيبارين بيتستخدم روتينياً، والـ LMWH أفضل من الـ unfractionated.",
+  "why_en": "NSTEMI uses no thrombolytics and routine heparin, with low molecular weight heparin preferred.",
+  "page": 33
+ },
+ {
+  "id": "med-infective-endocarditis-025",
+  "difficulty": "hard",
+  "q": "A child has a completely repaired congenital heart defect with prosthetic material. For how long after repair is prophylaxis needed?",
+  "options": [
+   "The first 6 months, allowing endothelium formation",
+   "For 6 weeks",
+   "No prophylaxis is needed at any time",
+   "For life"
+  ],
+  "answer": 0,
+  "why_ar": "الـ completely repaired CHD مع prosthetic materials محتاجة prophylaxis أول 6 شهور لحد ما الـ endothelium يتكوّن.",
+  "why_en": "Completely repaired congenital heart disease with prosthetic materials needs prophylaxis for the first 6 months, allowing endothelium formation.",
+  "page": 14
+ },
+ {
+  "id": "med-heart-failure-030",
+  "difficulty": "medium",
+  "q": "How does the book describe stage D heart failure?",
+  "options": [
+   "Refractory failure needing specialised interventions, with a 4-year mortality above 50%",
+   "Structural disease without symptoms",
+   "At risk of failure with a normal heart",
+   "Failure controlled by diet alone"
+  ],
+  "answer": 0,
+  "why_ar": "Stage D: فشل مقاوم محتاج تدخلات متخصصة (inotropes، VAD، زراعة، أو رعاية في نهاية الحياة)، والوفيات في 4 سنين أكثر من 50%.",
+  "why_en": "Stage D is refractory failure requiring specialised interventions, with 4-year mortality above 50%.",
+  "page": 22
+ },
+ {
+  "id": "med-ischemic-heart-disease-015",
+  "difficulty": "medium",
+  "q": "When is stress testing the right answer?",
+  "options": [
+   "When the case is not acute and the initial EKG and enzymes do not establish the diagnosis",
+   "When the patient is having pain right now",
+   "Only when troponin is raised",
+   "Immediately after a STEMI"
+  ],
+  "answer": 0,
+  "why_ar": "الـ stress test مكانه لما الحالة مش حادة والـ EKG والإنزيمات مش موضحين التشخيص.",
+  "why_en": "Stress testing is used when the case is not acute and initial EKG and enzyme tests do not establish the diagnosis.",
+  "page": 27
+ },
+ {
+  "id": "med-rheumatic-fever-002",
+  "difficulty": "easy",
+  "q": "Acute rheumatic fever occurs most commonly in which age group?",
+  "options": [
+   "Neonates in the first month of life",
+   "Adults over 40 years",
+   "Infants under 1 year",
+   "Preadolescent children aged 5-15 years"
+  ],
+  "answer": 3,
+  "why_ar": "أكثر شيوعاً في الأطفال قبل سن المراهقة من 5 لـ 15 سنة، ونادر جداً قبل 5 سنين أو بعد 15 سنة.",
+  "why_en": "It is a disease of the young, most common in preadolescent children aged 5-15 years.",
+  "page": 3
+ },
+ {
+  "id": "med-heart-failure-003",
+  "difficulty": "easy",
+  "q": "Systolic heart failure (HFrEF) is defined by an ejection fraction of:",
+  "options": [
+   "Less than 40%",
+   "More than 50%",
+   "Between 50% and 60%",
+   "Exactly 45%"
+  ],
+  "answer": 0,
+  "why_ar": "الـ systolic failure (HFrEF): البطين مش قادر ينقبض كويس، والـ EF أقل من 40%.",
+  "why_en": "Systolic failure (HFrEF) is the inability of the ventricle to contract normally, with EF below 40%.",
+  "page": 17
+ },
+ {
+  "id": "med-rheumatic-fever-015",
+  "difficulty": "hard",
+  "q": "How is a recurrent attack diagnosed in a patient who already has established rheumatic heart disease?",
+  "options": [
+   "One major plus one minor, without serology",
+   "Two minor manifestations plus recent evidence of a preceding streptococcal infection",
+   "Two major manifestations only",
+   "A raised ESR alone"
+  ],
+  "answer": 1,
+  "why_ar": "لو عنده rheumatic heart disease قديمة، التكرار بيتشخص بـ 2 minor + دليل على عدوى streptococcal سابقة.",
+  "why_en": "In established rheumatic heart disease a recurrence needs 2 minor manifestations plus recent evidence of a preceding GAS infection.",
+  "page": 5
+ },
+ {
+  "id": "med-ischemic-heart-disease-011",
+  "difficulty": "hard",
+  "q": "A patient has clear ischemic chest pain. The examiner offers a choice between an EKG and aspirin, nitrates, oxygen and morphine. What does the book say to choose?",
+  "options": [
+   "Treatment first",
+   "Angiography before anything else",
+   "Neither until troponin is back",
+   "The EKG first, always"
+  ],
+  "answer": 0,
+  "why_ar": "لو الألم واضح إنه إقفاري، ابدأ العلاج (أسبرين ونترات وأكسجين ومورفين) قبل ما تطلب الاختبارات.",
+  "why_en": "When the pain is clearly ischemic, treatment comes before the tests.",
+  "page": 26
+ },
+ {
+  "id": "med-infective-endocarditis-026",
+  "difficulty": "hard",
+  "q": "When do gastrointestinal and genitourinary procedures warrant antibiotic prophylaxis?",
+  "options": [
+   "Always, for every endoscopy",
+   "Only when there is active infection with enterococcus",
+   "Only in patients over 65 years",
+   "Never, under any circumstances"
+  ],
+  "answer": 1,
+  "why_ar": "إجراءات الـ GI والـ GU مش محتاجة prophylaxis إلا لو فيه عدوى نشطة بـ enterococcus.",
+  "why_en": "GI and GU procedures do not warrant prophylaxis unless active infection with enterococcus is present.",
+  "page": 14
+ },
+ {
+  "id": "med-rheumatic-fever-022",
+  "difficulty": "medium",
+  "q": "What is the dose of benzathine benzylpenicillin for primary prevention in an adult?",
+  "options": [
+   "1.2 million units as a single IM injection",
+   "600,000 units orally for 10 days",
+   "2 g intravenously once",
+   "250 mg twice daily for 10 days"
+  ],
+  "answer": 0,
+  "why_ar": "الـ benzathine benzylpenicillin بيتاخد جرعة واحدة IM 1.2 مليون وحدة، ونص الجرعة لو الوزن أقل من 30 كجم.",
+  "why_en": "It is given as a single IM injection of 1.2 million units, halved for patients under 30 kg.",
+  "page": 7
+ },
+ {
+  "id": "med-heart-failure-010",
+  "difficulty": "medium",
+  "q": "Which renal symptom is listed among the effects of low cardiac output?",
+  "options": [
+   "Oliguria with nocturnal enuresis",
+   "Polyuria with glycosuria",
+   "Hematuria with flank pain",
+   "Dysuria with urgency"
+  ],
+  "answer": 0,
+  "why_ar": "قلة النتاج بتقلل تدفق الدم للكلى، فتظهر oliguria مع nocturnal enuresis.",
+  "why_en": "Low cardiac output reduces renal perfusion, giving oliguria with nocturnal enuresis.",
+  "page": 18
+ },
+ {
+  "id": "med-heart-failure-026",
+  "difficulty": "hard",
+  "q": "Which drugs should be avoided in stage B heart failure?",
+  "options": [
+   "Non-dihydropyridine calcium channel blockers such as verapamil and diltiazem",
+   "ACE inhibitors",
+   "Beta blockers",
+   "Loop diuretics"
+  ],
+  "answer": 0,
+  "why_ar": "الكتاب بيقول نتجنب الـ non-dihydropyridine CCB زي verapamil و diltiazem في stage B.",
+  "why_en": "Non-dihydropyridine calcium channel blockers such as verapamil and diltiazem are to be avoided.",
+  "page": 22
+ },
+ {
+  "id": "med-infective-endocarditis-019",
+  "difficulty": "medium",
+  "q": "Microscopic hematuria and proteinuria in infective endocarditis indicate:",
+  "options": [
+   "A urinary tract infection",
+   "Renal involvement from emboli or immune complex deposition",
+   "Dehydration",
+   "Liver failure"
+  ],
+  "answer": 1,
+  "why_ar": "الدم والبروتين في البول بيعكسوا إصابة الكلى، وبتظهر كـ renal infarction في الصور.",
+  "why_en": "Hematuria and proteinuria reflect renal involvement, with renal infarction appearing among the manifestations.",
+  "page": 13
+ },
+ {
+  "id": "med-heart-failure-029",
+  "difficulty": "hard",
+  "q": "Which drugs are listed as giving a mortality benefit in systolic dysfunction?",
+  "options": [
+   "Amlodipine and isosorbide",
+   "ACE inhibitors or ARBs, beta blockers, spironolactone and hydralazine with nitrates",
+   "Ivabradine and digoxin alone",
+   "Digoxin and furosemide"
+  ],
+  "answer": 1,
+  "why_ar": "اللي بيقلل الوفيات في systolic dysfunction: ACEI/ARB، بيتا بلوكر، spironolactone، hydralazine/nitrates، والـ ICD.",
+  "why_en": "The mortality benefits come from ACE inhibitors or ARBs, beta blockers, spironolactone, hydralazine with nitrates, and an implantable defibrillator.",
+  "page": 23
+ },
+ {
+  "id": "med-heart-failure-011",
+  "difficulty": "hard",
+  "q": "Why does a patient with low cardiac output complain of abdominal pain after meals, distension and constipation?",
+  "options": [
+   "Reduced blood supply to the intestine",
+   "Gastrointestinal bleeding",
+   "Congestion of the liver with jaundice",
+   "Loss of bowel reflexes from neuropathy"
+  ],
+  "answer": 0,
+  "why_ar": "نقص النتاج بيقلل تروية الأمعاء، فيظهر ألم بطني بعد الأكل وانتفاخ وإمساك.",
+  "why_en": "Low cardiac output reduces intestinal perfusion, giving post-meal abdominal pain, distension and constipation.",
+  "page": 18
+ },
+ {
+  "id": "med-infective-endocarditis-022",
+  "difficulty": "hard",
+  "q": "Which combination makes infective endocarditis only possible rather than definitive?",
+  "options": [
+   "Two major criteria",
+   "Five minor criteria",
+   "One major plus three minor criteria",
+   "One major plus one minor criterion"
+  ],
+  "answer": 3,
+  "why_ar": "الـ possible: 1 major + 1 minor، أو 3 minor.",
+  "why_en": "Possible endocarditis is 1 major plus 1 minor, or 3 minor criteria.",
+  "page": 14
+ },
+ {
+  "id": "med-heart-failure-018",
+  "difficulty": "medium",
+  "q": "A patient in heart failure has a persistently slow pulse. Which three conditions should you look for?",
+  "options": [
+   "Anemia, pregnancy and fever",
+   "Hyperthyroidism, atrial fibrillation and sepsis",
+   "Aortic stenosis and hypertension",
+   "Hypothyroidism, complete heart block and digitalis use"
+  ],
+  "answer": 3,
+  "why_ar": "الـ heart failure مع bradycardia بيحصل في: hypothyroidism، CHB، والمرضى اللي بياخدوا digitalis.",
+  "why_en": "Heart failure with bradycardia is seen in hypothyroidism, complete heart block and patients on digitalis.",
+  "page": 20
+ },
+ {
+  "id": "med-ischemic-heart-disease-007",
+  "difficulty": "easy",
+  "q": "Which description fits ischemic chest pain?",
+  "options": [
+   "Pain that changes when the patient leans forward",
+   "Sharp pain that worsens on deep breathing",
+   "Dull substernal pain lasting 15-30 minutes on exertion, radiating to the jaw or left arm",
+   "Pain reproduced by pressing on the chest wall"
+  ],
+  "answer": 2,
+  "why_ar": "ألم الـ ischemia: dull، تحت القص، 15-30 دقيقة، مع المجهود، وبيمتد للفك أو الذراع الشمال.",
+  "why_en": "Ischemic pain is dull, substernal, lasts 15-30 minutes, occurs on exertion and radiates to the jaw or left arm.",
+  "page": 25
+ },
+ {
+  "id": "med-heart-failure-005",
+  "difficulty": "hard",
+  "q": "Which group of conditions is listed as causing diastolic heart failure?",
+  "options": [
+   "Hypertension, restrictive cardiomyopathy, constrictive pericarditis and pericardial tamponade",
+   "Valvular stenosis and pulmonary stenosis",
+   "Ischemic heart disease and dilated cardiomyopathy",
+   "Anemia and hyperthyroidism"
+  ],
+  "answer": 0,
+  "why_ar": "أسباب الـ diastolic failure: ارتفاع الضغط، restrictive cardiomyopathy، constrictive pericarditis، و pericardial tamponade.",
+  "why_en": "Diastolic failure is caused by hypertension, restrictive cardiomyopathy, constrictive pericarditis and pericardial tamponade.",
+  "page": 17
+ },
+ {
+  "id": "med-ischemic-heart-disease-024",
+  "difficulty": "hard",
+  "q": "How do clopidogrel, prasugrel and ticagrelor block platelets?",
+  "options": [
+   "They inhibit the glycoprotein IIb/IIIa receptor directly",
+   "They activate antithrombin",
+   "They block thromboxane synthesis",
+   "They inhibit ADP-induced activation of the P2Y12 receptor"
+  ],
+  "answer": 3,
+  "why_ar": "دول P2Y12 antagonists: بيمنعوا تنشيط الصفائح بالـ ADP.",
+  "why_en": "They are P2Y12 antagonists that block ADP-induced platelet activation.",
+  "page": 29
+ },
+ {
+  "id": "med-infective-endocarditis-031",
+  "difficulty": "hard",
+  "q": "When is a second intraoperative dose of prophylactic antibiotic given during cardiac valve surgery?",
+  "options": [
+   "If the operation lasts more than 4 hours, before skin closure",
+   "Only if the patient bleeds",
+   "Never, one dose is always enough",
+   "30 minutes after the first dose"
+  ],
+  "answer": 0,
+  "why_ar": "الجرعة الوقائية بتتاخد خلال 30 دقيقة قبل فتح الجلد، ولو العملية أطول من 4 ساعات بتتكرر قبل إغلاق الجلد.",
+  "why_en": "Prophylaxis is given within 30 minutes before skin incision, and a second dose is given intraoperatively if the operation exceeds 4 hours.",
+  "page": 15
+ },
+ {
+  "id": "med-infective-endocarditis-005",
+  "difficulty": "medium",
+  "q": "Which patients are listed as at risk of fungal endocarditis?",
+  "options": [
+   "Patients with rheumatic mitral stenosis",
+   "IV drug addicts and patients on prolonged antibiotics or parenteral nutrition through central catheters",
+   "Patients who had a urinary catheter for one day",
+   "Patients with untreated dental caries"
+  ],
+  "answer": 1,
+  "why_ar": "الفطريات بتيجي في مدمني المخدرات بالحقن، أو مع المضادات الحيوية لفترة طويلة، أو التغذية الوريدية عن طريق catheters مركزية.",
+  "why_en": "Fungal infections are listed in IV drug addicts, prolonged antibiotics, or parenteral nutrition through central vascular catheters.",
+  "page": 10
+ },
+ {
+  "id": "med-heart-failure-031",
+  "difficulty": "hard",
+  "q": "Which bedside findings indicate congestion and are used to estimate filling pressures?",
+  "options": [
+   "Claudication and muscle wasting",
+   "Raised JVP, hepatojugular reflux, hepatomegaly, ascites, rales and an S3 gallop",
+   "Cool extremities, narrow pulse pressure and hyponatremia",
+   "Pulsus alternans and altered mental state"
+  ],
+  "answer": 1,
+  "why_ar": "علامات الاحتباس (JVP عالي، hepatojugular reflux، كبد متضخم، ascites، rales، S3) بتستخدم لتقدير الـ PCWP و CVP.",
+  "why_en": "Raised JVP, hepatojugular reflux, hepatomegaly, ascites, rales and S3 gallop indicate congestion and estimate PCWP and CVP.",
+  "page": 19
+ },
+ {
+  "id": "med-ischemic-heart-disease-032",
+  "difficulty": "medium",
+  "q": "When should lidocaine or amiodarone be given after a myocardial infarction?",
+  "options": [
+   "For any supraventricular tachycardia",
+   "Routinely to every patient after infarction",
+   "Only for ventricular tachycardia or ventricular fibrillation, never to prevent arrhythmias",
+   "For sinus bradycardia"
+  ],
+  "answer": 2,
+  "why_ar": "الـ lidocaine/amiodarone للـ VT أو VF بس، وممنوع نستخدمهم وقائياً.",
+  "why_en": "They are given only for ventricular tachycardia or fibrillation, not to prevent arrhythmias.",
+  "page": 32
+ },
+ {
+  "id": "med-rheumatic-fever-024",
+  "difficulty": "hard",
+  "q": "What salicylate dose does the book give for the anti-inflammatory treatment of acute rheumatic fever?",
+  "options": [
+   "10-20 mg/kg/day for 6 weeks",
+   "300 mg once daily",
+   "80-100 mg/kg/day in 4 divided doses for 2 weeks, then 60-70 mg/kg/day",
+   "1-2 mg/kg/day in divided doses"
+  ],
+  "answer": 2,
+  "why_ar": "الساليسيلات بتبدأ 80-100 مجم/كجم/يوم على 4 جرعات لمدة أسبوعين، وبعدها 60-70 مجم/كجم/يوم لـ 2-4 أسابيع.",
+  "why_en": "Salicylates are given at 80-100 mg/kg/day in 4 divided doses for 2 weeks, then reduced to 60-70 mg/kg/day.",
+  "page": 7
+ },
+ {
+  "id": "med-ischemic-heart-disease-017",
+  "difficulty": "hard",
+  "q": "When is the EKG unreadable for ischemia, so that a stress echocardiogram or thallium study is preferred?",
+  "options": [
+   "When the resting pulse is above 60",
+   "When the patient is over 50 years old",
+   "With left bundle branch block, digoxin use, a pacemaker or left ventricular hypertrophy",
+   "When troponin is normal"
+  ],
+  "answer": 2,
+  "why_ar": "الـ EKG بيبقى غير مقروء للإقفار مع LBBB أو الديجوكسين أو pacemaker أو LVH أو أي خلل أساسي في ST.",
+  "why_en": "The EKG is unreadable for ischemia with left bundle branch block, digoxin use, a pacemaker, left ventricular hypertrophy or any baseline ST abnormality.",
+  "page": 27
+ },
+ {
+  "id": "med-rheumatic-fever-029",
+  "difficulty": "hard",
+  "q": "How long is secondary prophylaxis continued for a patient with mild mitral regurgitation after rheumatic fever?",
+  "options": [
+   "6 months after the attack",
+   "5 years after the last attack or until 18 years of age",
+   "10 years after the last attack or until 25 years of age, whichever is longer",
+   "Life-long in every case"
+  ],
+  "answer": 2,
+  "why_ar": "مريض عنده carditis خفيف (mitral regurgitation خفيف أو healed carditis): 10 سنين بعد آخر هجمة أو لحد 25 سنة، الأطول.",
+  "why_en": "With carditis (mild mitral regurgitation or healed carditis) prophylaxis continues 10 years after the last attack or until 25 years, whichever is longer.",
+  "page": 8
+ },
+ {
+  "id": "med-ischemic-heart-disease-041",
+  "difficulty": "hard",
+  "q": "Which finding is an indication for coronary artery bypass grafting?",
+  "options": [
+   "Chest pain that responds to nitrates",
+   "A normal stress test",
+   "A single vessel with 30% stenosis",
+   "Left main coronary artery stenosis of 50-70% or more"
+  ],
+  "answer": 3,
+  "why_ar": "دواعي الـ CABG: 3 أوعية بأكثر من 70%، أو left main بأكثر من 50-70%، أو وعاءين في مريض سكري، أو وعاءين/تلاتة مع EF منخفض.",
+  "why_en": "CABG is indicated for left main stenosis of 50-70% or more, three vessels over 70%, two vessels in a diabetic, or two to three vessels with a low EF.",
+  "page": 35
+ },
+ {
+  "id": "med-ischemic-heart-disease-030",
+  "difficulty": "medium",
+  "q": "When are calcium channel blockers such as verapamil and diltiazem the answer in chest pain?",
+  "options": [
+   "When the patient is hypotensive",
+   "In every patient after a myocardial infarction",
+   "In cardiogenic shock",
+   "With intolerance to beta blockers such as severe asthma, with cocaine-induced chest pain, or with coronary vasospasm"
+  ],
+  "answer": 3,
+  "why_ar": "الـ CCB مكانها: عدم تحمل البيتا بلوكر (ربو شديد)، ألم الصدر بالكوكايين، أو vasospasm/Prinzmetal.",
+  "why_en": "Calcium channel blockers are used for beta blocker intolerance such as severe asthma, cocaine-induced chest pain, and coronary vasospasm.",
+  "page": 31
+ },
+ {
+  "id": "med-heart-failure-001",
+  "difficulty": "medium",
+  "q": "In the book's classification, high cardiac output heart failure means that cardiac output is:",
+  "options": [
+   "Normal or increased in the face of increased needs",
+   "Low only during exercise",
+   "Always below 2 litres per minute",
+   "Low at rest and falls further with exertion"
+  ],
+  "answer": 0,
+  "why_ar": "الـ high cardiac output failure: النتاج طبيعي أو زايد في مواجهة احتياجات أعلى، زي الأنيميا والحمل والتسمم الدرقي.",
+  "why_en": "High output failure means output is normal or increased in the face of increased needs.",
+  "page": 17
+ },
+ {
+  "id": "med-infective-endocarditis-021",
+  "difficulty": "medium",
+  "q": "Which combination gives a definitive diagnosis of infective endocarditis by the modified Duke criteria?",
+  "options": [
+   "One major plus three minor criteria",
+   "Two minor criteria",
+   "One major plus one minor criterion",
+   "Three minor criteria"
+  ],
+  "answer": 0,
+  "why_ar": "الـ definitive: 2 major، أو 1 major + 3 minor، أو 5 minor.",
+  "why_en": "Definitive diagnosis is 2 major, or 1 major plus 3 minor, or 5 minor criteria.",
+  "page": 14
+ },
+ {
+  "id": "med-heart-failure-019",
+  "difficulty": "medium",
+  "q": "How does ACC/AHA stage B differ from stage A heart failure?",
+  "options": [
+   "Stage B has symptoms at rest",
+   "Stage B has structural heart disease but no symptoms or signs of failure",
+   "Stage B is end-stage disease",
+   "Stage B has no structural disease at all"
+  ],
+  "answer": 1,
+  "why_ar": "Stage A: معرض للخطر من غير مرض هيكلي ومن غير أعراض. Stage B: فيه مرض هيكلي لكن من غير أعراض أو علامات.",
+  "why_en": "Stage A is at risk with no structural disease and no symptoms; stage B has structural disease without symptoms or signs.",
+  "page": 20
+ },
+ {
+  "id": "med-ischemic-heart-disease-018",
+  "difficulty": "easy",
+  "q": "Sestamibi nuclear stress testing is preferred in which patients?",
+  "options": [
+   "Patients who cannot lie flat",
+   "Obese patients and women with large breasts",
+   "Patients with renal failure",
+   "Patients with asthma"
+  ],
+  "answer": 1,
+  "why_ar": "الـ sestamibi بيخترق الأنسجة أكتر، فبيستخدموه في السمنة والستات بأثداء كبيرة.",
+  "why_en": "Sestamibi penetrates tissue better, so it is used in obese patients and women with large breasts.",
+  "page": 28
+ },
+ {
+  "id": "med-heart-failure-004",
+  "difficulty": "medium",
+  "q": "Diastolic heart failure (HFpEF) is best described as:",
+  "options": [
+   "Failure of the right ventricle only",
+   "Inability of the ventricle to relax and fill normally, with EF above 50%",
+   "Failure caused by a high cardiac output",
+   "Inability of the ventricle to contract, with EF below 40%"
+  ],
+  "answer": 1,
+  "why_ar": "الـ diastolic failure (HFpEF): البطين مش قادر يرتخي ويتعمر بشكل طبيعي، والـ EF أعلى من 50%.",
+  "why_en": "Diastolic failure is the inability of the ventricle to relax and fill normally, with EF above 50%.",
+  "page": 17
+ },
+ {
+  "id": "med-infective-endocarditis-015",
+  "difficulty": "hard",
+  "q": "Why is transesophageal echocardiography preferred over transthoracic echocardiography in native valve endocarditis?",
+  "options": [
+   "It avoids the need for blood cultures",
+   "Its sensitivity is about 95% compared with 60-65% for the transthoracic route",
+   "It can be done without a trained operator",
+   "It is cheaper and quicker to arrange"
+  ],
+  "answer": 1,
+  "why_ar": "الـ TEE حساسيتها 95% في الـ native valve مقابل 60-65% للـ TTE.",
+  "why_en": "TEE has about 95% sensitivity in native valve endocarditis versus 60-65% for TTE.",
+  "page": 13
+ },
+ {
+  "id": "med-rheumatic-fever-010",
+  "difficulty": "medium",
+  "q": "Which set of findings is listed among the minor manifestations of rheumatic fever?",
+  "options": [
+   "Fever, arthralgia, and raised ESR and CRP",
+   "Erythema marginatum and a raised ASO titre",
+   "Fever, chorea, and a new heart murmur",
+   "Nodules and prolonged PR interval"
+  ],
+  "answer": 0,
+  "why_ar": "الـ minors: arthralgia، prolonged PR، fever، ARF/RHD سابق، وعلامات التهاب (WBC و ESR و CRP).",
+  "why_en": "Minor manifestations are arthralgia, prolonged PR interval, fever, previous ARF or rheumatic heart disease, and markers of inflammation.",
+  "page": 4
+ },
+ {
+  "id": "med-heart-failure-007",
+  "difficulty": "medium",
+  "q": "A patient has ascites, hepatomegaly, nausea and anorexia. Which side of the heart is failing?",
+  "options": [
+   "The right side",
+   "The left side",
+   "Both sides are unaffected",
+   "The left side only, with systemic congestion"
+  ],
+  "answer": 0,
+  "why_ar": "الـ right-sided: تورم، ascites، تضخم الكبد، غثيان وفقدان شهية.",
+  "why_en": "Right-sided failure is listed with edema, ascites, hepatomegaly, nausea and anorexia.",
+  "page": 17
+ },
+ {
+  "id": "med-infective-endocarditis-016",
+  "difficulty": "hard",
+  "q": "Transthoracic echocardiography is least reliable in which situation?",
+  "options": [
+   "Aortic root abscess",
+   "Native valve endocarditis",
+   "Tricuspid vegetations in a drug user",
+   "Prosthetic valve endocarditis, where its sensitivity is about 25%"
+  ],
+  "answer": 3,
+  "why_ar": "الـ TTE حساسيته بتنزل لـ 25% في الـ prosthetic valve endocarditis، والـ TEE بتوصل 90%.",
+  "why_en": "TTE sensitivity falls to about 25% in prosthetic valve endocarditis, where TEE reaches about 90%.",
+  "page": 13
+ },
+ {
+  "id": "med-ischemic-heart-disease-034",
+  "difficulty": "hard",
+  "q": "A patient becomes hypotensive after an inferior myocardial infarction and the EKG shows changes in the right-sided leads. What is the treatment?",
+  "options": [
+   "Fluid loading",
+   "Urgent pericardiocentesis",
+   "Nitrates",
+   "Diuretics"
+  ],
+  "answer": 0,
+  "why_ar": "الـ right ventricular infarction بيتعالج بالـ fluid loading، مش بالمدرات أو النترات اللي هتزود الهبوط.",
+  "why_en": "Right ventricular infarction is treated with fluid loading.",
+  "page": 32
+ },
+ {
+  "id": "med-rheumatic-fever-008",
+  "difficulty": "medium",
+  "q": "Sydenham chorea in rheumatic fever is characterised by:",
+  "options": [
+   "Symmetrical weakness of the legs",
+   "Loss of vibration sense in the feet",
+   "Fixed dilated pupils with ptosis",
+   "Abnormal movements of the hands, typically in females"
+  ],
+  "answer": 3,
+  "why_ar": "الـ Sydenham chorea هي حركات لا إرادية غير طبيعية في الأيدي، وبتشيع في الإناث.",
+  "why_en": "It is described as abnormal movements of the hands, occurring in females.",
+  "page": 3
+ },
+ {
+  "id": "med-ischemic-heart-disease-035",
+  "difficulty": "hard",
+  "q": "Which finding confirms a septal rupture after myocardial infarction?",
+  "options": [
+   "A raised troponin only",
+   "ST elevation in the right-sided leads",
+   "A step down in saturation from the right ventricle to the pulmonary artery",
+   "A step up in oxygen saturation from the right atrium to the right ventricle"
+  ],
+  "answer": 3,
+  "why_ar": "في انفجار الحاجز بيحصل shunt من الشمال لليمين، فالـ saturation بيطلع من الأذين الأيمن للبطين الأيمن.",
+  "why_en": "A left-to-right shunt raises oxygen saturation from the right atrium to the right ventricle.",
+  "page": 33
+ },
+ {
+  "id": "med-infective-endocarditis-009",
+  "difficulty": "medium",
+  "q": "Which finding is classified among the vascular phenomena of endocarditis?",
+  "options": [
+   "Splenomegaly",
+   "Janeway lesions",
+   "Osler nodes",
+   "Roth spots"
+  ],
+  "answer": 1,
+  "why_ar": "الـ vascular findings: Janeway lesions، septic pulmonary infarcts، arterial emboli، mycotic aneurysm، conjunctival hemorrhage.",
+  "why_en": "Vascular findings include Janeway lesions, septic pulmonary infarcts, arterial emboli, mycotic aneurysm and conjunctival hemorrhage.",
+  "page": 11
+ },
+ {
+  "id": "med-ischemic-heart-disease-014",
+  "difficulty": "hard",
+  "q": "Which cardiac marker rises first after the onset of chest pain?",
+  "options": [
+   "Troponin",
+   "CK-MB",
+   "Myoglobin",
+   "LDH"
+  ],
+  "answer": 2,
+  "why_ar": "الـ myoglobin بيرتفع من 1-4 ساعات، فهو الأول في الظهور.",
+  "why_en": "Myoglobin rises as early as 1-4 hours after the start of chest pain.",
+  "page": 27
+ },
+ {
+  "id": "med-ischemic-heart-disease-042",
+  "difficulty": "medium",
+  "q": "What is ranolazine used for in angina?",
+  "options": [
+   "It replaces aspirin after infarction",
+   "It is an anti-angina drug added when other medication does not control the pain",
+   "It is used instead of a beta blocker in asthma",
+   "It lowers cholesterol"
+  ],
+  "answer": 1,
+  "why_ar": "الـ ranolazine مضاد للذبحة بيتضاف لو الأدوية التانية مش مسيطرة على الألم.",
+  "why_en": "Ranolazine is an anti-angina drug added when other medication does not control the pain.",
+  "page": 35
+ },
+ {
+  "id": "med-infective-endocarditis-027",
+  "difficulty": "medium",
+  "q": "Which regimen is used for dental prophylaxis in a patient who can take oral medication?",
+  "options": [
+   "Ampicillin 2 g intravenously 30 minutes before",
+   "Amoxicillin 500 mg after the procedure",
+   "Clindamycin 600 mg for 5 days",
+   "Amoxicillin 2 g one hour before the procedure"
+  ],
+  "answer": 3,
+  "why_ar": "أموكسيسيلين 2 جم فموياً قبل الإجراء بساعة (50 مجم/كجم للأطفال).",
+  "why_en": "Amoxicillin 2 g orally one hour preoperatively, or 50 mg/kg in children.",
+  "page": 15
+ },
+ {
+  "id": "med-heart-failure-016",
+  "difficulty": "hard",
+  "q": "A patient is congested and has cold extremities with a low cardiac index. Which bedside profile is this and what does it need?",
+  "options": [
+   "Dry and warm, needing outpatient treatment",
+   "Wet and warm, needing diuresis only",
+   "Dry and cold, needing inotropes only",
+   "Wet and cold, needing diuretics plus inotropes and/or vasodilators in a coronary care unit"
+  ],
+  "answer": 3,
+  "why_ar": "الـ wet/cold محتاج diuretics + inotropes و/أو vasodilators في الـ CCU.",
+  "why_en": "The wet and cold profile needs diuretics plus inotropes and/or vasodilators in the CCU.",
+  "page": 19
+ },
+ {
+  "id": "med-infective-endocarditis-024",
+  "difficulty": "medium",
+  "q": "Which cardiac condition needs antibiotic prophylaxis before a dental procedure?",
+  "options": [
+   "A permanent pacemaker",
+   "A history of rheumatic fever without valve damage",
+   "A previously treated episode of infective endocarditis",
+   "Mitral valve prolapse without regurgitation"
+  ],
+  "answer": 2,
+  "why_ar": "الـ prophylaxis للمرضى اللي عندهم prosthetic valves، أو IE سابقة، أو أنواع معينة من الـ CHD، أو زراعة قلب مع عيب صمام.",
+  "why_en": "Prophylaxis covers prosthetic valves, previous infective endocarditis, certain congenital heart disease, and cardiac transplantation with a valvular defect.",
+  "page": 14
  },
  {
   "id": "med-heart-failure-023",
@@ -346,18 +1306,348 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 21
  },
  {
-  "id": "med-heart-failure-024",
+  "id": "med-ischemic-heart-disease-008",
   "difficulty": "medium",
-  "q": "Which drug class is recommended for all patients in stage B heart failure?",
+  "q": "An S3 gallop is produced by:",
   "options": [
-   "ACE inhibitors or ARBs",
-   "Digoxin",
-   "Calcium channel blockers",
-   "Loop diuretics"
+   "Atrial systole into a stiff ventricle",
+   "Closure of the aortic valve",
+   "Regurgitation through a stenotic mitral valve",
+   "Rapid ventricular filling during diastole into a dilated left ventricle"
+  ],
+  "answer": 3,
+  "why_ar": "الـ S3 بيحصل من الامتلاء السريع للبطين في الـ diastole، وبيشير لـ dilated left ventricle.",
+  "why_en": "S3 comes from rapid ventricular filling during diastole and indicates a dilated left ventricle.",
+  "page": 25
+ },
+ {
+  "id": "med-heart-failure-006",
+  "difficulty": "medium",
+  "q": "Which set of features belongs to left-sided heart failure in the book's classification?",
+  "options": [
+   "Edema, ascites, hepatomegaly and anorexia",
+   "Dyspnea, poor exercise tolerance, orthopnea, paroxysmal nocturnal dyspnea, wheeze and nocturnal cough",
+   "Nausea, anorexia and raised JVP only",
+   "Claudication and cold extremities only"
+  ],
+  "answer": 1,
+  "why_ar": "الـ left-sided: dyspnea، ضعف تحمل المجهود، orthopnea، PND، wheeze، وكحة ليلية ممكن معاها بلغم رغوي وردي.",
+  "why_en": "Left-sided failure gives dyspnea, poor exercise tolerance, orthopnea, PND, wheeze and nocturnal cough, sometimes with pink frothy sputum.",
+  "page": 17
+ },
+ {
+  "id": "med-ischemic-heart-disease-012",
+  "difficulty": "medium",
+  "q": "Which test is best for detecting a reinfarction a few days after the first myocardial infarction?",
+  "options": [
+   "Myoglobin",
+   "Stress testing",
+   "Troponin",
+   "CK-MB"
+  ],
+  "answer": 3,
+  "why_ar": "الـ CK-MB بيفضل مرتفع 1-2 يوم بس، فالـ troponin اللي بيفضل أسبوعين مش هيفرق بين القديم والجديد.",
+  "why_en": "CK-MB stays elevated only 1-2 days, so it can detect a new infarct while troponin is still raised from the first one.",
+  "page": 26
+ },
+ {
+  "id": "med-rheumatic-fever-016",
+  "difficulty": "hard",
+  "q": "A child presents with chorea only, and serology for antecedent streptococcal infection is negative. Which antibody is most likely to be positive?",
+  "options": [
+   "Antistreptokinase",
+   "ASO",
+   "Anti-DNase B",
+   "Anti-hyaluronidase"
+  ],
+  "answer": 2,
+  "why_ar": "الـ anti-DNase B هو الأطول بقاءً، فبيبقى إيجابي في حالات الـ chorea اللي بتيجي متأخرة.",
+  "why_en": "Anti-DNase B is the longest lasting antibody, so it is the one most likely positive in chorea.",
+  "page": 5
+ },
+ {
+  "id": "med-heart-failure-020",
+  "difficulty": "easy",
+  "q": "What is the main use of plasma BNP in the emergency department?",
+  "options": [
+   "Distinguishing cardiac from noncardiac causes of dyspnea",
+   "Diagnosing pulmonary embolism",
+   "Confirming a myocardial infarction",
+   "Measuring the ejection fraction"
   ],
   "answer": 0,
-  "why_ar": "في stage B: ACEI أو ARB لكل المرضى، وبيتا بلوكر لكل مريض عنده تاريخ MI أو EF منخفض.",
-  "why_en": "Stage B recommends ACE inhibitors or ARBs for all patients.",
+  "why_ar": "الـ BNP بيفرق بين ضيق النفس القلبي وغير القلبي في الطوارئ، ومستوياته العالية بتتوقع نتائج أسوأ في الـ ACS.",
+  "why_en": "BNP distinguishes cardiac from noncardiac dyspnea in the emergency department.",
+  "page": 21
+ },
+ {
+  "id": "med-ischemic-heart-disease-022",
+  "difficulty": "medium",
+  "q": "By how much does aspirin alone reduce mortality in acute myocardial infarction?",
+  "options": [
+   "25%",
+   "75%",
+   "50%",
+   "5%"
+  ],
+  "answer": 0,
+  "why_ar": "الأسبرين لوحده بيقلل الوفيات 25% في الـ AMI، و50% في الـ unstable angina.",
+  "why_en": "Aspirin alone reduces mortality by 25% in acute myocardial infarction.",
+  "page": 29
+ },
+ {
+  "id": "med-ischemic-heart-disease-010",
+  "difficulty": "easy",
+  "q": "What is always the best initial diagnostic test for ischemic-type chest pain?",
+  "options": [
+   "Troponin",
+   "An EKG",
+   "Coronary angiography",
+   "Stress testing"
+  ],
+  "answer": 1,
+  "why_ar": "الـ EKG هو أفضل اختبار أولي لألم الصدر الإقفاري.",
+  "why_en": "An EKG is always the best initial diagnostic test for ischemic-type pain.",
+  "page": 26
+ },
+ {
+  "id": "med-infective-endocarditis-002",
+  "difficulty": "easy",
+  "q": "Endocarditis involving a replaced valve is called:",
+  "options": [
+   "Prosthetic valve endocarditis",
+   "Rheumatic endocarditis",
+   "Culture-negative endocarditis",
+   "Native valve endocarditis"
+  ],
+  "answer": 0,
+  "why_ar": "الكتاب بيقسمها لـ prosthetic valve endocarditis (PVE) و native valve endocarditis (NVE).",
+  "why_en": "The book divides it into prosthetic valve endocarditis (PVE) and native valve endocarditis (NVE).",
+  "page": 10
+ },
+ {
+  "id": "med-infective-endocarditis-030",
+  "difficulty": "easy",
+  "q": "How long is antibiotic treatment continued in infective endocarditis?",
+  "options": [
+   "5 days",
+   "4 to 6 weeks",
+   "3 months",
+   "10 days"
+  ],
+  "answer": 1,
+  "why_ar": "مدة العلاج بالمضادات الحيوية من 4 لـ 6 أسابيع.",
+  "why_en": "Treatment is given for 4-6 weeks.",
+  "page": 15
+ },
+ {
+  "id": "med-ischemic-heart-disease-039",
+  "difficulty": "medium",
+  "q": "Which two drugs are routinely indicated in chronic stable angina because they lower mortality?",
+  "options": [
+   "Digoxin and furosemide",
+   "Aspirin and metoprolol",
+   "Diltiazem and ranolazine",
+   "Nitrates and morphine"
+  ],
+  "answer": 1,
+  "why_ar": "في الـ chronic angina: أسبرين و metoprolol بيفيدوا الوفيات، أما النترات فللألم بس.",
+  "why_en": "Aspirin and metoprolol are routinely indicated for their mortality benefit; nitrates only relieve pain.",
+  "page": 34
+ },
+ {
+  "id": "med-heart-failure-015",
+  "difficulty": "medium",
+  "q": "How is pulse pressure calculated?",
+  "options": [
+   "Diastolic pressure divided by systolic pressure",
+   "Systolic pressure minus diastolic pressure",
+   "Mean arterial pressure minus systolic pressure",
+   "Systolic pressure plus diastolic pressure"
+  ],
+  "answer": 1,
+  "why_ar": "الـ pulse pressure = systolic − diastolic.",
+  "why_en": "Pulse pressure is systolic pressure minus diastolic pressure.",
+  "page": 19
+ },
+ {
+  "id": "med-rheumatic-fever-023",
+  "difficulty": "medium",
+  "q": "A patient cannot have an injection. Which oral regimen does the book give for primary prevention?",
+  "options": [
+   "Amoxicillin 500 mg once only",
+   "Erythromycin 250 mg twice daily for 3 days",
+   "Phenoxymethylpenicillin (penicillin VK) 250-500 mg twice daily for 10 days",
+   "Sulfadiazine 1 g daily for 6 weeks"
+  ],
+  "answer": 2,
+  "why_ar": "البديل الفموي هو penicillin VK بجرعة 250-500 مجم مرتين يومياً لمدة 10 أيام.",
+  "why_en": "The oral option listed is phenoxymethylpenicillin (penicillin VK) 250-500 mg twice daily for 10 days.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-007",
+  "difficulty": "easy",
+  "q": "Erythema marginatum is described as:",
+  "options": [
+   "A vesicular rash on the palms and soles",
+   "Rapidly enlarging macules on the trunk",
+   "A petechial rash over both ankles",
+   "Painful ulcers inside the mouth"
+  ],
+  "answer": 1,
+  "why_ar": "الـ erythema marginatum هي macules على الـ trunk وبتكبر بسرعة.",
+  "why_en": "It is described as rapidly enlarging macules on the trunk.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-028",
+  "difficulty": "easy",
+  "q": "Which regimen is used for secondary prevention of rheumatic fever?",
+  "options": [
+   "Benzathine benzylpenicillin once only",
+   "Penicillin V for 10 days only",
+   "Benzathine benzylpenicillin IM every 3-4 weeks",
+   "No prophylaxis is needed after the first attack"
+  ],
+  "answer": 2,
+  "why_ar": "الوقاية الثانوية لمنع rheumatic heart disease: بنزاثين بنزيل بنسلين IM كل 3-4 أسابيع.",
+  "why_en": "Secondary prevention uses benzathine benzylpenicillin as a single IM injection every 3-4 weeks.",
+  "page": 8
+ },
+ {
+  "id": "med-rheumatic-fever-001",
+  "difficulty": "easy",
+  "q": "Acute rheumatic fever is a delayed reaction to infection with which organism?",
+  "options": [
+   "Group B streptococci",
+   "Group A beta-hemolytic streptococci",
+   "Staphylococcus aureus",
+   "Streptococcus pneumoniae"
+  ],
+  "answer": 1,
+  "why_ar": "الكتاب بيقول إن الحمى الروماتيزمية رد فعل مناعي متأخر لعدوى group A beta-hemolytic streptococci.",
+  "why_en": "The book defines it as a delayed reaction to infection by group A beta-hemolytic streptococci.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-021",
+  "difficulty": "medium",
+  "q": "Primary prevention of rheumatic fever must be started within what period of the streptococcal infection?",
+  "options": [
+   "9 days",
+   "6 weeks",
+   "3 months",
+   "24 hours"
+  ],
+  "answer": 0,
+  "why_ar": "الـ primary prevention لازم تبدأ في خلال 9 أيام من عدوى الـ group A streptococcus.",
+  "why_en": "Primary prevention is given within 9 days of group A streptococcal infection.",
+  "page": 7
+ },
+ {
+  "id": "med-ischemic-heart-disease-038",
+  "difficulty": "medium",
+  "q": "Heparin works by:",
+  "options": [
+   "Potentiating antithrombin, which inhibits almost every step of the clotting cascade",
+   "Directly breaking down fibrin",
+   "Inhibiting vitamin K",
+   "Blocking platelet ADP receptors"
+  ],
+  "answer": 0,
+  "why_ar": "الهيبارين بيقوّي الـ antithrombin اللي بيثبط خطوات التخثر كلها، وبيعمن تكوّن جلطات جديدة بس.",
+  "why_en": "Heparin potentiates antithrombin, which inhibits almost every step of the clotting cascade.",
+  "page": 34
+ },
+ {
+  "id": "med-ischemic-heart-disease-025",
+  "difficulty": "hard",
+  "q": "In STEMI, angioplasty must be performed within how long of arrival at the emergency department?",
+  "options": [
+   "90 minutes",
+   "6 hours",
+   "24 hours",
+   "12 hours"
+  ],
+  "answer": 0,
+  "why_ar": "الـ PCI لازم يتعمل في خلال 90 دقيقة من وصول المريض للطوارئ، وإلا نروح للـ thrombolytics.",
+  "why_en": "PCI must be performed within 90 minutes of arrival in the emergency department; otherwise thrombolytics are given.",
+  "page": 29
+ },
+ {
+  "id": "med-ischemic-heart-disease-003",
+  "difficulty": "medium",
+  "q": "Which factor does the book say is NOT a clear risk factor for coronary artery disease?",
+  "options": [
+   "Tobacco use",
+   "Obesity",
+   "Diabetes mellitus",
+   "Emotional stress"
+  ],
+  "answer": 3,
+  "why_ar": "الكتاب بيقول إن الضغط النفسي مش risk factor واضح لأنه مش ممكن قياسه بدقة.",
+  "why_en": "Emotional stress is not a clear risk factor because it cannot be measured precisely.",
+  "page": 24
+ },
+ {
+  "id": "med-infective-endocarditis-020",
+  "difficulty": "medium",
+  "q": "Which of the following is a major criterion in the modified Duke criteria?",
+  "options": [
+   "A history of dental procedures",
+   "Persistent bacteremia with a typical organism",
+   "Splenomegaly",
+   "Fever above 38 degrees Celsius"
+  ],
+  "answer": 1,
+  "why_ar": "الـ major criteria: organism نمطي، persistent bacteremia، serology لـ Coxiella، ونتائج echo إيجابية.",
+  "why_en": "Major criteria are a typical organism, persistent bacteremia, positive Coxiella serology, and positive echocardiographic findings.",
+  "page": 14
+ },
+ {
+  "id": "med-heart-failure-012",
+  "difficulty": "medium",
+  "q": "A patient with left-sided heart failure coughs up pink frothy sputum. This indicates:",
+  "options": [
+   "Pulmonary venous congestion",
+   "A chest infection only",
+   "A pulmonary embolus",
+   "Systemic venous congestion"
+  ],
+  "answer": 0,
+  "why_ar": "البلغم الرغوي الوردي من علامات pulmonary venous congestion، ومعاه dyspnea و orthopnea و basal crackles.",
+  "why_en": "Pink frothy sputum belongs to pulmonary venous congestion, along with dyspnea, orthopnea and basal crackles.",
+  "page": 18
+ },
+ {
+  "id": "med-ischemic-heart-disease-001",
+  "difficulty": "easy",
+  "q": "How does the book rank coronary artery disease among the causes of death?",
+  "options": [
+   "The most common cause of death, killing 10 times more women than breast cancer",
+   "A disease that affects only men over 60",
+   "The second cause of death after trauma",
+   "A rare cause of death in developing countries"
+  ],
+  "answer": 0,
+  "why_ar": "الكتاب بيقول إن CAD هي أكثر أسباب الوفاة شيوعاً، وبتقتل ستات 10 أضعاف سرطان الثدي.",
+  "why_en": "CAD is the most common cause of death and kills 10 times more women than breast cancer.",
+  "page": 24
+ },
+ {
+  "id": "med-heart-failure-028",
+  "difficulty": "easy",
+  "q": "What is added to the stage A measures once a patient reaches stage C?",
+  "options": [
+   "Antibiotic prophylaxis",
+   "Calcium channel blockers",
+   "Diuretics and sodium restriction",
+   "Only a statin"
+  ],
+  "answer": 2,
+  "why_ar": "في stage C بنضيف مدرات البول وتقليل الصوديوم، ولو الـ EF منخفض: ACEI/ARB/ARNI و بيتا بلوكر و aldosterone antagonist وغيرها.",
+  "why_en": "Stage C adds diuretics and sodium restriction to the stage A measures.",
   "page": 22
  },
  {
@@ -376,94 +1666,34 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 22
  },
  {
-  "id": "med-heart-failure-026",
-  "difficulty": "hard",
-  "q": "Which drugs should be avoided in stage B heart failure?",
+  "id": "med-heart-failure-008",
+  "difficulty": "medium",
+  "q": "When should cardiomyopathy be suspected as the cause of heart failure?",
   "options": [
-   "Non-dihydropyridine calcium channel blockers such as verapamil and diltiazem",
-   "ACE inhibitors",
-   "Beta blockers",
-   "Loop diuretics"
+   "When it follows a myocardial infarction",
+   "When it occurs without any obvious cause",
+   "When there is a loud murmur",
+   "Only in patients older than 70 years"
   ],
-  "answer": 0,
-  "why_ar": "الكتاب بيقول نتجنب الـ non-dihydropyridine CCB زي verapamil و diltiazem في stage B.",
-  "why_en": "Non-dihydropyridine calcium channel blockers such as verapamil and diltiazem are to be avoided.",
-  "page": 22
+  "answer": 1,
+  "why_ar": "الكتاب بيقول: اشك في cardiomyopathy لو حصلت من غير سبب واضح.",
+  "why_en": "The book notes you should suspect cardiomyopathy when it occurs without any obvious cause.",
+  "page": 17
  },
  {
-  "id": "med-heart-failure-027",
-  "difficulty": "hard",
-  "q": "When does the book recommend an implantable cardioverter defibrillator in stage B?",
+  "id": "med-heart-failure-013",
+  "difficulty": "medium",
+  "q": "How does the book describe the bilateral pitting edema of systemic venous congestion?",
   "options": [
-   "Every patient with an EF below 50%",
-   "Patients with atrial fibrillation and a normal EF",
-   "Patients with symptomatic failure at rest",
-   "Asymptomatic ischemic cardiomyopathy after a recent MI more than 40 days old, with EF of 30% or less and life expectancy over 1 year"
+   "It affects the face and is worse in the morning",
+   "It affects the upper limbs only",
+   "It is non-pitting and confined to the sacrum",
+   "It affects the lower limbs and is less in the morning"
   ],
   "answer": 3,
-  "why_ar": "الـ ICD في stage B: cardiomyopathy إقفارية بدون أعراض، بعد MI بأكثر من 40 يوم، EF ≤30%، ومتوقع عمر أكثر من سنة.",
-  "why_en": "An ICD is advised in asymptomatic ischemic cardiomyopathy with a recent MI older than 40 days, EF of 30% or less, and life expectancy over 1 year.",
-  "page": 22
- },
- {
-  "id": "med-heart-failure-028",
-  "difficulty": "easy",
-  "q": "What is added to the stage A measures once a patient reaches stage C?",
-  "options": [
-   "Antibiotic prophylaxis",
-   "Calcium channel blockers",
-   "Diuretics and sodium restriction",
-   "Only a statin"
-  ],
-  "answer": 2,
-  "why_ar": "في stage C بنضيف مدرات البول وتقليل الصوديوم، ولو الـ EF منخفض: ACEI/ARB/ARNI و بيتا بلوكر و aldosterone antagonist وغيرها.",
-  "why_en": "Stage C adds diuretics and sodium restriction to the stage A measures.",
-  "page": 22
- },
- {
-  "id": "med-heart-failure-029",
-  "difficulty": "hard",
-  "q": "Which drugs are listed as giving a mortality benefit in systolic dysfunction?",
-  "options": [
-   "Amlodipine and isosorbide",
-   "ACE inhibitors or ARBs, beta blockers, spironolactone and hydralazine with nitrates",
-   "Ivabradine and digoxin alone",
-   "Digoxin and furosemide"
-  ],
-  "answer": 1,
-  "why_ar": "اللي بيقلل الوفيات في systolic dysfunction: ACEI/ARB، بيتا بلوكر، spironolactone، hydralazine/nitrates، والـ ICD.",
-  "why_en": "The mortality benefits come from ACE inhibitors or ARBs, beta blockers, spironolactone, hydralazine with nitrates, and an implantable defibrillator.",
-  "page": 23
- },
- {
-  "id": "med-heart-failure-030",
-  "difficulty": "medium",
-  "q": "How does the book describe stage D heart failure?",
-  "options": [
-   "Refractory failure needing specialised interventions, with a 4-year mortality above 50%",
-   "Structural disease without symptoms",
-   "At risk of failure with a normal heart",
-   "Failure controlled by diet alone"
-  ],
-  "answer": 0,
-  "why_ar": "Stage D: فشل مقاوم محتاج تدخلات متخصصة (inotropes، VAD، زراعة، أو رعاية في نهاية الحياة)، والوفيات في 4 سنين أكثر من 50%.",
-  "why_en": "Stage D is refractory failure requiring specialised interventions, with 4-year mortality above 50%.",
-  "page": 22
- },
- {
-  "id": "med-heart-failure-031",
-  "difficulty": "hard",
-  "q": "Which bedside findings indicate congestion and are used to estimate filling pressures?",
-  "options": [
-   "Claudication and muscle wasting",
-   "Raised JVP, hepatojugular reflux, hepatomegaly, ascites, rales and an S3 gallop",
-   "Cool extremities, narrow pulse pressure and hyponatremia",
-   "Pulsus alternans and altered mental state"
-  ],
-  "answer": 1,
-  "why_ar": "علامات الاحتباس (JVP عالي، hepatojugular reflux، كبد متضخم، ascites، rales، S3) بتستخدم لتقدير الـ PCWP و CVP.",
-  "why_en": "Raised JVP, hepatojugular reflux, hepatomegaly, ascites, rales and S3 gallop indicate congestion and estimate PCWP and CVP.",
-  "page": 19
+  "why_ar": "الـ bilateral pitting edema في الأطراف السفلية وبيقل الصبح.",
+  "why_en": "The edema is bilateral and pitting in the lower limbs and is less in the morning.",
+  "page": 18
  },
  {
   "id": "med-infective-endocarditis-001",
@@ -481,874 +1711,19 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 10
  },
  {
-  "id": "med-infective-endocarditis-002",
-  "difficulty": "easy",
-  "q": "Endocarditis involving a replaced valve is called:",
+  "id": "med-heart-failure-014",
+  "difficulty": "hard",
+  "q": "In the bedside assessment of hemodynamic profile, a narrow pulse pressure is defined as:",
   "options": [
-   "Prosthetic valve endocarditis",
-   "Rheumatic endocarditis",
-   "Culture-negative endocarditis",
-   "Native valve endocarditis"
+   "Less than 25% of the systolic pressure",
+   "Less than 50% of the diastolic pressure",
+   "A systolic pressure below 100 mmHg",
+   "More than 40 mmHg"
   ],
   "answer": 0,
-  "why_ar": "الكتاب بيقسمها لـ prosthetic valve endocarditis (PVE) و native valve endocarditis (NVE).",
-  "why_en": "The book divides it into prosthetic valve endocarditis (PVE) and native valve endocarditis (NVE).",
-  "page": 10
- },
- {
-  "id": "med-infective-endocarditis-003",
-  "difficulty": "easy",
-  "q": "Which organism is named as the commonest cause of infective endocarditis?",
-  "options": [
-   "Staphylococcus aureus",
-   "Streptococcal viridans",
-   "Candida species",
-   "Streptococcal faecalis"
-  ],
-  "answer": 1,
-  "why_ar": "الـ streptococcal viridans هو الـ commonest organism، أما Staph aureus فهو الأشد ضراوة (most virulent).",
-  "why_en": "Streptococcal viridans is marked as the commonest organism, while Staph aureus is the most virulent form.",
-  "page": 10
- },
- {
-  "id": "med-infective-endocarditis-004",
-  "difficulty": "medium",
-  "q": "Which organism does the book describe as the most virulent cause of infective endocarditis?",
-  "options": [
-   "Q fever",
-   "Streptococcal viridans",
-   "Streptococcal faecalis",
-   "Staphylococcus aureus"
-  ],
-  "answer": 3,
-  "why_ar": "الـ Staph aureus هو الـ most virulent form.",
-  "why_en": "Staph aureus is described as the most virulent form.",
-  "page": 10
- },
- {
-  "id": "med-infective-endocarditis-005",
-  "difficulty": "medium",
-  "q": "Which patients are listed as at risk of fungal endocarditis?",
-  "options": [
-   "Patients with rheumatic mitral stenosis",
-   "IV drug addicts and patients on prolonged antibiotics or parenteral nutrition through central catheters",
-   "Patients who had a urinary catheter for one day",
-   "Patients with untreated dental caries"
-  ],
-  "answer": 1,
-  "why_ar": "الفطريات بتيجي في مدمني المخدرات بالحقن، أو مع المضادات الحيوية لفترة طويلة، أو التغذية الوريدية عن طريق catheters مركزية.",
-  "why_en": "Fungal infections are listed in IV drug addicts, prolonged antibiotics, or parenteral nutrition through central vascular catheters.",
-  "page": 10
- },
- {
-  "id": "med-infective-endocarditis-006",
-  "difficulty": "medium",
-  "q": "Gram-negative organisms cause endocarditis most often in which situation?",
-  "options": [
-   "After urinary procedures",
-   "After dental extraction",
-   "In patients with a prosthetic valve only",
-   "In untreated rheumatic fever"
-  ],
-  "answer": 0,
-  "why_ar": "الـ Gm-negative organisms بتيجي بعد إجراءات على المسالك البولية.",
-  "why_en": "Gram-negative organisms are listed after urinary procedures.",
-  "page": 10
- },
- {
-  "id": "med-infective-endocarditis-007",
-  "difficulty": "hard",
-  "q": "Which organism is given as an example of a rickettsial cause of endocarditis?",
-  "options": [
-   "Brucella melitensis",
-   "Coxiella burnetii (Q fever)",
-   "Chlamydia trachomatis",
-   "Mycoplasma pneumoniae"
-  ],
-  "answer": 1,
-  "why_ar": "الـ rickettsial infections زي Q fever (Coxiella burnetii) مذكورة كسبب.",
-  "why_en": "Rickettsial infections such as Q fever are listed among the causes.",
-  "page": 10
- },
- {
-  "id": "med-infective-endocarditis-008",
-  "difficulty": "medium",
-  "q": "Which symptom appears most frequently in infective endocarditis?",
-  "options": [
-   "Fever",
-   "Back pain",
-   "Chest pain",
-   "Hemoptysis"
-  ],
-  "answer": 0,
-  "why_ar": "الحمى هي أكثر الأعراض تكراراً في الـ infective endocarditis، والصداع والـ hemoptysis أقل بكتير.",
-  "why_en": "Fever is the most frequent symptom; hemoptysis, back pain and chest pain are much less common.",
-  "page": 11
- },
- {
-  "id": "med-infective-endocarditis-009",
-  "difficulty": "medium",
-  "q": "Which finding is classified among the vascular phenomena of endocarditis?",
-  "options": [
-   "Splenomegaly",
-   "Janeway lesions",
-   "Osler nodes",
-   "Roth spots"
-  ],
-  "answer": 1,
-  "why_ar": "الـ vascular findings: Janeway lesions، septic pulmonary infarcts، arterial emboli، mycotic aneurysm، conjunctival hemorrhage.",
-  "why_en": "Vascular findings include Janeway lesions, septic pulmonary infarcts, arterial emboli, mycotic aneurysm and conjunctival hemorrhage.",
-  "page": 11
- },
- {
-  "id": "med-infective-endocarditis-010",
-  "difficulty": "medium",
-  "q": "Roth spots, glomerulonephritis and a positive rheumatoid factor are grouped in the Duke criteria as which type of finding?",
-  "options": [
-   "Splinter hemorrhages",
-   "Osler nodes",
-   "Splenomegaly",
-   "Janeway lesions"
-  ],
-  "answer": 1,
-  "why_ar": "الـ immunological findings: Roth spots، Osler nodes، glomerulonephritis، rheumatoid factor.",
-  "why_en": "Immunological findings include Roth spots, Osler nodes, glomerulonephritis and rheumatoid factor.",
-  "page": 11
- },
- {
-  "id": "med-infective-endocarditis-011",
-  "difficulty": "hard",
-  "q": "A patient with known valvular heart disease develops fever of unknown origin and a murmur of aortic regurgitation. What does the book say you should suspect?",
-  "options": [
-   "Acute rheumatic fever",
-   "Pericardial effusion",
-   "Myocardial infarction",
-   "Subacute bacterial endocarditis"
-  ],
-  "answer": 3,
-  "why_ar": "أي مريض عنده cardiac lesion ويجيله FUO مع murmur of AR لازم نشك في SBE.",
-  "why_en": "Any patient with an underlying cardiac lesion who develops FUO plus a murmur of AR should be suspected of SBE.",
-  "page": 12
- },
- {
-  "id": "med-infective-endocarditis-012",
-  "difficulty": "hard",
-  "q": "Which feature points to fungal endocarditis rather than bacterial endocarditis?",
-  "options": [
-   "Positive blood cultures growing viridans streptococci",
-   "A vegetation smaller than 2 mm on the aortic valve",
-   "Large vegetations that may obstruct the tricuspid valve, with negative cultures",
-   "A history of dental extraction"
-  ],
-  "answer": 2,
-  "why_ar": "الفطريات: culture-negative، وبتعمل big vegetations ممكن تسد الـ tricuspid valve، وبتتشك فيها لو الـ heart failure مقاومة للعلاج.",
-  "why_en": "Fungal endocarditis is culture-negative, produces big vegetations that may obstruct the tricuspid valve, and is suspected when heart failure resists treatment.",
-  "page": 12
- },
- {
-  "id": "med-infective-endocarditis-013",
-  "difficulty": "medium",
-  "q": "Which investigation is described as the most important in infective endocarditis?",
-  "options": [
-   "Chest x-ray",
-   "Positive blood cultures",
-   "Throat swab",
-   "Serum creatinine"
-  ],
-  "answer": 1,
-  "why_ar": "الـ positive blood culture هي أهم investigation في الـ SBE.",
-  "why_en": "A positive blood culture is marked as the most important investigation.",
-  "page": 12
- },
- {
-  "id": "med-infective-endocarditis-014",
-  "difficulty": "medium",
-  "q": "Circulating immune complexes in infective endocarditis produce which laboratory findings?",
-  "options": [
-   "A raised ESR and a positive rheumatoid factor",
-   "A raised platelet count and low CRP",
-   "A normal ESR with high complement",
-   "A low ESR and a negative rheumatoid factor"
-  ],
-  "answer": 0,
-  "why_ar": "الـ immune complexes بترفع الـ ESR وتخلي الـ rheumatoid factor إيجابي.",
-  "why_en": "Immune complexes are shown raising the ESR and giving a positive rheumatoid factor.",
-  "page": 12
- },
- {
-  "id": "med-infective-endocarditis-015",
-  "difficulty": "hard",
-  "q": "Why is transesophageal echocardiography preferred over transthoracic echocardiography in native valve endocarditis?",
-  "options": [
-   "It avoids the need for blood cultures",
-   "Its sensitivity is about 95% compared with 60-65% for the transthoracic route",
-   "It can be done without a trained operator",
-   "It is cheaper and quicker to arrange"
-  ],
-  "answer": 1,
-  "why_ar": "الـ TEE حساسيتها 95% في الـ native valve مقابل 60-65% للـ TTE.",
-  "why_en": "TEE has about 95% sensitivity in native valve endocarditis versus 60-65% for TTE.",
-  "page": 13
- },
- {
-  "id": "med-infective-endocarditis-016",
-  "difficulty": "hard",
-  "q": "Transthoracic echocardiography is least reliable in which situation?",
-  "options": [
-   "Aortic root abscess",
-   "Native valve endocarditis",
-   "Tricuspid vegetations in a drug user",
-   "Prosthetic valve endocarditis, where its sensitivity is about 25%"
-  ],
-  "answer": 3,
-  "why_ar": "الـ TTE حساسيته بتنزل لـ 25% في الـ prosthetic valve endocarditis، والـ TEE بتوصل 90%.",
-  "why_en": "TTE sensitivity falls to about 25% in prosthetic valve endocarditis, where TEE reaches about 90%.",
-  "page": 13
- },
- {
-  "id": "med-infective-endocarditis-017",
-  "difficulty": "medium",
-  "q": "Blood cultures grow Streptococcus bovis in a patient with endocarditis. What is the most appropriate next step?",
-  "options": [
-   "Transesophageal echocardiogram",
-   "Colonoscopy",
-   "CT of the abdomen",
-   "Repeat the blood cultures"
-  ],
-  "answer": 1,
-  "why_ar": "الـ S. bovis (وزيها Clostridium septicum) مرتبطة بأمراض القولون، فلازم colonoscopy.",
-  "why_en": "S. bovis, like Clostridium septicum, is associated with colonic pathology, so colonoscopy is the next step.",
-  "page": 13
- },
- {
-  "id": "med-infective-endocarditis-018",
-  "difficulty": "medium",
-  "q": "The anemia of infective endocarditis is described as:",
-  "options": [
-   "Normochromic normocytic",
-   "Microcytic hypochromic",
-   "Hemolytic with spherocytes",
-   "Megaloblastic"
-  ],
-  "answer": 0,
-  "why_ar": "أنيميا الـ endocarditis من النوع الـ normochromic normocytic، وهي من أكثر النتائج المعملية شيوعاً.",
-  "why_en": "The anemia is normochromic normocytic, and it is one of the commonest laboratory findings.",
-  "page": 13
- },
- {
-  "id": "med-infective-endocarditis-019",
-  "difficulty": "medium",
-  "q": "Microscopic hematuria and proteinuria in infective endocarditis indicate:",
-  "options": [
-   "A urinary tract infection",
-   "Renal involvement from emboli or immune complex deposition",
-   "Dehydration",
-   "Liver failure"
-  ],
-  "answer": 1,
-  "why_ar": "الدم والبروتين في البول بيعكسوا إصابة الكلى، وبتظهر كـ renal infarction في الصور.",
-  "why_en": "Hematuria and proteinuria reflect renal involvement, with renal infarction appearing among the manifestations.",
-  "page": 13
- },
- {
-  "id": "med-infective-endocarditis-020",
-  "difficulty": "medium",
-  "q": "Which of the following is a major criterion in the modified Duke criteria?",
-  "options": [
-   "A history of dental procedures",
-   "Persistent bacteremia with a typical organism",
-   "Splenomegaly",
-   "Fever above 38 degrees Celsius"
-  ],
-  "answer": 1,
-  "why_ar": "الـ major criteria: organism نمطي، persistent bacteremia، serology لـ Coxiella، ونتائج echo إيجابية.",
-  "why_en": "Major criteria are a typical organism, persistent bacteremia, positive Coxiella serology, and positive echocardiographic findings.",
-  "page": 14
- },
- {
-  "id": "med-infective-endocarditis-021",
-  "difficulty": "medium",
-  "q": "Which combination gives a definitive diagnosis of infective endocarditis by the modified Duke criteria?",
-  "options": [
-   "One major plus three minor criteria",
-   "Two minor criteria",
-   "One major plus one minor criterion",
-   "Three minor criteria"
-  ],
-  "answer": 0,
-  "why_ar": "الـ definitive: 2 major، أو 1 major + 3 minor، أو 5 minor.",
-  "why_en": "Definitive diagnosis is 2 major, or 1 major plus 3 minor, or 5 minor criteria.",
-  "page": 14
- },
- {
-  "id": "med-infective-endocarditis-022",
-  "difficulty": "hard",
-  "q": "Which combination makes infective endocarditis only possible rather than definitive?",
-  "options": [
-   "Two major criteria",
-   "Five minor criteria",
-   "One major plus three minor criteria",
-   "One major plus one minor criterion"
-  ],
-  "answer": 3,
-  "why_ar": "الـ possible: 1 major + 1 minor، أو 3 minor.",
-  "why_en": "Possible endocarditis is 1 major plus 1 minor, or 3 minor criteria.",
-  "page": 14
- },
- {
-  "id": "med-infective-endocarditis-023",
-  "difficulty": "easy",
-  "q": "Fever counts as a minor criterion in the Duke classification when it exceeds:",
-  "options": [
-   "39.5 degrees Celsius",
-   "37.0 degrees Celsius",
-   "40.0 degrees Celsius",
-   "38.0 degrees Celsius"
-  ],
-  "answer": 3,
-  "why_ar": "الحمى في الـ minor criteria لازم تكون أعلى من 38 درجة مئوية.",
-  "why_en": "Fever is listed as a minor criterion when it is above 38.0 degrees Celsius.",
-  "page": 14
- },
- {
-  "id": "med-infective-endocarditis-024",
-  "difficulty": "medium",
-  "q": "Which cardiac condition needs antibiotic prophylaxis before a dental procedure?",
-  "options": [
-   "A permanent pacemaker",
-   "A history of rheumatic fever without valve damage",
-   "A previously treated episode of infective endocarditis",
-   "Mitral valve prolapse without regurgitation"
-  ],
-  "answer": 2,
-  "why_ar": "الـ prophylaxis للمرضى اللي عندهم prosthetic valves، أو IE سابقة، أو أنواع معينة من الـ CHD، أو زراعة قلب مع عيب صمام.",
-  "why_en": "Prophylaxis covers prosthetic valves, previous infective endocarditis, certain congenital heart disease, and cardiac transplantation with a valvular defect.",
-  "page": 14
- },
- {
-  "id": "med-infective-endocarditis-025",
-  "difficulty": "hard",
-  "q": "A child has a completely repaired congenital heart defect with prosthetic material. For how long after repair is prophylaxis needed?",
-  "options": [
-   "The first 6 months, allowing endothelium formation",
-   "For 6 weeks",
-   "No prophylaxis is needed at any time",
-   "For life"
-  ],
-  "answer": 0,
-  "why_ar": "الـ completely repaired CHD مع prosthetic materials محتاجة prophylaxis أول 6 شهور لحد ما الـ endothelium يتكوّن.",
-  "why_en": "Completely repaired congenital heart disease with prosthetic materials needs prophylaxis for the first 6 months, allowing endothelium formation.",
-  "page": 14
- },
- {
-  "id": "med-infective-endocarditis-026",
-  "difficulty": "hard",
-  "q": "When do gastrointestinal and genitourinary procedures warrant antibiotic prophylaxis?",
-  "options": [
-   "Always, for every endoscopy",
-   "Only when there is active infection with enterococcus",
-   "Only in patients over 65 years",
-   "Never, under any circumstances"
-  ],
-  "answer": 1,
-  "why_ar": "إجراءات الـ GI والـ GU مش محتاجة prophylaxis إلا لو فيه عدوى نشطة بـ enterococcus.",
-  "why_en": "GI and GU procedures do not warrant prophylaxis unless active infection with enterococcus is present.",
-  "page": 14
- },
- {
-  "id": "med-infective-endocarditis-027",
-  "difficulty": "medium",
-  "q": "Which regimen is used for dental prophylaxis in a patient who can take oral medication?",
-  "options": [
-   "Ampicillin 2 g intravenously 30 minutes before",
-   "Amoxicillin 500 mg after the procedure",
-   "Clindamycin 600 mg for 5 days",
-   "Amoxicillin 2 g one hour before the procedure"
-  ],
-  "answer": 3,
-  "why_ar": "أموكسيسيلين 2 جم فموياً قبل الإجراء بساعة (50 مجم/كجم للأطفال).",
-  "why_en": "Amoxicillin 2 g orally one hour preoperatively, or 50 mg/kg in children.",
-  "page": 15
- },
- {
-  "id": "med-infective-endocarditis-028",
-  "difficulty": "hard",
-  "q": "A patient is allergic to penicillin and cannot take oral medication. Which prophylaxis does the book give?",
-  "options": [
-   "Amoxicillin 2 g orally",
-   "Erythromycin 250 mg twice daily for 10 days",
-   "Vancomycin 2 g orally",
-   "Cefazolin or ceftriaxone 1 g IM or IV 30 minutes before, or clindamycin 600 mg IM or IV"
-  ],
-  "answer": 3,
-  "why_ar": "لو عنده حساسية للبنسلين ومش قادر ياخد فموي: cefazolin أو ceftriaxone 1 جم، أو clindamycin 600 مجم IM/IV قبل الإجراء بنص ساعة.",
-  "why_en": "For penicillin allergy without oral intake: cefazolin or ceftriaxone 1 g IM/IV, or clindamycin 600 mg IM/IV, 30 minutes before.",
-  "page": 15
- },
- {
-  "id": "med-infective-endocarditis-029",
-  "difficulty": "medium",
-  "q": "What is the best empiric antibiotic therapy for infective endocarditis?",
-  "options": [
-   "Metronidazole and ciprofloxacin",
-   "Fluconazole and rifampicin",
-   "Vancomycin and gentamicin in combination",
-   "Amoxicillin alone"
-  ],
-  "answer": 2,
-  "why_ar": "أفضل علاج تجريبي هو فانكومايسين + جنتاميسين، لأنهم يغطوا S. aureus و MRSA والـ viridans streptococci.",
-  "why_en": "Vancomycin plus gentamicin covers S. aureus, MRSA and viridans group streptococci.",
-  "page": 15
- },
- {
-  "id": "med-infective-endocarditis-030",
-  "difficulty": "easy",
-  "q": "How long is antibiotic treatment continued in infective endocarditis?",
-  "options": [
-   "5 days",
-   "4 to 6 weeks",
-   "3 months",
-   "10 days"
-  ],
-  "answer": 1,
-  "why_ar": "مدة العلاج بالمضادات الحيوية من 4 لـ 6 أسابيع.",
-  "why_en": "Treatment is given for 4-6 weeks.",
-  "page": 15
- },
- {
-  "id": "med-infective-endocarditis-031",
-  "difficulty": "hard",
-  "q": "When is a second intraoperative dose of prophylactic antibiotic given during cardiac valve surgery?",
-  "options": [
-   "If the operation lasts more than 4 hours, before skin closure",
-   "Only if the patient bleeds",
-   "Never, one dose is always enough",
-   "30 minutes after the first dose"
-  ],
-  "answer": 0,
-  "why_ar": "الجرعة الوقائية بتتاخد خلال 30 دقيقة قبل فتح الجلد، ولو العملية أطول من 4 ساعات بتتكرر قبل إغلاق الجلد.",
-  "why_en": "Prophylaxis is given within 30 minutes before skin incision, and a second dose is given intraoperatively if the operation exceeds 4 hours.",
-  "page": 15
- },
- {
-  "id": "med-infective-endocarditis-032",
-  "difficulty": "hard",
-  "q": "Which finding is among the strongest indications for valve replacement in infective endocarditis?",
-  "options": [
-   "Fever that persists for 3 days",
-   "A vegetation seen only on transesophageal echo",
-   "A positive rheumatoid factor",
-   "Recurrent emboli while on antibiotics"
-  ],
-  "answer": 3,
-  "why_ar": "أقوى دواعي الجراحة: heart failure أو انفجار الصمام، الصمامات الصناعية، الخراج، AV block، الفطريات، والتجلطات المتكررة رغم المضاد الحيوي.",
-  "why_en": "Strong indications are CHF or a ruptured valve, prosthetic valves, abscess, AV block, fungal endocarditis, and recurrent emboli on antibiotics.",
-  "page": 16
- },
- {
-  "id": "med-ischemic-heart-disease-001",
-  "difficulty": "easy",
-  "q": "How does the book rank coronary artery disease among the causes of death?",
-  "options": [
-   "The most common cause of death, killing 10 times more women than breast cancer",
-   "A disease that affects only men over 60",
-   "The second cause of death after trauma",
-   "A rare cause of death in developing countries"
-  ],
-  "answer": 0,
-  "why_ar": "الكتاب بيقول إن CAD هي أكثر أسباب الوفاة شيوعاً، وبتقتل ستات 10 أضعاف سرطان الثدي.",
-  "why_en": "CAD is the most common cause of death and kills 10 times more women than breast cancer.",
-  "page": 24
- },
- {
-  "id": "med-ischemic-heart-disease-002",
-  "difficulty": "medium",
-  "q": "A family history counts as a significant risk factor for CAD when the affected relatives are:",
-  "options": [
-   "Female relatives under 40 and male relatives under 70",
-   "Any relative at any age",
-   "Female relatives under 65 and male relatives under 55",
-   "Only first-degree relatives over 70"
-  ],
-  "answer": 2,
-  "why_ar": "الـ family history بتتحسب لو الأقارب صغيرين: أنثى أقل من 65 وسني الذكر أقل من 55.",
-  "why_en": "For family history to be significant the relative must be young: female under 65, male under 55.",
-  "page": 24
- },
- {
-  "id": "med-ischemic-heart-disease-003",
-  "difficulty": "medium",
-  "q": "Which factor does the book say is NOT a clear risk factor for coronary artery disease?",
-  "options": [
-   "Tobacco use",
-   "Obesity",
-   "Diabetes mellitus",
-   "Emotional stress"
-  ],
-  "answer": 3,
-  "why_ar": "الكتاب بيقول إن الضغط النفسي مش risk factor واضح لأنه مش ممكن قياسه بدقة.",
-  "why_en": "Emotional stress is not a clear risk factor because it cannot be measured precisely.",
-  "page": 24
- },
- {
-  "id": "med-ischemic-heart-disease-004",
-  "difficulty": "medium",
-  "q": "Which single risk factor does the book call the worst or most dangerous for CAD?",
-  "options": [
-   "Inactivity",
-   "Obesity",
-   "Family history",
-   "Diabetes mellitus"
-  ],
-  "answer": 3,
-  "why_ar": "الكتاب بيقول إن السكري هو أسوأ وأخطر عامل خطر واحد للـ CAD.",
-  "why_en": "The book calls diabetes the single worst or most dangerous factor for CAD.",
-  "page": 24
- },
- {
-  "id": "med-ischemic-heart-disease-005",
-  "difficulty": "medium",
-  "q": "Which three features tell you that chest pain is NOT caused by coronary artery disease?",
-  "options": [
-   "Pleuritic pain, positional pain and chest wall tenderness",
-   "Substernal pain, sweating and nausea",
-   "Pain lasting 15-30 minutes with exertion",
-   "Dull pain, exertional pain and radiation to the jaw"
-  ],
-  "answer": 0,
-  "why_ar": "لو الألم pleuritic أو positional أو فيه tenderness على الصدر، فده مش CAD (ممكن PE أو pericarditis أو costochondritis).",
-  "why_en": "Pleuritic pain, positional pain and tenderness exclude CAD and point to other causes.",
-  "page": 24
- },
- {
-  "id": "med-ischemic-heart-disease-006",
-  "difficulty": "medium",
-  "q": "Which cause accounts for most chest pain that is not cardiac?",
-  "options": [
-   "Pulmonary embolism",
-   "A gastrointestinal cause such as acid reflux",
-   "Costochondritis",
-   "Pneumothorax"
-  ],
-  "answer": 1,
-  "why_ar": "أكثر سبب غير قلبي لألم الصدر هو سبب معوي زي الارتجاع الحمضي.",
-  "why_en": "The most common noncardiac cause of chest pain is gastrointestinal, such as acid reflux.",
-  "page": 24
- },
- {
-  "id": "med-ischemic-heart-disease-007",
-  "difficulty": "easy",
-  "q": "Which description fits ischemic chest pain?",
-  "options": [
-   "Pain that changes when the patient leans forward",
-   "Sharp pain that worsens on deep breathing",
-   "Dull substernal pain lasting 15-30 minutes on exertion, radiating to the jaw or left arm",
-   "Pain reproduced by pressing on the chest wall"
-  ],
-  "answer": 2,
-  "why_ar": "ألم الـ ischemia: dull، تحت القص، 15-30 دقيقة، مع المجهود، وبيمتد للفك أو الذراع الشمال.",
-  "why_en": "Ischemic pain is dull, substernal, lasts 15-30 minutes, occurs on exertion and radiates to the jaw or left arm.",
-  "page": 25
- },
- {
-  "id": "med-ischemic-heart-disease-008",
-  "difficulty": "medium",
-  "q": "An S3 gallop is produced by:",
-  "options": [
-   "Atrial systole into a stiff ventricle",
-   "Closure of the aortic valve",
-   "Regurgitation through a stenotic mitral valve",
-   "Rapid ventricular filling during diastole into a dilated left ventricle"
-  ],
-  "answer": 3,
-  "why_ar": "الـ S3 بيحصل من الامتلاء السريع للبطين في الـ diastole، وبيشير لـ dilated left ventricle.",
-  "why_en": "S3 comes from rapid ventricular filling during diastole and indicates a dilated left ventricle.",
-  "page": 25
- },
- {
-  "id": "med-ischemic-heart-disease-009",
-  "difficulty": "medium",
-  "q": "An S4 gallop is heard:",
-  "options": [
-   "Only in patients with a dilated ventricle",
-   "Throughout systole as a murmur",
-   "Just after S2, from rapid filling",
-   "Just before S1, from atrial systole into a stiff, hypertrophied ventricle"
-  ],
-  "answer": 3,
-  "why_ar": "الـ S4 هو صوت انقباض الأذين في بطين متيبس، وبيتسمع قبل S1، وبيحصل مع أي LV hypertrophy.",
-  "why_en": "S4 is atrial systole into a stiff ventricle, heard just before S1, and occurs with any left ventricular hypertrophy.",
-  "page": 26
- },
- {
-  "id": "med-ischemic-heart-disease-010",
-  "difficulty": "easy",
-  "q": "What is always the best initial diagnostic test for ischemic-type chest pain?",
-  "options": [
-   "Troponin",
-   "An EKG",
-   "Coronary angiography",
-   "Stress testing"
-  ],
-  "answer": 1,
-  "why_ar": "الـ EKG هو أفضل اختبار أولي لألم الصدر الإقفاري.",
-  "why_en": "An EKG is always the best initial diagnostic test for ischemic-type pain.",
-  "page": 26
- },
- {
-  "id": "med-ischemic-heart-disease-011",
-  "difficulty": "hard",
-  "q": "A patient has clear ischemic chest pain. The examiner offers a choice between an EKG and aspirin, nitrates, oxygen and morphine. What does the book say to choose?",
-  "options": [
-   "Treatment first",
-   "Angiography before anything else",
-   "Neither until troponin is back",
-   "The EKG first, always"
-  ],
-  "answer": 0,
-  "why_ar": "لو الألم واضح إنه إقفاري، ابدأ العلاج (أسبرين ونترات وأكسجين ومورفين) قبل ما تطلب الاختبارات.",
-  "why_en": "When the pain is clearly ischemic, treatment comes before the tests.",
-  "page": 26
- },
- {
-  "id": "med-ischemic-heart-disease-012",
-  "difficulty": "medium",
-  "q": "Which test is best for detecting a reinfarction a few days after the first myocardial infarction?",
-  "options": [
-   "Myoglobin",
-   "Stress testing",
-   "Troponin",
-   "CK-MB"
-  ],
-  "answer": 3,
-  "why_ar": "الـ CK-MB بيفضل مرتفع 1-2 يوم بس، فالـ troponin اللي بيفضل أسبوعين مش هيفرق بين القديم والجديد.",
-  "why_en": "CK-MB stays elevated only 1-2 days, so it can detect a new infarct while troponin is still raised from the first one.",
-  "page": 26
- },
- {
-  "id": "med-ischemic-heart-disease-013",
-  "difficulty": "easy",
-  "q": "How long after the start of chest pain do CK-MB and troponin begin to rise?",
-  "options": [
-   "12 to 24 hours",
-   "30 minutes",
-   "3 to 6 hours",
-   "2 to 3 days"
-  ],
-  "answer": 2,
-  "why_ar": "الـ CK-MB والـ troponin بيرتفعوا بعد 3-6 ساعات من بداية الألم.",
-  "why_en": "CK-MB and troponin both rise 3-6 hours after the start of chest pain.",
-  "page": 26
- },
- {
-  "id": "med-ischemic-heart-disease-014",
-  "difficulty": "hard",
-  "q": "Which cardiac marker rises first after the onset of chest pain?",
-  "options": [
-   "Troponin",
-   "CK-MB",
-   "Myoglobin",
-   "LDH"
-  ],
-  "answer": 2,
-  "why_ar": "الـ myoglobin بيرتفع من 1-4 ساعات، فهو الأول في الظهور.",
-  "why_en": "Myoglobin rises as early as 1-4 hours after the start of chest pain.",
-  "page": 27
- },
- {
-  "id": "med-ischemic-heart-disease-015",
-  "difficulty": "medium",
-  "q": "When is stress testing the right answer?",
-  "options": [
-   "When the case is not acute and the initial EKG and enzymes do not establish the diagnosis",
-   "When the patient is having pain right now",
-   "Only when troponin is raised",
-   "Immediately after a STEMI"
-  ],
-  "answer": 0,
-  "why_ar": "الـ stress test مكانه لما الحالة مش حادة والـ EKG والإنزيمات مش موضحين التشخيص.",
-  "why_en": "Stress testing is used when the case is not acute and initial EKG and enzyme tests do not establish the diagnosis.",
-  "page": 27
- },
- {
-  "id": "med-ischemic-heart-disease-016",
-  "difficulty": "hard",
-  "q": "Which patients need a pharmacological stress test rather than an exercise test?",
-  "options": [
-   "Patients who can run on a treadmill",
-   "Patients with a raised troponin",
-   "Patients with a normal resting EKG",
-   "Patients who cannot reach 85% of their maximum heart rate, such as those with COPD, amputation or dementia"
-  ],
-  "answer": 3,
-  "why_ar": "اللي مش قادر يوصل لـ 85% من أقصى معدل نبض (COPD، بتر، ضعف، سمنة، خرف) بيعمل pharmacological stress.",
-  "why_en": "Patients unable to reach 85% of maximum heart rate, such as those with COPD, amputation, weakness or dementia, need pharmacological stress testing.",
-  "page": 27
- },
- {
-  "id": "med-ischemic-heart-disease-017",
-  "difficulty": "hard",
-  "q": "When is the EKG unreadable for ischemia, so that a stress echocardiogram or thallium study is preferred?",
-  "options": [
-   "When the resting pulse is above 60",
-   "When the patient is over 50 years old",
-   "With left bundle branch block, digoxin use, a pacemaker or left ventricular hypertrophy",
-   "When troponin is normal"
-  ],
-  "answer": 2,
-  "why_ar": "الـ EKG بيبقى غير مقروء للإقفار مع LBBB أو الديجوكسين أو pacemaker أو LVH أو أي خلل أساسي في ST.",
-  "why_en": "The EKG is unreadable for ischemia with left bundle branch block, digoxin use, a pacemaker, left ventricular hypertrophy or any baseline ST abnormality.",
-  "page": 27
- },
- {
-  "id": "med-ischemic-heart-disease-018",
-  "difficulty": "easy",
-  "q": "Sestamibi nuclear stress testing is preferred in which patients?",
-  "options": [
-   "Patients who cannot lie flat",
-   "Obese patients and women with large breasts",
-   "Patients with renal failure",
-   "Patients with asthma"
-  ],
-  "answer": 1,
-  "why_ar": "الـ sestamibi بيخترق الأنسجة أكتر، فبيستخدموه في السمنة والستات بأثداء كبيرة.",
-  "why_en": "Sestamibi penetrates tissue better, so it is used in obese patients and women with large breasts.",
-  "page": 28
- },
- {
-  "id": "med-ischemic-heart-disease-019",
-  "difficulty": "hard",
-  "q": "How does the myocardium take up thallium during a nuclear stress test?",
-  "options": [
-   "By leaking into necrotic tissue",
-   "Through the sodium-glucose transporter",
-   "By binding to troponin in damaged cells",
-   "Through the sodium-potassium ATPase of living, perfused myocardium"
-  ],
-  "answer": 3,
-  "why_ar": "الـ thallium بيدخل عضلة القلب الحية عن طريق Na/K ATPase، فانخفاض الامتصاص معناه إن فيه تلف.",
-  "why_en": "Nuclear isotopes are taken up by the sodium-potassium ATPase of normal myocardium, so decreased uptake means damage.",
-  "page": 28
- },
- {
-  "id": "med-ischemic-heart-disease-020",
-  "difficulty": "medium",
-  "q": "The definition of acute coronary syndrome is based on:",
-  "options": [
-   "Angiography results",
-   "Enzyme levels",
-   "A history of chest pain with features suggestive of ischemic disease",
-   "Stress test results"
-  ],
-  "answer": 2,
-  "why_ar": "الـ ACS بيتعرف من التاريخ المرضي للألم بخصائص الإقفار، مش من الإنزيمات أو الأنجيوجرافي.",
-  "why_en": "ACS is based on a history of chest pain with features suggestive of ischemic disease, not on enzyme or angiography results.",
-  "page": 28
- },
- {
-  "id": "med-ischemic-heart-disease-021",
-  "difficulty": "easy",
-  "q": "What is the best initial therapy for every case of acute coronary syndrome?",
-  "options": [
-   "Oxygen",
-   "A calcium channel blocker",
-   "Morphine",
-   "Aspirin"
-  ],
-  "answer": 3,
-  "why_ar": "الأسبرين هو أفضل علاج أولي لكل حالات الـ ACS، وبيقلل الوفيات.",
-  "why_en": "Aspirin is the best initial therapy for all cases of ACS and lowers mortality.",
-  "page": 29
- },
- {
-  "id": "med-ischemic-heart-disease-022",
-  "difficulty": "medium",
-  "q": "By how much does aspirin alone reduce mortality in acute myocardial infarction?",
-  "options": [
-   "25%",
-   "75%",
-   "50%",
-   "5%"
-  ],
-  "answer": 0,
-  "why_ar": "الأسبرين لوحده بيقلل الوفيات 25% في الـ AMI، و50% في الـ unstable angina.",
-  "why_en": "Aspirin alone reduces mortality by 25% in acute myocardial infarction.",
-  "page": 29
- },
- {
-  "id": "med-ischemic-heart-disease-023",
-  "difficulty": "medium",
-  "q": "Which three agents are given in ACS but do NOT lower mortality?",
-  "options": [
-   "Aspirin, statins and beta blockers",
-   "Oxygen, morphine and nitrates",
-   "Clopidogrel and ticagrelor",
-   "Thrombolytics and angioplasty"
-  ],
-  "answer": 1,
-  "why_ar": "الأكسجين والمورفين والنترات بتستخدم للأعراض لكن مالهاش فايدة في تقليل الوفيات، والأكسجين ملوش فايدة لو المريض مش hypoxic.",
-  "why_en": "Oxygen, morphine and nitrates are used for symptoms but do not lower mortality.",
-  "page": 29
- },
- {
-  "id": "med-ischemic-heart-disease-024",
-  "difficulty": "hard",
-  "q": "How do clopidogrel, prasugrel and ticagrelor block platelets?",
-  "options": [
-   "They inhibit the glycoprotein IIb/IIIa receptor directly",
-   "They activate antithrombin",
-   "They block thromboxane synthesis",
-   "They inhibit ADP-induced activation of the P2Y12 receptor"
-  ],
-  "answer": 3,
-  "why_ar": "دول P2Y12 antagonists: بيمنعوا تنشيط الصفائح بالـ ADP.",
-  "why_en": "They are P2Y12 antagonists that block ADP-induced platelet activation.",
-  "page": 29
- },
- {
-  "id": "med-ischemic-heart-disease-025",
-  "difficulty": "hard",
-  "q": "In STEMI, angioplasty must be performed within how long of arrival at the emergency department?",
-  "options": [
-   "90 minutes",
-   "6 hours",
-   "24 hours",
-   "12 hours"
-  ],
-  "answer": 0,
-  "why_ar": "الـ PCI لازم يتعمل في خلال 90 دقيقة من وصول المريض للطوارئ، وإلا نروح للـ thrombolytics.",
-  "why_en": "PCI must be performed within 90 minutes of arrival in the emergency department; otherwise thrombolytics are given.",
-  "page": 29
- },
- {
-  "id": "med-ischemic-heart-disease-026",
-  "difficulty": "medium",
-  "q": "Which patients are candidates for thrombolytic therapy?",
-  "options": [
-   "Chest pain for less than 12 hours with ST elevation in two or more leads, or a new left bundle branch block",
-   "Chest pain for 3 days with ST depression",
-   "Patients with a normal EKG and no pain",
-   "All patients with a raised troponin"
-  ],
-  "answer": 0,
-  "why_ar": "الـ thrombolytics لدواء: ألم أقل من 12 ساعة مع ST elevation في ليدين أو أكتر، أو LBBB جديد.",
-  "why_en": "Thrombolytics are indicated with pain under 12 hours and ST elevation in two or more leads, or a new left bundle branch block.",
-  "page": 30
- },
- {
-  "id": "med-ischemic-heart-disease-027",
-  "difficulty": "medium",
-  "q": "Thrombolytic drugs work by:",
-  "options": [
-   "Blocking the ADP receptor on platelets",
-   "Potentiating antithrombin",
-   "Activating plasminogen into plasmin, which breaks down fibrin into D-dimers",
-   "Inhibiting HMG CoA reductase"
-  ],
-  "answer": 2,
-  "why_ar": "الـ thrombolytics بتحول plasminogen لـ plasmin، والـ plasmin بيقطع الفيبرين ويطلع D-dimers.",
-  "why_en": "They activate plasminogen into plasmin, which breaks fibrin into D-dimers.",
-  "page": 30
+  "why_ar": "الـ narrow pulse pressure يعني أقل من 25% من الـ systolic، وده من علامات ضعف الـ peripheral perfusion.",
+  "why_en": "A narrow pulse pressure is under 25% of systolic pressure, a marker of inadequate peripheral perfusion.",
+  "page": 19
  },
  {
   "id": "med-ischemic-heart-disease-028",
@@ -1366,364 +1741,64 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 30
  },
  {
-  "id": "med-ischemic-heart-disease-029",
+  "id": "med-rheumatic-fever-014",
   "difficulty": "medium",
-  "q": "Which group of drugs always lowers mortality in acute coronary syndrome?",
+  "q": "Which combination is enough to diagnose a primary episode of acute rheumatic fever?",
   "options": [
-   "Aspirin, statins, metoprolol, and clopidogrel or ticagrelor",
+   "Three minor criteria plus a raised ASO titre",
+   "One major criterion alone",
+   "Two minor criteria alone",
+   "One major and two minor criteria plus evidence of recent streptococcal infection"
+  ],
+  "answer": 3,
+  "why_ar": "التشخيص الأولي: 2 major، أو 1 major + 2 minor، مع دليل على عدوى streptococcal حديثة.",
+  "why_en": "A primary episode needs either 2 major criteria, or 1 major plus 2 minor criteria, with evidence of recent streptococcal infection.",
+  "page": 5
+ },
+ {
+  "id": "med-heart-failure-017",
+  "difficulty": "medium",
+  "q": "In the bedside profile, what does a 'wet' patient mean?",
+  "options": [
+   "The patient has adequate perfusion but no congestion",
+   "The patient has signs of congestion",
+   "The patient has a low cardiac index with warm extremities",
+   "The patient is hypovolemic"
+  ],
+  "answer": 1,
+  "why_ar": "الـ wet معناها وجود congestion (JVP عالي، hepatomegaly، ascites، edema، rales، S3)، والـ dry معناها مفيش احتباس.",
+  "why_en": "Wet means congestion is present; dry means it is absent.",
+  "page": 19
+ },
+ {
+  "id": "med-infective-endocarditis-008",
+  "difficulty": "medium",
+  "q": "Which symptom appears most frequently in infective endocarditis?",
+  "options": [
+   "Fever",
+   "Back pain",
+   "Chest pain",
+   "Hemoptysis"
+  ],
+  "answer": 0,
+  "why_ar": "الحمى هي أكثر الأعراض تكراراً في الـ infective endocarditis، والصداع والـ hemoptysis أقل بكتير.",
+  "why_en": "Fever is the most frequent symptom; hemoptysis, back pain and chest pain are much less common.",
+  "page": 11
+ },
+ {
+  "id": "med-ischemic-heart-disease-023",
+  "difficulty": "medium",
+  "q": "Which three agents are given in ACS but do NOT lower mortality?",
+  "options": [
+   "Aspirin, statins and beta blockers",
    "Oxygen, morphine and nitrates",
-   "Digoxin and furosemide",
-   "Calcium channel blockers and lidocaine"
-  ],
-  "answer": 0,
-  "why_ar": "اللي بيقلل الوفيات دايماً: أسبرين، thrombolytics، angioplasty، metoprolol، statins، و clopidogrel/prasugrel/ticagrelor.",
-  "why_en": "Aspirin, thrombolytics, primary angioplasty, metoprolol, statins and the P2Y12 agents always lower mortality.",
-  "page": 31
- },
- {
-  "id": "med-ischemic-heart-disease-030",
-  "difficulty": "medium",
-  "q": "When are calcium channel blockers such as verapamil and diltiazem the answer in chest pain?",
-  "options": [
-   "When the patient is hypotensive",
-   "In every patient after a myocardial infarction",
-   "In cardiogenic shock",
-   "With intolerance to beta blockers such as severe asthma, with cocaine-induced chest pain, or with coronary vasospasm"
-  ],
-  "answer": 3,
-  "why_ar": "الـ CCB مكانها: عدم تحمل البيتا بلوكر (ربو شديد)، ألم الصدر بالكوكايين، أو vasospasm/Prinzmetal.",
-  "why_en": "Calcium channel blockers are used for beta blocker intolerance such as severe asthma, cocaine-induced chest pain, and coronary vasospasm.",
-  "page": 31
- },
- {
-  "id": "med-ischemic-heart-disease-031",
-  "difficulty": "hard",
-  "q": "Which conduction problems after acute myocardial infarction are indications for a pacemaker?",
-  "options": [
-   "Sinus tachycardia",
-   "Atrial fibrillation with a fast rate",
-   "First-degree AV block only",
-   "Third-degree AV block, Mobitz II, bifascicular block, new left bundle branch block and symptomatic bradycardia"
-  ],
-  "answer": 3,
-  "why_ar": "الـ pacemaker في الـ MI: complete heart block، Mobitz II، bifascicular block، LBBB جديد، و bradycardia بأعراض.",
-  "why_en": "Pacemaker indications are third-degree AV block, Mobitz II, bifascicular block, new left bundle branch block and symptomatic bradycardia.",
-  "page": 32
- },
- {
-  "id": "med-ischemic-heart-disease-032",
-  "difficulty": "medium",
-  "q": "When should lidocaine or amiodarone be given after a myocardial infarction?",
-  "options": [
-   "For any supraventricular tachycardia",
-   "Routinely to every patient after infarction",
-   "Only for ventricular tachycardia or ventricular fibrillation, never to prevent arrhythmias",
-   "For sinus bradycardia"
-  ],
-  "answer": 2,
-  "why_ar": "الـ lidocaine/amiodarone للـ VT أو VF بس، وممنوع نستخدمهم وقائياً.",
-  "why_en": "They are given only for ventricular tachycardia or fibrillation, not to prevent arrhythmias.",
-  "page": 32
- },
- {
-  "id": "med-ischemic-heart-disease-033",
-  "difficulty": "hard",
-  "q": "Which patients have a higher bleeding risk with prasugrel?",
-  "options": [
-   "Those with diabetes",
-   "Those with a raised troponin",
-   "Those older than 75 years or weighing less than 60 kg",
-   "Those with hypertension"
-  ],
-  "answer": 2,
-  "why_ar": "الـ prasugrel أقوى من clopidogrel بس بينزف أكتر، خصوصاً لو السن أكبر من 75 أو الوزن أقل من 60 كجم.",
-  "why_en": "Prasugrel is more effective than clopidogrel but bleeds more, especially with age over 75 or weight under 60 kg.",
-  "page": 32
- },
- {
-  "id": "med-ischemic-heart-disease-034",
-  "difficulty": "hard",
-  "q": "A patient becomes hypotensive after an inferior myocardial infarction and the EKG shows changes in the right-sided leads. What is the treatment?",
-  "options": [
-   "Fluid loading",
-   "Urgent pericardiocentesis",
-   "Nitrates",
-   "Diuretics"
-  ],
-  "answer": 0,
-  "why_ar": "الـ right ventricular infarction بيتعالج بالـ fluid loading، مش بالمدرات أو النترات اللي هتزود الهبوط.",
-  "why_en": "Right ventricular infarction is treated with fluid loading.",
-  "page": 32
- },
- {
-  "id": "med-ischemic-heart-disease-035",
-  "difficulty": "hard",
-  "q": "Which finding confirms a septal rupture after myocardial infarction?",
-  "options": [
-   "A raised troponin only",
-   "ST elevation in the right-sided leads",
-   "A step down in saturation from the right ventricle to the pulmonary artery",
-   "A step up in oxygen saturation from the right atrium to the right ventricle"
-  ],
-  "answer": 3,
-  "why_ar": "في انفجار الحاجز بيحصل shunt من الشمال لليمين، فالـ saturation بيطلع من الأذين الأيمن للبطين الأيمن.",
-  "why_en": "A left-to-right shunt raises oxygen saturation from the right atrium to the right ventricle.",
-  "page": 33
- },
- {
-  "id": "med-ischemic-heart-disease-036",
-  "difficulty": "medium",
-  "q": "Which drugs should every patient go home on after a myocardial infarction?",
-  "options": [
-   "Warfarin and a calcium channel blocker",
-   "Digoxin and a diuretic",
-   "Aspirin and a nitrate only",
-   "Aspirin, clopidogrel or prasugrel, a beta blocker, a statin and an ACE inhibitor"
-  ],
-  "answer": 3,
-  "why_ar": "بعد الـ MI: أسبرين + clopidogrel أو prasugrel + بيتا بلوكر + statin + ACE inhibitor.",
-  "why_en": "Post-MI discharge therapy is aspirin, clopidogrel or prasugrel, a beta blocker, a statin and an ACE inhibitor.",
-  "page": 33
- },
- {
-  "id": "med-ischemic-heart-disease-037",
-  "difficulty": "medium",
-  "q": "How does the management of NSTEMI differ from STEMI?",
-  "options": [
-   "Thrombolytics are given earlier",
-   "Heparin is never used",
-   "No thrombolytics, routine heparin, with low molecular weight heparin preferred over unfractionated",
-   "Aspirin is avoided"
-  ],
-  "answer": 2,
-  "why_ar": "في الـ NSTEMI مفيش thrombolytics، والهيبارين بيتستخدم روتينياً، والـ LMWH أفضل من الـ unfractionated.",
-  "why_en": "NSTEMI uses no thrombolytics and routine heparin, with low molecular weight heparin preferred.",
-  "page": 33
- },
- {
-  "id": "med-ischemic-heart-disease-038",
-  "difficulty": "medium",
-  "q": "Heparin works by:",
-  "options": [
-   "Potentiating antithrombin, which inhibits almost every step of the clotting cascade",
-   "Directly breaking down fibrin",
-   "Inhibiting vitamin K",
-   "Blocking platelet ADP receptors"
-  ],
-  "answer": 0,
-  "why_ar": "الهيبارين بيقوّي الـ antithrombin اللي بيثبط خطوات التخثر كلها، وبيعمن تكوّن جلطات جديدة بس.",
-  "why_en": "Heparin potentiates antithrombin, which inhibits almost every step of the clotting cascade.",
-  "page": 34
- },
- {
-  "id": "med-ischemic-heart-disease-039",
-  "difficulty": "medium",
-  "q": "Which two drugs are routinely indicated in chronic stable angina because they lower mortality?",
-  "options": [
-   "Digoxin and furosemide",
-   "Aspirin and metoprolol",
-   "Diltiazem and ranolazine",
-   "Nitrates and morphine"
+   "Clopidogrel and ticagrelor",
+   "Thrombolytics and angioplasty"
   ],
   "answer": 1,
-  "why_ar": "في الـ chronic angina: أسبرين و metoprolol بيفيدوا الوفيات، أما النترات فللألم بس.",
-  "why_en": "Aspirin and metoprolol are routinely indicated for their mortality benefit; nitrates only relieve pain.",
-  "page": 34
- },
- {
-  "id": "med-ischemic-heart-disease-040",
-  "difficulty": "hard",
-  "q": "In stable angina, an ACE inhibitor or ARB is added only when the patient has:",
-  "options": [
-   "Asthma",
-   "A normal ejection fraction",
-   "A history of gout",
-   "Congestive failure, systolic dysfunction or a low ejection fraction"
-  ],
-  "answer": 3,
-  "why_ar": "ACEI/ARB في الـ stable angina بتتضاف لو فيه heart failure أو systolic dysfunction أو EF منخفض، والـ ARB لو فيه كحة من الـ ACEI.",
-  "why_en": "ACE inhibitors or ARBs are used in stable angina only with congestive failure, systolic dysfunction or a low ejection fraction.",
-  "page": 34
- },
- {
-  "id": "med-ischemic-heart-disease-041",
-  "difficulty": "hard",
-  "q": "Which finding is an indication for coronary artery bypass grafting?",
-  "options": [
-   "Chest pain that responds to nitrates",
-   "A normal stress test",
-   "A single vessel with 30% stenosis",
-   "Left main coronary artery stenosis of 50-70% or more"
-  ],
-  "answer": 3,
-  "why_ar": "دواعي الـ CABG: 3 أوعية بأكثر من 70%، أو left main بأكثر من 50-70%، أو وعاءين في مريض سكري، أو وعاءين/تلاتة مع EF منخفض.",
-  "why_en": "CABG is indicated for left main stenosis of 50-70% or more, three vessels over 70%, two vessels in a diabetic, or two to three vessels with a low EF.",
-  "page": 35
- },
- {
-  "id": "med-ischemic-heart-disease-042",
-  "difficulty": "medium",
-  "q": "What is ranolazine used for in angina?",
-  "options": [
-   "It replaces aspirin after infarction",
-   "It is an anti-angina drug added when other medication does not control the pain",
-   "It is used instead of a beta blocker in asthma",
-   "It lowers cholesterol"
-  ],
-  "answer": 1,
-  "why_ar": "الـ ranolazine مضاد للذبحة بيتضاف لو الأدوية التانية مش مسيطرة على الألم.",
-  "why_en": "Ranolazine is an anti-angina drug added when other medication does not control the pain.",
-  "page": 35
- },
- {
-  "id": "med-rheumatic-fever-001",
-  "difficulty": "easy",
-  "q": "Acute rheumatic fever is a delayed reaction to infection with which organism?",
-  "options": [
-   "Group B streptococci",
-   "Group A beta-hemolytic streptococci",
-   "Staphylococcus aureus",
-   "Streptococcus pneumoniae"
-  ],
-  "answer": 1,
-  "why_ar": "الكتاب بيقول إن الحمى الروماتيزمية رد فعل مناعي متأخر لعدوى group A beta-hemolytic streptococci.",
-  "why_en": "The book defines it as a delayed reaction to infection by group A beta-hemolytic streptococci.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-002",
-  "difficulty": "easy",
-  "q": "Acute rheumatic fever occurs most commonly in which age group?",
-  "options": [
-   "Neonates in the first month of life",
-   "Adults over 40 years",
-   "Infants under 1 year",
-   "Preadolescent children aged 5-15 years"
-  ],
-  "answer": 3,
-  "why_ar": "أكثر شيوعاً في الأطفال قبل سن المراهقة من 5 لـ 15 سنة، ونادر جداً قبل 5 سنين أو بعد 15 سنة.",
-  "why_en": "It is a disease of the young, most common in preadolescent children aged 5-15 years.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-003",
-  "difficulty": "medium",
-  "q": "By which mechanism does a streptococcal throat infection lead to rheumatic fever?",
-  "options": [
-   "Toxin-mediated destruction of myocardial fibres",
-   "Molecular mimicry between bacterial and host tissue antigens",
-   "Immune complex deposition in the joints only",
-   "Direct bacterial invasion of the heart valves"
-  ],
-  "answer": 1,
-  "why_ar": "الميكانيزم هو molecular mimicry بين البكتيريا وأنسجة الجسم، فيحارب الجهاز المناعي أنسجته.",
-  "why_en": "The book gives the pathogenesis as molecular mimicry between bacteria and host tissues.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-004",
-  "difficulty": "medium",
-  "q": "How does the book describe the joint involvement (the J of the major criteria) in acute rheumatic fever?",
-  "options": [
-   "Small joints, fixed and deforming, with permanent erosion",
-   "Spinal joints only, with morning stiffness",
-   "Big joints, fleeting, responding to salicylates, leaving no consequences",
-   "One joint with purulent effusion that needs drainage"
-  ],
-  "answer": 2,
-  "why_ar": "Joints: مفاصل كبيرة، مؤقتة (fleeting)، تستجيب للساليسيلات، وبدون مضاعفات.",
-  "why_en": "Joints means big joints, fleeting, responding to salicylates, with no consequences.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-005",
-  "difficulty": "medium",
-  "q": "The heart involvement of rheumatic fever (pancarditis) causes valvular lesions through which layer?",
-  "options": [
-   "Myocarditis",
-   "Epicarditis",
-   "Pericarditis",
-   "Endocarditis"
-  ],
-  "answer": 3,
-  "why_ar": "في الـ pancarditis: الـ myocarditis بتعمل heart failure وarrhythmia، والـ endocarditis بتعمل valvular lesions.",
-  "why_en": "Pancarditis includes myocarditis, endocarditis (which causes the valvular lesions) and pericarditis.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-006",
-  "difficulty": "medium",
-  "q": "Where are the subcutaneous nodules of rheumatic fever typically found?",
-  "options": [
-   "Behind the mastoid and the olecranon process",
-   "Along the anterior chest wall",
-   "In the popliteal fossa only",
-   "Over the shins and the sacrum"
-  ],
-  "answer": 0,
-  "why_ar": "الـ nodules subcutaneous وغير مؤلمة، وبتظهر خلف الـ mastoid وعند الـ olecranon.",
-  "why_en": "The nodules are subcutaneous and painless, behind the mastoid and the olecranon process.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-007",
-  "difficulty": "easy",
-  "q": "Erythema marginatum is described as:",
-  "options": [
-   "A vesicular rash on the palms and soles",
-   "Rapidly enlarging macules on the trunk",
-   "A petechial rash over both ankles",
-   "Painful ulcers inside the mouth"
-  ],
-  "answer": 1,
-  "why_ar": "الـ erythema marginatum هي macules على الـ trunk وبتكبر بسرعة.",
-  "why_en": "It is described as rapidly enlarging macules on the trunk.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-008",
-  "difficulty": "medium",
-  "q": "Sydenham chorea in rheumatic fever is characterised by:",
-  "options": [
-   "Symmetrical weakness of the legs",
-   "Loss of vibration sense in the feet",
-   "Fixed dilated pupils with ptosis",
-   "Abnormal movements of the hands, typically in females"
-  ],
-  "answer": 3,
-  "why_ar": "الـ Sydenham chorea هي حركات لا إرادية غير طبيعية في الأيدي، وبتشيع في الإناث.",
-  "why_en": "It is described as abnormal movements of the hands, occurring in females.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-009",
-  "difficulty": "easy",
-  "q": "Which of the following is a minor manifestation of acute rheumatic fever?",
-  "options": [
-   "Prolonged PR interval",
-   "Subcutaneous nodules",
-   "Sydenham chorea",
-   "Erythema marginatum"
-  ],
-  "answer": 0,
-  "why_ar": "الـ prolonged PR interval واحد من الـ minor manifestations؛ الباقي كله major criteria.",
-  "why_en": "A prolonged PR interval is one of the minor manifestations; the others listed are major criteria.",
-  "page": 4
- },
- {
-  "id": "med-rheumatic-fever-010",
-  "difficulty": "medium",
-  "q": "Which set of findings is listed among the minor manifestations of rheumatic fever?",
-  "options": [
-   "Fever, arthralgia, and raised ESR and CRP",
-   "Erythema marginatum and a raised ASO titre",
-   "Fever, chorea, and a new heart murmur",
-   "Nodules and prolonged PR interval"
-  ],
-  "answer": 0,
-  "why_ar": "الـ minors: arthralgia، prolonged PR، fever، ARF/RHD سابق، وعلامات التهاب (WBC و ESR و CRP).",
-  "why_en": "Minor manifestations are arthralgia, prolonged PR interval, fever, previous ARF or rheumatic heart disease, and markers of inflammation.",
-  "page": 4
+  "why_ar": "الأكسجين والمورفين والنترات بتستخدم للأعراض لكن مالهاش فايدة في تقليل الوفيات، والأكسجين ملوش فايدة لو المريض مش hypoxic.",
+  "why_en": "Oxygen, morphine and nitrates are used for symptoms but do not lower mortality.",
+  "page": 29
  },
  {
   "id": "med-rheumatic-fever-011",
@@ -1741,274 +1816,94 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 4
  },
  {
-  "id": "med-rheumatic-fever-012",
-  "difficulty": "hard",
-  "q": "Which of these is true of erythema marginatum in acute rheumatic fever?",
-  "options": [
-   "It leaves permanent scarring of the trunk",
-   "It is the first manifestation to disappear",
-   "It lasts longer during and after the attack and is relatively uncommon in children",
-   "It occurs in most children with carditis"
-  ],
-  "answer": 2,
-  "why_ar": "الـ erythema marginatum بتفضل مدة أطول، ومرتبطة بمرض أشد، لكنها قليلة نسبياً في الأطفال.",
-  "why_en": "It is present for a longer period, is often associated with severe disease, and is relatively uncommon in children.",
-  "page": 4
- },
- {
-  "id": "med-rheumatic-fever-013",
+  "id": "med-infective-endocarditis-004",
   "difficulty": "medium",
-  "q": "A patient has both polyarthritis and arthralgia. How does the book say arthralgia should be counted?",
+  "q": "Which organism does the book describe as the most virulent cause of infective endocarditis?",
   "options": [
-   "It replaces the need for streptococcal evidence",
-   "It is not counted as a minor criterion when the same manifestation is present as a major criterion",
-   "It counts as a major criterion",
-   "It counts twice because two joints are involved"
-  ],
-  "answer": 1,
-  "why_ar": "القاعدة: الـ minor criterion مينفعش تتحسب لو نفس المظهر موجود كـ major عند نفس المريض.",
-  "why_en": "A minor criterion should not be counted if the patient exhibits that manifestation as a major criterion.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-014",
-  "difficulty": "medium",
-  "q": "Which combination is enough to diagnose a primary episode of acute rheumatic fever?",
-  "options": [
-   "Three minor criteria plus a raised ASO titre",
-   "One major criterion alone",
-   "Two minor criteria alone",
-   "One major and two minor criteria plus evidence of recent streptococcal infection"
+   "Q fever",
+   "Streptococcal viridans",
+   "Streptococcal faecalis",
+   "Staphylococcus aureus"
   ],
   "answer": 3,
-  "why_ar": "التشخيص الأولي: 2 major، أو 1 major + 2 minor، مع دليل على عدوى streptococcal حديثة.",
-  "why_en": "A primary episode needs either 2 major criteria, or 1 major plus 2 minor criteria, with evidence of recent streptococcal infection.",
-  "page": 5
+  "why_ar": "الـ Staph aureus هو الـ most virulent form.",
+  "why_en": "Staph aureus is described as the most virulent form.",
+  "page": 10
  },
  {
-  "id": "med-rheumatic-fever-015",
-  "difficulty": "hard",
-  "q": "How is a recurrent attack diagnosed in a patient who already has established rheumatic heart disease?",
-  "options": [
-   "One major plus one minor, without serology",
-   "Two minor manifestations plus recent evidence of a preceding streptococcal infection",
-   "Two major manifestations only",
-   "A raised ESR alone"
-  ],
-  "answer": 1,
-  "why_ar": "لو عنده rheumatic heart disease قديمة، التكرار بيتشخص بـ 2 minor + دليل على عدوى streptococcal سابقة.",
-  "why_en": "In established rheumatic heart disease a recurrence needs 2 minor manifestations plus recent evidence of a preceding GAS infection.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-016",
-  "difficulty": "hard",
-  "q": "A child presents with chorea only, and serology for antecedent streptococcal infection is negative. Which antibody is most likely to be positive?",
-  "options": [
-   "Antistreptokinase",
-   "ASO",
-   "Anti-DNase B",
-   "Anti-hyaluronidase"
-  ],
-  "answer": 2,
-  "why_ar": "الـ anti-DNase B هو الأطول بقاءً، فبيبقى إيجابي في حالات الـ chorea اللي بتيجي متأخرة.",
-  "why_en": "Anti-DNase B is the longest lasting antibody, so it is the one most likely positive in chorea.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-017",
-  "difficulty": "hard",
-  "q": "Why can rheumatic fever be diagnosed in some patients without strictly fulfilling the Jones criteria?",
-  "options": [
-   "The criteria apply only to adults",
-   "The latent period after infection may leave no documented evidence of the streptococcal infection",
-   "The ESR is always normal in rheumatic fever",
-   "Echocardiography replaces all clinical criteria"
-  ],
-  "answer": 1,
-  "why_ar": "الفترة الكامنة الطويلة بين العدوى وظهور الأعراض بتخلي توثيق العدوى صعب، زي في الـ chorea أو الـ indolent carditis.",
-  "why_en": "The prolonged latent period between infection and presentation may make documentation of antecedent streptococcal infection difficult.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-018",
+  "id": "med-ischemic-heart-disease-009",
   "difficulty": "medium",
-  "q": "Which investigation documents recent group A streptococcal infection?",
+  "q": "An S4 gallop is heard:",
   "options": [
-   "Streptococcal antibody tests such as ASO",
-   "Serum complement C3",
-   "Blood culture for streptococci",
-   "Troponin level"
+   "Only in patients with a dilated ventricle",
+   "Throughout systole as a murmur",
+   "Just after S2, from rapid filling",
+   "Just before S1, from atrial systole into a stiff, hypertrophied ventricle"
+  ],
+  "answer": 3,
+  "why_ar": "الـ S4 هو صوت انقباض الأذين في بطين متيبس، وبيتسمع قبل S1، وبيحصل مع أي LV hypertrophy.",
+  "why_en": "S4 is atrial systole into a stiff ventricle, heard just before S1, and occurs with any left ventricular hypertrophy.",
+  "page": 26
+ },
+ {
+  "id": "med-ischemic-heart-disease-019",
+  "difficulty": "hard",
+  "q": "How does the myocardium take up thallium during a nuclear stress test?",
+  "options": [
+   "By leaking into necrotic tissue",
+   "Through the sodium-glucose transporter",
+   "By binding to troponin in damaged cells",
+   "Through the sodium-potassium ATPase of living, perfused myocardium"
+  ],
+  "answer": 3,
+  "why_ar": "الـ thallium بيدخل عضلة القلب الحية عن طريق Na/K ATPase، فانخفاض الامتصاص معناه إن فيه تلف.",
+  "why_en": "Nuclear isotopes are taken up by the sodium-potassium ATPase of normal myocardium, so decreased uptake means damage.",
+  "page": 28
+ },
+ {
+  "id": "med-ischemic-heart-disease-005",
+  "difficulty": "medium",
+  "q": "Which three features tell you that chest pain is NOT caused by coronary artery disease?",
+  "options": [
+   "Pleuritic pain, positional pain and chest wall tenderness",
+   "Substernal pain, sweating and nausea",
+   "Pain lasting 15-30 minutes with exertion",
+   "Dull pain, exertional pain and radiation to the jaw"
   ],
   "answer": 0,
-  "why_ar": "توثيق العدوى بيتم باختبارات الأجسام المضادة زي ASO و anti-DNase B، مش بالـ blood culture.",
-  "why_en": "Recent infection is documented with streptococcal antibody tests such as ASO, antistreptokinase, antihyaluronidase and anti-DNase B.",
-  "page": 6
+  "why_ar": "لو الألم pleuritic أو positional أو فيه tenderness على الصدر، فده مش CAD (ممكن PE أو pericarditis أو costochondritis).",
+  "why_en": "Pleuritic pain, positional pain and tenderness exclude CAD and point to other causes.",
+  "page": 24
  },
  {
-  "id": "med-rheumatic-fever-019",
-  "difficulty": "hard",
-  "q": "When do streptococcal antibodies peak after the acute infection?",
-  "options": [
-   "After 6 months",
-   "Only after 1 year",
-   "Within 12 hours",
-   "About 2 to 3 weeks"
-  ],
-  "answer": 3,
-  "why_ar": "الأجسام المضادة بتوصل لأعلى مستوى بعد حوالي 2-3 أسابيع من العدوى الحادة.",
-  "why_en": "Antibodies peak about 2 to 3 weeks after the acute infection.",
-  "page": 6
- },
- {
-  "id": "med-rheumatic-fever-020",
-  "difficulty": "hard",
-  "q": "About what percentage of patients with acute rheumatic fever mount an ASO response?",
-  "options": [
-   "About 99%",
-   "About 50%",
-   "About 30%",
-   "About 83%"
-  ],
-  "answer": 3,
-  "why_ar": "حوالي 83% بس من مرضى ARF بيعملوا ASO response، عشان كده ممكن نحتاج anti-DNase B.",
-  "why_en": "Only about 83% of patients with rheumatic fever mount an ASO response.",
-  "page": 6
- },
- {
-  "id": "med-rheumatic-fever-021",
-  "difficulty": "medium",
-  "q": "Primary prevention of rheumatic fever must be started within what period of the streptococcal infection?",
-  "options": [
-   "9 days",
-   "6 weeks",
-   "3 months",
-   "24 hours"
-  ],
-  "answer": 0,
-  "why_ar": "الـ primary prevention لازم تبدأ في خلال 9 أيام من عدوى الـ group A streptococcus.",
-  "why_en": "Primary prevention is given within 9 days of group A streptococcal infection.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-022",
-  "difficulty": "medium",
-  "q": "What is the dose of benzathine benzylpenicillin for primary prevention in an adult?",
-  "options": [
-   "1.2 million units as a single IM injection",
-   "600,000 units orally for 10 days",
-   "2 g intravenously once",
-   "250 mg twice daily for 10 days"
-  ],
-  "answer": 0,
-  "why_ar": "الـ benzathine benzylpenicillin بيتاخد جرعة واحدة IM 1.2 مليون وحدة، ونص الجرعة لو الوزن أقل من 30 كجم.",
-  "why_en": "It is given as a single IM injection of 1.2 million units, halved for patients under 30 kg.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-023",
-  "difficulty": "medium",
-  "q": "A patient cannot have an injection. Which oral regimen does the book give for primary prevention?",
-  "options": [
-   "Amoxicillin 500 mg once only",
-   "Erythromycin 250 mg twice daily for 3 days",
-   "Phenoxymethylpenicillin (penicillin VK) 250-500 mg twice daily for 10 days",
-   "Sulfadiazine 1 g daily for 6 weeks"
-  ],
-  "answer": 2,
-  "why_ar": "البديل الفموي هو penicillin VK بجرعة 250-500 مجم مرتين يومياً لمدة 10 أيام.",
-  "why_en": "The oral option listed is phenoxymethylpenicillin (penicillin VK) 250-500 mg twice daily for 10 days.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-024",
-  "difficulty": "hard",
-  "q": "What salicylate dose does the book give for the anti-inflammatory treatment of acute rheumatic fever?",
-  "options": [
-   "10-20 mg/kg/day for 6 weeks",
-   "300 mg once daily",
-   "80-100 mg/kg/day in 4 divided doses for 2 weeks, then 60-70 mg/kg/day",
-   "1-2 mg/kg/day in divided doses"
-  ],
-  "answer": 2,
-  "why_ar": "الساليسيلات بتبدأ 80-100 مجم/كجم/يوم على 4 جرعات لمدة أسبوعين، وبعدها 60-70 مجم/كجم/يوم لـ 2-4 أسابيع.",
-  "why_en": "Salicylates are given at 80-100 mg/kg/day in 4 divided doses for 2 weeks, then reduced to 60-70 mg/kg/day.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-025",
-  "difficulty": "medium",
-  "q": "How quickly does the fever and joint pain of acute rheumatic fever respond to salicylates?",
-  "options": [
-   "It does not respond at all",
-   "After 6 weeks",
-   "After 2 weeks",
-   "Within 1 to 2 days"
-  ],
-  "answer": 3,
-  "why_ar": "الاستجابة للساليسيلات سريعة، في خلال 1-2 يوم.",
-  "why_en": "The response to salicylates is rapid, within 1-2 days.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-026",
-  "difficulty": "hard",
-  "q": "When are corticosteroids used in the treatment of acute rheumatic fever?",
-  "options": [
-   "For every patient with arthritis",
-   "For acute rheumatic carditis, at 1-2 mg/kg/day for 2 weeks then tapered quickly",
-   "For patients who cannot take penicillin",
-   "For chorea alone"
-  ],
-  "answer": 1,
-  "why_ar": "الكورتيزون لـ acute rheumatic carditis بجرعة 1-2 مجم/كجم/يوم لمدة أسبوعين مع تقليل سريع، وميثيل بريدنيزولون IV لو الحالة مهددة للحياة.",
-  "why_en": "Corticosteroids are for acute rheumatic carditis at 1-2 mg/kg/day for 2 weeks, tapered quickly; IV methylprednisolone is used in life-threatening carditis.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-027",
-  "difficulty": "hard",
-  "q": "Which drugs does the book mention as beneficial for Sydenham chorea?",
-  "options": [
-   "Penicillin and sulfadiazine",
-   "Aspirin and codeine",
-   "Haloperidol and IV immunoglobulin",
-   "Digoxin and furosemide"
-  ],
-  "answer": 2,
-  "why_ar": "الـ chorea بيتحسن مع haloperidol والـ IVIG.",
-  "why_en": "Haloperidol and IVIG appear to be beneficial for chorea.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-028",
+  "id": "med-infective-endocarditis-003",
   "difficulty": "easy",
-  "q": "Which regimen is used for secondary prevention of rheumatic fever?",
+  "q": "Which organism is named as the commonest cause of infective endocarditis?",
   "options": [
-   "Benzathine benzylpenicillin once only",
-   "Penicillin V for 10 days only",
-   "Benzathine benzylpenicillin IM every 3-4 weeks",
-   "No prophylaxis is needed after the first attack"
+   "Staphylococcus aureus",
+   "Streptococcal viridans",
+   "Candida species",
+   "Streptococcal faecalis"
   ],
-  "answer": 2,
-  "why_ar": "الوقاية الثانوية لمنع rheumatic heart disease: بنزاثين بنزيل بنسلين IM كل 3-4 أسابيع.",
-  "why_en": "Secondary prevention uses benzathine benzylpenicillin as a single IM injection every 3-4 weeks.",
-  "page": 8
+  "answer": 1,
+  "why_ar": "الـ streptococcal viridans هو الـ commonest organism، أما Staph aureus فهو الأشد ضراوة (most virulent).",
+  "why_en": "Streptococcal viridans is marked as the commonest organism, while Staph aureus is the most virulent form.",
+  "page": 10
  },
  {
-  "id": "med-rheumatic-fever-029",
-  "difficulty": "hard",
-  "q": "How long is secondary prophylaxis continued for a patient with mild mitral regurgitation after rheumatic fever?",
+  "id": "med-infective-endocarditis-023",
+  "difficulty": "easy",
+  "q": "Fever counts as a minor criterion in the Duke classification when it exceeds:",
   "options": [
-   "6 months after the attack",
-   "5 years after the last attack or until 18 years of age",
-   "10 years after the last attack or until 25 years of age, whichever is longer",
-   "Life-long in every case"
+   "39.5 degrees Celsius",
+   "37.0 degrees Celsius",
+   "40.0 degrees Celsius",
+   "38.0 degrees Celsius"
   ],
-  "answer": 2,
-  "why_ar": "مريض عنده carditis خفيف (mitral regurgitation خفيف أو healed carditis): 10 سنين بعد آخر هجمة أو لحد 25 سنة، الأطول.",
-  "why_en": "With carditis (mild mitral regurgitation or healed carditis) prophylaxis continues 10 years after the last attack or until 25 years, whichever is longer.",
-  "page": 8
+  "answer": 3,
+  "why_ar": "الحمى في الـ minor criteria لازم تكون أعلى من 38 درجة مئوية.",
+  "why_en": "Fever is listed as a minor criterion when it is above 38.0 degrees Celsius.",
+  "page": 14
  },
  {
   "id": "med-rheumatic-fever-030",
@@ -2026,18 +1921,123 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 8
  },
  {
-  "id": "med-rheumatic-fever-031",
+  "id": "med-infective-endocarditis-018",
   "difficulty": "medium",
-  "q": "Which patients need life-long secondary prophylaxis?",
+  "q": "The anemia of infective endocarditis is described as:",
   "options": [
-   "All patients older than 25 years",
-   "Those with a raised ASO titre",
-   "Those who had arthralgia only",
-   "Those with more severe valvular disease or after valve surgery"
+   "Normochromic normocytic",
+   "Microcytic hypochromic",
+   "Hemolytic with spherocytes",
+   "Megaloblastic"
+  ],
+  "answer": 0,
+  "why_ar": "أنيميا الـ endocarditis من النوع الـ normochromic normocytic، وهي من أكثر النتائج المعملية شيوعاً.",
+  "why_en": "The anemia is normochromic normocytic, and it is one of the commonest laboratory findings.",
+  "page": 13
+ },
+ {
+  "id": "med-ischemic-heart-disease-027",
+  "difficulty": "medium",
+  "q": "Thrombolytic drugs work by:",
+  "options": [
+   "Blocking the ADP receptor on platelets",
+   "Potentiating antithrombin",
+   "Activating plasminogen into plasmin, which breaks down fibrin into D-dimers",
+   "Inhibiting HMG CoA reductase"
+  ],
+  "answer": 2,
+  "why_ar": "الـ thrombolytics بتحول plasminogen لـ plasmin، والـ plasmin بيقطع الفيبرين ويطلع D-dimers.",
+  "why_en": "They activate plasminogen into plasmin, which breaks fibrin into D-dimers.",
+  "page": 30
+ },
+ {
+  "id": "med-ischemic-heart-disease-026",
+  "difficulty": "medium",
+  "q": "Which patients are candidates for thrombolytic therapy?",
+  "options": [
+   "Chest pain for less than 12 hours with ST elevation in two or more leads, or a new left bundle branch block",
+   "Chest pain for 3 days with ST depression",
+   "Patients with a normal EKG and no pain",
+   "All patients with a raised troponin"
+  ],
+  "answer": 0,
+  "why_ar": "الـ thrombolytics لدواء: ألم أقل من 12 ساعة مع ST elevation في ليدين أو أكتر، أو LBBB جديد.",
+  "why_en": "Thrombolytics are indicated with pain under 12 hours and ST elevation in two or more leads, or a new left bundle branch block.",
+  "page": 30
+ },
+ {
+  "id": "med-heart-failure-027",
+  "difficulty": "hard",
+  "q": "When does the book recommend an implantable cardioverter defibrillator in stage B?",
+  "options": [
+   "Every patient with an EF below 50%",
+   "Patients with atrial fibrillation and a normal EF",
+   "Patients with symptomatic failure at rest",
+   "Asymptomatic ischemic cardiomyopathy after a recent MI more than 40 days old, with EF of 30% or less and life expectancy over 1 year"
   ],
   "answer": 3,
-  "why_ar": "الوقاية مدى الحياة للحالات الأشد في الصمامات أو بعد جراحة الصمام.",
-  "why_en": "Life-long prophylaxis is for more severe valvular disease and after valve surgery.",
-  "page": 8
+  "why_ar": "الـ ICD في stage B: cardiomyopathy إقفارية بدون أعراض، بعد MI بأكثر من 40 يوم، EF ≤30%، ومتوقع عمر أكثر من سنة.",
+  "why_en": "An ICD is advised in asymptomatic ischemic cardiomyopathy with a recent MI older than 40 days, EF of 30% or less, and life expectancy over 1 year.",
+  "page": 22
+ },
+ {
+  "id": "med-rheumatic-fever-012",
+  "difficulty": "hard",
+  "q": "Which of these is true of erythema marginatum in acute rheumatic fever?",
+  "options": [
+   "It leaves permanent scarring of the trunk",
+   "It is the first manifestation to disappear",
+   "It lasts longer during and after the attack and is relatively uncommon in children",
+   "It occurs in most children with carditis"
+  ],
+  "answer": 2,
+  "why_ar": "الـ erythema marginatum بتفضل مدة أطول، ومرتبطة بمرض أشد، لكنها قليلة نسبياً في الأطفال.",
+  "why_en": "It is present for a longer period, is often associated with severe disease, and is relatively uncommon in children.",
+  "page": 4
+ },
+ {
+  "id": "med-rheumatic-fever-009",
+  "difficulty": "easy",
+  "q": "Which of the following is a minor manifestation of acute rheumatic fever?",
+  "options": [
+   "Prolonged PR interval",
+   "Subcutaneous nodules",
+   "Sydenham chorea",
+   "Erythema marginatum"
+  ],
+  "answer": 0,
+  "why_ar": "الـ prolonged PR interval واحد من الـ minor manifestations؛ الباقي كله major criteria.",
+  "why_en": "A prolonged PR interval is one of the minor manifestations; the others listed are major criteria.",
+  "page": 4
+ },
+ {
+  "id": "med-rheumatic-fever-020",
+  "difficulty": "hard",
+  "q": "About what percentage of patients with acute rheumatic fever mount an ASO response?",
+  "options": [
+   "About 99%",
+   "About 50%",
+   "About 30%",
+   "About 83%"
+  ],
+  "answer": 3,
+  "why_ar": "حوالي 83% بس من مرضى ARF بيعملوا ASO response، عشان كده ممكن نحتاج anti-DNase B.",
+  "why_en": "Only about 83% of patients with rheumatic fever mount an ASO response.",
+  "page": 6
+ },
+ {
+  "id": "med-ischemic-heart-disease-004",
+  "difficulty": "medium",
+  "q": "Which single risk factor does the book call the worst or most dangerous for CAD?",
+  "options": [
+   "Inactivity",
+   "Obesity",
+   "Family history",
+   "Diabetes mellitus"
+  ],
+  "answer": 3,
+  "why_ar": "الكتاب بيقول إن السكري هو أسوأ وأخطر عامل خطر واحد للـ CAD.",
+  "why_en": "The book calls diabetes the single worst or most dangerous factor for CAD.",
+  "page": 24
  }
 ];
