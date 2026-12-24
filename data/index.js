@@ -131,34 +131,6 @@ window.QBANK_INDEX = {
           "count": 50
         },
         {
-          "id": "adult-nursing-periop",
-          "name_ar": "بنك شامل · ما قبل وبعد الجراحة",
-          "name_en": "Comprehensive · Perioperative care",
-          "pages": "2-30",
-          "count": 66
-        },
-        {
-          "id": "adult-nursing-gi-surgical",
-          "name_ar": "بنك شامل · المرارة والزائدة الدودية",
-          "name_en": "Comprehensive · Cholecystitis & Appendicitis",
-          "pages": "31-52",
-          "count": 55
-        },
-        {
-          "id": "adult-nursing-surgical-infection",
-          "name_ar": "بنك شامل · الخراج والغرغينا والفتق",
-          "name_en": "Comprehensive · Abscess, Gangrene & Hernia",
-          "pages": "53-78",
-          "count": 46
-        },
-        {
-          "id": "adult-nursing-respiratory",
-          "name_ar": "بنك شامل · الجهاز التنفسي",
-          "name_en": "Comprehensive · Respiratory",
-          "pages": "79-105",
-          "count": 66
-        },
-        {
           "id": "adult-nursing-bank",
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
@@ -174,27 +146,6 @@ window.QBANK_INDEX = {
       "available": true,
       "lectures": [
         {
-          "id": "path-inflammation",
-          "name_ar": "الالتهاب",
-          "name_en": "Inflammation",
-          "pages": "1-10",
-          "count": 71
-        },
-        {
-          "id": "path-repair",
-          "name_ar": "الإصلاح",
-          "name_en": "Repair",
-          "pages": "11-18",
-          "count": 50
-        },
-        {
-          "id": "path-cell-injury",
-          "name_ar": "إصابة الخلية والتكيّفات الخلوية",
-          "name_en": "Cell injury & adaptation",
-          "pages": "19-23",
-          "count": 48
-        },
-        {
           "id": "pathology-bank",
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
@@ -209,20 +160,6 @@ window.QBANK_INDEX = {
       "name_en": "Internal Medicine",
       "available": true,
       "lectures": [
-        {
-          "id": "med-rheumatic-fever",
-          "name_ar": "الحمى الروماتيزمية",
-          "name_en": "Acute rheumatic fever",
-          "pages": "3-9",
-          "count": 31
-        },
-        {
-          "id": "med-infective-endocarditis",
-          "name_ar": "التهاب الشغاف الجرثومي",
-          "name_en": "Infective endocarditis",
-          "pages": "10-16",
-          "count": 32
-        },
         {
           "id": "internal-medicine-bank",
           "name_ar": "بنك شامل · المنهج كله",
