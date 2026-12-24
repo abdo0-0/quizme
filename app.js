@@ -1286,8 +1286,11 @@
     });
     html += '</ol>';
 
-    // the last thing on the page, and the only action that cannot be undone
-    html += '<section class="adm__danger" id="kickZone" hidden>' +
+    // the last thing on the page, and the only action that cannot be undone.
+    // never on your own account: the server refuses it, and offering it would be a lie
+    var me = currentUser();
+    var isMe = !!(me && student.user_id && me.id === student.user_id);
+    if (!isMe) html += '<section class="adm__danger" id="kickZone" hidden>' +
       '<h2 class="adm__dangertitle">Remove this student</h2>' +
       '<p class="adm__dangertext">Deleting the account also deletes their progress and their photo, ' +
       'and it cannot be undone. Their email can sign up again afterwards, as a new account with nothing in it.</p>' +
