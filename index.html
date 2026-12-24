@@ -20,7 +20,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -80,6 +80,26 @@
 
   </div>
 </header>
+
+<!-- PICKING A PHOTO: shown after a photo is chosen, before it is saved.
+     Save stores it on the account; Cancel throws it away. -->
+<div class="shot" id="photoSheet" hidden>
+  <div class="shot__panel" role="dialog" aria-modal="true" aria-labelledby="photoTitle">
+    <p class="shot__title" id="photoTitle">Your photo</p>
+    <div class="shot__circle" id="photoStage">
+      <img id="photoPreview" alt="" draggable="false">
+    </div>
+    <label class="shot__zoom" for="photoZoom">
+      <span class="shot__zoomlabel">Zoom</span>
+      <input id="photoZoom" type="range" min="1" max="3" step="0.01" value="1">
+    </label>
+    <p class="shot__hint">Drag the photo to move it</p>
+    <div class="shot__row">
+      <button class="btn btn--ghost" type="button" id="photoCancel">Cancel</button>
+      <button class="btn btn--primary" type="button" id="photoSave">Save</button>
+    </div>
+  </div>
+</div>
 
 <!-- ---------- signed out: the front page ---------- -->
 
@@ -314,6 +334,6 @@
 
 <!-- supabase-js v2, pinned. the only external dependency on the page. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
