@@ -896,6 +896,21 @@
     else location.hash = hash;
   }
 
+  /* a sign-in hands us the session, and the router has to know about it before
+     it renders: otherwise the subjects route can paint one frame early, see
+     nobody signed in, and bounce the person straight back to the form. */
+  function enterWithSession(fresh) {
+    if (fresh && !signedIn()) {
+      session = fresh;
+      cloud = readCachedProgress(fresh.user.id);
+      loadProgress().then(function () { return checkAdmin(); }).then(function () {
+        render(true);
+        adminEnter();
+      });
+    }
+    go('#/subjects');
+  }
+
   function render(keepScroll) {
     var route = parseRoute();
     var authed = signedIn();
@@ -2235,7 +2250,7 @@
           return;
         }
         passwordInput.value = '';
-        go('#/subjects');
+        enterWithSession(res.data && res.data.session);
       }).catch(function () {
         done();
         setFieldState(passwordField, passwordError, 'No connection. Check your internet and try again.');
@@ -2257,7 +2272,7 @@
       }
       passwordInput.value = '';
       if (res.data && res.data.session) {
-        go('#/subjects');
+        enterWithSession(res.data.session);
       } else {
         setMode('signin', 'Account created. Check your email to confirm it, then sign in.');
         emailInput.value = email.value;
