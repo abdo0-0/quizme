@@ -129,40 +129,32 @@ window.QBANK_INDEX = {
           "name_en": "Oncology",
           "pages": "233-250",
           "count": 50
-        }
-      ]
-    },
-    {
-      "id": "adult-nursing-banks",
-      "name_ar": "تمريض البالغين · بنوك شاملة",
-      "name_en": "Adult Nursing · Comprehensive banks",
-      "available": true,
-      "lectures": [
+        },
         {
           "id": "adult-nursing-periop",
-          "name_ar": "ما قبل وبعد الجراحة",
-          "name_en": "Perioperative care",
+          "name_ar": "بنك شامل · ما قبل وبعد الجراحة",
+          "name_en": "Comprehensive · Perioperative care",
           "pages": "2-30",
           "count": 66
         },
         {
           "id": "adult-nursing-gi-surgical",
-          "name_ar": "المرارة والزائدة الدودية",
-          "name_en": "Cholecystitis & Appendicitis",
+          "name_ar": "بنك شامل · المرارة والزائدة الدودية",
+          "name_en": "Comprehensive · Cholecystitis & Appendicitis",
           "pages": "31-52",
           "count": 55
         },
         {
           "id": "adult-nursing-surgical-infection",
-          "name_ar": "الخراج والغرغينا والفتق",
-          "name_en": "Abscess, Gangrene & Hernia",
+          "name_ar": "بنك شامل · الخراج والغرغينا والفتق",
+          "name_en": "Comprehensive · Abscess, Gangrene & Hernia",
           "pages": "53-78",
           "count": 46
         },
         {
           "id": "adult-nursing-respiratory",
-          "name_ar": "الجهاز التنفسي",
-          "name_en": "Respiratory",
+          "name_ar": "بنك شامل · الجهاز التنفسي",
+          "name_en": "Comprehensive · Respiratory",
           "pages": "79-105",
           "count": 66
         }
