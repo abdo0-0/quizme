@@ -157,6 +157,13 @@ window.QBANK_INDEX = {
           "name_en": "Comprehensive · Respiratory",
           "pages": "79-105",
           "count": 66
+        },
+        {
+          "id": "adult-nursing-bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank · whole book",
+          "pages": "2-250",
+          "count": 233
         }
       ]
     },
@@ -186,6 +193,13 @@ window.QBANK_INDEX = {
           "name_en": "Cell injury & adaptation",
           "pages": "19-23",
           "count": 48
+        },
+        {
+          "id": "pathology-bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank · whole book",
+          "pages": "1-69",
+          "count": 169
         }
       ]
     },
@@ -208,6 +222,13 @@ window.QBANK_INDEX = {
           "name_en": "Infective endocarditis",
           "pages": "10-16",
           "count": 32
+        },
+        {
+          "id": "internal-medicine-bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank · whole book",
+          "pages": "2-153",
+          "count": 63
         }
       ]
     }

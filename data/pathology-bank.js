@@ -1,0 +1,2538 @@
+window.QBANK = window.QBANK || {};
+window.QBANK["pathology-bank"] = [
+ {
+  "id": "path-inflammation-001",
+  "difficulty": "easy",
+  "q": "Inflammation is defined as the response of:",
+  "options": [
+   "dead tissue to bacterial invasion",
+   "vascularized living tissue to an irritant",
+   "avascular tissue to injury",
+   "blood plasma to an immune stimulus"
+  ],
+  "answer": 1,
+  "why_en": "The book defines inflammation as the response of vascularized living tissue to an irritant.",
+  "why_ar": "الكتاب بيقول إن الالتهاب هو استجابة النسيج الحي اللي فيه أوعية دموية للمهيّج، عشان كده الأنسجة اللي من غير أوعية مش بتلتهب.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-002",
+  "difficulty": "easy",
+  "q": "Inflammation that develops around an infarct is caused by:",
+  "options": [
+   "hypersensitivity reactions",
+   "physical agents such as radiation",
+   "immunologic Ag-Ab reaction",
+   "necrosis"
+  ],
+  "answer": 3,
+  "why_en": "Necrosis is listed among the causes of inflammation, as in inflammation around an infarct.",
+  "why_ar": "الكتاب بيذكر النيكروزيس كسبب من أسباب الالتهاب، ومثالها الالتهاب اللي بيحصل حوالين المنطقة الميتة بعد الاحتشاء.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-003",
+  "difficulty": "easy",
+  "q": "Acute inflammation is characterized by:",
+  "options": [
+   "rapid onset and short duration",
+   "slow onset and long duration",
+   "gradual onset with fibrosis",
+   "chronic onset with granuloma formation"
+  ],
+  "answer": 0,
+  "why_en": "Acute inflammation has a rapid onset and a short duration, in contrast to chronic inflammation.",
+  "why_ar": "الالتهاب الحاد بيبدأ بسرعة ومدته قصيرة، وده اللي بيفرقه عن المزمن اللي بيبدأ بالتدريج ومدته طويلة.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-004",
+  "difficulty": "medium",
+  "q": "Which of the following is an example of localized suppurative inflammation?",
+  "options": [
+   "Cellulitis",
+   "Catarrhal rhinitis",
+   "Lobar pneumonia",
+   "Abscess"
+  ],
+  "answer": 3,
+  "why_en": "Suppurative inflammation is localized (as in abscess) or diffuse (as in cellulitis).",
+  "why_ar": "الالتهاب القيحي إما موضعي زي الخراج أو منتشر زي الالتهاب الهللي (cellulitis).",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-005",
+  "difficulty": "medium",
+  "q": "Cellulitis is classified as:",
+  "options": [
+   "chronic specific inflammation",
+   "localized suppurative inflammation",
+   "pseudomembranous inflammation",
+   "diffuse suppurative inflammation"
+  ],
+  "answer": 3,
+  "why_en": "Cellulitis is the diffuse form of suppurative inflammation, while abscess is the localized form.",
+  "why_ar": "الـ cellulitis هو الشكل المنتشر للالتهاب القيحي، أما الخراج فهو الشكل الموضعي.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-006",
+  "difficulty": "medium",
+  "q": "Which of the following is classified as acute non-suppurative inflammation?",
+  "options": [
+   "Carbuncle",
+   "Catarrhal inflammation",
+   "Abscess",
+   "Cellulitis"
+  ],
+  "answer": 1,
+  "why_en": "Catarrhal inflammation is one of the non-suppurative acute types; the other three are suppurative.",
+  "why_ar": "الالتهاب النزلي (catarrhal) نوع من الالتهاب الحاد غير القيحي، والتلاتة التانيين كلهم قيحي.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-007",
+  "difficulty": "hard",
+  "q": "Subacute inflammation is best described as:",
+  "options": [
+   "a specific granulomatous reaction",
+   "inflammation that lasts less than 24 hours",
+   "an ill-defined grade lying between acute and chronic types",
+   "inflammation with no exudate at all"
+  ],
+  "answer": 2,
+  "why_en": "The book calls subacute inflammation an ill-defined grade between the acute and chronic types.",
+  "why_ar": "الكتاب بيوصف الالتهاب تحت الحاد إنه درجة غير محددة بتقع بين الحاد والمزمن.",
+  "page": 1
+ },
+ {
+  "id": "path-inflammation-008",
+  "difficulty": "easy",
+  "q": "Which of the following is one of the cardinal signs of inflammation?",
+  "options": [
+   "Fever",
+   "Leukocytosis",
+   "Loss of function",
+   "Weight loss"
+  ],
+  "answer": 2,
+  "why_en": "The five cardinal signs are redness, swelling, hotness, pain and loss of function.",
+  "why_ar": "العلامات الخمسة الأساسية للالتهاب هي الاحمرار والتورم والسخونة والألم وفقدان الوظيفة.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-009",
+  "difficulty": "medium",
+  "q": "Elevation of body temperature in acute inflammation is mediated by:",
+  "options": [
+   "histamine released from mast cells only",
+   "complement C3b only",
+   "bradykinin alone",
+   "interleukin 1 from macrophages, PGE2 and TNF-alpha"
+  ],
+  "answer": 3,
+  "why_en": "The book states that fever is mediated by release of interleukin 1 from macrophages, PGE2 and TNF-alpha.",
+  "why_ar": "الكتاب بيقول إن ارتفاع الحرارة بيحصل بوساطة إنترلوكين 1 اللي بيتحرر من الماكروفاجات مع PGE2 وTNF-alpha.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-010",
+  "difficulty": "medium",
+  "q": "Leukocytosis in acute inflammation is associated with:",
+  "options": [
+   "destruction of the bone marrow",
+   "increased release of mature cells from bone marrow and stimulation of granulopoiesis",
+   "reduced production of colony stimulating factors",
+   "loss of circulating white cells into the tissues only"
+  ],
+  "answer": 1,
+  "why_en": "Leukocytosis results from increased release of mature cells from bone marrow and stimulation of granulopoiesis.",
+  "why_ar": "زيادة الكريات البيضاء بتحصل بسبب إطلاق خلايا ناضجة أكتر من النخاع وتنشيط تكوين الحبيبات بوساطة CSF.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-011",
+  "difficulty": "hard",
+  "q": "Colony stimulating factors that stimulate granulopoiesis are released from:",
+  "options": [
+   "neutrophils and platelets",
+   "macrophages and T lymphocytes",
+   "erythrocytes and plasma cells",
+   "endothelial cells only"
+  ],
+  "answer": 1,
+  "why_en": "The book states colony stimulating factors are released from macrophages and T lymphocytes.",
+  "why_ar": "عوامل تحفيز المستعمرات (CSF) بتتفرز من الماكروفاجات والخلايا الليمفاوية التائية حسب الكتاب.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-012",
+  "difficulty": "medium",
+  "q": "The fate of acute inflammation in which the tissue returns to its normal state is called:",
+  "options": [
+   "resolution",
+   "organization",
+   "chronicity",
+   "putrefaction"
+  ],
+  "answer": 0,
+  "why_en": "Resolution is return of the tissue to its normal state without healing.",
+  "why_ar": "الـ resolution معناها رجوع النسيج لحالته الطبيعية من غير ما يحصل شفاء بتليف.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-013",
+  "difficulty": "hard",
+  "q": "Resolution of acute inflammation occurs when:",
+  "options": [
+   "there is extensive tissue destruction",
+   "the injurious agent cannot be eliminated",
+   "the inflammation is limited and tissue damage is minimal",
+   "bacteria spread into the blood stream"
+  ],
+  "answer": 2,
+  "why_en": "Resolution occurs when inflammation is limited and tissue damage is minimal, so no healing is needed.",
+  "why_ar": "الـ resolution بيحصل لما الالتهاب يكون محدود وتلف النسيج بسيط، فمش محتاج شفاء بتليف.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-014",
+  "difficulty": "medium",
+  "q": "Which condition is given in the book as an example of resolution of acute inflammation?",
+  "options": [
+   "Lobar pneumonia",
+   "Chronic lung abscess",
+   "Carbuncle of the neck",
+   "Cancrum oris"
+  ],
+  "answer": 0,
+  "why_en": "Resolution of lobar pneumonia is the book's example of inflammation ending by resolution.",
+  "why_ar": "الكتاب بيضرب مثال الالتهاب الرئوي الفصي (lobar pneumonia) على الالتهاب اللي بينتهي بالـ resolution.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-015",
+  "difficulty": "medium",
+  "q": "Lymphatic spread of acute inflammation leads to:",
+  "options": [
+   "lymphangitis and lymphadenitis",
+   "resolution without healing",
+   "dystrophic calcification",
+   "keloid formation"
+  ],
+  "answer": 0,
+  "why_en": "Lymphatic spread causes lymphangitis and lymphadenitis.",
+  "why_ar": "انتشار الالتهاب عن طريق الأوعية الليمفاوية بيسبب التهاب الأوعية الليمفاوية والغدد الليمفاوية.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-016",
+  "difficulty": "hard",
+  "q": "Acute inflammation becomes chronic when:",
+  "options": [
+   "the injurious agent could not be eliminated completely",
+   "the exudate is rich in fibrin",
+   "there is marked vasodilatation",
+   "there is an increase in body temperature"
+  ],
+  "answer": 0,
+  "why_en": "Chronicity occurs if the injurious agent could not be eliminated completely.",
+  "why_ar": "الالتهاب بيتحول لمزمن لو العامل المسبب لم يتم القضاء عليه تمامًا.",
+  "page": 2
+ },
+ {
+  "id": "path-inflammation-017",
+  "difficulty": "easy",
+  "q": "Suppurative inflammation is caused by pyogenic organisms such as:",
+  "options": [
+   "Mycobacterium tuberculosis",
+   "Staphylococcus aureus and Streptococcus haemolyticus",
+   "Clostridium welchii only",
+   "Corynebacterium diphtheriae"
+  ],
+  "answer": 1,
+  "why_en": "Pyogenic organisms such as Staphylococcus aureus and Streptococcus haemolyticus cause suppurative inflammation.",
+  "why_ar": "الميكروبات المقيحة زي الستافيلوكوكس أوريوس والستربتوكوكس الهيموليتيكس هي اللي بتسبب الالتهاب القيحي.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-018",
+  "difficulty": "medium",
+  "q": "Pus cells are:",
+  "options": [
+   "dead neutrophils",
+   "living bacteria",
+   "necrotic fat cells",
+   "red blood cells"
+  ],
+  "answer": 0,
+  "why_en": "Pus cells are dead neutrophils that release their proteolytic enzymes.",
+  "why_ar": "خلايا الصديد هي neutrophils ميتة، وهي اللي بتفرز الإنزيمات المحللة للبروتين.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-019",
+  "difficulty": "medium",
+  "q": "Liquefaction of necrotic tissue and fibrin in pus is caused by:",
+  "options": [
+   "coagulase from staphylococci",
+   "proteolytic enzymes released from dead neutrophils",
+   "hyaluronidase from streptococci",
+   "fibrinogen in the exudate"
+  ],
+  "answer": 1,
+  "why_en": "Dead neutrophils release proteolytic enzymes that liquefy necrotic tissue and fibrin.",
+  "why_ar": "النيوتروفيلز الميتة بتفرز إنزيمات محللة للبروتين بتسيح النسيج الميت والفيبرين وتكوّن الصديد.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-020",
+  "difficulty": "hard",
+  "q": "Pus is non-coagulable because it:",
+  "options": [
+   "contains excess fibrin",
+   "has an acidic pH",
+   "contains no neutrophils",
+   "contains no fibrinogen"
+  ],
+  "answer": 3,
+  "why_en": "Pus is non-coagulable because it has no fibrinogen.",
+  "why_ar": "الصديد مش بيتجلط لأنه مافيهوش فيبرينوجين.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-021",
+  "difficulty": "medium",
+  "q": "Pus is described as:",
+  "options": [
+   "a clear acidic serous fluid",
+   "a creamy alkaline yellowish fluid",
+   "a coagulable fibrinous mass",
+   "a thin blood-stained fluid"
+  ],
+  "answer": 1,
+  "why_en": "Pus is a non-coagulable creamy alkaline yellowish or yellowish green fluid.",
+  "why_ar": "الصديد سائل كريمي قلوي مائل للأصفر أو الأخضر المصفر ومش بيتجلط.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-022",
+  "difficulty": "medium",
+  "q": "Greenish pus is characteristic of infections caused by:",
+  "options": [
+   "pyocyaneous organisms",
+   "staphylococci",
+   "streptococci",
+   "Mycobacterium bovis"
+  ],
+  "answer": 0,
+  "why_en": "Bacterial pigments give yellowish pus in staphylococcal infection and greenish pus in pyocyaneous infection.",
+  "why_ar": "صبغات البكتيريا بتخلي الصديد أصفر في العدوى الستافيلوكوكية وأخضر في العدوى البيروسيانس (الزائفة).",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-023",
+  "difficulty": "hard",
+  "q": "Staphylococcus aureus produces coagulase, which causes localization of suppuration by:",
+  "options": [
+   "dissolving fibrin",
+   "increasing vascular permeability",
+   "fibrin deposition",
+   "destroying neutrophils"
+  ],
+  "answer": 2,
+  "why_en": "Coagulase leads to fibrin deposition, which localizes the infection, as in abscess and boil.",
+  "why_ar": "إنزيم الكواجيوليز بيعمل ترسيب للفيبرين، والفيبرين ده هو اللي بيحوّل الالتهاب لموضعي زي الخراج والدمل.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-024",
+  "difficulty": "medium",
+  "q": "Hyaluronidase produced by Streptococcus haemolyticus is known as:",
+  "options": [
+   "the coagulase factor",
+   "fibrinolysin",
+   "the spreading factor",
+   "the pyogenic membrane"
+  ],
+  "answer": 2,
+  "why_en": "Hyaluronidase is the spreading factor, and streptokinase is the fibrinolysin.",
+  "why_ar": "الهيالورونيديز هو عامل الانتشار، والستربتوكينيز هو الفيبرينوليزين اللي بيحلل الفيبرين.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-025",
+  "difficulty": "medium",
+  "q": "Streptokinase is also called:",
+  "options": [
+   "hyaluronidase",
+   "coagulase",
+   "collagenase",
+   "fibrinolysin"
+  ],
+  "answer": 3,
+  "why_en": "The book names streptokinase as fibrinolysin, which dissolves fibrin and allows spread.",
+  "why_ar": "الكتاب بيسمي الستربتوكينيز فيبرينوليزين، وده بيسيح الفيبرين فيسمح للالتهاب ينتشر.",
+  "page": 3
+ },
+ {
+  "id": "path-inflammation-026",
+  "difficulty": "easy",
+  "q": "An abscess is best defined as:",
+  "options": [
+   "a diffuse spreading inflammation of loose tissue",
+   "a blind-ended tract opening on the surface",
+   "a localized suppurative inflammation with a cavity containing pus",
+   "a false membrane on a mucous surface"
+  ],
+  "answer": 2,
+  "why_en": "An abscess is a localized suppurative inflammation forming a cavity containing pus.",
+  "why_ar": "الخراج التهاب قيحي موضعي بيكوّن تجويف فيه صديد.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-027",
+  "difficulty": "easy",
+  "q": "An abscess can occur in any organ but is most common in the:",
+  "options": [
+   "brain",
+   "liver",
+   "subcutaneous tissue",
+   "lung"
+  ],
+  "answer": 2,
+  "why_en": "The book states abscess is most common in the subcutaneous tissues.",
+  "why_ar": "الخراج ممكن يحصل في أي عضو لكن أكتر مكان بيحصل فيه هو الأنسجة تحت الجلد.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-028",
+  "difficulty": "medium",
+  "q": "Early in its formation, an abscess consists of:",
+  "options": [
+   "a central zone of necrosis and a peripheral zone of inflammation",
+   "a central core of pus and a peripheral fibrous capsule",
+   "three zones including a pyogenic membrane",
+   "granulation tissue only"
+  ],
+  "answer": 0,
+  "why_en": "Early abscess has two zones: a central necrotic zone and a peripheral zone of inflammation.",
+  "why_ar": "في البداية الخراج بيتكوّن من منطقتين: مركز نيكروزيس ومنطقة التهاب محيطية.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-029",
+  "difficulty": "medium",
+  "q": "The pyogenic membrane of a later abscess is:",
+  "options": [
+   "the central necrotic core",
+   "the peripheral zone of inflammation",
+   "the mid zone of pus",
+   "the fibrous capsule of a healed abscess"
+  ],
+  "answer": 1,
+  "why_en": "The peripheral zone of inflammation in an abscess is called the pyogenic membrane.",
+  "why_ar": "المنطقة المحيطية الملتهبة في الخراج بتتسمى الغشاء المقيح (pyogenic membrane).",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-030",
+  "difficulty": "medium",
+  "q": "The fate of a small abscess is usually:",
+  "options": [
+   "pointing and rupture",
+   "dystrophic calcification",
+   "absorption of pus followed by healing",
+   "progression to a carbuncle"
+  ],
+  "answer": 2,
+  "why_en": "In a small abscess the pus may be absorbed, followed by healing.",
+  "why_ar": "الخراج الصغير الصديد بيتشرب منه وبعدها بيشفى، أما الكبير فبيعمل pointing وينفجر.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-031",
+  "difficulty": "hard",
+  "q": "A large abscess undergoes pointing and rupture because:",
+  "options": [
+   "absorption of pus occurs at a very slow rate",
+   "the pus is absorbed very rapidly",
+   "the surrounding tissue is loose",
+   "the bacteria produce hyaluronidase"
+  ],
+  "answer": 0,
+  "why_en": "Because absorption of pus is very slow, a large abscess points and ruptures spontaneously, then heals.",
+  "why_ar": "امتصاص الصديد بطيء جدًا، فبالتي الخراج الكبير بيعمل pointing وينفجر لوحده وبعدها بيشفى.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-032",
+  "difficulty": "medium",
+  "q": "A sinus is:",
+  "options": [
+   "a tract with two openings between two hollow organs",
+   "a local defect of the surface epithelium",
+   "a cyst lined by squamous epithelium",
+   "a blind-ended tract between a deep abscess and the surface"
+  ],
+  "answer": 3,
+  "why_en": "A sinus is a blind-ended tract between a deep abscess and the surface; a fistula has two openings.",
+  "why_ar": "الناسور الأعمى (sinus) قناة مفتوحة من ناحية واحدة بين خراج عميق والسطح، أما الناسور (fistula) فله فتحتين.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-033",
+  "difficulty": "medium",
+  "q": "An ano-rectal fistula complicating a perianal abscess is an example of:",
+  "options": [
+   "a fistula",
+   "a sinus",
+   "an ulcer",
+   "a keloid"
+  ],
+  "answer": 0,
+  "why_en": "A fistula is a tract with two openings between two surfaces, as in ano-rectal fistula after a perianal abscess.",
+  "why_ar": "الفيستولا قناة بفتحتين بين سطحين، وده زي الناسور الشرجي العصعصي بعد خراج حول الشرج.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-034",
+  "difficulty": "medium",
+  "q": "An ulcer is defined as:",
+  "options": [
+   "a blind tract opening on the skin",
+   "a cavity filled with pus",
+   "a protuberant scar",
+   "a local defect or excavation of the surface with discontinuity of the epithelium"
+  ],
+  "answer": 3,
+  "why_en": "An ulcer is a local defect or excavation of the surface due to discontinuity of the epithelium.",
+  "why_ar": "القرحة عيب موضعي في السطح مع انقطاع في الظهارة.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-035",
+  "difficulty": "hard",
+  "q": "Hemoptysis caused by a large abscess opening into a bronchus is a complication of:",
+  "options": [
+   "putrefaction",
+   "compression",
+   "hemorrhage",
+   "chronicity"
+  ],
+  "answer": 2,
+  "why_en": "Hemorrhage is one of the complications of evacuation and healing, as when a large abscess opens into a bronchus.",
+  "why_ar": "النزيف من مضاعفات التفريغ والشفاء، وزي ما بيحصل لما خراج كبير يفتح في شعبية هوائية فيطلع دم مع الكحة.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-036",
+  "difficulty": "hard",
+  "q": "Putrefaction of a lung abscess by saprophytes leads to:",
+  "options": [
+   "resolution",
+   "keloid formation",
+   "gangrene",
+   "caseous necrosis"
+  ],
+  "answer": 2,
+  "why_en": "The book gives putrefaction of a lung abscess by saprophytes as a complication leading to gangrene.",
+  "why_ar": "تعفن خراج الرئة بالبكتيريا الرمية بيدي غرغرينا، وده مذكور في مضاعفات الخراج.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-037",
+  "difficulty": "medium",
+  "q": "Toxaemia is:",
+  "options": [
+   "bacterial toxins circulating in the blood",
+   "large numbers of virulent bacteria circulating in the blood",
+   "multiple small abscesses in the organs",
+   "bacteria in the blood without toxaemia"
+  ],
+  "answer": 0,
+  "why_en": "Toxaemia means bacterial toxins circulating in the blood, while septicaemia means bacteria and toxins.",
+  "why_ar": "التوكسيميا معناها سير toxins البكتيريا في الدم، أما السبتيسيميا فبكتيريا وtoxins مع بعض.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-038",
+  "difficulty": "hard",
+  "q": "Septicaemia is described as:",
+  "options": [
+   "large numbers of virulent bacteria and their toxins circulating in blood, commonly fatal",
+   "a transient invasion of blood by bacteria without toxaemia",
+   "multiple small abscesses from septic emboli",
+   "bacterial toxins only in the blood"
+  ],
+  "answer": 0,
+  "why_en": "Septicaemia is circulation of large numbers of virulent bacteria with their toxins, and it is commonly fatal.",
+  "why_ar": "السبتيسيميا أعداد كبيرة من البكتيريا الشرسة مع سمومها في الدم، وغالبًا بتبقى قاتلة.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-039",
+  "difficulty": "hard",
+  "q": "Pyaemia means:",
+  "options": [
+   "toxins circulating in blood",
+   "a single large abscess in the lung",
+   "transient bacteraemia after tooth extraction",
+   "multiple small abscesses caused by septic emboli from septic thrombi"
+  ],
+  "answer": 3,
+  "why_en": "Pyaemia is multiple small abscesses produced by septic emboli derived from septic thrombi.",
+  "why_ar": "البيايميا معناها خراريج صغيرة متعددة ناتجة عن جُلطات قيحية (septic emboli) من أوردة ملتهبة قيحيًا.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-040",
+  "difficulty": "medium",
+  "q": "If an abscess is neither evacuated spontaneously nor surgically, it becomes:",
+  "options": [
+   "a carbuncle",
+   "a keloid",
+   "a chronic abscess surrounded by fibrosis with dystrophic calcification",
+   "a fistula"
+  ],
+  "answer": 2,
+  "why_en": "An un evacuated abscess gets surrounded by fibrosis and becomes chronic; pus dries and dystrophic calcification may occur.",
+  "why_ar": "الخراج اللي مش بيتفرغ بيحيط بيه تليف ويبقى خراج مزمن، والصديد بيجف وممكن يحصل تكلس ضموري.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-041",
+  "difficulty": "hard",
+  "q": "A chronic breast abscess is clinically important because it:",
+  "options": [
+   "always turns malignant",
+   "causes pyaemia in all cases",
+   "heals by resolution",
+   "may be clinically mistaken for a tumor"
+  ],
+  "answer": 3,
+  "why_en": "The book notes that a chronic breast abscess may be clinically mistaken for a tumor.",
+  "why_ar": "الكتاب بينبّه إن الخراج المزمن في الثدي ممكن يتشخّص غلط كورم.",
+  "page": 4
+ },
+ {
+  "id": "path-inflammation-042",
+  "difficulty": "easy",
+  "q": "A furuncle (boil) is a staphylococcal infection of:",
+  "options": [
+   "the subcutaneous fat septa",
+   "the hair follicles",
+   "the serous membranes",
+   "the apocrine glands only"
+  ],
+  "answer": 1,
+  "why_en": "Furuncle is a small abscess related to a hair follicle after folliculitis.",
+  "why_ar": "الدمل خراج صغير مرتبط ببصيلة الشعر بعد التهاب الجريبات (folliculitis).",
+  "page": 5
+ },
+ {
+  "id": "path-inflammation-043",
+  "difficulty": "medium",
+  "q": "Folliculitis is stated to be common in:",
+  "options": [
+   "the back of the neck in children",
+   "the buttocks in the elderly",
+   "the face of males and the axilla of females",
+   "the scalp in neonates"
+  ],
+  "answer": 2,
+  "why_en": "The book states folliculitis is common in the face of males and the axilla of females.",
+  "why_ar": "التهاب الجريبات شائع في وش الرجالة والإبط عند الستات حسب الكتاب.",
+  "page": 5
+ },
+ {
+  "id": "path-inflammation-044",
+  "difficulty": "medium",
+  "q": "A carbuncle is characterized by:",
+  "options": [
+   "a single deep abscess with one opening",
+   "a diffuse spreading inflammation of loose tissue",
+   "multiple communicating deep subcutaneous abscesses each opening by a sinus",
+   "a blind tract with no opening"
+  ],
+  "answer": 2,
+  "why_en": "Carbuncle is a special localized suppurative inflammation of multiple communicating deep subcutaneous abscesses, each opening by a sinus.",
+  "why_ar": "الدمّل الكبير (carbuncle) عبارة عن خراريج عميقة متعددة متواصلة، كل واحد منها بيفتح على السطح بناسور.",
+  "page": 5
+ },
+ {
+  "id": "path-inflammation-045",
+  "difficulty": "hard",
+  "q": "A carbuncle occurs only in sites where:",
+  "options": [
+   "the skin is thin and loose",
+   "the skin and subcutaneous tissue are thick and tough with dense fibrous septa",
+   "there is no subcutaneous fat",
+   "the area is highly vascular like the lip"
+  ],
+  "answer": 1,
+  "why_en": "Carbuncle occurs where dense fibrous septa divide the subcutaneous fat into compartments, giving multiple suppurative foci.",
+  "why_ar": "الدمّل الكبير بيحصل في الأماكن اللي فيها حواجز ليفية كثيفة تقسّم الدهن تحت الجلد لحجرات، فبتتكوّن بؤر قيحية متعددة.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-046",
+  "difficulty": "medium",
+  "q": "Sites of carbuncle include:",
+  "options": [
+   "the back of the neck, scalp and buttocks",
+   "the palm and sole",
+   "the lip and eyelid",
+   "the anterior abdominal wall"
+  ],
+  "answer": 0,
+  "why_en": "The book lists back of neck, scalp and buttocks as sites of carbuncle.",
+  "why_ar": "أماكن الدمّل الكبير: مؤخرة الرقبة وفروة الرأس والأرداف.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-047",
+  "difficulty": "medium",
+  "q": "Carbuncle and cellulitis are both stated to be more common in:",
+  "options": [
+   "children under five",
+   "pregnant women",
+   "patients on steroids only",
+   "diabetics"
+  ],
+  "answer": 3,
+  "why_en": "Both are more common in diabetics because of low immunity.",
+  "why_ar": "الاتنين أكتر شيوعًا في مرضى السكري بسبب ضعف المناعة.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-048",
+  "difficulty": "medium",
+  "q": "Cellulitis is caused by:",
+  "options": [
+   "Staphylococcus aureus",
+   "Streptococcus haemolyticus",
+   "Clostridium welchii",
+   "Mycobacterium tuberculosis"
+  ],
+  "answer": 1,
+  "why_en": "Cellulitis is caused by Streptococcus haemolyticus, while abscess is caused by Staphylococcus aureus.",
+  "why_ar": "الـ cellulitis بسببه الستربتوكوكس الهيموليتيكس، أما الخراج فسببه الستافيلوكوكس أوريوس.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-049",
+  "difficulty": "medium",
+  "q": "Cellulitis occurs typically in:",
+  "options": [
+   "solid organs such as the kidney",
+   "the centre of pyogenic abscesses",
+   "the central nervous system",
+   "loose connective tissue such as subcutaneous tissue and areolar tissue of the orbit"
+  ],
+  "answer": 3,
+  "why_en": "Cellulitis occurs in loose connective tissues such as subcutaneous tissue, areolar tissue of the orbit, scrotum and pelvis.",
+  "why_ar": "الـ cellulitis بيحصل في الأنسجة الضامة الرخوة زي تحت الجلد والنسيج الحول محجر العين وكيس الصفن والحوض.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-050",
+  "difficulty": "hard",
+  "q": "Pus in cellulitis is thin because:",
+  "options": [
+   "the bacteria secrete coagulase",
+   "there are no neutrophils in the exudate",
+   "the tissue is solid and compact",
+   "fibrinolysin antagonizes fibrin deposition"
+  ],
+  "answer": 3,
+  "why_en": "In cellulitis, fibrinolysin antagonizes fibrin deposition, so the amount of liquefied fibrin in pus is small and the pus is thin.",
+  "why_ar": "في الـ cellulitis الفيبرينوليزين بيمنع ترسيب الفيبرين، فالصديد بيبقى قليل الفيبرين ورقيق.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-051",
+  "difficulty": "hard",
+  "q": "Compared with abscess pus, cellulitis pus contains:",
+  "options": [
+   "more liquefied fibrin and few erythrocytes",
+   "numerous erythrocytes and many sloughs",
+   "no cells at all",
+   "a thick fibrinous core"
+  ],
+  "answer": 1,
+  "why_en": "Cellulitis pus is sanguineous with numerous erythrocytes and contains many sloughs because necrosis is more extensive.",
+  "why_ar": "صديد الـ cellulitis دموي فيه كرات حمراء كتير وsloughs كتير لأن النيكروزيس أوسع، عكس الخراج.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-052",
+  "difficulty": "hard",
+  "q": "Spread of infection is more common in:",
+  "options": [
+   "cellulitis",
+   "abscess",
+   "carbuncle",
+   "chronic abscess"
+  ],
+  "answer": 0,
+  "why_en": "Spread (direct, lymphatic and blood) is more common in cellulitis than in abscess.",
+  "why_ar": "انتشار العدوى (مباشر وليمفاوي ودموي) أكتر في الـ cellulitis منه في الخراج.",
+  "page": 6
+ },
+ {
+  "id": "path-inflammation-053",
+  "difficulty": "medium",
+  "q": "Skin blisters due to burns are the example given for:",
+  "options": [
+   "fibrinous inflammation",
+   "catarrhal inflammation",
+   "serous inflammation",
+   "necrotizing inflammation"
+  ],
+  "answer": 2,
+  "why_en": "Serous inflammation is characterized by excessive serous fluid poor in fibrin, as in skin blisters due to burns.",
+  "why_ar": "الالتهاب المصلي فيه سوائل مصلية كتيرة وفقيرة في الفيبرين، ومثاله الفقاعات اللي بتطلع بعد الحروق.",
+  "page": 7
+ },
+ {
+  "id": "path-inflammation-054",
+  "difficulty": "medium",
+  "q": "Lobar pneumonia is the example given for:",
+  "options": [
+   "serous inflammation",
+   "pseudomembranous inflammation",
+   "fibrinous inflammation",
+   "allergic inflammation"
+  ],
+  "answer": 2,
+  "why_en": "Fibrinous inflammation has an exudate rich in fibrin with little fluid, as in lobar pneumonia.",
+  "why_ar": "الالتهاب الفيبريني بيبقى فيه exudate غني بالفيبرين وسائل قليل، ومثاله الالتهاب الرئوي الفصي.",
+  "page": 7
+ },
+ {
+  "id": "path-inflammation-055",
+  "difficulty": "medium",
+  "q": "Catarrhal inflammation is best described as:",
+  "options": [
+   "a severe inflammation with mucosal necrosis and a false membrane",
+   "a mild acute inflammation of mucous membranes with an exudate mixed with mucus",
+   "an exudate rich in fibrin over serous membranes",
+   "an inflammation with excessive erythrocytes in the exudate"
+  ],
+  "answer": 1,
+  "why_en": "Catarrhal inflammation is a mild acute inflammation of mucous membranes whose exudate is mixed with mucus, as in the common cold.",
+  "why_ar": "الالتهاب النزلي التهاب حاد بسيط في الأغشية المخاطية والإفراز بيبقى مختلط بالمخاط، زي البرد.",
+  "page": 7
+ },
+ {
+  "id": "path-inflammation-056",
+  "difficulty": "medium",
+  "q": "Catarrhal rhinitis (common cold) and catarrhal appendicitis are examples of:",
+  "options": [
+   "pseudomembranous inflammation",
+   "catarrhal inflammation",
+   "serofibrinous inflammation",
+   "suppurative inflammation"
+  ],
+  "answer": 1,
+  "why_en": "Both are the book's examples of catarrhal inflammation.",
+  "why_ar": "الاتنين أمثلة الكتاب على الالتهاب النزلي.",
+  "page": 7
+ },
+ {
+  "id": "path-inflammation-057",
+  "difficulty": "hard",
+  "q": "Pseudomembranous inflammation is characterized by:",
+  "options": [
+   "excessive serous fluid poor in fibrin",
+   "mucosal necrosis and marked submucosal inflammation forming a false membrane",
+   "a cavity containing pus",
+   "fibrosis and endarteritis obliterans"
+  ],
+  "answer": 1,
+  "why_en": "It is a severe acute inflammation of mucous membranes with mucosal necrosis and marked submucosal inflammation, giving a false membrane.",
+  "why_ar": "الالتهاب الكاذب الغشائي شديد، فيه نيكروزيس للغشاء المخاطي والتهاب شديد تحت المخاطية، وده بيكوّن غشاء كاذب.",
+  "page": 7
+ },
+ {
+  "id": "path-inflammation-058",
+  "difficulty": "medium",
+  "q": "Which pair of diseases is given as examples of pseudomembranous inflammation?",
+  "options": [
+   "Diphtheria and bacillary dysentery",
+   "Lobar pneumonia and pleurisy",
+   "Herpes simplex and burns",
+   "Urticaria and bronchial asthma"
+  ],
+  "answer": 0,
+  "why_en": "Diphtheria and bacillary dysentery are the examples of pseudomembranous inflammation.",
+  "why_ar": "الدفتيريا والدوسنتاريا الباسيلية أمثلة الكتاب على الالتهاب الكاذب الغشائي.",
+  "page": 7
+ },
+ {
+  "id": "path-inflammation-059",
+  "difficulty": "medium",
+  "q": "Haemorrhagic inflammation is characterized by:",
+  "options": [
+   "a false membrane on the mucosa",
+   "an exudate mixed with mucus",
+   "excessive erythrocytes in the exudate due to vascular damage",
+   "a cavity filled with pus"
+  ],
+  "answer": 2,
+  "why_en": "Haemorrhagic inflammation shows excessive erythrocytes in the exudate because of associated vascular damage, as in small pox.",
+  "why_ar": "الالتهاب النزفي فيه كرات حمراء كتير في الـ exudate بسبب تلف الأوعية، ومثاله الجدري.",
+  "page": 8
+ },
+ {
+  "id": "path-inflammation-060",
+  "difficulty": "hard",
+  "q": "Cancrum oris is the example given for:",
+  "options": [
+   "necrotizing inflammation",
+   "allergic inflammation",
+   "serous inflammation",
+   "chronic specific inflammation"
+  ],
+  "answer": 0,
+  "why_en": "Necrotizing inflammation has extensive necrosis with inflammation, as in cancrum oris.",
+  "why_ar": "الالتهاب المُنخّر فيه نيكروزيس واسع مع الالتهاب، ومثاله كانكريم أوريس (تآكل الفم).",
+  "page": 8
+ },
+ {
+  "id": "path-inflammation-061",
+  "difficulty": "medium",
+  "q": "Allergic inflammation is characterized by the presence of many:",
+  "options": [
+   "neutrophils",
+   "plasma cells",
+   "eosinophils",
+   "giant cells"
+  ],
+  "answer": 2,
+  "why_en": "In allergic inflammation the cause is hypersensitivity and eosinophils are usually numerous.",
+  "why_ar": "في الالتهاب التحسسي السبب فرط حساسية وبيبقى فيه إيزينوفيلز كتير.",
+  "page": 8
+ },
+ {
+  "id": "path-inflammation-062",
+  "difficulty": "medium",
+  "q": "Which group of diseases is given as examples of allergic inflammation?",
+  "options": [
+   "Diphtheria and bacillary dysentery",
+   "Lobar pneumonia and pleurisy",
+   "Small pox and cancrum oris",
+   "Urticaria, allergic rhinitis and bronchial asthma"
+  ],
+  "answer": 3,
+  "why_en": "Urticaria, allergic rhinitis and bronchial asthma are the book's examples of allergic inflammation.",
+  "why_ar": "الأرتيكاريا والتهاب الأنف التحسسي والربو أمثلة الكتاب على الالتهاب التحسسي.",
+  "page": 8
+ },
+ {
+  "id": "path-inflammation-063",
+  "difficulty": "easy",
+  "q": "The main inflammatory cells of chronic inflammation are:",
+  "options": [
+   "neutrophils and eosinophils",
+   "macrophages, lymphocytes, plasma cells and giant cells",
+   "erythrocytes and platelets",
+   "mast cells only"
+  ],
+  "answer": 1,
+  "why_en": "Chronic inflammation is dominated by macrophages, lymphocytes, plasma cells and giant cells.",
+  "why_ar": "الخلايا الأساسية في الالتهاب المزمن هي الماكروفاجات والليمفاويات والبلازما خلايا والخلايا العملاقة.",
+  "page": 9
+ },
+ {
+  "id": "path-inflammation-064",
+  "difficulty": "hard",
+  "q": "Which vascular change is described in chronic inflammation?",
+  "options": [
+   "Mild vasodilatation with endarteritis obliterans",
+   "Marked vasodilatation",
+   "No vascular change at all",
+   "Hemorrhagic vasculitis"
+  ],
+  "answer": 0,
+  "why_en": "Chronic inflammation shows mild vasodilatation and endarteritis obliterans, with scanty fluid exudate.",
+  "why_ar": "في الالتهاب المزمن توسع وعائي بسيط مع endarteritis obliterans وإفراز سائل قليل.",
+  "page": 9
+ },
+ {
+  "id": "path-inflammation-065",
+  "difficulty": "hard",
+  "q": "Chronic inflammation may arise from the start because of:",
+  "options": [
+   "a single short exposure to heat",
+   "an exudate rich in fibrin",
+   "marked vasodilatation",
+   "infection with resistant organisms such as tuberculosis"
+  ],
+  "answer": 3,
+  "why_en": "Chronic inflammation from the start occurs with resistant organisms such as TB, non-living irritants such as foreign bodies, and autoimmunity.",
+  "why_ar": "الالتهاب المزمن من البداية بيحصل مع ميكروبات مقاومة زي السل، أو أجسام غريبة، أو أمراض المناعة الذاتية.",
+  "page": 9
+ },
+ {
+  "id": "path-inflammation-066",
+  "difficulty": "medium",
+  "q": "Chronic non-specific inflammation is called non-specific because:",
+  "options": [
+   "it shows the same microscopic features irrespective of the cause",
+   "it always follows acute inflammation",
+   "it contains no inflammatory cells",
+   "it never causes fibrosis"
+  ],
+  "answer": 0,
+  "why_en": "It shows the same microscopic picture whatever the cause: chronic inflammatory cells, fibrosis and vascular thickening.",
+  "why_ar": "بنتسميه غير نوعي لأنه بيدي نفس الصورة الميكروسكوبية مهما كان السبب: خلايا مزمنة وتليف وتخانة في الأوعية.",
+  "page": 9
+ },
+ {
+  "id": "path-inflammation-067",
+  "difficulty": "medium",
+  "q": "Chronic specific (granulomatous) inflammation usually:",
+  "options": [
+   "follows a previous acute inflammation",
+   "starts chronic without pre-existing acute inflammation",
+   "heals by resolution",
+   "contains only neutrophils"
+  ],
+  "answer": 1,
+  "why_en": "Chronic specific inflammation usually starts chronic without a preceding acute inflammation, and mostly takes the form of granuloma.",
+  "why_ar": "الالتهاب المزمن النوعي بيبدأ مزمن من غير التهاب حاد قبل كده، وأغلبه بيبقى في شكل granuloma.",
+  "page": 9
+ },
+ {
+  "id": "path-inflammation-068",
+  "difficulty": "hard",
+  "q": "In infection with bacilli such as typhoid, the acute inflammatory exudate shows:",
+  "options": [
+   "very numerous neutrophils",
+   "predominant plasma cells only",
+   "numerous giant cells",
+   "very few or absent neutrophils"
+  ],
+  "answer": 3,
+  "why_en": "The book remarks that neutrophils may be very few or absent in infections with bacilli such as typhoid.",
+  "why_ar": "الكتاب بيذكر إن النيوتروفيلز ممكن تقل جدًا أو تغيب في العدوى بالباسيلزي زي التيفويد.",
+  "page": 9
+ },
+ {
+  "id": "path-inflammation-069",
+  "difficulty": "hard",
+  "q": "Lymphocytes and plasma cells may be the predominant cells in:",
+  "options": [
+   "staphylococcal abscess",
+   "cellulitis",
+   "fibrinous inflammation",
+   "acute viral hepatitis"
+  ],
+  "answer": 3,
+  "why_en": "The book remarks that lymphocytes and plasma cells may predominate in viral infections such as acute viral hepatitis.",
+  "why_ar": "في العدوى الفيروسية زي التهاب الكبد الوبائي الحاد ممكن الليمفاويات والبلازما خلايا تبقى هي السائدة.",
+  "page": 9
+ },
+ {
+  "id": "path-inflammation-070",
+  "difficulty": "easy",
+  "q": "Which feature distinguishes chronic from acute inflammation?",
+  "options": [
+   "Exudate is more abundant in chronic inflammation",
+   "Fibrosis occurs in chronic inflammation",
+   "Vasodilatation is more marked in chronic inflammation",
+   "Neutrophils are the main cells in chronic inflammation"
+  ],
+  "answer": 1,
+  "why_en": "Fibrosis occurs in chronic inflammation but not in acute inflammation.",
+  "why_ar": "التليف بيحصل في الالتهاب المزمن لكن مش في الحاد، وده أهم فرق في الجدول.",
+  "page": 10
+ },
+ {
+  "id": "path-inflammation-071",
+  "difficulty": "hard",
+  "q": "Regarding the fluid exudate, the book states that:",
+  "options": [
+   "it is scanty in acute and abundant in chronic",
+   "it is absent in both",
+   "it is more abundant in acute inflammation and scanty in chronic inflammation",
+   "it is equal in both"
+  ],
+  "answer": 2,
+  "why_en": "Acute inflammation has a more abundant fluid exudate; chronic inflammation has a usually scanty one.",
+  "why_ar": "الإفراز السائلي في الالتهاب الحاد أوفر، وفي المزمن عادة قليل.",
+  "page": 10
+ },
+ {
+  "id": "path-repair-001",
+  "difficulty": "easy",
+  "q": "Repair is defined as:",
+  "options": [
+   "death of a group of cells within a living body",
+   "accumulation of fluid in the interstitial spaces",
+   "abnormal autonomous proliferation of cells",
+   "replacement of damaged tissue by a new healthy one"
+  ],
+  "answer": 3,
+  "why_en": "Repair is the replacement of damaged tissue by new healthy tissue, the body's response to injury.",
+  "why_ar": "الإصلاح هو استبدال النسيج التالف بنسيج سليم جديد، وهو استجابة الجسم للإصابة.",
+  "page": 11
+ },
+ {
+  "id": "path-repair-002",
+  "difficulty": "easy",
+  "q": "The two types of repair are:",
+  "options": [
+   "necrosis and apoptosis",
+   "regeneration and healing by connective tissue",
+   "resolution and organization",
+   "hypertrophy and hyperplasia"
+  ],
+  "answer": 1,
+  "why_en": "Repair is either regeneration or healing by connective tissue (fibrosis or gliosis).",
+  "why_ar": "الإصلاح نوعين: تجديد (regeneration) أو شفاء بالنسيج الضام (تليف أو gliosis في المخ).",
+  "page": 11
+ },
+ {
+  "id": "path-repair-003",
+  "difficulty": "medium",
+  "q": "Regeneration means replacement of damaged tissue by:",
+  "options": [
+   "new healthy tissue of the same type",
+   "connective tissue of the same type",
+   "granulation tissue",
+   "fibrous scar tissue"
+  ],
+  "answer": 0,
+  "why_en": "Regeneration is replacement by new healthy tissue of the same type, giving complete restoration.",
+  "why_ar": "التجديد معناها استبدال النسيج التالف بنسيج سليم من نفس النوع، فالنسيج بيرجع لحالته الأصلية.",
+  "page": 11
+ },
+ {
+  "id": "path-repair-004",
+  "difficulty": "medium",
+  "q": "Healing by connective tissue in the central nervous system is called:",
+  "options": [
+   "fibrosis",
+   "regeneration",
+   "gliosis",
+   "organization"
+  ],
+  "answer": 2,
+  "why_en": "Healing by connective tissue is fibrosis anywhere except the CNS, where it is called gliosis.",
+  "why_ar": "الشفاء بالنسيج الضام اسمه تليف في كل الجسم ما عدا الجهاز العصبي المركزي، هناك اسمه gliosis.",
+  "page": 11
+ },
+ {
+  "id": "path-repair-005",
+  "difficulty": "hard",
+  "q": "Fibrosis as a form of healing occurs in:",
+  "options": [
+   "any part of the body including the CNS",
+   "the CNS only",
+   "epithelial surfaces only",
+   "any part of the body except the CNS"
+  ],
+  "answer": 3,
+  "why_en": "Fibrosis occurs anywhere except the CNS, where healing is by gliosis.",
+  "why_ar": "التليف بيحصل في أي مكان في الجسم ما عدا الجهاز العصبي المركزي، لأنه بيشفى بـ gliosis.",
+  "page": 11
+ },
+ {
+  "id": "path-repair-006",
+  "difficulty": "medium",
+  "q": "The type of repair that follows cell damage is determined by:",
+  "options": [
+   "the amount of fluid exudate",
+   "the presence of neutrophils",
+   "the type of damaged cells and their capacity to divide",
+   "the colour of the affected organ"
+  ],
+  "answer": 2,
+  "why_en": "The book states the type of repair is determined by the type of damaged cells and their capacity to proliferate.",
+  "why_ar": "نوع الإصلاح بيتحدد حسب نوع الخلايا التالفة وقدرتها على الانقسام.",
+  "page": 11
+ },
+ {
+  "id": "path-repair-007",
+  "difficulty": "easy",
+  "q": "Labile cells are cells that:",
+  "options": [
+   "cannot proliferate at all after birth",
+   "divide only after adolescence",
+   "continue to divide throughout life under normal physiologic conditions",
+   "divide only in response to injury"
+  ],
+  "answer": 2,
+  "why_en": "Labile cells continue to divide throughout life to replace aging cells and cell loss.",
+  "why_ar": "الخلايا القابلة للتجدد (labile) بتفضل تنقسم طول الحياة عشان تعوّض الخلايا اللي بتقدم وبتضيع.",
+  "page": 12
+ },
+ {
+  "id": "path-repair-008",
+  "difficulty": "medium",
+  "q": "Which of the following is an example of labile cells?",
+  "options": [
+   "Cells of the epidermis",
+   "Neurons of the nervous system",
+   "Cardiac muscle cells",
+   "Skeletal muscle cells"
+  ],
+  "answer": 0,
+  "why_en": "Epidermis is surface epithelium and is labile; neurons and muscle cells are permanent.",
+  "why_ar": "خلايا البشرة خلايا سطحية قابلة للتجدد، أما الخلايا العصبية والعضلية فدائمة لا تنقسم.",
+  "page": 12
+ },
+ {
+  "id": "path-repair-009",
+  "difficulty": "hard",
+  "q": "Regarding their relation to the cell cycle, labile cells:",
+  "options": [
+   "have a short G0 phase and continuously enter the cell cycle",
+   "remain in G0 for long times without dividing",
+   "have no capacity for mitotic division",
+   "stay in G2 permanently"
+  ],
+  "answer": 0,
+  "why_en": "Labile cells have a short G0 phase and continuously divide, entering the cell cycle and undergoing mitosis.",
+  "why_ar": "الخلايا القابلة للتجدد مرحلة G0 عندها قصيرة وبتفضل تدخل دورة الخلية وتنقسم باستمرار.",
+  "page": 12
+ },
+ {
+  "id": "path-repair-010",
+  "difficulty": "medium",
+  "q": "Stable cells are described as cells that:",
+  "options": [
+   "have low ability to proliferate after adolescence but retain the capacity to multiply in response to stimuli",
+   "cannot divide at any time",
+   "divide continuously throughout life",
+   "divide only during embryonic life"
+  ],
+  "answer": 0,
+  "why_en": "Stable cells proliferate poorly after adolescence but retain the ability to multiply when stimulated.",
+  "why_ar": "الخلايا المستقرة (stable) قدرتها على الانقسام ضعيفة بعد سن البلوغ لكنها بتحتفظ بالقدرة على التكاثر لو اتحفزت.",
+  "page": 12
+ },
+ {
+  "id": "path-repair-011",
+  "difficulty": "medium",
+  "q": "Which of the following is an example of stable parenchymal cells?",
+  "options": [
+   "Cells of the alimentary tract",
+   "Liver, pancreas, kidney and thyroid cells",
+   "Neurons",
+   "Cardiac muscle cells"
+  ],
+  "answer": 1,
+  "why_en": "Parenchymal cells of the liver, pancreas, kidneys and thyroid are stable cells.",
+  "why_ar": "خلايا الحشوات في الكبد والبنكرياس والكلى والغدة الدرقية خلايا مستقرة.",
+  "page": 12
+ },
+ {
+  "id": "path-repair-012",
+  "difficulty": "hard",
+  "q": "Which group contains only stable mesenchymal cells?",
+  "options": [
+   "Neurons, skeletal muscle and cardiac muscle",
+   "Epidermis, alimentary tract and urinary tract",
+   "Bone marrow and lymph node cells",
+   "Smooth muscle, fibroblasts, endothelium, bone and cartilage"
+  ],
+  "answer": 3,
+  "why_en": "Smooth muscle, fibroblasts, endothelium, bone and cartilage are the mesenchymal stable cells listed.",
+  "why_ar": "العضلات الملساء والفيبروبلاستس والاندوثيليوم والعظم والغضاريف هي الخلايا الضامة المستقرة في الكتاب.",
+  "page": 12
+ },
+ {
+  "id": "path-repair-013",
+  "difficulty": "easy",
+  "q": "Permanent cells include:",
+  "options": [
+   "epidermal cells and cells of the alimentary tract",
+   "liver and pancreatic cells",
+   "fibroblasts and endothelium",
+   "neurons and skeletal and cardiac muscle cells"
+  ],
+  "answer": 3,
+  "why_en": "Neurons, skeletal muscle cells and cardiac muscle cells are permanent cells.",
+  "why_ar": "الخلايا العصبية وخلايا العضلات الهيكلية والقلبية خلايا دائمة لا تنقسم بعد الولادة.",
+  "page": 12
+ },
+ {
+  "id": "path-repair-014",
+  "difficulty": "medium",
+  "q": "Permanent cells are characterized by:",
+  "options": [
+   "no capacity to proliferate at all after birth",
+   "continuous division throughout life",
+   "a short G0 phase",
+   "division only in response to injury"
+  ],
+  "answer": 0,
+  "why_en": "Permanent cells cannot proliferate at all; they lose the ability to divide after birth.",
+  "why_ar": "الخلايا الدائمة مش بتقدر تنقسم خالص، وبتفقد القدرة على الانقسام بعد الولادة.",
+  "page": 12
+ },
+ {
+  "id": "path-repair-015",
+  "difficulty": "hard",
+  "q": "When permanent cells are damaged, repair occurs by:",
+  "options": [
+   "regeneration",
+   "fibrosis, or gliosis in the brain and spinal cord",
+   "resolution",
+   "hyperplasia of the same cells"
+  ],
+  "answer": 1,
+  "why_en": "Permanent cells cannot regenerate, so the defect heals by fibrosis or by gliosis in brain and spinal cord.",
+  "why_ar": "الخلايا الدائمة مش بتتجدد، فالعيب بيشفى بتليف، أو gliosis في المخ والحبل الشوكي.",
+  "page": 13
+ },
+ {
+  "id": "path-repair-016",
+  "difficulty": "medium",
+  "q": "In stable cells, the type of repair depends on the size of damage:",
+  "options": [
+   "small damage heals by fibrosis and large damage by regeneration",
+   "both heal only by regeneration",
+   "small damage heals by regeneration and large damage by fibrosis",
+   "both heal only by fibrosis"
+  ],
+  "answer": 2,
+  "why_en": "Stable cells regenerate after small damage but heal by fibrosis when the damage is large.",
+  "why_ar": "الخلايا المستقرة بتتجدد لو التلف صغير، وبتشفى بتليف لو التلف كبير.",
+  "page": 13
+ },
+ {
+  "id": "path-repair-017",
+  "difficulty": "medium",
+  "q": "Regeneration is carried out by:",
+  "options": [
+   "organization of a thrombus",
+   "proliferation of the surrounding living cells",
+   "deposition of collagen by fibroblasts only",
+   "migration of macrophages"
+  ],
+  "answer": 1,
+  "why_en": "Regeneration is done by proliferation of the surrounding living cells and usually restores the original tissue completely.",
+  "why_ar": "التجديد بيحصل بتكاثر الخلايا الحية المحيطة، وبيسترجع النسيج الأصلي بالكامل غالبًا.",
+  "page": 13
+ },
+ {
+  "id": "path-repair-018",
+  "difficulty": "medium",
+  "q": "Which of the following is given as an example of repair by regeneration?",
+  "options": [
+   "Healing of an infarction",
+   "Organization of a thrombus",
+   "Repair of a bone fracture",
+   "Healing of tuberculosis"
+  ],
+  "answer": 2,
+  "why_en": "Repair of bone fracture is one of the book's examples of repair by regeneration, with epidermis, liver cells and peripheral nerves.",
+  "why_ar": "إصلاح كسر العظم من أمثلة الإصلاح بالتجديد في الكتاب، مع البشرة وخلايا الكبد والأعصاب الطرفية.",
+  "page": 13
+ },
+ {
+  "id": "path-repair-019",
+  "difficulty": "hard",
+  "q": "In the skin, epidermal cells regenerate easily, but damage of the dermis heals by:",
+  "options": [
+   "regeneration of dermal adnexa",
+   "gliosis",
+   "resolution",
+   "fibrosis"
+  ],
+  "answer": 3,
+  "why_en": "Epidermal cells are labile and regenerate, but damaged dermis is repaired by fibrosis.",
+  "why_ar": "خلايا البشرة قابلة للتجدد فبتترمم، لكن الأدمة لما تتلف بتشفى بتليف.",
+  "page": 13
+ },
+ {
+  "id": "path-repair-020",
+  "difficulty": "medium",
+  "q": "Healing by fibrosis is defined as replacement of damaged tissue by:",
+  "options": [
+   "granulation tissue which matures into fibrous tissue",
+   "epithelium of the same type",
+   "adipose tissue",
+   "bone and cartilage"
+  ],
+  "answer": 0,
+  "why_en": "Healing by fibrosis replaces the damaged tissue with granulation tissue that matures into fibrous tissue.",
+  "why_ar": "الشفاء بالتليف بيستبدل النسيج التالف بنسيج حبيبي (granulation tissue) بيستوي بعد كده لنسيج ليفي.",
+  "page": 14
+ },
+ {
+  "id": "path-repair-021",
+  "difficulty": "hard",
+  "q": "Organization (invasion by granulation tissue) of a thrombus is an example of:",
+  "options": [
+   "regeneration",
+   "healing by fibrosis",
+   "resolution",
+   "apoptosis"
+  ],
+  "answer": 1,
+  "why_en": "Organization of a thrombus is listed among the common examples of healing by fibrosis.",
+  "why_ar": "تنظيم الجلطة (دخول النسيج الحبيبي فيها) من أمثلة الشفاء بالتليف.",
+  "page": 14
+ },
+ {
+  "id": "path-repair-022",
+  "difficulty": "medium",
+  "q": "Healing of skin wounds is a classical example of:",
+  "options": [
+   "regeneration of the epidermis and repair by fibrosis of the dermis",
+   "regeneration of both epidermis and dermis",
+   "fibrosis of both epidermis and dermis",
+   "regeneration of the dermis only"
+  ],
+  "answer": 0,
+  "why_en": "Skin wound healing combines regeneration of the epidermis with repair by fibrosis of the dermis.",
+  "why_ar": "شفاء جرح الجلد بيجمع بين تجديد البشرة وشفاء الأدمة بالتليف.",
+  "page": 14
+ },
+ {
+  "id": "path-repair-023",
+  "difficulty": "easy",
+  "q": "Wound healing occurs by:",
+  "options": [
+   "resolution and organization",
+   "first intention and second intention",
+   "regeneration and gliosis",
+   "primary repair and regeneration"
+  ],
+  "answer": 1,
+  "why_en": "The two types of wound healing are healing by first intention and by second intention.",
+  "why_ar": "أنواع شفاء الجروح نوعين: بالنية الأولى (first intention) وبالنية الثانية (second intention).",
+  "page": 14
+ },
+ {
+  "id": "path-repair-024",
+  "difficulty": "medium",
+  "q": "Healing by first intention occurs in a wound that is:",
+  "options": [
+   "gapped with extensive tissue loss and infection",
+   "a burn with a large tissue defect",
+   "a clean incision with minimal cell loss and approximated edges",
+   "an abscess cavity"
+  ],
+  "answer": 2,
+  "why_en": "First intention heals a clean, non-infected incision with minimal tissue loss and edges approximated, as by sutures.",
+  "why_ar": "النية الأولى بتحصل في جرح نظيف غير ملتهب، فقده للأنسجة بسيط وحوافه متقاربة بالخيوط.",
+  "page": 14
+ },
+ {
+  "id": "path-repair-025",
+  "difficulty": "hard",
+  "q": "In primary union, the events of day 1 (3 to 24 hours after injury) are:",
+  "options": [
+   "replacement of neutrophils by macrophages",
+   "formation of a mature scar",
+   "mild hyperaemia with a few neutrophils around the edge",
+   "wound contraction by myofibroblasts"
+  ],
+  "answer": 2,
+  "why_en": "Day 1 shows mild hyperaemia and a few neutrophils accumulating around the wound edge.",
+  "why_ar": "في أول يوم بيحصل احتقان بسيط وعدد قليل من النيوتروفيلز حوالين حواف الجرح.",
+  "page": 14
+ },
+ {
+  "id": "path-repair-026",
+  "difficulty": "medium",
+  "q": "Within 2 days of primary union, epidermal regeneration occurs by:",
+  "options": [
+   "epidermal cells proliferating from both edges and growing across the clot",
+   "fibroblasts laying down collagen across the gap",
+   "macrophages phagocytosing the clot",
+   "myofibroblasts contracting the wound"
+  ],
+  "answer": 0,
+  "why_en": "Epidermal cells proliferate from both sides of the edges and grow across the clot to form the whole thickness of epidermis.",
+  "why_ar": "خلايا البشرة بتتكاثر من ناحيتين الحواف وبتعدي على الجلطة لحد ما تكوّن سماكة البشرة بالكامل.",
+  "page": 15
+ },
+ {
+  "id": "path-repair-027",
+  "difficulty": "medium",
+  "q": "The scab in a healing wound is:",
+  "options": [
+   "the newly formed collagen in the dermis",
+   "the remnant of the clot at the surface of the growing epidermis",
+   "the granulation tissue filling the gap",
+   "the mature fibrous scar"
+  ],
+  "answer": 1,
+  "why_en": "The scab is the remnant of the clot lying at the surface of the growing epidermis.",
+  "why_ar": "القشرة (scab) هي بقايا الجلطة اللي بتفضل على سطح البشرة الجديدة اللي بتنمو.",
+  "page": 15
+ },
+ {
+  "id": "path-repair-028",
+  "difficulty": "hard",
+  "q": "On day 3 of primary union:",
+  "options": [
+   "neutrophils replace macrophages",
+   "collagen fibres begin to appear",
+   "the scab separates completely",
+   "macrophages replace neutrophils and release growth factors"
+  ],
+  "answer": 3,
+  "why_en": "By day 3 macrophages replace neutrophils, phagocytose the clot and inflammatory products, and release growth factors.",
+  "why_ar": "في اليوم التالت الماكروفاجات بتحل محل النيوتروفيلز، بتبلع الجلطة ونواتج الالتهاب وبتفرز عوامل نمو.",
+  "page": 15
+ },
+ {
+  "id": "path-repair-029",
+  "difficulty": "hard",
+  "q": "On day 4 to 5 of primary union:",
+  "options": [
+   "the wound is fully contracted",
+   "epidermal cells first begin to migrate",
+   "the gap under the epidermis fills with granulation tissue and collagen fibres begin to appear",
+   "a keloid starts to form"
+  ],
+  "answer": 2,
+  "why_en": "On days 4-5 the small gap under the epidermis is filled with granulation tissue and collagen fibres begin to appear.",
+  "why_ar": "في اليوم الرابع والخامس الفراغ تحت البشرة بيتغيّر بنسيج حبيبي وتبدأ ألياف الكولاجين تظهر.",
+  "page": 15
+ },
+ {
+  "id": "path-repair-030",
+  "difficulty": "hard",
+  "q": "During the second to fourth week of primary union:",
+  "options": [
+   "the wound contracts for the first time",
+   "neutrophils first appear at the edge",
+   "the dermal adnexa regenerate fully",
+   "granulation tissue matures into fibrous tissue and the scab separates within 2 weeks"
+  ],
+  "answer": 3,
+  "why_en": "The granulation tissue matures into fibrous tissue, and the scab becomes loose and separates within two weeks.",
+  "why_ar": "النسيج الحبيبي بيستوي لنسيج ليفي، والقشرة بتبقى سايبة وبتفصل خلال أسبوعين.",
+  "page": 15
+ },
+ {
+  "id": "path-repair-031",
+  "difficulty": "hard",
+  "q": "In a healed skin wound, the dermal adnexa:",
+  "options": [
+   "regenerate completely",
+   "regenerate only in children",
+   "do not regenerate, so healing occurs by fibrosis",
+   "are replaced by epidermis"
+  ],
+  "answer": 2,
+  "why_en": "The dermal adnexa do not regenerate, which is why the dermis heals by fibrosis.",
+  "why_ar": "ملحقات الأدمة مش بتتجدد، وعشان كده الأدمة بتشفى بالتليف.",
+  "page": 15
+ },
+ {
+  "id": "path-repair-032",
+  "difficulty": "medium",
+  "q": "Healing by second intention is characterized by a wound that is:",
+  "options": [
+   "a clean sutured incision",
+   "limited to the epidermis",
+   "free of any granulation tissue",
+   "widely gapped with extensive tissue loss and infection"
+  ],
+  "answer": 3,
+  "why_en": "Second intention heals wounds that are widely apart, with extensive cell and tissue loss and infection, as in abscesses and septic wounds.",
+  "why_ar": "النية الثانية بتشفى جروح واسعة الفتحة، فيها فقد كبير للأنسجة وعدوى، زي الخراريج والجروح الملوثة.",
+  "page": 15
+ },
+ {
+  "id": "path-repair-033",
+  "difficulty": "hard",
+  "q": "In secondary union, epidermal cells grow at the wound margins but:",
+  "options": [
+   "cover the wound immediately",
+   "fail to cover the wound until the gap is filled with granulation tissue",
+   "do not grow at all",
+   "form a scab instead of epithelium"
+  ],
+  "answer": 1,
+  "why_en": "In secondary union the epidermal cells fail to cover the wound until the gap has been filled with granulation tissue.",
+  "why_ar": "في النية الثانية خلايا البشرة بتفضل تتكاثر على الحواف لكن مش بتقدر تغطي الجرح غير لما الفراغ يتملي بنسيج حبيبي.",
+  "page": 15
+ },
+ {
+  "id": "path-repair-034",
+  "difficulty": "hard",
+  "q": "Wound contraction in secondary union starts at the edges and is completed by the end of the:",
+  "options": [
+   "fourteenth day",
+   "third day",
+   "seventh day",
+   "second month"
+  ],
+  "answer": 0,
+  "why_en": "The wound starts contracting and the process is completed by the end of the 14th day.",
+  "why_ar": "انقباض الجرح بيبدأ من الحواف وبيخلص بنهاية اليوم الـ14.",
+  "page": 16
+ },
+ {
+  "id": "path-repair-035",
+  "difficulty": "medium",
+  "q": "Myofibroblasts, responsible for wound contraction, are:",
+  "options": [
+   "altered fibroblasts with ultrastructural features of smooth muscle cells",
+   "macrophages that phagocytose collagen",
+   "epithelial cells that migrate over the wound",
+   "endothelial cells forming new capillaries"
+  ],
+  "answer": 0,
+  "why_en": "Myofibroblasts are altered fibroblasts that have ultrastructural characteristics of smooth muscle cells.",
+  "why_ar": "الميوفايبروبلاستس فيبروبلاستس متحورة عندها صفات ميكروسكوبية دقيقة لخلايا العضلات الملساء.",
+  "page": 16
+ },
+ {
+  "id": "path-repair-036",
+  "difficulty": "hard",
+  "q": "Which of the following is a mechanism of wound contraction?",
+  "options": [
+   "Dehydration due to removal of fluid, contraction of collagen, and myofibroblasts",
+   "Proliferation of epidermal cells only",
+   "Phagocytosis of the clot by neutrophils",
+   "Deposition of fibrin in the wound"
+  ],
+  "answer": 0,
+  "why_en": "The book gives three mechanisms: dehydration from fluid removal, contraction of collagen, and the presence of myofibroblasts.",
+  "why_ar": "آليات انقباض الجرح عند الكتاب تلاتة: الجفاف بسبب سحب السائل، وانقباض الكولاجين، ووجود الميوفايبروبلاستس.",
+  "page": 16
+ },
+ {
+  "id": "path-repair-037",
+  "difficulty": "medium",
+  "q": "Compared with second intention, healing by first intention is:",
+  "options": [
+   "slower with a larger scar",
+   "equal in rate but larger in scar",
+   "slower with less granulation tissue",
+   "rapid with a small scar"
+  ],
+  "answer": 3,
+  "why_en": "First intention heals rapidly with a small amount of granulation tissue and a small scar; second intention is slow with a large scar.",
+  "why_ar": "النية الأولى بتشفى بسرعة وبنسيج حبيبي قليل وأثر صغير، أما التانية فبطيئة وبأثر كبير.",
+  "page": 16
+ },
+ {
+  "id": "path-repair-038",
+  "difficulty": "medium",
+  "q": "In secondary union, the amount of granulation tissue is:",
+  "options": [
+   "large",
+   "small",
+   "absent",
+   "the same as in primary union"
+  ],
+  "answer": 0,
+  "why_en": "A large amount of granulation tissue fills the wide gap in secondary union.",
+  "why_ar": "في النية الثانية كمية النسيج الحبيبي كبيرة لأنها بتملا فراغ واسع.",
+  "page": 16
+ },
+ {
+  "id": "path-repair-039",
+  "difficulty": "medium",
+  "q": "Which complication is stated to be possible in healing by second intention but not in first intention?",
+  "options": [
+   "Scab formation",
+   "Keloid formation",
+   "Neutrophil infiltration",
+   "Epidermal regeneration"
+  ],
+  "answer": 1,
+  "why_en": "The comparison table states a large scar, and keloid may occur, in second intention; the first intention scar is small.",
+  "why_ar": "جدول المقارنة بيقول إن النية الثانية بيعمل أثر كبير وممكن يحصل keloid، أما الأولى فأثرها صغير.",
+  "page": 16
+ },
+ {
+  "id": "path-repair-040",
+  "difficulty": "medium",
+  "q": "Bacterial contamination of an open wound delays healing because bacterial toxins provoke:",
+  "options": [
+   "regeneration of the dermis",
+   "necrosis, suppuration and thrombosis",
+   "excess collagen only",
+   "epidermal hyperplasia only"
+  ],
+  "answer": 1,
+  "why_en": "Infection delays healing because bacterial toxins provoke necrosis, suppuration and thrombosis.",
+  "why_ar": "العدوى بتأخر الشفاء لأن سموم البكتيريا بتعمل نيكروزيس وصديد وتجلط.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-041",
+  "difficulty": "medium",
+  "q": "An epidermoid (implantation) cyst is:",
+  "options": [
+   "a cyst filled with pus and lined by granulation tissue",
+   "a cyst lined by stratified squamous epithelium and filled with keratin",
+   "a blind tract lined by granulation tissue",
+   "a cyst lined by respiratory epithelium"
+  ],
+  "answer": 1,
+  "why_en": "It is lined by stratified squamous epithelium, filled with keratin, and formed by trapping of epidermal cells in the depth of the wound.",
+  "why_ar": "الكيس ده مبطن بظهارة حرشفية مطبقة ومليان كيراتين، وبيتكوّن من احتجاز خلايا بشرية في عمق الجرح.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-042",
+  "difficulty": "hard",
+  "q": "A chronic ulcer as a complication of wound healing occurs because of:",
+  "options": [
+   "excess regeneration of the epidermis",
+   "persistent infection destroying granulation tissue or excess collagen at the edges without filling the wound",
+   "early separation of the scab",
+   "excessive granulation tissue filling the whole wound"
+  ],
+  "answer": 1,
+  "why_en": "The book gives two causes: persistent infection destroying granulation tissue, or excess collagen deposition at the edges without filling the whole wound.",
+  "why_ar": "الكتاب بيذكر سببين: عدوى مستمرة بتدمر النسيج الحبيبي، أو ترسيب كولاجين زايد على الحواف من غير ما يملأ الجرح كله.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-043",
+  "difficulty": "hard",
+  "q": "A chronic fistula is defined as:",
+  "options": [
+   "a persistent blind-ended tract with one opening",
+   "a persistent double-ended tract of infected granulation tissue opening at both ends",
+   "a cyst lined by squamous epithelium",
+   "a weak scar causing a hernia"
+  ],
+  "answer": 1,
+  "why_en": "A chronic fistula is a persistent double-ended tract of infected granulation tissue between two surfaces or two hollow organs, with both ends open.",
+  "why_ar": "الفيستولا المزمنة قناة مستمرة بطرفين من نسيج حبيبي ملتهب بين سطحين أو عضوين مجوفين، والفتحتين مفتوحتين.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-044",
+  "difficulty": "hard",
+  "q": "A chronic sinus differs from a chronic fistula in that it:",
+  "options": [
+   "has two openings",
+   "contains no granulation tissue",
+   "is lined by stratified squamous epithelium",
+   "has one opening and is blind ended"
+  ],
+  "answer": 3,
+  "why_en": "A chronic sinus is a persistent blind-ended tract of infected granulation tissue with a single opening.",
+  "why_ar": "الـ sinus المزمن قناة عمياء مستمرة من نسيج حبيبي ملتهب بفتحة واحدة بس.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-045",
+  "difficulty": "medium",
+  "q": "An incisional hernia after abdominal surgery is a complication of wound healing due to:",
+  "options": [
+   "excess collagen in the scar",
+   "implantation of epidermal cells",
+   "persistent infection of the wound",
+   "a weak scar"
+  ],
+  "answer": 3,
+  "why_en": "Incisional hernia is listed as a complication caused by the presence of a weak scar.",
+  "why_ar": "الفتق الجراحي من مضاعفات الشفاء بسبب ضعف الأثر (الندبة).",
+  "page": 17
+ },
+ {
+  "id": "path-repair-046",
+  "difficulty": "medium",
+  "q": "A keloid is best described as:",
+  "options": [
+   "a small depressed scar",
+   "a blind-ended tract of granulation tissue",
+   "a cyst filled with keratin",
+   "a large protuberant scar covered by thin stretched epidermis"
+  ],
+  "answer": 3,
+  "why_en": "Keloid is a large bulging scar covered by thin stretched epidermis, formed by excess collagen raising the epidermis.",
+  "why_ar": "الكيلويد أثر كبير بارز مغطى ببشرة رقيقة مشدودة، وبينتج عن كولاجين زايد بيرفع البشرة.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-047",
+  "difficulty": "hard",
+  "q": "Regarding keloid, the book states that:",
+  "options": [
+   "it occurs only in light-skinned people",
+   "it never recurs after surgical removal",
+   "people with dark skin are more susceptible and it has a hereditary tendency",
+   "it is caused by deficient collagen formation"
+  ],
+  "answer": 2,
+  "why_en": "Dark-skinned people are more susceptible, there is a hereditary tendency, it recurs after surgical removal, and it shrinks with irradiation.",
+  "why_ar": "أصحاب البشرة الداكنة أكتر عرضة والكيلويد له استعداد وراثي، بيرجع بعد الاستئصال الجراحي وبيصغر بالإشعاع.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-048",
+  "difficulty": "hard",
+  "q": "A keloid may form as a complication of healing in:",
+  "options": [
+   "clean sutured incisions only",
+   "healing of bone fractures",
+   "burns and healing by second intention",
+   "regeneration of the liver"
+  ],
+  "answer": 2,
+  "why_en": "The book states keloid may occur in healing of burns and in healing by second intention.",
+  "why_ar": "الكيلويد ممكن يحصل في شفاء الحروق وفي الشفاء بالنية الثانية.",
+  "page": 17
+ },
+ {
+  "id": "path-repair-049",
+  "difficulty": "hard",
+  "q": "Which neoplasm may rarely develop as a complication of wound healing?",
+  "options": [
+   "Basal cell carcinoma",
+   "Osteosarcoma",
+   "Squamous cell carcinoma",
+   "Lymphoma"
+  ],
+  "answer": 2,
+  "why_en": "Neoplasia, specifically squamous cell carcinoma, may develop rarely as a complication of wound healing.",
+  "why_ar": "الكتاب بيقول إن الأورام، وتحديدًا السرطان الحرشفي الخلوي، ممكن تحصل نادرًا كمضاعفة للشفاء.",
+  "page": 18
+ },
+ {
+  "id": "path-repair-050",
+  "difficulty": "medium",
+  "q": "Pigmentation and cosmetic deformities are listed as:",
+  "options": [
+   "complications of wound healing",
+   "types of wound healing",
+   "stages of primary union",
+   "causes of delayed healing"
+  ],
+  "answer": 0,
+  "why_en": "Pigmentation, cosmetic deformities and functional troubles from excessive scar contraction are all complications of wound healing.",
+  "why_ar": "التصبغ والتشوهات الجمالية والمشاكل الوظيفية من انقباض الأثر الزايد كلها من مضاعفات شفاء الجروح.",
+  "page": 17
+ },
+ {
+  "id": "path-cell-injury-001",
+  "difficulty": "easy",
+  "q": "The cellular response to injury depends on:",
+  "options": [
+   "the type of cell and tissue involved and the extent and type of injury",
+   "the age of the patient only",
+   "the colour of the affected organ only",
+   "the presence of fever only"
+  ],
+  "answer": 0,
+  "why_en": "The book states the cellular response varies with the type of cell and tissue and with the extent and type of injury.",
+  "why_ar": "استجابة الخلية للإصابة بتختلف حسب نوع الخلية والنسيج وكمان حسب حجم ونوع الإصابة.",
+  "page": 19
+ },
+ {
+  "id": "path-cell-injury-002",
+  "difficulty": "medium",
+  "q": "Which of the following is an acquired cause of cell injury?",
+  "options": [
+   "Genetic defect",
+   "Chromosomal abnormality",
+   "Hypoxia",
+   "Inherited enzyme deficiency"
+  ],
+  "answer": 2,
+  "why_en": "Hypoxia is listed among the acquired causes; genetic defect is the separate non-acquired group.",
+  "why_ar": "نقص الأكسجين (hypoxia) من الأسباب المكتسبة، أما العيب الوراثي فمجموعة منفصلة.",
+  "page": 19
+ },
+ {
+  "id": "path-cell-injury-003",
+  "difficulty": "medium",
+  "q": "The acquired causes of cell injury listed in the book include:",
+  "options": [
+   "only hypoxia and infection",
+   "only genetic defects",
+   "only nutritional imbalance",
+   "hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance"
+  ],
+  "answer": 3,
+  "why_en": "The acquired causes are hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance.",
+  "why_ar": "الأسباب المكتسبة: نقص الأكسجين، عوامل فيزيائية، كيميائية، ميكروبية، مناعية، وعدم توازن غذائي.",
+  "page": 19
+ },
+ {
+  "id": "path-cell-injury-004",
+  "difficulty": "medium",
+  "q": "After the stress is removed, a cell that adapted to injury may:",
+  "options": [
+   "always die",
+   "revert back to normal",
+   "always become a tumour cell",
+   "undergo caseous necrosis"
+  ],
+  "answer": 1,
+  "why_en": "One response is adaptation, after which the cell reverts to normal when the stress is removed.",
+  "why_ar": "من استجابات الخلية إنها تتأقلم، ولما المهيّج يزول بترجع طبيعية تاني.",
+  "page": 19
+ },
+ {
+  "id": "path-cell-injury-005",
+  "difficulty": "easy",
+  "q": "The commonest, earliest and mildest form of cell injury is:",
+  "options": [
+   "fatty change",
+   "cellular swelling",
+   "coagulative necrosis",
+   "apoptosis"
+  ],
+  "answer": 1,
+  "why_en": "Cellular swelling is described as the commonest, earliest and mildest form of cell injury.",
+  "why_ar": "تورم الخلية (cellular swelling) هو أشيع وأبكر وأخف شكل من أشكال إصابة الخلية.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-006",
+  "difficulty": "medium",
+  "q": "Which of the following is a synonym for cellular swelling?",
+  "options": [
+   "Signet ring change",
+   "Cloudy swelling",
+   "Fibrinoid change",
+   "Caseation"
+  ],
+  "answer": 1,
+  "why_en": "Cloudy swelling, hydropic change and vacuolar degeneration are synonyms of cellular swelling.",
+  "why_ar": "التورم الغيمي (cloudy swelling) والتغير المائي (hydropic change) والتنكس الفجوي كلها أسماء لتورم الخلية.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-007",
+  "difficulty": "medium",
+  "q": "Vacuolar degeneration is another name for:",
+  "options": [
+   "fatty change",
+   "coagulative necrosis",
+   "apoptosis",
+   "cellular swelling"
+  ],
+  "answer": 3,
+  "why_en": "Vacuolar degeneration is a synonym of cellular swelling, named for the cytoplasmic vacuolation.",
+  "why_ar": "التنكس الفجوي اسم تاني لتورم الخلية، واتسمى كده بسبب الفجوات في السيتوبلازم.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-008",
+  "difficulty": "medium",
+  "q": "Causes of cellular swelling include:",
+  "options": [
+   "only viral infections",
+   "only ischaemia of the brain",
+   "only genetic defects",
+   "bacterial toxins, chemicals, poisons, burns and high fever"
+  ],
+  "answer": 3,
+  "why_en": "The book lists bacterial toxins, chemicals, poisons, burns and high fever as causes of cellular swelling.",
+  "why_ar": "أسباب تورم الخلية: سموم البكتيريا والكيماويات والسُموم والحروق والحرارة العالية.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-009",
+  "difficulty": "medium",
+  "q": "Grossly, an organ affected by cellular swelling is:",
+  "options": [
+   "shrunken and dark",
+   "enlarged and greasy to touch",
+   "firm with a brown cut surface",
+   "enlarged with a cut surface that bulges outwards and is pale"
+  ],
+  "answer": 3,
+  "why_en": "The affected organ, such as kidney, liver or heart muscle, is enlarged with a bulging pale cut surface.",
+  "why_ar": "العضو المتأثر (كلى أو كبد أو عضلة قلب) بيكبر وسطحه المقطوع بيبرز للخارج وبيكون شاحب.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-010",
+  "difficulty": "hard",
+  "q": "Microscopically, cellular swelling shows:",
+  "options": [
+   "fat vacuoles pushing the nucleus to the periphery",
+   "loss of cellular outlines with preserved architecture",
+   "swollen cells compressing the surrounding capillaries with small clear vacuoles",
+   "chromatin condensation with blebbing"
+  ],
+  "answer": 2,
+  "why_en": "The cells are swollen and compress surrounding capillaries, and small clear vacuoles are seen inside them.",
+  "why_ar": "الخلايا بتتورم وتضغط الشعيرات حوالينها، وبيظهر جواها فجوات صغيرة صافية.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-011",
+  "difficulty": "medium",
+  "q": "Cloudy swelling of the renal tubules is seen in:",
+  "options": [
+   "cirrhosis",
+   "nephritis",
+   "pulmonary embolism",
+   "gangrene"
+  ],
+  "answer": 1,
+  "why_en": "The book gives cloudy swelling of renal tubules in nephritis and of liver cells in viral hepatitis as examples.",
+  "why_ar": "تورم أنابيب الكلى الغيمي بيحصل في التهاب الكلى، وتورم خلايا الكبد في التهاب الكبد الفيروسي.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-012",
+  "difficulty": "easy",
+  "q": "Fatty change (steatosis) is defined as:",
+  "options": [
+   "accumulation of fluid in the interstitial spaces",
+   "deposition of calcium in dead tissue",
+   "accumulation of glycogen in the nucleus",
+   "accumulation of neutral fat within parenchymal cells"
+  ],
+  "answer": 3,
+  "why_en": "Steatosis is accumulation of neutral fat within parenchymal cells.",
+  "why_ar": "التنكس الدهني هو تراكم دهون متعادلة داخل خلايا الحشوات.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-013",
+  "difficulty": "medium",
+  "q": "Fatty change is commonest in the liver but may also occur in:",
+  "options": [
+   "brain and spinal cord",
+   "bone and cartilage",
+   "peripheral nerves only",
+   "heart, skeletal muscle and kidneys"
+  ],
+  "answer": 3,
+  "why_en": "Fatty change is common in the liver but may occur in the heart, skeletal muscle and kidneys.",
+  "why_ar": "التنكس الدهني أشيع في الكبد لكن ممكن يحصل في القلب والعضلات الهيكلية والكلى.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-014",
+  "difficulty": "hard",
+  "q": "The liver is the commonest site of fat accumulation because:",
+  "options": [
+   "it has no blood supply",
+   "it plays a central role in fat metabolism",
+   "it contains no lysosomes",
+   "it cannot regenerate"
+  ],
+  "answer": 1,
+  "why_en": "The liver plays a central role in fat metabolism, which is why fatty change is commonest there.",
+  "why_ar": "الكبد بيلعب دور مركزي في تمثيل الدهون، وعشان كده التنكس الدهني أشيع فيه.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-015",
+  "difficulty": "medium",
+  "q": "The most common cause of fatty liver is:",
+  "options": [
+   "excess alcohol consumption",
+   "excess vitamin intake",
+   "iron deficiency",
+   "excessive exercise"
+  ],
+  "answer": 0,
+  "why_en": "Excess alcohol consumption is stated as the most common cause of fatty liver.",
+  "why_ar": "الإفراط في شرب الكحول هو أشيع سبب للكبد الدهني حسب الكتاب.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-016",
+  "difficulty": "hard",
+  "q": "Starvation causes fatty liver by:",
+  "options": [
+   "mobilizing fat from its stores",
+   "blocking fat synthesis in the liver",
+   "increasing protein synthesis",
+   "causing caseous necrosis"
+  ],
+  "answer": 0,
+  "why_en": "Starvation mobilizes fat from its stores, leading to fatty change in the liver.",
+  "why_ar": "الصيام بيحرك الدهون من مخازنها فبتتجمع في الكبد.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-017",
+  "difficulty": "hard",
+  "q": "Which of the following is listed as a hepatotoxin causing fatty liver?",
+  "options": [
+   "Penicillin",
+   "Insulin",
+   "Carbon tetrachloride",
+   "Vitamin C"
+  ],
+  "answer": 2,
+  "why_en": "Carbon tetrachloride, chloroform, ether and aflatoxins are the hepatotoxins listed.",
+  "why_ar": "رابع كلوريد الكربون والكلوروفورم والإيثر والأفلاتوكسينات هي سُموم الكبد المذكورة.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-018",
+  "difficulty": "hard",
+  "q": "Which group of drugs is stated to cause fatty liver?",
+  "options": [
+   "Antacids and laxatives",
+   "Diuretics only",
+   "Oestrogen, steroids and tetracycline",
+   "Iron supplements"
+  ],
+  "answer": 2,
+  "why_en": "The book lists oestrogen, steroids and tetracycline among the causes of fatty liver.",
+  "why_ar": "الكتاب بيذكر الإستروجين والستيرويدات والتتراسيكلين كأسباب للكبد الدهني.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-019",
+  "difficulty": "medium",
+  "q": "Grossly, a fatty liver is:",
+  "options": [
+   "shrunken and black",
+   "enlarged with rounded margins, a pale yellow greasy cut surface",
+   "firm and brown with a bulging cut surface",
+   "small with a capsule"
+  ],
+  "answer": 1,
+  "why_en": "The fatty liver is enlarged with rounded margins, and its cut surface bulges slightly, is pale yellow and greasy to touch.",
+  "why_ar": "الكبد الدهني بيكبر وحوافه مستديرة، وسطحه المقطوع أصفر شاحب ودهني الملمس.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-020",
+  "difficulty": "hard",
+  "q": "A mottled nutmeg appearance of the liver occurs in:",
+  "options": [
+   "severe diffuse fatty change",
+   "coagulative necrosis of the liver",
+   "mild spotty fatty change",
+   "bilharzial fibrosis"
+  ],
+  "answer": 2,
+  "why_en": "Fatty change may be diffuse in severe injury or spotty in mild injury with a mottled nutmeg appearance.",
+  "why_ar": "التغير الدهني ممكن يكون منتشر في الإصابة الشديدة أو بقعي في الخفيفة وبيدي شكل جوزة الطيب المبقع.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-021",
+  "difficulty": "medium",
+  "q": "The signet ring appearance of hepatocytes in fatty change is due to:",
+  "options": [
+   "chromatin condensation in the nucleus",
+   "accumulation of haemosiderin pigment",
+   "a large fat vacuole pushing the nucleus to the periphery",
+   "swelling of the mitochondria"
+  ],
+  "answer": 2,
+  "why_en": "As the fat vacuoles enlarge they push the nucleus to the periphery of the cell, giving a signet ring appearance.",
+  "why_ar": "لما فجوات الدهن تكبر بتدفع النواة للطرف فبيبقى شكل الخلية زي الخاتم (signet ring).",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-022",
+  "difficulty": "hard",
+  "q": "Fatty cysts in the liver form when:",
+  "options": [
+   "cells rupture and lipid vacuoles coalesce",
+   "the nucleus divides repeatedly",
+   "collagen is deposited around the fat",
+   "the fat is replaced by calcium"
+  ],
+  "answer": 0,
+  "why_en": "The cells then rupture and the lipid vacuoles coalesce to form fatty cysts.",
+  "why_ar": "الخلايا بتتقطع وفجوات الدهن بتتحد مع بعض فتكوّن أكياس دهنية.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-023",
+  "difficulty": "medium",
+  "q": "Fat in tissue can be demonstrated by special stains. Sudan III stains fat:",
+  "options": [
+   "orange",
+   "black",
+   "blue",
+   "green"
+  ],
+  "answer": 0,
+  "why_en": "Sudan III stains fat orange, while osmic acid stains fat black.",
+  "why_ar": "صبغة سودان 3 بتصبغ الدهون برتقالي، وحمض الأوزميوم بيصبغها أسود.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-024",
+  "difficulty": "medium",
+  "q": "Osmic acid stains fat:",
+  "options": [
+   "orange",
+   "red",
+   "yellow",
+   "black"
+  ],
+  "answer": 3,
+  "why_en": "Osmic acid stains fat black; Sudan III stains it orange.",
+  "why_ar": "حمض الأوزميوم بيصبغ الدهون أسود، أما سودان 3 فبرتقالي.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-025",
+  "difficulty": "hard",
+  "q": "Regarding the severity of fatty change, the book states that:",
+  "options": [
+   "it is always irreversible",
+   "it may be mild and reversible or severe producing irreversible injury and cell death",
+   "it never affects cell survival",
+   "it always progresses to cirrhosis"
+  ],
+  "answer": 1,
+  "why_en": "Depending on the cause and amount of accumulation, fatty change may be mild and reversible or severe with irreversible injury and cell death.",
+  "why_ar": "حسب السبب وكمية الدهون، التغير الدهني ممكن يكون بسيط ويرجع، أو شديد ويسبب إصابة غير قابلة للعلاج وموت الخلية.",
+  "page": 20
+ },
+ {
+  "id": "path-cell-injury-026",
+  "difficulty": "easy",
+  "q": "Irreversible cell injury (cell death) includes:",
+  "options": [
+   "cellular swelling and fatty change",
+   "autolysis, necrosis and apoptosis",
+   "hypertrophy and hyperplasia",
+   "resolution and organisation"
+  ],
+  "answer": 1,
+  "why_en": "Irreversible cell injury includes autolysis, necrosis and apoptosis; swelling and fatty change are reversible.",
+  "why_ar": "الإصابة غير القابلة للعلاج تشمل التحلل الذاتي والنيكروزيس والأبوبتوزيس، أما التورم والتنكس الدهني فرجعيين.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-027",
+  "difficulty": "medium",
+  "q": "Autolysis is defined as:",
+  "options": [
+   "self-digestion of the cell by its own hydrolytic enzymes liberated from lysosomes",
+   "programmed cell death of a single cell",
+   "focal death of a group of cells in a living body",
+   "accumulation of fat in the cytoplasm"
+  ],
+  "answer": 0,
+  "why_en": "Autolysis is self-digestion by the cell's own hydrolytic lysosomal enzymes.",
+  "why_ar": "التحلل الذاتي هو هضم الخلية لنفسها بإنزيماتها المحللة اللي بتتحرر من الليسوسومات.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-028",
+  "difficulty": "hard",
+  "q": "Autolysis occurring as a postmortem change is characterized by:",
+  "options": [
+   "the presence of inflammation",
+   "caseous necrosis",
+   "chromatin condensation",
+   "the absence of inflammation"
+  ],
+  "answer": 3,
+  "why_en": "Autolysis occurs in the living body with inflammation, and as a postmortem change with absence of inflammation.",
+  "why_ar": "التحلل الذاتي في الجسم الحي بيكون معاه التهاب، أما بعد الموت فبيحصل من غير التهاب.",
+  "page": 21
+ },
+ {
+  "id": "path-cell-injury-029",
+  "difficulty": "easy",
+  "q": "Necrosis is defined as:",
+  "options": [
+   "programmed death of a single cell",
+   "self-digestion by lysosomal enzymes",
+   "focal death of a group of cells within a living body",
+   "accumulation of neutral fat in cells"
+  ],
+  "answer": 2,
+  "why_en": "Necrosis is focal death of a group of cells within a living body.",
+  "why_ar": "النيكروزيس هو موت بؤري لمجموعة خلايا داخل الجسم الحي.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-030",
+  "difficulty": "medium",
+  "q": "Which of the following is the most common type of necrosis?",
+  "options": [
+   "Liquefactive necrosis",
+   "Caseous necrosis",
+   "Coagulative necrosis",
+   "Fat necrosis"
+  ],
+  "answer": 2,
+  "why_en": "Coagulative necrosis is stated to be the most common type of necrosis.",
+  "why_ar": "النيكروزيس التخثري (coagulative) هو أشيع أنواع النيكروزيس.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-031",
+  "difficulty": "medium",
+  "q": "Coagulative necrosis results most commonly from:",
+  "options": [
+   "ischaemia",
+   "autoimmunity",
+   "hypersensitivity",
+   "vitamin deficiency"
+  ],
+  "answer": 0,
+  "why_en": "Coagulative necrosis results from ischaemia, and less often from bacterial and chemical agents.",
+  "why_ar": "النيكروزيس التخثري بينتج أساسًا عن نقص الدم (ischaemia)، وأقل شيوعًا عن عوامل بكتيرية أو كيميائية.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-032",
+  "difficulty": "hard",
+  "q": "Coagulative necrosis occurs in infarction of all organs except the:",
+  "options": [
+   "kidney",
+   "heart",
+   "central nervous system",
+   "spleen"
+  ],
+  "answer": 2,
+  "why_en": "Coagulative necrosis occurs in infarction of liver, kidney, heart and spleen, but not in the CNS.",
+  "why_ar": "النيكروزيس التخثري بيحصل في احتشاء الكبد والكلى والقلب والطحال، لكن مش في الجهاز العصبي المركزي.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-033",
+  "difficulty": "hard",
+  "q": "The hallmark of coagulative necrosis is:",
+  "options": [
+   "complete loss of all cellular outlines",
+   "cell outlines are maintained with preservation of the general tissue architecture",
+   "chromatin condensation with blebbing",
+   "a central area of caseation"
+  ],
+  "answer": 1,
+  "why_en": "The hallmark is that cell outlines are maintained and the general tissue architecture is preserved, though cytoplasmic and nuclear details are lost.",
+  "why_ar": "العلامة المميزة إن حدود الخلايا بتفضل محفوظة والتركيب العام للنسيج بيتحفظ، مع ضياع تفاصيل السيتوبلازم والنواة.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-034",
+  "difficulty": "medium",
+  "q": "In coagulative necrosis, the necrosed cells appear:",
+  "options": [
+   "basophilic and shrunken",
+   "filled with fat vacuoles",
+   "completely calcified",
+   "more eosinophilic than normal"
+  ],
+  "answer": 3,
+  "why_en": "The necrosed cells are swollen and appear more eosinophilic than normal, with nuclear changes.",
+  "why_ar": "الخلايا الميتة بتظهر متورمة وأكتر ميلاً للون الايوسين (eosinophilic) من الطبيعي، مع تغيرات في النواة.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-035",
+  "difficulty": "medium",
+  "q": "Liquefactive necrosis occurs in:",
+  "options": [
+   "the heart and spleen",
+   "the liver only",
+   "the central nervous system and the centre of pyogenic abscesses",
+   "the breast after trauma"
+  ],
+  "answer": 2,
+  "why_en": "Liquefactive necrosis occurs in CNS necrosis and in the centre of pyogenic abscesses.",
+  "why_ar": "النيكروزيس المميع بيحصل في نيكروزيس الجهاز العصبي المركزي وفي مركز الخراريج القيحية.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-036",
+  "difficulty": "medium",
+  "q": "Caseous necrosis is characteristic of:",
+  "options": [
+   "pyogenic abscess",
+   "tuberculosis",
+   "cerebral infarction",
+   "breast trauma"
+  ],
+  "answer": 1,
+  "why_en": "The book lists caseous necrosis as occurring in TB.",
+  "why_ar": "النيكروزيس الجبني (caseous) بيحصل في مرض السل (TB).",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-037",
+  "difficulty": "medium",
+  "q": "Fat necrosis is common in the breast due to:",
+  "options": [
+   "trauma",
+   "tuberculosis",
+   "ischaemia",
+   "autoimmunity"
+  ],
+  "answer": 0,
+  "why_en": "The book states fat necrosis is common in the breast due to trauma.",
+  "why_ar": "النيكروزيس الدهني شائع في الثدي بسبب الرضوض (trauma).",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-038",
+  "difficulty": "hard",
+  "q": "Which of the following is listed as a type of necrosis in the book?",
+  "options": [
+   "Cloudy necrosis",
+   "Hydropic necrosis",
+   "Signet necrosis",
+   "Fibrinoid necrosis"
+  ],
+  "answer": 3,
+  "why_en": "The five types listed are coagulative, liquefactive, caseous, fat and fibrinoid necrosis.",
+  "why_ar": "الأنواع الخمسة في الكتاب: التخثري والمميع والجبني والدهني والفيبرينويدي.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-039",
+  "difficulty": "easy",
+  "q": "Apoptosis is best described as:",
+  "options": [
+   "programmed cell death to remove diseased and unnecessary tissue",
+   "focal death of a group of cells in a living body",
+   "self-digestion by lysosomal enzymes after death",
+   "accumulation of neutral fat in the cytoplasm"
+  ],
+  "answer": 0,
+  "why_en": "Apoptosis means 'dropping off' and is a form of programmed cell death, sometimes called cell suicide.",
+  "why_ar": "الأبوبتوزيس موت مبرمج للخلية عشان تشيل الأنسجة المريضة وغير اللازمة، وبيتسمى أحيانًا انتحار الخلية.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-040",
+  "difficulty": "medium",
+  "q": "Which of the following is a physiologic example of apoptosis?",
+  "options": [
+   "Cell death in a tumour exposed to chemotherapy",
+   "Cell death by cytotoxic T cells in rejection",
+   "Involution of the thymus in early age",
+   "Cell death in viral hepatitis"
+  ],
+  "answer": 2,
+  "why_en": "Physiologic apoptosis includes involution of the thymus in early age, endometrial shedding and normal cell turnover.",
+  "why_ar": "الأمثلة الفسيولوجية تشمل ضمور التيموس في السن المبكر وانسلاخ بطانة الرحم والتجديد الطبيعي للخلايا.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-041",
+  "difficulty": "medium",
+  "q": "Physiologic involution of hormone-dependent tissues, such as regression of the lactating breast, is an example of:",
+  "options": [
+   "apoptosis",
+   "coagulative necrosis",
+   "fat necrosis",
+   "autolysis"
+  ],
+  "answer": 0,
+  "why_en": "Physiologic involution of hormone-dependent tissues, including endometrial shedding and regression of the lactating breast, occurs by apoptosis.",
+  "why_ar": "ضمور الأنسجة المعتمدة على الهرمونات زي انسلاخ بطانة الرحم وضمور الثدي المرضع بيحصل بالأبوبتوزيس.",
+  "page": 22
+ },
+ {
+  "id": "path-cell-injury-042",
+  "difficulty": "hard",
+  "q": "Which of the following is a pathological example of apoptosis?",
+  "options": [
+   "Normal turnover of cells",
+   "Development of the embryo",
+   "Endometrial shedding",
+   "Cell death in tumours exposed to chemotherapeutic agents"
+  ],
+  "answer": 3,
+  "why_en": "Pathological apoptosis includes cell death in tumours exposed to chemotherapy, death by cytotoxic T cells in rejection, and cell death in viral infections such as hepatitis.",
+  "why_ar": "الأمثلة المرضية تشمل موت الخلايا في الأورام المعالجة كيميائيًا، وموت الخلايا بالخلايا التائية السامة في رفض الطعم، والالتهاب الكبدي الفيروسي.",
+  "page": 23
+ },
+ {
+  "id": "path-cell-injury-043",
+  "difficulty": "medium",
+  "q": "In apoptosis, the nucleus shows:",
+  "options": [
+   "chromatin condensation",
+   "disruption",
+   "loss of all nuclear detail with preserved outline",
+   "fat vacuoles"
+  ],
+  "answer": 0,
+  "why_en": "In apoptosis the nucleus shows chromatin condensation, while in necrosis the nucleus is disrupted.",
+  "why_ar": "في الأبوبتوزيس النواة بيحصل فيها تكثف للكروماتين، أما في النيكروزيس فالنواة بتتحلل.",
+  "page": 23
+ },
+ {
+  "id": "path-cell-injury-044",
+  "difficulty": "medium",
+  "q": "An inflammatory response is:",
+  "options": [
+   "absent in necrosis and present in apoptosis",
+   "present in necrosis and absent in apoptosis",
+   "present in both",
+   "absent in both"
+  ],
+  "answer": 1,
+  "why_en": "The necrosis-versus-apoptosis table shows an inflammatory response in necrosis but not in apoptosis.",
+  "why_ar": "الجدول بيقول إن الاستجابة الالتهابية موجودة في النيكروزيس ومش موجودة في الأبوبتوزيس.",
+  "page": 23
+ },
+ {
+  "id": "path-cell-injury-045",
+  "difficulty": "hard",
+  "q": "Regarding lysosomes and the cell membrane in apoptosis:",
+  "options": [
+   "lysosomes remain intact and the cell membrane is intact with blebbing",
+   "lysosomes break down and the membrane loses its integrity",
+   "both lysosomes and membrane break down",
+   "lysosomes swell and the membrane ruptures"
+  ],
+  "answer": 0,
+  "why_en": "In apoptosis the lysosomes are intact and the cell membrane is intact with blebbing; in necrosis both are lost.",
+  "why_ar": "في الأبوبتوزيس الليسوسومات سليمة والغشاء الخلوي سليم مع بروزات (blebbing)، أما في النيكروزيس فالاتنين بيتدمرا.",
+  "page": 23
+ },
+ {
+  "id": "path-cell-injury-046",
+  "difficulty": "hard",
+  "q": "The cytoplasm and mitochondria in apoptosis show:",
+  "options": [
+   "swelling of both",
+   "shrinkage of cytoplasm and compaction of mitochondria",
+   "no change at all",
+   "rupture of both"
+  ],
+  "answer": 1,
+  "why_en": "Apoptosis shows cytoplasmic shrinkage and mitochondrial compaction, whereas necrosis shows swelling of both.",
+  "why_ar": "في الأبوبتوزيس السيتوبلازم بينكمش والميتوكوندريا بتتكثف، أما في النيكروزيس فالاتنين بيتورموا.",
+  "page": 23
+ },
+ {
+  "id": "path-cell-injury-047",
+  "difficulty": "medium",
+  "q": "Regarding the stimulus, apoptosis differs from necrosis in that apoptosis:",
+  "options": [
+   "occurs only with pathologic stimuli",
+   "occurs only after cell death of the whole body",
+   "occurs with physiologic or pathologic stimuli",
+   "occurs only with ischaemia"
+  ],
+  "answer": 2,
+  "why_en": "Apoptosis can be triggered by physiologic or pathologic stimuli, while necrosis follows a pathologic stimulus.",
+  "why_ar": "الأبوبتوزيس ممكن يحصل بمهيّج فسيولوجي أو مرضي، أما النيكروزيس فبمهيّج مرضي بس.",
+  "page": 23
+ },
+ {
+  "id": "path-cell-injury-048",
+  "difficulty": "hard",
+  "q": "Chemical mediators are:",
+  "options": [
+   "absent in necrosis and present in apoptosis",
+   "present in both processes equally",
+   "absent in both processes",
+   "present in necrosis and absent in apoptosis"
+  ],
+  "answer": 3,
+  "why_en": "The comparison table lists chemical mediators as present in necrosis and absent in apoptosis.",
+  "why_ar": "الجدول بيقول إن الوسائط الكيميائية موجودة في النيكروزيس ومش موجودة في الأبوبتوزيس.",
+  "page": 23
+ }
+];
