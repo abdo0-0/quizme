@@ -151,6 +151,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 10
  },
  {
+  "id": "med-acute-kidney-injury-013",
+  "difficulty": "medium",
+  "q": "After relieving an obstruction, what complication should the nurse watch for?",
+  "options": [
+   "Hyperkalemia from potassium retention",
+   "Immediate anuria",
+   "Hypertension from renin release",
+   "A hypotonic diuresis from accumulated urea and tubular damage, treated with intravenous fluid"
+  ],
+  "answer": 3,
+  "why_ar": "بعد فك الانسداد ممكن يحصل hypotonic diuresis بسبب تراكم الـ BUN وتلف الأنابيب، وبيتعالج بمحلول نص ملحي.",
+  "why_en": "Relieving obstruction can cause a hypotonic diuresis from accumulated BUN and tubular damage, treated with half-normal saline.",
+  "page": 51
+ },
+ {
+  "id": "med-urinalysis-proteinuria-020",
+  "difficulty": "hard",
+  "q": "An osmole excretion rate above 1000 mOsm per day indicates:",
+  "options": [
+   "Water diuresis",
+   "Diabetes insipidus",
+   "Osmotic diuresis",
+   "Primary polydipsia"
+  ],
+  "answer": 2,
+  "why_ar": "أكثر من 1000 mOsm/يوم = osmotic diuresis، وأقل من 800 = water diuresis.",
+  "why_en": "Above 1000 mOsm a day means osmotic diuresis; below 800 means water diuresis.",
+  "page": 49
+ },
+ {
   "id": "med-hypertension-007",
   "difficulty": "hard",
   "q": "For an accurate reading, the cuff bladder length should be:",
@@ -331,6 +361,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 12
  },
  {
+  "id": "med-urinalysis-proteinuria-017",
+  "difficulty": "hard",
+  "q": "Anuria is defined as a urine output below 100 mL a day, and the main differential is:",
+  "options": [
+   "Urinary retention with a full bladder",
+   "Diabetes insipidus",
+   "Acute tubular necrosis",
+   "Nephrotic syndrome"
+  ],
+  "answer": 0,
+  "why_ar": "الـ anuria: أقل من 100 مل/يوم والمثانة فاضية، والتفريق الأساسي هو urinary retention (المثانة مليانة).",
+  "why_en": "Anuria is under 100 mL a day with an empty bladder; the main differential is urinary retention, where the bladder is full.",
+  "page": 49
+ },
+ {
+  "id": "med-urinalysis-proteinuria-012",
+  "difficulty": "hard",
+  "q": "Why can the urine dipstick miss significant protein loss in a patient with myeloma?",
+  "options": [
+   "It measures only red cell protein",
+   "It is insensitive to light chains (Bence-Jones protein)",
+   "It is affected by the urine specific gravity",
+   "It only reacts with albumin at low pH"
+  ],
+  "answer": 1,
+  "why_ar": "الشريط حساس للألبومين أكتر، ومش بيقيس سلاسل الـ light chains (Bence-Jones)، عشان كده ممكن يفوّت المايلوما.",
+  "why_en": "The dipstick is insensitive to microalbuminuria and myeloma light chains such as Bence-Jones protein.",
+  "page": 48
+ },
+ {
   "id": "med-infective-endocarditis-010",
   "difficulty": "medium",
   "q": "Roth spots, glomerulonephritis and a positive rheumatoid factor are grouped in the Duke criteria as which type of finding?",
@@ -389,6 +449,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "أفضل علاج تجريبي هو فانكومايسين + جنتاميسين، لأنهم يغطوا S. aureus و MRSA والـ viridans streptococci.",
   "why_en": "Vancomycin plus gentamicin covers S. aureus, MRSA and viridans group streptococci.",
   "page": 15
+ },
+ {
+  "id": "med-acute-kidney-injury-007",
+  "difficulty": "hard",
+  "q": "How is the fractional excretion of sodium calculated?",
+  "options": [
+   "Urine sodium multiplied by plasma creatinine",
+   "(Urine sodium divided by plasma sodium) divided by (urine creatinine divided by plasma creatinine)",
+   "Plasma sodium divided by urine sodium",
+   "Urine osmolality divided by plasma osmolality"
+  ],
+  "answer": 1,
+  "why_ar": "الـ FENa = (UNa/PNa) ÷ (UCr/PCr).",
+  "why_en": "FENa is (urine sodium over plasma sodium) divided by (urine creatinine over plasma creatinine).",
+  "page": 50
  },
  {
   "id": "med-hypertension-006",
@@ -541,6 +616,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 3
  },
  {
+  "id": "med-urinalysis-proteinuria-009",
+  "difficulty": "hard",
+  "q": "Tubulointerstitial proteinuria is usually:",
+  "options": [
+   "More than 3.5 g per day",
+   "Less than 1-2 g per day, from reduced reabsorption of filtered proteins",
+   "Present only when the patient is upright",
+   "Caused by overproduction of light chains"
+  ],
+  "answer": 1,
+  "why_ar": "الـ tubulointerstitial: أقل من 1-2 جم/يوم، بسبب نقص إعادة امتصاص البروتينات، زي ATN و AIN و Fanconi.",
+  "why_en": "Tubulointerstitial proteinuria is usually under 1-2 g a day because filtered proteins are not reabsorbed.",
+  "page": 48
+ },
+ {
   "id": "med-rheumatic-fever-018",
   "difficulty": "medium",
   "q": "Which investigation documents recent group A streptococcal infection?",
@@ -631,6 +721,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 17
  },
  {
+  "id": "med-urinalysis-proteinuria-004",
+  "difficulty": "hard",
+  "q": "When hematuria is not glomerular, which investigation rules out stones and neoplasia with the highest reported sensitivity and specificity?",
+  "options": [
+   "Cystoscopy",
+   "CT urography",
+   "Renal ultrasound",
+   "Urine cytology"
+  ],
+  "answer": 1,
+  "why_ar": "الـ CT urography حساسيتها 96% وخصوصيتها 98% لاستبعاد الحصوات والأورام.",
+  "why_en": "CT urography is quoted at 96% sensitivity and 98% specificity for stones and neoplasia.",
+  "page": 47
+ },
+ {
+  "id": "med-urinalysis-proteinuria-019",
+  "difficulty": "hard",
+  "q": "How is the 24-hour osmole excretion rate calculated?",
+  "options": [
+   "24-hour urine output multiplied by urine osmolality",
+   "Urine osmolality divided by urine output",
+   "Serum osmolality minus urine osmolality",
+   "Urine sodium multiplied by urine potassium"
+  ],
+  "answer": 0,
+  "why_ar": "24-hour osmole excretion = حجم البول في 24 ساعة × الـ urine osmolality.",
+  "why_en": "The 24-hour osmole excretion rate is the 24-hour urine output multiplied by urine osmolality.",
+  "page": 49
+ },
+ {
+  "id": "med-urinalysis-proteinuria-008",
+  "difficulty": "medium",
+  "q": "Which type of proteinuria is described as glomerular?",
+  "options": [
+   "Overproduction of light chains in myeloma",
+   "Reduced reabsorption of filtered proteins in the tubules",
+   "Disruption of the filtration barrier with loss of albumin, seen in nephrotic syndrome",
+   "Protein loss only on standing upright"
+  ],
+  "answer": 2,
+  "why_ar": "الـ glomerular: خلل في حاجز الترشيح وضياع ألبومين، وبيوصل لأكثر من 3.5 جم/يوم في الـ nephrotic syndrome.",
+  "why_en": "Glomerular proteinuria comes from disruption of the filtration barrier with albumin loss, exceeding 3.5 g a day in nephrotic syndrome.",
+  "page": 48
+ },
+ {
   "id": "med-ischemic-heart-disease-040",
   "difficulty": "hard",
   "q": "In stable angina, an ACE inhibitor or ARB is added only when the patient has:",
@@ -644,6 +779,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "ACEI/ARB في الـ stable angina بتتضاف لو فيه heart failure أو systolic dysfunction أو EF منخفض، والـ ARB لو فيه كحة من الـ ACEI.",
   "why_en": "ACE inhibitors or ARBs are used in stable angina only with congestive failure, systolic dysfunction or a low ejection fraction.",
   "page": 34
+ },
+ {
+  "id": "med-urinalysis-proteinuria-013",
+  "difficulty": "medium",
+  "q": "What is the advantage of the spot urine protein to creatinine ratio over a dipstick?",
+  "options": [
+   "It accurately measures myeloma light chains and approximates a 24-hour collection",
+   "It is read visually and needs no laboratory",
+   "It is unaffected by the patient's muscle mass",
+   "It detects only albumin"
+  ],
+  "answer": 0,
+  "why_ar": "نسبة البروتين للكرياتينين بتقيس الـ light chains بدقة، وبتعتبر بديل جيد لتجميع الـ 24 ساعة.",
+  "why_en": "The spot protein to creatinine ratio measures light chains accurately and is a reliable surrogate for a 24-hour collection.",
+  "page": 48
  },
  {
   "id": "med-infective-endocarditis-012",
@@ -689,6 +839,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ nodules subcutaneous وغير مؤلمة، وبتظهر خلف الـ mastoid وعند الـ olecranon.",
   "why_en": "The nodules are subcutaneous and painless, behind the mastoid and the olecranon process.",
   "page": 3
+ },
+ {
+  "id": "med-acute-kidney-injury-004",
+  "difficulty": "medium",
+  "q": "Stage 2 AKI is defined by a creatinine rise of:",
+  "options": [
+   "3 times baseline within 7 days",
+   "Any rise above 4 mg/dL",
+   "2 to 3 times baseline within 7 days, or urine output under 0.5 mL/kg/hour for 12 hours",
+   "50% within 48 hours"
+  ],
+  "answer": 2,
+  "why_ar": "Stage 2: الكرياتينين 2-3 أضعاف الأساس في 7 أيام، أو بول أقل من 0.5 لمدة 12 ساعة.",
+  "why_en": "Stage 2 is a creatinine rise of 2 to 3 times baseline in 7 days or urine output under 0.5 mL/kg/hour for 12 hours.",
+  "page": 50
  },
  {
   "id": "med-ischemic-heart-disease-037",
@@ -871,6 +1036,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 18
  },
  {
+  "id": "med-urinalysis-proteinuria-006",
+  "difficulty": "easy",
+  "q": "In a normal adult, urinary protein excretion should be less than:",
+  "options": [
+   "500 mg per day",
+   "150 mg per day",
+   "1 g per day",
+   "30 mg per day"
+  ],
+  "answer": 1,
+  "why_ar": "الطبيعي أقل من 150 مجم بروتين في اليوم.",
+  "why_en": "Normal urinary protein excretion is under 150 mg a day.",
+  "page": 47
+ },
+ {
   "id": "med-heart-failure-026",
   "difficulty": "hard",
   "q": "Which drugs should be avoided in stage B heart failure?",
@@ -916,6 +1096,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 13
  },
  {
+  "id": "med-urinalysis-proteinuria-010",
+  "difficulty": "hard",
+  "q": "Which condition is given as a cause of overflow proteinuria?",
+  "options": [
+   "Nephrotic syndrome",
+   "Orthostatic proteinuria",
+   "Fanconi syndrome",
+   "Multiple myeloma"
+  ],
+  "answer": 3,
+  "why_ar": "الـ overflow proteinuria بتحصل لما يزيد إنتاج بروتين مفلتر، زي الـ multiple myeloma و myoglobinuria.",
+  "why_en": "Overflow proteinuria comes from increased production of filtered proteins, as in multiple myeloma and myoglobinuria.",
+  "page": 48
+ },
+ {
   "id": "med-heart-failure-029",
   "difficulty": "hard",
   "q": "Which drugs are listed as giving a mortality benefit in systolic dysfunction?",
@@ -959,6 +1154,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ possible: 1 major + 1 minor، أو 3 minor.",
   "why_en": "Possible endocarditis is 1 major plus 1 minor, or 3 minor criteria.",
   "page": 14
+ },
+ {
+  "id": "med-acute-kidney-injury-015",
+  "difficulty": "medium",
+  "q": "How long does recovery from acute tubular necrosis usually take?",
+  "options": [
+   "3 to 6 months",
+   "1 to 3 weeks",
+   "It never recovers",
+   "24 to 48 hours"
+  ],
+  "answer": 1,
+  "why_ar": "الشفاء من الـ ATN بياخد من أسبوع لـ 3 أسابيع، وخلالها نتوقع زيادة السوائل والبوتاسيوم والفوسفات وحماض.",
+  "why_en": "Recovery from ATN takes 1-3 weeks, during which volume overload, hyperkalemia, hyperphosphatemia and acidosis are expected.",
+  "page": 51
  },
  {
   "id": "med-hypertension-033",
@@ -1051,6 +1261,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 17
  },
  {
+  "id": "med-acute-kidney-injury-012",
+  "difficulty": "hard",
+  "q": "Which drug is the exception where mannitol still has a role in AKI?",
+  "options": [
+   "Interstitial nephritis",
+   "Hepatorenal syndrome",
+   "Rhabdomyolysis",
+   "Contrast nephropathy"
+  ],
+  "answer": 2,
+  "why_ar": "المانيتول ملهوش فايدة في الـ AKI إلا في حالة الـ rhabdomyolysis.",
+  "why_en": "Mannitol gives no benefit except in rhabdomyolysis.",
+  "page": 51
+ },
+ {
   "id": "med-ischemic-heart-disease-024",
   "difficulty": "hard",
   "q": "How do clopidogrel, prasugrel and ticagrelor block platelets?",
@@ -1094,6 +1319,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الفطريات بتيجي في مدمني المخدرات بالحقن، أو مع المضادات الحيوية لفترة طويلة، أو التغذية الوريدية عن طريق catheters مركزية.",
   "why_en": "Fungal infections are listed in IV drug addicts, prolonged antibiotics, or parenteral nutrition through central vascular catheters.",
   "page": 10
+ },
+ {
+  "id": "med-urinalysis-proteinuria-003",
+  "difficulty": "medium",
+  "q": "Dysmorphic red cells or red cell casts in the urine sediment point to:",
+  "options": [
+   "Glomerulonephritis, and renal biopsy should be considered",
+   "A bladder stone",
+   "Prostatic bleeding",
+   "A lower urinary tract infection"
+  ],
+  "answer": 0,
+  "why_ar": "الـ dysmorphic RBCs أو الـ RBC casts معناها GN، وبنفكر في renal biopsy.",
+  "why_en": "Dysmorphic red cells or red cell casts indicate glomerulonephritis and raise the question of renal biopsy.",
+  "page": 47
  },
  {
   "id": "med-heart-failure-031",
@@ -1156,6 +1396,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 40
  },
  {
+  "id": "med-acute-kidney-injury-003",
+  "difficulty": "hard",
+  "q": "Which finding defines stage 3 AKI?",
+  "options": [
+   "A creatinine rise of 50% within 48 hours",
+   "Urine output under 0.5 mL/kg/hour for 12 hours",
+   "A creatinine rise of 2 to 3 times baseline",
+   "A creatinine rise to 3 times baseline within 7 days, or anuria for 12 hours or more"
+  ],
+  "answer": 3,
+  "why_ar": "Stage 3: الكرياتينين 3 أضعاف الأساس في 7 أيام، أو بول أقل من 0.3 لمدة 24 ساعة، أو anuria 12 ساعة، أو كرياتينين أكثر من 4.",
+  "why_en": "Stage 3 is a creatinine three times baseline within 7 days, urine output under 0.3 mL/kg/hour for 24 hours, anuria for 12 hours, or creatinine above 4.",
+  "page": 50
+ },
+ {
   "id": "med-rheumatic-fever-024",
   "difficulty": "hard",
   "q": "What salicylate dose does the book give for the anti-inflammatory treatment of acute rheumatic fever?",
@@ -1184,6 +1439,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ EKG بيبقى غير مقروء للإقفار مع LBBB أو الديجوكسين أو pacemaker أو LVH أو أي خلل أساسي في ST.",
   "why_en": "The EKG is unreadable for ischemia with left bundle branch block, digoxin use, a pacemaker, left ventricular hypertrophy or any baseline ST abnormality.",
   "page": 27
+ },
+ {
+  "id": "med-urinalysis-proteinuria-015",
+  "difficulty": "medium",
+  "q": "Which description fits orthostatic proteinuria?",
+  "options": [
+   "Proteinuria caused by fever or exercise",
+   "Persistent proteinuria with a falling creatinine clearance",
+   "Proteinuria caused by multiple myeloma",
+   "Protein in the urine only when the patient is upright, which resolves without treatment"
+  ],
+  "answer": 3,
+  "why_ar": "الـ orthostatic: البروتين بيظهر بس لما المريض واقف، وبيتحسن لوحده من غير علاج، ومالوش خطر مستقبلي على الكلى.",
+  "why_en": "Orthostatic proteinuria appears only when upright, resolves spontaneously, and carries no risk of chronic kidney disease.",
+  "page": 49
  },
  {
   "id": "med-hypertension-031",
@@ -1261,6 +1531,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 31
  },
  {
+  "id": "med-acute-kidney-injury-018",
+  "difficulty": "medium",
+  "q": "Does starting renal replacement therapy early improve survival in AKI?",
+  "options": [
+   "It has never been studied",
+   "Yes, it halves mortality",
+   "Yes, but only in patients over 60",
+   "No, early initiation gives no mortality benefit"
+  ],
+  "answer": 3,
+  "why_ar": "البدء المبكر في الغسيل مالوش فايدة على الوفيات.",
+  "why_en": "There is no mortality benefit to early initiation of renal replacement therapy.",
+  "page": 51
+ },
+ {
+  "id": "med-urinalysis-proteinuria-022",
+  "difficulty": "hard",
+  "q": "In a patient with polyuria, a serum sodium above 143 mmol/L points to:",
+  "options": [
+   "Diabetes insipidus",
+   "Recovering acute kidney injury",
+   "Osmotic diuresis from hyperglycemia",
+   "Primary polydipsia"
+  ],
+  "answer": 0,
+  "why_ar": "في الـ water diuresis: diabetes insipidus لو الصوديوم أعلى من 143، و primary polydipsia لو أقل من 136.",
+  "why_en": "In water diuresis a serum sodium above 143 suggests diabetes insipidus, while a value below 136 suggests primary polydipsia.",
+  "page": 49
+ },
+ {
   "id": "med-heart-failure-001",
   "difficulty": "medium",
   "q": "In the book's classification, high cardiac output heart failure means that cardiac output is:",
@@ -1289,6 +1589,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "يفضل ميكونش عمل مجهود أو دخن أو شرب كافيين في الـ 30 دقيقة اللي قبل القياس.",
   "why_en": "Ideally the patient has not exercised, smoked or had caffeine in the 30 minutes before the measurement.",
   "page": 37
+ },
+ {
+  "id": "med-acute-kidney-injury-011",
+  "difficulty": "medium",
+  "q": "How is a prerenal cause of AKI treated?",
+  "options": [
+   "High-dose furosemide",
+   "Isotonic intravenous fluid, with albumin, and balanced crystalloids such as lactated Ringer in intensive care",
+   "Mannitol",
+   "Dopamine infusion"
+  ],
+  "answer": 1,
+  "why_ar": "الـ prerenal بيتعالج بمحاليل isotonic أو ألبومين، والـ LR مفيد في العناية المركزة. الدوبامين والمدرات والمانيتول ملهاش فايدة.",
+  "why_en": "Prerenal AKI is treated with isotonic fluids or albumin, with balanced crystalloids in intensive care; dopamine, diuretics and mannitol give no benefit.",
+  "page": 51
  },
  {
   "id": "med-infective-endocarditis-021",
@@ -1561,6 +1876,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 36
  },
  {
+  "id": "med-acute-kidney-injury-009",
+  "difficulty": "hard",
+  "q": "A patient with AKI is on diuretics, so the fractional excretion of sodium is unreliable. Which index is used instead?",
+  "options": [
+   "Fractional excretion of urea, where a value below 35% suggests a prerenal cause",
+   "The urine specific gravity",
+   "The serum potassium",
+   "The blood urea nitrogen alone"
+  ],
+  "answer": 0,
+  "why_ar": "مع المدرات بنستخدم FEUN، وأقل من 35% معناها prerenal.",
+  "why_en": "With diuretics the fractional excretion of urea is used, and a value below 35% suggests a prerenal cause.",
+  "page": 51
+ },
+ {
   "id": "med-ischemic-heart-disease-042",
   "difficulty": "medium",
   "q": "What is ranolazine used for in angina?",
@@ -1621,6 +1951,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 19
  },
  {
+  "id": "med-acute-kidney-injury-014",
+  "difficulty": "hard",
+  "q": "Why should the bladder be decompressed slowly after relieving an obstruction?",
+  "options": [
+   "To avoid hemorrhagic cystitis from the rapid change in the size of bladder vessels",
+   "To keep the catheter patent",
+   "To avoid a sudden drop in blood pressure",
+   "To prevent urine infection"
+  ],
+  "answer": 0,
+  "why_ar": "الـ decompression السريع للمثانة ممكن يعمل hemorrhagic cystitis بسبب التغير المفاجئ في حجم أوعية المثانة.",
+  "why_en": "Rapid decompression can cause hemorrhagic cystitis from the sudden change in the size of bladder vessels.",
+  "page": 51
+ },
+ {
   "id": "med-infective-endocarditis-024",
   "difficulty": "medium",
   "q": "Which cardiac condition needs antibiotic prophylaxis before a dental procedure?",
@@ -1664,6 +2009,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ S3 بيحصل من الامتلاء السريع للبطين في الـ diastole، وبيشير لـ dilated left ventricle.",
   "why_en": "S3 comes from rapid ventricular filling during diastole and indicates a dilated left ventricle.",
   "page": 25
+ },
+ {
+  "id": "med-urinalysis-proteinuria-023",
+  "difficulty": "hard",
+  "q": "During a water deprivation test, urine osmolality rises by more than 50% after vasopressin is given. This means the patient has:",
+  "options": [
+   "Primary polydipsia",
+   "Central diabetes insipidus",
+   "An osmotic diuresis",
+   "Nephrogenic diabetes insipidus"
+  ],
+  "answer": 1,
+  "why_ar": "لو الـ Uosm زاد أكتر من 50% بعد الفازوبريسين، يبقى central DI؛ ولو مفيش تغيير يبقى nephrogenic.",
+  "why_en": "A rise of more than 50% in urine osmolality after vasopressin indicates central diabetes insipidus; no change indicates the nephrogenic type.",
+  "page": 50
  },
  {
   "id": "med-heart-failure-006",
@@ -1816,6 +2176,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 34
  },
  {
+  "id": "med-acute-kidney-injury-002",
+  "difficulty": "easy",
+  "q": "Which urine output meets the definition of AKI when it persists for 6 hours?",
+  "options": [
+   "Less than 0.5 mL/kg/hour",
+   "Less than 2 mL/kg/hour",
+   "Less than 1 mL/kg/hour",
+   "Less than 100 mL in total"
+  ],
+  "answer": 0,
+  "why_ar": "بول أقل من 0.5 مل/كجم/ساعة لمدة 6 ساعات أو أكتر يعتبر AKI.",
+  "why_en": "A urine output under 0.5 mL/kg/hour for 6 hours or more meets the definition.",
+  "page": 50
+ },
+ {
+  "id": "med-urinalysis-proteinuria-024",
+  "difficulty": "medium",
+  "q": "Which urine osmolality suggests complete diabetes insipidus during the workup?",
+  "options": [
+   "Above 600 mOsm/kg",
+   "Between 300 and 600 mOsm/kg",
+   "Above 800 mOsm/kg",
+   "Below 300 mOsm/kg"
+  ],
+  "answer": 3,
+  "why_ar": "الـ Uosm أقل من 300 = complete DI، ومن 300 لـ 600 = partial.",
+  "why_en": "A urine osmolality below 300 indicates complete diabetes insipidus, while 300 to 600 indicates partial.",
+  "page": 49
+ },
+ {
   "id": "med-hypertension-021",
   "difficulty": "hard",
   "q": "What are the three objectives of evaluating a newly diagnosed hypertensive patient?",
@@ -1829,6 +2219,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "التقييم بيدور على: عوامل خطر قلبية أخرى، أسباب ثانوية محتملة، وتلف في الأعضاء المستهدفة.",
   "why_en": "The evaluation looks for other cardiovascular risk factors, possible secondary causes, and target organ damage.",
   "page": 40
+ },
+ {
+  "id": "med-acute-kidney-injury-017",
+  "difficulty": "hard",
+  "q": "Which intoxications are indications for dialysis?",
+  "options": [
+   "Paracetamol and ibuprofen",
+   "Methanol, ethylene glycol, lithium, salicylates and theophylline",
+   "Amoxicillin and ceftriaxone",
+   "Insulin and metformin only"
+  ],
+  "answer": 1,
+  "why_ar": "دواعي الغسيل في التسمم: ميثانول، إيثيلين جليكول، ميتفورمين، ليثيوم، فالبروات، ساليسيلات، باربيتورات، ثيوفيلين، ثاليوم.",
+  "why_en": "Dialysis is indicated for methanol, ethylene glycol, metformin, lithium, valproic acid, salicylates, barbiturates, theophylline and thallium.",
+  "page": 51
  },
  {
   "id": "med-hypertension-028",
@@ -1876,6 +2281,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 7
  },
  {
+  "id": "med-acute-kidney-injury-001",
+  "difficulty": "easy",
+  "q": "Acute kidney injury is defined as an abrupt rise in serum creatinine within:",
+  "options": [
+   "48 hours",
+   "24 hours only if urine output falls",
+   "7 days",
+   "3 months"
+  ],
+  "answer": 0,
+  "why_ar": "الـ AKI: ارتفاع مفاجئ في الكرياتينين في خلال 48 ساعة (زيادة 0.3 مجم/دل أو 50%)، أو نقص البول.",
+  "why_en": "AKI is an abrupt rise in creatinine within 48 hours, by 0.3 mg/dL or 50%, or a fall in urine output.",
+  "page": 50
+ },
+ {
   "id": "med-hypertension-012",
   "difficulty": "medium",
   "q": "Masked hypertension means:",
@@ -1904,6 +2324,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ erythema marginatum هي macules على الـ trunk وبتكبر بسرعة.",
   "why_en": "It is described as rapidly enlarging macules on the trunk.",
   "page": 3
+ },
+ {
+  "id": "med-urinalysis-proteinuria-002",
+  "difficulty": "medium",
+  "q": "A 25-year-old with hematuria is most likely to have which causes?",
+  "options": [
+   "Glomerulonephritis and congenital causes only",
+   "Urinary tract infection, nephrolithiasis or cancer",
+   "Polycystic kidney disease only",
+   "Prostatitis and bladder cancer"
+  ],
+  "answer": 1,
+  "why_ar": "من 20 لـ 60 سنة: UTI، حصوات، أو أورام. أما أقل من 20 فالأشهر GN و UTI والعيوب الخلقية.",
+  "why_en": "Between 20 and 60 years the common causes are UTI, nephrolithiasis and cancer.",
+  "page": 47
  },
  {
   "id": "med-rheumatic-fever-028",
@@ -2041,6 +2476,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 14
  },
  {
+  "id": "med-urinalysis-proteinuria-016",
+  "difficulty": "medium",
+  "q": "Oliguria in an adult is defined as a urine output of less than:",
+  "options": [
+   "1000 mL per day",
+   "400 mL per day",
+   "1500 mL per day",
+   "100 mL per day"
+  ],
+  "answer": 1,
+  "why_ar": "في الكبار: أقل من 400 مل/يوم. وفي الأطفال أقل من 0.5 مل/كجم/ساعة، والرضع أقل من 1 مل/كجم/ساعة.",
+  "why_en": "In adults oliguria is under 400 mL a day; children use under 0.5 mL/kg/hour and infants under 1 mL/kg/hour.",
+  "page": 49
+ },
+ {
   "id": "med-heart-failure-012",
   "difficulty": "medium",
   "q": "A patient with left-sided heart failure coughs up pink frothy sputum. This indicates:",
@@ -2086,6 +2536,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 22
  },
  {
+  "id": "med-urinalysis-proteinuria-001",
+  "difficulty": "easy",
+  "q": "Microscopic hematuria is defined as the presence of:",
+  "options": [
+   "Any red cells visible to the naked eye",
+   "Ten or more red blood cells per high-power field",
+   "Red cell casts only",
+   "Two or more red blood cells per high-power field in spun urine"
+  ],
+  "answer": 3,
+  "why_ar": "الـ microscopic hematuria: 2 كريات حمراء أو أكتر في الـ high-power field في الرواسب.",
+  "why_en": "Microscopic hematuria is two or more red blood cells per high-power field in the urinary sediment.",
+  "page": 47
+ },
+ {
   "id": "med-heart-failure-025",
   "difficulty": "hard",
   "q": "Who should receive a beta blocker in stage B heart failure?",
@@ -2099,6 +2564,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "البيتا بلوكر لكل مريض عنده MI بغض النظر عن الـ EF، ولكل مريض عنده EF منخفض بغض النظر عن الـ MI.",
   "why_en": "Beta blockers are recommended for all patients with a history of MI regardless of EF, and for reduced EF regardless of MI history.",
   "page": 22
+ },
+ {
+  "id": "med-urinalysis-proteinuria-007",
+  "difficulty": "medium",
+  "q": "Moderately increased albuminuria (previously called microalbuminuria) means persistent albumin excretion of:",
+  "options": [
+   "30 to 300 mg per day",
+   "10 to 20 mg per day",
+   "More than 3.5 g per day",
+   "300 mg to 1 g per day"
+  ],
+  "answer": 0,
+  "why_ar": "الـ moderately increased albuminuria: من 30 لـ 300 مجم/يوم، أما أكثر من 300 فده overt proteinuria.",
+  "why_en": "Moderately increased albuminuria is 30 to 300 mg a day; above 300 mg is overt proteinuria.",
+  "page": 48
+ },
+ {
+  "id": "med-acute-kidney-injury-006",
+  "difficulty": "medium",
+  "q": "Which two mechanisms account for more than half of all in-hospital acute kidney injury?",
+  "options": [
+   "Ischemia, meaning prerenal causes and acute tubular necrosis",
+   "Sepsis and myeloma",
+   "Obstruction and glomerulonephritis",
+   "Contrast and interstitial nephritis"
+  ],
+  "answer": 0,
+  "why_ar": "الإقفار (prerenal و ATN) مسؤول عن أكثر من 50% من حالات الـ AKI داخل المستشفى.",
+  "why_en": "Ischemia, that is prerenal causes and acute tubular necrosis, accounts for over 50% of in-hospital AKI.",
+  "page": 50
  },
  {
   "id": "med-heart-failure-008",
@@ -2146,6 +2641,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 10
  },
  {
+  "id": "med-urinalysis-proteinuria-018",
+  "difficulty": "easy",
+  "q": "Polyuria is defined as a urine output greater than:",
+  "options": [
+   "1 litre per day",
+   "3 litres per day",
+   "5 litres per day",
+   "500 mL per day"
+  ],
+  "answer": 1,
+  "why_ar": "الـ polyuria: أكثر من 3 لتر بول في اليوم، وسببها osmotic أو water diuresis.",
+  "why_en": "Polyuria is more than 3 litres of urine a day and is due to an osmotic or a water diuresis.",
+  "page": 49
+ },
+ {
   "id": "med-heart-failure-014",
   "difficulty": "hard",
   "q": "In the bedside assessment of hemodynamic profile, a narrow pulse pressure is defined as:",
@@ -2176,6 +2686,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 40
  },
  {
+  "id": "med-acute-kidney-injury-008",
+  "difficulty": "medium",
+  "q": "A fractional excretion of sodium below 1% suggests:",
+  "options": [
+   "Post-renal obstruction",
+   "A prerenal cause, contrast, hepatorenal syndrome or glomerulonephritis",
+   "Acute tubular necrosis",
+   "Chronic kidney disease"
+  ],
+  "answer": 1,
+  "why_ar": "FENa أقل من 1% = prerenal أو contrast أو HRS أو GN، وأكثر من 2% = ATN.",
+  "why_en": "A FENa under 1% points to a prerenal cause, contrast, hepatorenal syndrome or glomerulonephritis; over 2% suggests ATN.",
+  "page": 51
+ },
+ {
+  "id": "med-acute-kidney-injury-010",
+  "difficulty": "easy",
+  "q": "What is the first imaging step in AKI, and what does it look for?",
+  "options": [
+   "Renal ultrasound or CT, to rule out obstruction and estimate chronicity from kidney size",
+   "MRI of the spine",
+   "An intravenous pyelogram with contrast",
+   "A chest x-ray"
+  ],
+  "answer": 0,
+  "why_ar": "الأشعة التلفزيونية أو الـ CT للكلى بتستبعد الانسداد وبتقدّر إذا كان المرض مزمناً من حجم الكلى.",
+  "why_en": "Renal ultrasound or CT rules out obstruction and estimates chronicity from kidney size.",
+  "page": 51
+ },
+ {
   "id": "med-ischemic-heart-disease-028",
   "difficulty": "hard",
   "q": "Why do thrombolytics lose their benefit if given late?",
@@ -2189,6 +2729,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "بعد ساعات الفيبرين بيتثبت بـ factor XIII، والـ plasmin مش قادر يقطعه، فالفايدة بتقل مع الوقت.",
   "why_en": "After several hours factor XIII stabilises the fibrin clot and plasmin can no longer cleave it.",
   "page": 30
+ },
+ {
+  "id": "med-acute-kidney-injury-019",
+  "difficulty": "hard",
+  "q": "What is the long-term consequence of an episode of AKI even after full recovery?",
+  "options": [
+   "No consequence at all",
+   "A higher risk of progression to chronic kidney disease",
+   "Permanent dialysis dependence in most patients",
+   "A reduced risk of future kidney disease"
+  ],
+  "answer": 1,
+  "why_ar": "حتى بعد الشفاء، نوبات الـ AKI بترفع خطر التقدم لـ CKD.",
+  "why_en": "Episodes of AKI raise the risk of CKD progression even after recovery.",
+  "page": 51
  },
  {
   "id": "med-rheumatic-fever-014",
@@ -2249,6 +2804,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الأكسجين والمورفين والنترات بتستخدم للأعراض لكن مالهاش فايدة في تقليل الوفيات، والأكسجين ملوش فايدة لو المريض مش hypoxic.",
   "why_en": "Oxygen, morphine and nitrates are used for symptoms but do not lower mortality.",
   "page": 29
+ },
+ {
+  "id": "med-urinalysis-proteinuria-011",
+  "difficulty": "easy",
+  "q": "A urine dipstick reading of 3+ corresponds to a protein concentration of about:",
+  "options": [
+   "100 mg/dL",
+   "30 mg/dL",
+   "2 g/dL",
+   "300 mg/dL"
+  ],
+  "answer": 3,
+  "why_ar": "على الشريط: 1+ = 30، 2+ = 100، 3+ = 300 مجم/دل، 4+ = أكثر من 2 جم/دل.",
+  "why_en": "On the dipstick 1+ is 30 mg/dL, 2+ is 100 mg/dL, 3+ is 300 mg/dL and 4+ is over 2 g/dL.",
+  "page": 48
+ },
+ {
+  "id": "med-acute-kidney-injury-005",
+  "difficulty": "easy",
+  "q": "Why can glomerular filtration rate not be estimated from creatinine during AKI?",
+  "options": [
+   "Creatinine rises only after recovery",
+   "The estimation requires a steady state, which AKI does not have",
+   "The equation applies only to children",
+   "Creatinine is not filtered by the kidney"
+  ],
+  "answer": 1,
+  "why_ar": "معادلات تقدير الـ GFR محتاجة حالة ثابتة (steady state)، والـ AKI مش ثابتة فمينفعش نستخدمها.",
+  "why_en": "GFR estimation requires a steady state, and creatinine is changing in AKI.",
+  "page": 50
  },
  {
   "id": "med-hypertension-014",
@@ -2326,6 +2911,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 41
  },
  {
+  "id": "med-urinalysis-proteinuria-021",
+  "difficulty": "medium",
+  "q": "Which blood glucose level exceeds the reabsorptive capacity of the proximal tubule and causes osmotic diuresis?",
+  "options": [
+   "Above 180 mg/dL",
+   "Above 100 mg/dL",
+   "Above 400 mg/dL",
+   "Above 250 mg/dL"
+  ],
+  "answer": 0,
+  "why_ar": "لما السكر يزيد عن 180 مجم/دل بيفوق قدرة الـ proximal tubule على إعادة الامتصاص، فيحصل osmotic diuresis.",
+  "why_en": "Hyperglycemia above 180 mg/dL exceeds proximal tubular reabsorption and causes an osmotic diuresis.",
+  "page": 49
+ },
+ {
   "id": "med-ischemic-heart-disease-009",
   "difficulty": "medium",
   "q": "An S4 gallop is heard:",
@@ -2356,6 +2956,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 41
  },
  {
+  "id": "med-urinalysis-proteinuria-014",
+  "difficulty": "medium",
+  "q": "Moderate albuminuria is important because it is:",
+  "options": [
+   "A sign of urinary infection only",
+   "An early sign of glomerular vascular disease and a marker of cardiovascular risk",
+   "A normal finding in older adults",
+   "A marker of liver disease"
+  ],
+  "answer": 1,
+  "why_ar": "الـ moderate albuminuria علامة مبكرة على مرض وعائي كبيبي، ومؤشر على زيادة خطر القلب والأوعية.",
+  "why_en": "Moderate albuminuria is an early sign of glomerular vascular disease and a marker of higher cardiovascular risk.",
+  "page": 48
+ },
+ {
   "id": "med-ischemic-heart-disease-019",
   "difficulty": "hard",
   "q": "How does the myocardium take up thallium during a nuclear stress test?",
@@ -2369,6 +2984,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ thallium بيدخل عضلة القلب الحية عن طريق Na/K ATPase، فانخفاض الامتصاص معناه إن فيه تلف.",
   "why_en": "Nuclear isotopes are taken up by the sodium-potassium ATPase of normal myocardium, so decreased uptake means damage.",
   "page": 28
+ },
+ {
+  "id": "med-urinalysis-proteinuria-005",
+  "difficulty": "medium",
+  "q": "Cystoscopy is recommended to rule out bladder neoplasia, especially in patients aged:",
+  "options": [
+   "60 years and older",
+   "18 years and older",
+   "Any age with hematuria",
+   "35 years and older"
+  ],
+  "answer": 3,
+  "why_ar": "الـ cystoscopy لاستبعاد أورام المثانة، خصوصاً لو السن 35 سنة أو أكتر.",
+  "why_en": "Cystoscopy is used to exclude bladder neoplasia, especially at 35 years or older.",
+  "page": 47
  },
  {
   "id": "med-ischemic-heart-disease-005",
@@ -2399,6 +3029,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ streptococcal viridans هو الـ commonest organism، أما Staph aureus فهو الأشد ضراوة (most virulent).",
   "why_en": "Streptococcal viridans is marked as the commonest organism, while Staph aureus is the most virulent form.",
   "page": 10
+ },
+ {
+  "id": "med-acute-kidney-injury-016",
+  "difficulty": "hard",
+  "q": "Which of these is an indication for urgent dialysis in AKI?",
+  "options": [
+   "Oliguria for 6 hours",
+   "A creatinine of 2 mg/dL",
+   "A potassium of 5.0 mmol/L",
+   "Refractory acidemia, refractory hyperkalemia, refractory volume overload and uremic pericarditis or encephalopathy"
+  ],
+  "answer": 3,
+  "why_ar": "دواعي الغسيل العاجل: حماض مقاوم، اضطراب أملاح مقاوم (بوتاسيوم عالي)، تسمم، احتباس سوائل مقاوم، ويوريميا (pericarditis أو encephalopathy أو نزيف).",
+  "why_en": "Urgent dialysis is indicated for refractory acidemia, refractory electrolyte disorder, intoxication, refractory volume overload, and uremia with pericarditis, encephalopathy or bleeding.",
+  "page": 51
  },
  {
   "id": "med-infective-endocarditis-023",
