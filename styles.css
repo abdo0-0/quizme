@@ -380,6 +380,97 @@ a { color: inherit; }
   color: hsl(var(--me-hue) 72% 81%);
 }
 
+/* the chosen photo, big, before it is saved */
+.shot {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  background: rgba(8, 14, 12, .55);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
+.shot[hidden] { display: none; }
+
+.shot__panel {
+  inline-size: 100%;
+  max-inline-size: 330px;
+  padding: 20px 18px 16px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.shot__circle {
+  position: relative;
+  inline-size: 200px;
+  block-size: 200px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--bg-2);
+  box-shadow: 0 0 0 1px var(--line) inset;
+  touch-action: none;
+  cursor: grab;
+}
+
+.shot__circle.is-drag { cursor: grabbing; }
+
+.shot__circle img {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  max-inline-size: none;
+  max-block-size: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+.shot__title {
+  margin: 0 0 12px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.shot__zoom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-block: 2px 8px;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.shot__zoomlabel { flex: 0 0 auto; }
+
+.shot__zoom input[type="range"] {
+  flex: 1 1 auto;
+  inline-size: 100%;
+  accent-color: var(--accent);
+}
+
+.shot__hint {
+  margin: 0 0 14px;
+  color: var(--placeholder);
+  font-size: 11.5px;
+}
+
+.shot__row { display: flex; gap: 10px; }
+.shot__row .btn { flex: 1 1 0; }
+
+@media (max-width: 359.98px) {
+  .shot__circle { inline-size: 168px; block-size: 168px; }
+}
+
 /* one short line for things that did not work, e.g. a photo that would not upload */
 .toast {
   position: fixed;
@@ -999,6 +1090,12 @@ main { flex: 1 0 auto; }
 #app { display: flex; flex-direction: column; }
 #app .view { flex: 1 0 auto; display: flex; flex-direction: column; }
 #app .page { flex: 1 0 auto; display: flex; flex-direction: column; }
+
+/* the suggestion card is the last thing on the screen: pushed to the bottom of
+   the window so it sits directly above the footer, even when the page is short */
+#app .page .suggest { margin-block-start: auto; }
+
+#app .page:has(.suggest) { padding-block-end: 20px; }
 
 .start {
   /* sits in the middle of the space under the head, so a lecture screen reads
