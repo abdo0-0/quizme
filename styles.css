@@ -1340,9 +1340,10 @@ html.is-locked { overflow: hidden; }
 /* who made it: clear, and in the one colour the page uses for its own voice */
 .foot__credit {
   color: var(--ink-2);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.6;
   letter-spacing: .01em;
+  font-weight: 600;
 }
 
 .foot__by {
