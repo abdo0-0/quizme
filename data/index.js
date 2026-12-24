@@ -351,6 +351,21 @@ window.QBANK_INDEX = {
           "count": 239
         }
       ]
+    },
+    {
+      "id": "cognitive",
+      "name_ar": "المهارات المعرفية",
+      "name_en": "Cognitive skills",
+      "available": true,
+      "lectures": [
+        {
+          "id": "cognitive-bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank · whole book",
+          "pages": "1-132",
+          "count": 200
+        }
+      ]
     }
   ]
 };
