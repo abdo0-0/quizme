@@ -2490,3 +2490,50 @@ a.mode:active { transform: scale(.996); }
 @media (min-width: 880px) {
   .hero__lead { font-size: 32px; max-inline-size: 24ch; }
 }
+
+
+/* ================= removing a student =================
+   The one destructive action on the site: set apart at the foot of the
+   student page, in the danger colour, behind a confirm that names them. */
+
+.adm__danger {
+  margin-block-start: 22px;
+  padding: 14px;
+  border: 1px solid var(--danger-ring);
+  border-radius: 16px;
+  background: var(--danger-soft);
+}
+
+.adm__dangertitle {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--danger);
+}
+
+.adm__dangertext {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.adm__kick {
+  inline-size: 100%;
+  padding: 12px 16px;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  background: var(--danger);
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .16s ease;
+}
+
+.adm__kick:hover { background: #a52d30; }
+.adm__kick:active { transform: translateY(1px); }

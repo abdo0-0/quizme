@@ -163,7 +163,7 @@
     if (bankLoads[id]) return bankLoads[id];
     bankLoads[id] = new Promise(function (resolve) {
       var el = document.createElement('script');
-      el.src = 'data/' + id + '.js' + (window.QBANK_V ? '?v=' + window.QBANK_V : '');
+      el.src = 'data/' + id + '.js';
       el.async = true;
       el.onload = function () { resolve(); };
       el.onerror = function () { resolve(); };
@@ -630,7 +630,9 @@
   function adminError(error) {
     var msg = String((error && error.message) || '');
     if (/does not exist|schema cache|PGRST202/i.test(msg)) return 'The admin functions are not installed yet. Run the SQL block once in Supabase, then reload.';
-    if (/not allowed|42501/i.test(msg)) return 'This account is not the admin.';
+    var code = String((error && error.code) || '');
+    if (code === '42501' || /^not allowed$/i.test(msg.trim())) return 'This account is not the admin.';
+    if (/storage|bucket|object/i.test(msg)) return 'The photo could not be removed: ' + msg;
     if (/failed to fetch|network/i.test(msg)) return 'No connection. Check your internet and try again.';
     return 'Could not load the students.';
   }
@@ -1278,6 +1280,15 @@
         '</li>';
     });
     html += '</ol>';
+
+    // the last thing on the page, and the only action that cannot be undone
+    html += '<section class="adm__danger" id="kickZone" hidden>' +
+      '<h2 class="adm__dangertitle">Remove this student</h2>' +
+      '<p class="adm__dangertext">Deleting the account also deletes their progress and their photo, ' +
+      'and it cannot be undone. Their email can sign up again afterwards, as a new account with nothing in it.</p>' +
+      '<button type="button" class="adm__kick" id="kickBtn">Remove ' + esc(student.name || 'this student') + '</button>' +
+      '</section>';
+
     return html;
   }
 
@@ -1575,6 +1586,7 @@
     var box = document.getElementById(userId ? 'admOne' : 'admList');
     if (!box) return;
     removingFor = userId || null;
+    kicking = null;
 
     if (userId) {
       Promise.all([sb.rpc('admin_students'), sb.rpc('admin_student_detail', { target: userId })]).then(function (out) {
@@ -1583,6 +1595,8 @@
         var student = null;
         list.forEach(function (r) { if (r.user_id === userId) student = r; });
         box.innerHTML = adminStudentHtml(student, detail);
+        kicking = student ? student.user_id : null;
+        paintKick('idle', student && student.name);
         paintAdminAvatars(box, function () {
           // the photo is on screen, so there is something to remove
           paintPhotoTools('idle');
@@ -1640,9 +1654,20 @@
     if (btn) btn.addEventListener('click', function () { paintPhotoTools('ask'); });
   }
 
+  /* Supabase refuses a direct delete from storage.objects, so the bucket object
+     is removed through the Storage API. Admin delete rights come from the
+     storage policies, not from this call. */
+  function removeAvatarFile(uid) {
+    return sb.storage.from('avatars').remove([uid + '/avatar.jpg']).then(function (res) {
+      if (res && res.error) return res;
+      var data = res && res.data;
+      return { data: !!(data && data.length), error: null };
+    });
+  }
+
   function removeStudentPhoto(uid) {
     paintPhotoTools('busy');
-    sb.rpc('admin_remove_avatar', { target: uid }).then(function (res) {
+    removeAvatarFile(uid).then(function (res) {
       if (res && res.error) {
         var msg = String((res.error && res.error.message) || '');
         if (/does not exist|schema cache|PGRST202/i.test(msg)) {
@@ -1661,6 +1686,82 @@
     }).catch(function () {
       notice('No connection. Check your internet and try again.');
       paintPhotoTools('idle');
+    });
+  }
+
+  /* ---------- removing a student ----------
+     Two taps, then it is gone: the account, the progress, the photo. The
+     photo goes first because the storage bucket refuses a direct delete from
+     inside the server function; if the photo call fails, nothing else runs. */
+  var kicking = null;
+
+  function paintKick(state, name) {
+    var zone = document.getElementById('kickZone');
+    if (!zone) return;
+    if (!kicking) { zone.hidden = true; return; }
+    zone.hidden = false;
+    var label = esc(name || 'this student');
+    if (state === 'ask') {
+      zone.innerHTML = '<h2 class="adm__dangertitle">Remove this student?</h2>' +
+        '<p class="adm__dangertext">Delete <strong>' + label + '</strong> from the site? Their account, ' +
+        'all of their progress and their photo are deleted. This cannot be undone.</p>' +
+        '<span class="adm__askrow">' +
+        '<button type="button" class="adm__yes" id="kickYes">Yes, delete ' + label + '</button>' +
+        '<button type="button" class="adm__no" id="kickNo">Cancel</button>' +
+        '</span>';
+      var no = document.getElementById('kickNo');
+      if (no) no.addEventListener('click', function () { paintKick('idle', name); });
+      var yes = document.getElementById('kickYes');
+      if (yes) yes.addEventListener('click', function () { kickStudent(kicking, name); });
+      return;
+    }
+    if (state === 'busy') {
+      zone.innerHTML = '<h2 class="adm__dangertitle">Remove this student</h2>' +
+        '<p class="adm__dangertext">Deleting ' + label + '…</p>';
+      return;
+    }
+    zone.innerHTML = '<h2 class="adm__dangertitle">Remove this student</h2>' +
+      '<p class="adm__dangertext">Deleting the account also deletes their progress and their photo, ' +
+      'and it cannot be undone. Their email can sign up again afterwards, as a new account with nothing in it.</p>' +
+      '<button type="button" class="adm__kick" id="kickBtn">Remove ' + label + '</button>';
+    var btn = document.getElementById('kickBtn');
+    if (btn) btn.addEventListener('click', function () { paintKick('ask', name); });
+  }
+
+  function kickStudent(uid, name) {
+    paintKick('busy', name);
+    var gone = function (why) {
+      notice(why);
+      paintKick('idle', name);
+    };
+    removeAvatarFile(uid).then(function (res) {
+      if (res && res.error) {
+        var msg = String((res.error && res.error.message) || '');
+        if (/does not exist|schema cache|PGRST202/i.test(msg)) {
+          gone('Removing students is not switched on yet. Run the SQL block in Supabase, then reload.');
+        } else {
+          gone(adminError(res.error));
+        }
+        return;
+      }
+      return sb.rpc('admin_delete_student', { target: uid }).then(function (out) {
+        if (out && out.error) {
+          var m2 = String((out.error && out.error.message) || '');
+          if (/does not exist|schema cache|PGRST202/i.test(m2)) {
+            gone('Removing students is not switched on yet. Run the SQL block in Supabase, then reload.');
+          } else if (/own account|yourself|self/i.test(m2)) {
+            gone('That is your own account, so it was not deleted.');
+          } else {
+            gone(adminError(out.error));
+          }
+          return;
+        }
+        notice((name || 'The student') + ' has been removed.');
+        kicking = null;
+        go('#/admin');
+      });
+    }).catch(function () {
+      gone('No connection. Check your internet and try again.');
     });
   }
 
