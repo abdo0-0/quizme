@@ -182,6 +182,21 @@ window.QBANK_INDEX = {
           "count": 71
         }
       ]
+    },
+    {
+      "id": "internal-medicine",
+      "name_ar": "تمريض الباطنة",
+      "name_en": "Internal Medicine",
+      "available": true,
+      "lectures": [
+        {
+          "id": "med-rheumatic-fever",
+          "name_ar": "الحمى الروماتيزمية",
+          "name_en": "Acute rheumatic fever",
+          "pages": "3-9",
+          "count": 31
+        }
+      ]
     }
   ]
 };
