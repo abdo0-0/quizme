@@ -131,18 +131,26 @@
   }
 
   /* ---------- the student's own photo ----------
-     One small square per account in the public "avatars" bucket, under the
-     person's own user id. Nothing here blocks the page: the header paints the
-     initials first and a photo, when there is one, fades in over them. */
+     One 256x256 JPEG per account in the public "avatars" bucket, under the
+     person's own user id. Picking a photo opens a preview where it can be
+     zoomed and moved inside the circle; nothing is uploaded until Save, and the
+     header only switches to the photo once the upload has come back clean.
+     The header paints initials first, so none of this ever blocks the page. */
 
   var AVATAR_BUCKET = 'avatars';
   var AVATAR_PX = 256;
-  var avatarStamp = 0;      // bumps after an upload so the browser drops the old copy
-  var avatarFor = null;     // which account the photo on screen belongs to
+  var avatarStamp = 0;       // bumps after an upload so the browser drops the old copy
+  var avatarFor = null;      // which account the photo on screen belongs to
+  var shot = null;           // the photo being adjusted in the preview
 
   function avatarUrl(uid) {
-    return SUPABASE_URL + '/storage/v1/object/public/' + AVATAR_BUCKET + '/' +
-      encodeURIComponent(uid) + '/avatar.jpg' + (avatarStamp ? '?v=' + avatarStamp : '');
+    var path = uid + '/avatar.jpg';
+    var base = SUPABASE_URL + '/storage/v1/object/public/' + AVATAR_BUCKET + '/' + encodeURIComponent(uid) + '/avatar.jpg';
+    try {
+      var res = sb.storage.from(AVATAR_BUCKET).getPublicUrl(path);
+      if (res && res.data && res.data.publicUrl) base = res.data.publicUrl;
+    } catch (e) { /* keep the built URL */ }
+    return base + (avatarStamp ? '?v=' + avatarStamp : '');
   }
 
   function avatarProblem(message) {
@@ -156,9 +164,39 @@
     document.body.appendChild(el);
     setTimeout(function () {
       if (el.parentNode) el.parentNode.removeChild(el);
-    }, 4200);
+    }, 4600);
   }
 
+  function avatarReason(err) {
+    var text = '';
+    if (err) {
+      text = String(err.message || err.error || err.msg || err.details || '');
+      if (!text && err.statusCode) text = 'status ' + err.statusCode;
+      if (!text && err.code) text = String(err.code);
+    }
+    if (/bucket/i.test(text)) return 'Your photo was not saved: photo storage is not set up yet.';
+    if (/row-level security|policy|not allowed|permission|unauthor/i.test(text)) return 'Your photo was not saved: the site is not allowed to store it yet.';
+    if (/jwt|token|expired|auth/i.test(text)) return 'Your photo was not saved: please sign out and back in, then try again.';
+    return 'Your photo was not saved. Try again in a moment.';
+  }
+
+  function clearAvatarPhoto() {
+    var el = document.getElementById('meAvatar');
+    var img = document.getElementById('mePhotoImg');
+    if (img) { img.hidden = true; img.removeAttribute('src'); }
+    if (el) el.classList.remove('is-photo');
+  }
+
+  function applyAvatarPhoto(src) {
+    var el = document.getElementById('meAvatar');
+    var img = document.getElementById('mePhotoImg');
+    if (!el || !img || !src) return;
+    img.src = src;
+    img.hidden = false;
+    el.classList.add('is-photo');
+  }
+
+  // show the photo already stored for this account, if there is one
   function showAvatarPhoto(uid) {
     var el = document.getElementById('meAvatar');
     var img = document.getElementById('mePhotoImg');
@@ -172,10 +210,8 @@
       el.classList.add('is-photo');
     };
     probe.onerror = function () {
-      // no photo yet, or the bucket is not set up: the initials stay, nothing breaks
-      img.hidden = true;
-      img.removeAttribute('src');
-      el.classList.remove('is-photo');
+      // no photo yet, or storage is not set up: the initials stay, nothing breaks
+      clearAvatarPhoto();
     };
     probe.src = avatarUrl(uid);
   }
@@ -186,7 +222,7 @@
     if (!el || !lab) return;
     if (!authed) {
       el.hidden = true;
-      el.classList.remove('is-photo');
+      clearAvatarPhoto();
       avatarFor = null;
       return;
     }
@@ -203,19 +239,81 @@
     }
   }
 
-  /* shrink a phone photo to one small square before it goes anywhere */
-  function squareJpeg(source, width, height, px) {
-    var side = Math.min(width, height);
-    var sx = Math.max(0, (width - side) / 2);
-    var sy = Math.max(0, (height - side) / 2);
-    var canvas = document.createElement('canvas');
-    canvas.width = px;
-    canvas.height = px;
-    var ctx = canvas.getContext('2d');
-    ctx.fillStyle = '#ffffff';
-    ctx.fillRect(0, 0, px, px);
-    ctx.drawImage(source, sx, sy, side, side, 0, 0, px, px);
+  /* ---------- the preview: zoom and move before saving ---------- */
+
+  function shotStage() {
+    return document.getElementById('photoStage');
+  }
+
+  function shotLayout() {
+    if (!shot) return;
+    var stage = shotStage();
+    if (!stage) return;
+    var size = stage.clientWidth || 220;
+    var iw = shot.img.naturalWidth || shot.img.width || 1;
+    var ih = shot.img.naturalHeight || shot.img.height || 1;
+    var cover = Math.max(size / iw, size / ih);
+    var dw = iw * cover * shot.z;
+    var dh = ih * cover * shot.z;
+    var maxX = Math.max(0, (dw - size) / 2);
+    var maxY = Math.max(0, (dh - size) / 2);
+    if (shot.ox > maxX) shot.ox = maxX;
+    if (shot.ox < -maxX) shot.ox = -maxX;
+    if (shot.oy > maxY) shot.oy = maxY;
+    if (shot.oy < -maxY) shot.oy = -maxY;
+    shot.size = size;
+    shot.dw = dw;
+    shot.dh = dh;
+    shot.x = (size - dw) / 2 + shot.ox;
+    shot.y = (size - dh) / 2 + shot.oy;
+    shot.img.style.width = dw + 'px';
+    shot.img.style.height = dh + 'px';
+    shot.img.style.left = shot.x + 'px';
+    shot.img.style.top = shot.y + 'px';
+  }
+
+  function openPhotoSheet(src) {
+    var sheet = document.getElementById('photoSheet');
+    var stage = shotStage();
+    var img = document.getElementById('photoPreview');
+    var zoom = document.getElementById('photoZoom');
+    if (!sheet || !stage || !img) return;
+    img.hidden = false;
+    img.style.visibility = 'hidden';
+    img.onload = function () {
+      img.style.visibility = 'visible';
+      shotLayout();
+    };
+    img.src = src;
+    shot = { img: img, z: 1, ox: 0, oy: 0, size: 220, dw: 220, dh: 220, x: 0, y: 0 };
+    if (zoom) zoom.value = '1';
+    sheet.hidden = false;
+    document.documentElement.classList.add('is-locked');
+    shotLayout();
+    var save = document.getElementById('photoSave');
+    if (save && save.focus) save.focus();
+  }
+
+  function closePhotoSheet() {
+    var sheet = document.getElementById('photoSheet');
+    if (!sheet) return;
+    sheet.hidden = true;
+    shot = null;
+    document.documentElement.classList.remove('is-locked');
+  }
+
+  // turn what is in the circle into one square JPEG
+  function renderShot(px) {
     return new Promise(function (resolve, reject) {
+      if (!shot) { reject(new Error('nothing to save')); return; }
+      var k = px / shot.size;
+      var canvas = document.createElement('canvas');
+      canvas.width = px;
+      canvas.height = px;
+      var ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, px, px);
+      ctx.drawImage(shot.img, shot.x * k, shot.y * k, shot.dw * k, shot.dh * k);
       canvas.toBlob(function (blob) {
         if (blob) resolve(blob);
         else reject(new Error('encode'));
@@ -223,48 +321,32 @@
     });
   }
 
-  function resizePhotoFallback(file) {
-    return new Promise(function (resolve, reject) {
-      var url = URL.createObjectURL(file);
-      var img = new Image();
-      img.onload = function () {
-        squareJpeg(img, img.naturalWidth, img.naturalHeight, AVATAR_PX).then(function (blob) {
-          URL.revokeObjectURL(url);
-          resolve(blob);
-        }).catch(function (e) {
-          URL.revokeObjectURL(url);
-          reject(e);
-        });
-      };
-      img.onerror = function () {
-        URL.revokeObjectURL(url);
-        reject(new Error('decode'));
-      };
-      img.src = url;
-    });
-  }
-
-  function resizePhoto(file) {
-    if (window.createImageBitmap) {
-      return createImageBitmap(file, { imageOrientation: 'from-image' }).then(function (bmp) {
-        var out = squareJpeg(bmp, bmp.width, bmp.height, AVATAR_PX);
-        if (bmp.close) bmp.close();
-        return out;
-      }).catch(function () { return resizePhotoFallback(file); });
-    }
-    return resizePhotoFallback(file);
-  }
-
-  function saveAvatar(file) {
-    var u = currentUser();
-    var el = document.getElementById('meAvatar');
-    if (!u || !el) return;
+  function choosePhoto(file) {
     if (!file || !file.type || file.type.indexOf('image/') !== 0) {
       avatarProblem('That file is not a photo. Choose an image from your gallery.');
       return;
     }
-    el.classList.add('is-busy');
-    resizePhoto(file).then(function (blob) {
+    var url = URL.createObjectURL(file);
+    var img = new Image();
+    img.onload = function () {
+      var side = Math.min(img.naturalWidth, img.naturalHeight);
+      if (!side) { URL.revokeObjectURL(url); avatarProblem('That photo could not be opened. Try another one.'); return; }
+      openPhotoSheet(url);
+    };
+    img.onerror = function () {
+      URL.revokeObjectURL(url);
+      avatarProblem('That photo could not be opened. Try another one.');
+    };
+    img.src = url;
+  }
+
+  function savePhoto() {
+    var u = currentUser();
+    var saveBtn = document.getElementById('photoSave');
+    if (!u || !shot) return;
+    if (!sb || !sb.storage) { avatarProblem('Your photo was not saved. Try again in a moment.'); return; }
+    if (saveBtn) { saveBtn.disabled = true; saveBtn.textContent = 'Saving…'; }
+    renderShot(AVATAR_PX).then(function (blob) {
       return sb.storage.from(AVATAR_BUCKET).upload(u.id + '/avatar.jpg', blob, {
         upsert: true,
         contentType: 'image/jpeg',
@@ -272,13 +354,18 @@
       });
     }).then(function (res) {
       if (res && res.error) throw res.error;
-      el.classList.remove('is-busy');
+      // the upload came back clean, so the photo can now stand in for the initials
+      if (saveBtn) { saveBtn.disabled = false; saveBtn.textContent = 'Save'; }
+      closePhotoSheet();
       avatarStamp = Date.now();
-      avatarFor = null;
-      paintAvatar(true);
-    }).catch(function () {
-      el.classList.remove('is-busy');
-      avatarProblem('Your photo did not save. Try again in a moment.');
+      avatarFor = u.id;
+      applyAvatarPhoto(avatarUrl(u.id));
+    }).catch(function (err) {
+      if (saveBtn) { saveBtn.disabled = false; saveBtn.textContent = 'Save'; }
+      closePhotoSheet();
+      avatarProblem(avatarReason(err));
+      clearAvatarPhoto();
+      showAvatarPhoto(u.id);
     });
   }
 
@@ -293,7 +380,52 @@
     });
     input.addEventListener('change', function () {
       var file = input.files && input.files[0];
-      if (file) saveAvatar(file);
+      if (file) choosePhoto(file);
+    });
+
+    var save = document.getElementById('photoSave');
+    var cancel = document.getElementById('photoCancel');
+    var sheet = document.getElementById('photoSheet');
+    var stage = shotStage();
+    var zoom = document.getElementById('photoZoom');
+
+    if (save) save.addEventListener('click', savePhoto);
+    if (cancel) cancel.addEventListener('click', closePhotoSheet);
+    if (sheet) {
+      sheet.addEventListener('click', function (event) {
+        if (event.target === sheet) closePhotoSheet();
+      });
+    }
+    if (zoom) {
+      zoom.addEventListener('input', function () {
+        if (!shot) return;
+        shot.z = Math.max(1, Math.min(3, parseFloat(zoom.value) || 1));
+        shotLayout();
+      });
+    }
+    if (stage) {
+      var drag = null;
+      stage.addEventListener('pointerdown', function (event) {
+        if (!shot) return;
+        drag = { x: event.clientX, y: event.clientY, ox: shot.ox, oy: shot.oy };
+        stage.setPointerCapture(event.pointerId);
+        stage.classList.add('is-drag');
+      });
+      stage.addEventListener('pointermove', function (event) {
+        if (!drag || !shot) return;
+        shot.ox = drag.ox + (event.clientX - drag.x);
+        shot.oy = drag.oy + (event.clientY - drag.y);
+        shotLayout();
+      });
+      var endDrag = function () {
+        drag = null;
+        stage.classList.remove('is-drag');
+      };
+      stage.addEventListener('pointerup', endDrag);
+      stage.addEventListener('pointercancel', endDrag);
+    }
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && sheet && !sheet.hidden) closePhotoSheet();
     });
   }
 
