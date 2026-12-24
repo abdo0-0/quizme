@@ -868,15 +868,45 @@
     });
     html += '</div>';
 
-    if (given) {
-      html += revealBlock(q);
-      var last = index + 1 >= set.length;
-      html += '<div class="qfoot"><button class="btn btn--primary btn--block" id="nextBtn" data-next="' +
-        (last ? 'result' : String(index + 1)) + '">' +
-        (last ? 'See result' : 'Next question') + '</button></div>';
+    if (given) html += revealBlock(q);
+
+    // move through the set: back to something already answered, forward again,
+    // or jump anywhere from the grid. going back only reads - nothing is stored.
+    var last = index + 1 >= set.length;
+    function at(i) {
+      return '#/q/' + esc(lectureId) + '/all?i=' + i + (query.from === 'result' ? '&from=result' : '');
     }
 
+    html += '<div class="qfoot qfoot--nav">';
+    html += index > 0
+      ? '<a class="btn btn--ghost" href="' + at(index - 1) + '" id="prevBtn">Previous</a>'
+      : '<span class="btn btn--ghost is-off" aria-disabled="true">Previous</span>';
+    html += '<button class="btn btn--ghost btn--jump" type="button" id="jumpBtn" aria-expanded="false" aria-controls="jumpSheet">' +
+      (index + 1) + ' / ' + set.length + '</button>';
+    html += last
+      ? '<a class="btn btn--primary" href="#/r/' + esc(lectureId) + '/all" id="nextBtn">See result</a>'
+      : '<a class="btn btn--primary" href="' + at(index + 1) + '" id="nextBtn">Next</a>';
+    html += '</div>';
+
+    var cells = '';
+    set.forEach(function (item, i) {
+      var done = !!answers[item.id];
+      cells += '<a class="jump__cell' + (done ? ' is-done' : '') + (i === index ? ' is-now' : '') +
+        '" href="' + at(i) + '">' + (i + 1) + '</a>';
+    });
+
+    // the sheet lives outside the card on purpose: the card carries a backdrop
+    // filter, which would trap a fixed overlay inside its own box
+    var sheet = '<div class="jump" id="jumpSheet" hidden>' +
+      '<div class="jump__panel" role="dialog" aria-label="All questions">' +
+      '<div class="jump__head"><span class="jump__title">All questions</span>' +
+      '<button class="linkbtn" type="button" id="jumpClose">Close</button></div>' +
+      '<div class="jump__grid">' + cells + '</div>' +
+      '<p class="jump__key"><span class="jump__dot"></span>answered</p>' +
+      '</div></div>';
+
     html += '</article></div>';
+    html += sheet;
     return html;
   }
 
@@ -1042,14 +1072,29 @@
       });
     });
 
-    var next = document.getElementById('nextBtn');
-    if (next) {
-      next.addEventListener('click', function () {
-        var target = next.getAttribute('data-next');
-        if (target === 'result') go('#/r/' + lectureId + '/' + mode);
-        else go(hashAt(target));
+    var jump = document.getElementById('jumpBtn');
+    var sheet = document.getElementById('jumpSheet');
+    var close = document.getElementById('jumpClose');
+
+    function setSheet(open) {
+      if (!sheet || !jump) return;
+      sheet.hidden = !open;
+      jump.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.documentElement.classList.toggle('is-locked', open);
+    }
+
+    if (jump && sheet) {
+      jump.addEventListener('click', function () { setSheet(sheet.hidden); });
+    }
+    if (close) close.addEventListener('click', function () { setSheet(false); });
+    if (sheet) {
+      sheet.addEventListener('click', function (event) {
+        if (event.target === sheet) setSheet(false);
       });
     }
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && sheet && !sheet.hidden) setSheet(false);
+    });
   }
 
   function bindResult(lectureId, mode) {
