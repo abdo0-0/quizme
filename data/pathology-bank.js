@@ -46,6 +46,21 @@ window.QBANK["pathology-bank"] = [
   "page": 28
  },
  {
+  "id": "path-circulatory-015",
+  "difficulty": "hard",
+  "q": "Endothelial cell injury in thrombosis leads to the formation of:",
+  "options": [
+   "hyaluronidase",
+   "collagenase",
+   "thrombin",
+   "plasmin"
+  ],
+  "answer": 2,
+  "why_en": "The first step of the mechanism is endothelial injury leading to thrombin formation.",
+  "why_ar": "أول خطوة في ميكانيزم التجلط هي إصابة الاندوثيليوم اللي بتؤدي لتكوين الثرومبين.",
+  "page": 38
+ },
+ {
   "id": "path-inflammation-005",
   "difficulty": "medium",
   "q": "Cellulitis is classified as:",
@@ -376,6 +391,51 @@ window.QBANK["pathology-bank"] = [
   "page": 23
  },
  {
+  "id": "path-circulatory-001",
+  "difficulty": "easy",
+  "q": "Hyperaemia and congestion are terms used for:",
+  "options": [
+   "decreased volume of blood in a tissue",
+   "increased volume of blood within dilated vessels of an organ or tissue",
+   "formation of a solid mass in a vessel",
+   "accumulation of fluid in the interstitial spaces"
+  ],
+  "answer": 1,
+  "why_en": "Both terms mean an increased volume of blood within dilated vessels of an organ or tissue.",
+  "why_ar": "المصطلحين معناهم زيادة حجم الدم في الأوعية المتوسعة في عضو أو نسيج.",
+  "page": 36
+ },
+ {
+  "id": "path-circulatory-053",
+  "difficulty": "medium",
+  "q": "Putrefaction in gangrene is caused by saprophytic bacteria of the clostridia group such as:",
+  "options": [
+   "Staphylococcus aureus",
+   "Streptococcus viridans",
+   "Mycobacterium tuberculosis",
+   "Clostridium welchii"
+  ],
+  "answer": 3,
+  "why_en": "Putrefaction is caused by saprophytic putrefactive bacteria of the clostridia group such as Clostridium welchii.",
+  "why_ar": "التعفن بسببه بكتيريا رمية من مجموعة الكلوستريديا زي كلوستريديوم ويلشي.",
+  "page": 44
+ },
+ {
+  "id": "path-circulatory-047",
+  "difficulty": "medium",
+  "q": "Red (haemorrhagic) infarcts occur:",
+  "options": [
+   "with arterial occlusion in solid organs",
+   "only in the heart and spleen",
+   "only in the kidney",
+   "with venous occlusion as in ovarian torsion, in loose tissues such as lung, and in tissues with double blood supply"
+  ],
+  "answer": 3,
+  "why_en": "Red infarcts occur with venous occlusion, in loose tissues such as lung, and in tissues with double blood supply such as lung and intestine.",
+  "why_ar": "الاحتشاء الأحمر بيحصل مع انسداد وريدي زي التواء المبيض، وفي الأنسجة الرخوة زي الرئة، وفي الأنسجة اللي ليها إمداد دموي مزدوج زي الرئة والأمعاء.",
+  "page": 43
+ },
+ {
   "id": "path-neoplasia-007",
   "difficulty": "medium",
   "q": "The word sarcoma is derived from the Greek word meaning:",
@@ -556,6 +616,21 @@ window.QBANK["pathology-bank"] = [
   "page": 29
  },
  {
+  "id": "path-circulatory-034",
+  "difficulty": "medium",
+  "q": "Fat embolism occurs most commonly after:",
+  "options": [
+   "rupture of fetal membranes",
+   "fractures of long bones, which have fatty marrow",
+   "decompression sickness",
+   "injury of large neck veins"
+  ],
+  "answer": 1,
+  "why_en": "Microscopic fat globules enter the circulation after fractures of long bones, and rarely after soft tissue trauma and burns.",
+  "why_ar": "كرات الدهن الميكروسكوبية بتدخل الدورة بعد كسور العظام الطويلة، ونادرًا بعد رضوض الأنسجة الرخوة والحروق.",
+  "page": 41
+ },
+ {
   "id": "path-repair-046",
   "difficulty": "medium",
   "q": "A keloid is best described as:",
@@ -599,6 +674,51 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Carcinoma spreads early by the lymphatic route and then by blood; sarcoma spreads early by blood and then by lymphatic.",
   "why_ar": "الكارتشينوما بتنتشر بدري ليمفاوي وبعدها دموي، والساركوما بدري دموي وبعدها ليمفاوي.",
   "page": 32
+ },
+ {
+  "id": "path-circulatory-033",
+  "difficulty": "hard",
+  "q": "Paradoxical embolism occurs when emboli in the systemic veins cause systemic embolism because they:",
+  "options": [
+   "are too large for the pulmonary artery",
+   "bypass the pulmonary circulation or pass through a septal defect",
+   "are septic",
+   "arise in the left atrium"
+  ],
+  "answer": 1,
+  "why_en": "Paradoxical embolism is rare: venous emboli bypass the pulmonary circulation or pass through a septal defect.",
+  "why_ar": "الجلطة المتناقضة نادرة: جلطة من الأوردة الجهازية بتتخطى الدورة الرئوية أو بتعدي من عيب في الحاجز.",
+  "page": 40
+ },
+ {
+  "id": "path-circulatory-010",
+  "difficulty": "hard",
+  "q": "Heart failure cells are:",
+  "options": [
+   "cardiac muscle cells in the lung",
+   "neutrophils in the alveoli",
+   "red blood cells in the septa",
+   "alveolar macrophages containing hemosiderin pigment"
+  ],
+  "answer": 3,
+  "why_en": "Breakdown of erythrocytes liberates hemosiderin, which is taken up by alveolar macrophages called heart failure cells.",
+  "why_ar": "تكسر كرات الدم الحمراء بيحرر الهيموسيدرين، والماكروفاجات السنخية بتبلعه وبتتسمى heart failure cells.",
+  "page": 37
+ },
+ {
+  "id": "path-circulatory-003",
+  "difficulty": "medium",
+  "q": "Passive hyperaemia (venous congestion) is caused by:",
+  "options": [
+   "arteriolar dilatation",
+   "increased cardiac output",
+   "arterial thrombosis",
+   "impaired venous drainage with dilatation of veins and capillaries"
+  ],
+  "answer": 3,
+  "why_en": "Venous congestion results from impaired venous drainage causing dilatation of veins and capillaries.",
+  "why_ar": "الاحتقان الوريدي ناتج عن ضعف التصريف الوريدي اللي بيسبب توسع الأوردة والشعيرات.",
+  "page": 36
  },
  {
   "id": "path-inflammation-068",
@@ -691,6 +811,21 @@ window.QBANK["pathology-bank"] = [
   "page": 12
  },
  {
+  "id": "path-circulatory-024",
+  "difficulty": "hard",
+  "q": "Which of the following is a fate of a large aseptic thrombus?",
+  "options": [
+   "Formation of pyaemic abscesses",
+   "Immediate resolution",
+   "Conversion into a tumour",
+   "Organization and canalization"
+  ],
+  "answer": 3,
+  "why_en": "Large aseptic thrombi undergo organization, organization and canalization, detachment, propagation or dystrophic calcification.",
+  "why_ar": "الجلطة المعقمة الكبيرة ممكن تتنظم، أو تتنظم وتتعمل فيها قنوات، أو تتفصل، أو تتمدد، أو تتكلس.",
+  "page": 39
+ },
+ {
   "id": "path-inflammation-034",
   "difficulty": "medium",
   "q": "An ulcer is defined as:",
@@ -721,6 +856,21 @@ window.QBANK["pathology-bank"] = [
   "page": 35
  },
  {
+  "id": "path-circulatory-018",
+  "difficulty": "medium",
+  "q": "A pale thrombus is composed mainly of:",
+  "options": [
+   "platelets, fibrin and red cells, as in venous thrombosis",
+   "platelets and fibrin, as in cardiac vegetations",
+   "alternating red and pale layers",
+   "fat and air"
+  ],
+  "answer": 1,
+  "why_en": "Pale thrombus is mainly platelets and fibrin, as in cardiac vegetations; red thrombus contains RBCs as in venous thrombosis.",
+  "why_ar": "الجلطة الشاحبة أغلبها صفائح وفيبرين زي النباتات القلبية، أما الحمراء ففيها كرات حمراء زي التجلط الوريدي.",
+  "page": 38
+ },
+ {
   "id": "path-neoplasia-002",
   "difficulty": "medium",
   "q": "According to behaviour, tumours are classified into:",
@@ -734,6 +884,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "By behaviour tumours are benign, malignant or locally malignant; by tissue of origin they are epithelial, mesenchymal or others.",
   "why_ar": "حسب السلوك: حميد وخبيث وخبيث موضعي. وحسب النسيج المنشأ: ظهاري وضام وغيرها.",
   "page": 24
+ },
+ {
+  "id": "path-circulatory-061",
+  "difficulty": "medium",
+  "q": "Generalized oedema (anasarca) includes which types?",
+  "options": [
+   "Inflammatory, allergic, venous and lymphatic oedema",
+   "Cardiac and inflammatory only",
+   "Renal and lymphoedema only",
+   "Cardiac, renal, nutritional and hepatic oedema"
+  ],
+  "answer": 3,
+  "why_en": "The four types of generalized oedema, or anasarca, are cardiac, renal, nutritional and hepatic.",
+  "why_ar": "أنواع الوذمة المعممة (anasarca) أربعة: قلبية وكُلوية وتغذوية وكبدية.",
+  "page": 46
  },
  {
   "id": "path-neoplasia-080",
@@ -871,6 +1036,21 @@ window.QBANK["pathology-bank"] = [
   "page": 34
  },
  {
+  "id": "path-circulatory-007",
+  "difficulty": "medium",
+  "q": "Chronic venous congestion of the lung occurs typically in:",
+  "options": [
+   "right-sided heart failure",
+   "portal hypertension",
+   "left-sided heart failure, especially rheumatic mitral stenosis",
+   "pulmonary embolism"
+  ],
+  "answer": 2,
+  "why_en": "CVC lung occurs in left-sided heart failure, especially rheumatic mitral stenosis, raising pulmonary venous pressure.",
+  "why_ar": "الاحتقان الوريدي المزمن في الرئة بيحصل في فشل القلب الأيسر، خصوصًا ضيق الميترالي الروماتيزمي، بسبب ارتفاع ضغط الوريد الرئوي.",
+  "page": 36
+ },
+ {
   "id": "path-repair-016",
   "difficulty": "medium",
   "q": "In stable cells, the type of repair depends on the size of damage:",
@@ -899,6 +1079,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Carcinoma is a malignant tumour of epithelium and sarcoma a malignant tumour of mesenchyme.",
   "why_ar": "الكارتشينوما ورم خبيث من الظهارة، والساركوما ورم خبيث من النسيج الضام (mesenchyme).",
   "page": 32
+ },
+ {
+  "id": "path-circulatory-045",
+  "difficulty": "medium",
+  "q": "Acute ischaemia, when cessation of blood supply is sudden and complete, results in:",
+  "options": [
+   "replacement fibrosis only",
+   "infarction, necrosis and gangrene",
+   "compensatory hypertrophy",
+   "chronic venous congestion"
+  ],
+  "answer": 1,
+  "why_en": "Sudden complete cessation of blood supply results in infarction, necrosis and gangrene.",
+  "why_ar": "لو وقف الدم فجأة وبالكامل النتيجة بتكون احتشاء ونيكروزيس وغرغرينا.",
+  "page": 43
  },
  {
   "id": "path-inflammation-011",
@@ -976,6 +1171,36 @@ window.QBANK["pathology-bank"] = [
   "page": 28
  },
  {
+  "id": "path-circulatory-021",
+  "difficulty": "medium",
+  "q": "An infected (septic) thrombus is associated with thrombophlebitis, while a sterile thrombus is associated with:",
+  "options": [
+   "phlebothrombosis",
+   "organization",
+   "canalization",
+   "dystrophic calcification"
+  ],
+  "answer": 0,
+  "why_en": "By infectivity, thrombi are septic (thrombophlebitis) or sterile/aseptic (phlebothrombosis).",
+  "why_ar": "حسب وجود العدوى: الجلطة ممكن تكون قيحية (thrombophlebitis) أو معقمة (phlebothrombosis).",
+  "page": 38
+ },
+ {
+  "id": "path-circulatory-027",
+  "difficulty": "medium",
+  "q": "A septic embolus produces at the site of its impaction:",
+  "options": [
+   "a pyaemic abscess",
+   "a white infarct",
+   "a simple thrombus",
+   "lymphoedema"
+  ],
+  "answer": 0,
+  "why_en": "A septic embolus produces a pyaemic abscess at the site of impaction.",
+  "why_ar": "الجلطة القيحية بتعمل خراج بيايمي في مكان انحشارها.",
+  "page": 40
+ },
+ {
   "id": "path-neoplasia-064",
   "difficulty": "hard",
   "q": "Cell cohesion in sarcoma is described as:",
@@ -989,6 +1214,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "In sarcoma cell cohesion is often absent and tumour cells lie singly; carcinoma shows variable grades of cohesion.",
   "why_ar": "في الساركوما الترابط الخلوي غالبًا غائب والخلايا بتظهر منفردة، أما الكارتشينوما فترابطها متغير.",
   "page": 32
+ },
+ {
+  "id": "path-circulatory-023",
+  "difficulty": "medium",
+  "q": "A very small aseptic thrombus usually:",
+  "options": [
+   "organizes and calcifies",
+   "undergoes lysis and becomes absorbed",
+   "propagates",
+   "forms septic emboli"
+  ],
+  "answer": 1,
+  "why_en": "A very small aseptic thrombus undergoes lysis and is absorbed; large ones organize, canalize, detach, propagate or calcify.",
+  "why_ar": "الجلطة الصغيرة جدًا بتتحلل وتتشرب، أما الكبيرة فبتتنظم أو بتعمل قنوات أو بتتفصل أو بتتمدد أو بتتكلس.",
+  "page": 39
  },
  {
   "id": "path-neoplasia-031",
@@ -1019,6 +1259,36 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Pyaemia is multiple small abscesses produced by septic emboli derived from septic thrombi.",
   "why_ar": "البيايميا معناها خراريج صغيرة متعددة ناتجة عن جُلطات قيحية (septic emboli) من أوردة ملتهبة قيحيًا.",
   "page": 4
+ },
+ {
+  "id": "path-circulatory-002",
+  "difficulty": "medium",
+  "q": "Active hyperaemia results from:",
+  "options": [
+   "arterial and arteriolar dilatation",
+   "impaired venous drainage",
+   "obstruction of lymphatic vessels",
+   "thrombosis of a vein"
+  ],
+  "answer": 0,
+  "why_en": "Increased volume from arterial and arteriolar dilatation is active hyperaemia; impaired venous drainage is passive.",
+  "why_ar": "زيادة الدم بسبب توسع الشرايين والشريينات هي الـ hyperaemia النشطة، أما ضعف التصريف الوريدي فهو الاحتقان السلبي.",
+  "page": 36
+ },
+ {
+  "id": "path-circulatory-060",
+  "difficulty": "medium",
+  "q": "Causes of localized oedema include:",
+  "options": [
+   "cardiac, renal, nutritional and hepatic oedema",
+   "only cardiac oedema",
+   "inflammatory oedema, venous obstruction, lymphoedema and allergic oedema",
+   "only hepatic oedema"
+  ],
+  "answer": 2,
+  "why_en": "Localized oedema is inflammatory, due to venous obstruction, lymphatic (lymphoedema) or allergic; the four generalized types are cardiac, renal, nutritional and hepatic.",
+  "why_ar": "الوذمة الموضعية إما التهابية أو بسبب انسداد وريدي أو ليمفاوية أو تحسسية، أما المعممة فأربعة أنواع: قلبية وكُلوية وتغذوية وكبدية.",
+  "page": 46
  },
  {
   "id": "path-neoplasia-028",
@@ -1109,6 +1379,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "The current classification is based on histogenesis and anticipated behaviour.",
   "why_ar": "التصنيف الحالي للأورام مبني على النسيج المنشأ (histogenesis) والسلوك المتوقع.",
   "page": 33
+ },
+ {
+  "id": "path-circulatory-041",
+  "difficulty": "easy",
+  "q": "Ischaemia is defined as:",
+  "options": [
+   "local diminution of blood supply due to obstruction of inflow of arterial blood",
+   "increased blood volume in dilated vessels",
+   "impaction of an embolus in a vein",
+   "accumulation of fluid in the serous sacs"
+  ],
+  "answer": 0,
+  "why_en": "Ischaemia is a local diminution of blood supply from obstruction of arterial inflow.",
+  "why_ar": "نقص التروية (ischaemia) هو نقص موضعي في إمداد الدم بسبب انسداد تدفق الدم الشرياني.",
+  "page": 42
  },
  {
   "id": "path-neoplasia-044",
@@ -1246,6 +1531,36 @@ window.QBANK["pathology-bank"] = [
   "page": 32
  },
  {
+  "id": "path-circulatory-016",
+  "difficulty": "hard",
+  "q": "Platelet aggregation in a forming thrombus is induced by:",
+  "options": [
+   "heparin and plasmin",
+   "histamine and bradykinin",
+   "ADP, thromboxane A2 and thrombin",
+   "complement and fibrinogen"
+  ],
+  "answer": 2,
+  "why_en": "Aggregated platelets release ADP and thromboxane A2, and aggregation is induced by ADP, TXA2 and thrombin.",
+  "why_ar": "الصفائح المتجمعة بتفرز ADP وثرومبوكسان A2، والتجميع بيحصل بفعل ADP وTXA2 والثرومبين.",
+  "page": 38
+ },
+ {
+  "id": "path-circulatory-029",
+  "difficulty": "medium",
+  "q": "Pulmonary embolism is derived from a thrombus in the systemic veins and impacts in the pulmonary artery; a large embolus causes:",
+  "options": [
+   "sudden death from acute right-sided heart failure",
+   "no effect at all",
+   "lung infarction only",
+   "liver infarction"
+  ],
+  "answer": 0,
+  "why_en": "A large pulmonary embolus causes sudden death from acute right-sided heart failure; medium ones may cause infarction and very small ones no effect.",
+  "why_ar": "الجلطة الرئوية الكبيرة بتسبب موت مفاجئ من فشل القلب الأيمن الحاد، والمتوسطة ممكن تعمل احتشاء، والصغيرة جدًا مالهاش تأثير.",
+  "page": 40
+ },
+ {
   "id": "path-neoplasia-083",
   "difficulty": "medium",
   "q": "The most common sites of lipoma are:",
@@ -1306,6 +1621,21 @@ window.QBANK["pathology-bank"] = [
   "page": 4
  },
  {
+  "id": "path-circulatory-040",
+  "difficulty": "hard",
+  "q": "The amniotic fluid itself in amniotic fluid embolism produces:",
+  "options": [
+   "a white infarct of the lung",
+   "chronic venous congestion",
+   "lymphoedema",
+   "disseminated intravascular coagulation with fatal uterine hemorrhage"
+  ],
+  "answer": 3,
+  "why_en": "Solid fetal elements cause pulmonary embolism or infarction, while the amniotic fluid produces DIC and fatal uterine hemorrhage.",
+  "why_ar": "العناصر الصلبة بتعمل جلطة رئوية أو احتشاء، أما السائل الأمنيوسي نفسه فبيعمل DIC ونزيف رحمي قاتل.",
+  "page": 42
+ },
+ {
   "id": "path-inflammation-067",
   "difficulty": "medium",
   "q": "Chronic specific (granulomatous) inflammation usually:",
@@ -1319,6 +1649,36 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Chronic specific inflammation usually starts chronic without a preceding acute inflammation, and mostly takes the form of granuloma.",
   "why_ar": "الالتهاب المزمن النوعي بيبدأ مزمن من غير التهاب حاد قبل كده، وأغلبه بيبقى في شكل granuloma.",
   "page": 9
+ },
+ {
+  "id": "path-circulatory-008",
+  "difficulty": "medium",
+  "q": "Grossly, chronic venous congestion of the lung gives:",
+  "options": [
+   "pale, emphysematous lungs",
+   "small, shrunken black lungs",
+   "heavier, firm lungs with a dark brown cut surface (brown induration)",
+   "lungs with caseous nodules"
+  ],
+  "answer": 2,
+  "why_en": "The lungs are heavier and firm, and the cut surface is dark brown, referred to as brown induration.",
+  "why_ar": "الرئة بتبقى أثقل وأصلب وسطحها المقطوع بني غامق، وده اللي بيتسمى brown induration.",
+  "page": 37
+ },
+ {
+  "id": "path-circulatory-011",
+  "difficulty": "easy",
+  "q": "Thrombosis is defined as:",
+  "options": [
+   "formation of a solid undissolved mass from constituents of the blood within vessels or the heart during life",
+   "impaction of an embolus in a vessel",
+   "postmortem clotting of blood",
+   "accumulation of fluid in a serous sac"
+  ],
+  "answer": 0,
+  "why_en": "Thrombosis is the formation of a solid, undissolved mass from blood constituents within vessels or the heart during life.",
+  "why_ar": "التجلط هو تكوين كتلة صلبة غير مذابة من مكونات الدم داخل الأوعية أو القلب أثناء الحياة.",
+  "page": 37
  },
  {
   "id": "path-neoplasia-039",
@@ -1409,6 +1769,51 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Benign tumours do not metastasize, while malignant tumours do, with few exceptions.",
   "why_ar": "الأورام الحميدة مش بتعمل نقائل، أما الخبيثة فبتعمل، مع استثناءات قليلة.",
   "page": 27
+ },
+ {
+  "id": "path-circulatory-037",
+  "difficulty": "medium",
+  "q": "Which of the following is a source of air embolism?",
+  "options": [
+   "Fracture of a long bone",
+   "Mismanaged IV transfusion",
+   "Rupture of fetal membranes",
+   "Carcinoma of the pancreas"
+  ],
+  "answer": 1,
+  "why_en": "Sources include injury of large neck veins, mismanaged IV transfusion, tubal insufflation, cardiothoracic surgery and decompression sickness.",
+  "why_ar": "المصادر تشمل إصابة الأوردة العنقية الكبيرة، وسوء إدارة نقل الدم الوريدي، ونفخ الأنابيب، وجراحة القلب والصدر، ومرض تخفيف الضغط.",
+  "page": 41
+ },
+ {
+  "id": "path-circulatory-050",
+  "difficulty": "medium",
+  "q": "Microscopically, an infarct is an area of:",
+  "options": [
+   "coagulative necrosis",
+   "liquefactive necrosis",
+   "caseous necrosis",
+   "fat necrosis"
+  ],
+  "answer": 0,
+  "why_en": "An infarct shows an area of coagulative necrosis, with necrotic cells that are swollen and retain their outline early.",
+  "why_ar": "الاحتشاء عبارة عن منطقة نيكروزيس تخثري، وخلاياه بتظهر متورمة وبتحتفظ بحدودها في البداية.",
+  "page": 43
+ },
+ {
+  "id": "path-circulatory-020",
+  "difficulty": "medium",
+  "q": "A non-occlusive thrombus is also called:",
+  "options": [
+   "propagating",
+   "septic",
+   "mural",
+   "capillary"
+  ],
+  "answer": 2,
+  "why_en": "By extent, thrombi are non-occlusive (mural), occlusive or propagating.",
+  "why_ar": "حسب المدى الجلطة ممكن تكون غير سادة (mural) أو سادة أو ممتدة (propagating).",
+  "page": 38
  },
  {
   "id": "path-cell-injury-003",
@@ -1621,6 +2026,21 @@ window.QBANK["pathology-bank"] = [
   "page": 4
  },
  {
+  "id": "path-circulatory-025",
+  "difficulty": "easy",
+  "q": "Embolism is defined as:",
+  "options": [
+   "impaction of an undissolved substance causing partial or complete obstruction of a blood vessel",
+   "formation of a solid mass within a vessel during life",
+   "local diminution of blood supply",
+   "accumulation of fluid in the tissues"
+  ],
+  "answer": 0,
+  "why_en": "Embolism is the impaction of an undissolved substance, an embolus, obstructing a vessel partially or completely.",
+  "why_ar": "الانسداد الوعائي (embolism) هو انحشار مادة غير مذابة بتسد الوعاء جزئيًا أو كليًا.",
+  "page": 39
+ },
+ {
   "id": "path-inflammation-071",
   "difficulty": "hard",
   "q": "Regarding the fluid exudate, the book states that:",
@@ -1634,6 +2054,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Acute inflammation has a more abundant fluid exudate; chronic inflammation has a usually scanty one.",
   "why_ar": "الإفراز السائلي في الالتهاب الحاد أوفر، وفي المزمن عادة قليل.",
   "page": 10
+ },
+ {
+  "id": "path-circulatory-006",
+  "difficulty": "medium",
+  "q": "Systemic (general) venous congestion occurs in:",
+  "options": [
+   "portal venous obstruction only",
+   "localized venous obstruction by a tumour",
+   "left-sided and right-sided heart failure and lung diseases that interfere with pulmonary blood flow",
+   "obstruction of a single limb vein"
+  ],
+  "answer": 2,
+  "why_en": "Systemic congestion occurs in left- and right-sided heart failure and in lung diseases such as pulmonary fibrosis and emphysema.",
+  "why_ar": "الاحتقان الجهازي بيحصل في فشل القلب الأيسر والأيمن وفي أمراض الرئة زي التليف الرئوي والانتفاخ الرئوي.",
+  "page": 36
  },
  {
   "id": "path-neoplasia-025",
@@ -1951,6 +2386,36 @@ window.QBANK["pathology-bank"] = [
   "page": 7
  },
  {
+  "id": "path-circulatory-004",
+  "difficulty": "medium",
+  "q": "Which of the following is an example of active hyperaemia?",
+  "options": [
+   "Chronic venous congestion of the lung",
+   "Muscular exercise",
+   "Portal venous obstruction",
+   "Left-sided heart failure"
+  ],
+  "answer": 1,
+  "why_en": "The examples of active hyperaemia are inflammation, menopausal flush, muscular exercise and high grade fever.",
+  "why_ar": "أمثلة الـ hyperaemia النشطة: الالتهاب وهبّات سن اليأس والمجهود العضلي والحرارة العالية.",
+  "page": 36
+ },
+ {
+  "id": "path-circulatory-026",
+  "difficulty": "hard",
+  "q": "An aseptic embolus produces transient ischaemia when there is:",
+  "options": [
+   "poor collateral circulation",
+   "a septic focus",
+   "venous obstruction",
+   "a good collateral circulation, and infarction when the collateral is poor"
+  ],
+  "answer": 3,
+  "why_en": "An aseptic embolus produces transient ischaemia if collateral circulation is good and infarction if it is poor.",
+  "why_ar": "الجلطة المعقمة بتعمل نقص دم مؤقت لو الدورة الجانبية كويسة، واحتشاء لو الدورة الجانبية ضعيفة.",
+  "page": 40
+ },
+ {
   "id": "path-neoplasia-001",
   "difficulty": "easy",
   "q": "A neoplasm is defined as a mass of tissue formed as a result of:",
@@ -1979,6 +2444,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Both are more common in diabetics because of low immunity.",
   "why_ar": "الاتنين أكتر شيوعًا في مرضى السكري بسبب ضعف المناعة.",
   "page": 6
+ },
+ {
+  "id": "path-circulatory-005",
+  "difficulty": "hard",
+  "q": "Local venous congestion results from:",
+  "options": [
+   "left-sided heart failure",
+   "pulmonary fibrosis",
+   "emphysema",
+   "obstruction to the venous outflow from an organ, as portal venous obstruction in cirrhosis"
+  ],
+  "answer": 3,
+  "why_en": "Local venous congestion follows obstruction to venous outflow, as portal venous obstruction in cirrhosis of the liver.",
+  "why_ar": "الاحتقان الوريدي الموضعي بيحصل من انسداد التصريف الوريدي للعضو، زي انسداد الوريد البابي في تليف الكبد.",
+  "page": 36
  },
  {
   "id": "path-inflammation-069",
@@ -2116,6 +2596,21 @@ window.QBANK["pathology-bank"] = [
   "page": 21
  },
  {
+  "id": "path-circulatory-052",
+  "difficulty": "easy",
+  "q": "Gangrene is defined as:",
+  "options": [
+   "ischaemic necrosis without infection",
+   "accumulation of fluid in tissues",
+   "formation of a thrombus in an artery",
+   "tissue necrosis followed by putrefaction"
+  ],
+  "answer": 3,
+  "why_en": "Gangrene is tissue necrosis followed by putrefaction.",
+  "why_ar": "الغرغرينا هي نيكروزيس في النسيج يتبعه تعفن (putrefaction).",
+  "page": 44
+ },
+ {
   "id": "path-inflammation-006",
   "difficulty": "medium",
   "q": "Which of the following is classified as acute non-suppurative inflammation?",
@@ -2174,6 +2669,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Implantation is rare and occurs by surgical instruments or by direct contact, such as lower lip cancer transferring to the opposing upper lip.",
   "why_ar": "الزرع نادر وبيحصل بأدوات الجراحة أو بالملامسة المباشرة، زي انتقال سرطان الشفة السفلى للشفة العليا.",
   "page": 31
+ },
+ {
+  "id": "path-circulatory-012",
+  "difficulty": "medium",
+  "q": "Which of the following is a wall cause of thrombosis?",
+  "options": [
+   "Atherosclerosis with endothelial damage",
+   "Dehydration",
+   "Polycythemia",
+   "Stasis in an aneurysm"
+  ],
+  "answer": 0,
+  "why_en": "Wall causes include endothelial damage from inflammation, trauma, pressure, ligation and degenerative changes such as atherosclerosis.",
+  "why_ar": "أسباب الجدار تشمل تلف الاندوثيليوم بالالتهاب أو الرضوض أو الضغط أو الربط أو التغيرات التنكسية زي التصلب الشرياني.",
+  "page": 37
  },
  {
   "id": "path-neoplasia-014",
@@ -2266,6 +2776,21 @@ window.QBANK["pathology-bank"] = [
   "page": 6
  },
  {
+  "id": "path-circulatory-030",
+  "difficulty": "hard",
+  "q": "A medium-sized pulmonary embolus causes lung infarction when:",
+  "options": [
+   "the embolus is septic",
+   "the lung has poor collateral circulation",
+   "the embolus is very small",
+   "the embolus is venous"
+  ],
+  "answer": 1,
+  "why_en": "A medium-sized embolus with poor collateral circulation of the lung can develop lung infarction.",
+  "why_ar": "الجلطة المتوسطة مع دورة جانبية ضعيفة في الرئة ممكن تعمل احتشاء رئوي.",
+  "page": 40
+ },
+ {
   "id": "path-inflammation-026",
   "difficulty": "easy",
   "q": "An abscess is best defined as:",
@@ -2279,6 +2804,36 @@ window.QBANK["pathology-bank"] = [
   "why_en": "An abscess is a localized suppurative inflammation forming a cavity containing pus.",
   "why_ar": "الخراج التهاب قيحي موضعي بيكوّن تجويف فيه صديد.",
   "page": 4
+ },
+ {
+  "id": "path-circulatory-046",
+  "difficulty": "easy",
+  "q": "An infarct is defined as:",
+  "options": [
+   "a solid mass formed in a vessel during life",
+   "an undissolved mass circulating in the blood",
+   "an area of ischaemic necrosis caused by occlusion of the arterial supply or the venous drainage",
+   "an area of inflammation with pus"
+  ],
+  "answer": 2,
+  "why_en": "An infarct is an area of ischaemic necrosis caused by occlusion of either the arterial supply or the venous drainage.",
+  "why_ar": "الاحتشاء منطقة نيكروزيس إقفاري بسبب انسداد الشريان أو التصريف الوريدي.",
+  "page": 43
+ },
+ {
+  "id": "path-circulatory-058",
+  "difficulty": "hard",
+  "q": "Mummification of the tissue and a marked line of demarcation are features of:",
+  "options": [
+   "moist gangrene",
+   "dry gangrene",
+   "caseous necrosis",
+   "fat necrosis"
+  ],
+  "answer": 1,
+  "why_en": "Dry gangrene shows tissue mummification, mild toxaemia, possible auto separation and a marked line of demarcation.",
+  "why_ar": "الغرغرينا الجافة فيها تحنط للنسيج وتوكسيميا خفيفة وممكن يحصل انفصال تلقائي وخط ترسيم واضح.",
+  "page": 45
  },
  {
   "id": "path-neoplasia-008",
@@ -2401,6 +2956,21 @@ window.QBANK["pathology-bank"] = [
   "page": 14
  },
  {
+  "id": "path-circulatory-013",
+  "difficulty": "medium",
+  "q": "Which of the following is listed as a cause of slowed blood flow (stasis)?",
+  "options": [
+   "Increased platelets after operation",
+   "Dehydration",
+   "Cancer of the pancreas",
+   "Abnormal dilatation of an aneurysm or a dilated heart chamber"
+  ],
+  "answer": 3,
+  "why_en": "Stasis is caused by abnormal dilatation such as aneurysm, varicose veins or a dilated heart chamber, heart failure and CVC.",
+  "why_ar": "الركود بيحصل من التوسع غير الطبيعي زي الأنيورزم أو الأوردة الدوالية أو غرفة قلب متوسعة، وفشل القلب، والاحتقان المزمن.",
+  "page": 37
+ },
+ {
   "id": "path-neoplasia-045",
   "difficulty": "medium",
   "q": "Microscopically, a metastatic deposit in a lymph node:",
@@ -2476,6 +3046,21 @@ window.QBANK["pathology-bank"] = [
   "page": 20
  },
  {
+  "id": "path-circulatory-014",
+  "difficulty": "hard",
+  "q": "Which change in blood composition predisposes to thrombosis?",
+  "options": [
+   "Decreased platelet count",
+   "Increased fibrinogen as in cancer of the pancreas and lobar pneumonia",
+   "Anaemia with low fibrinogen",
+   "Increased plasma volume"
+  ],
+  "answer": 1,
+  "why_en": "Increased fibrinogen, as in cancer of the pancreas and lobar pneumonia, is listed among changes in blood composition.",
+  "why_ar": "زيادة الفيبرينوجين زي ما بيحصل في سرطان البنكرياس والالتهاب الرئوي الفصي من التغيرات في تركيب الدم اللي بتسبب تجلط.",
+  "page": 37
+ },
+ {
   "id": "path-inflammation-033",
   "difficulty": "medium",
   "q": "An ano-rectal fistula complicating a perianal abscess is an example of:",
@@ -2521,6 +3106,21 @@ window.QBANK["pathology-bank"] = [
   "page": 11
  },
  {
+  "id": "path-circulatory-055",
+  "difficulty": "medium",
+  "q": "Dry gangrene is caused by:",
+  "options": [
+   "sudden arterial and venous occlusion",
+   "gradual arterial occlusion",
+   "venous occlusion only",
+   "bacterial toxins alone"
+  ],
+  "answer": 1,
+  "why_en": "Dry gangrene follows gradual arterial occlusion; moist gangrene follows sudden arterial and venous occlusion.",
+  "why_ar": "الغرغرينا الجافة بتحصل من انسداد شرياني تدريجي، والرطبة من انسداد شرياني ووريدي مفاجئ.",
+  "page": 45
+ },
+ {
   "id": "path-repair-003",
   "difficulty": "medium",
   "q": "Regeneration means replacement of damaged tissue by:",
@@ -2536,6 +3136,21 @@ window.QBANK["pathology-bank"] = [
   "page": 11
  },
  {
+  "id": "path-circulatory-049",
+  "difficulty": "hard",
+  "q": "All infarcts in organs with a hilum, such as kidney, lung and spleen, are:",
+  "options": [
+   "wedge-shaped with the occluded vessel at the apex and the organ periphery at the base",
+   "spherical with a central vessel",
+   "irregular with no relation to vessels",
+   "cylindrical along the vessel"
+  ],
+  "answer": 0,
+  "why_en": "Infarcts are wedge-shaped with the occluded vessel at the apex and the periphery of the organ forming the base.",
+  "why_ar": "الاحتشاء على شكل وتد، قمته عند الوعاء المسدود وقاعدته عند محيط العضو.",
+  "page": 43
+ },
+ {
   "id": "path-cell-injury-046",
   "difficulty": "hard",
   "q": "The cytoplasm and mitochondria in apoptosis show:",
@@ -2549,6 +3164,51 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Apoptosis shows cytoplasmic shrinkage and mitochondrial compaction, whereas necrosis shows swelling of both.",
   "why_ar": "في الأبوبتوزيس السيتوبلازم بينكمش والميتوكوندريا بتتكثف، أما في النيكروزيس فالاتنين بيتورموا.",
   "page": 23
+ },
+ {
+  "id": "path-circulatory-044",
+  "difficulty": "hard",
+  "q": "Chronic ischaemia leads to:",
+  "options": [
+   "immediate infarction and gangrene",
+   "acute right-sided heart failure",
+   "degenerative and atrophic tissue changes with replacement fibrosis",
+   "pyaemic abscesses"
+  ],
+  "answer": 2,
+  "why_en": "In chronic ischaemia there is time for collateral circulation to develop, so the changes are degenerative and atrophic with replacement fibrosis.",
+  "why_ar": "في نقص التروية المزمن بيلحق تتكوّن دورة جانبية، فالتغيرات بتكون تنكسية وضمورية مع تليف بديل.",
+  "page": 42
+ },
+ {
+  "id": "path-circulatory-051",
+  "difficulty": "hard",
+  "q": "The margins of an infarct show:",
+  "options": [
+   "dilated congested capillaries, extravascular edema, fibrin and neutrophilic infiltrate",
+   "caseous granulomas",
+   "fat cysts",
+   "hyaline membranes only"
+  ],
+  "answer": 0,
+  "why_en": "The margins show dilated congested capillaries, extravascular edema, fibrin and a neutrophilic infiltrate, and healing by scarring forms an indentation.",
+  "why_ar": "حواف الاحتشاء فيها شعيرات متوسعة محتقنة ووذمة خارج الأوعية وفيبرين وارتشاح نيوتروفيلي، والشفاء بيعمل انخفاض في سطح العضو.",
+  "page": 43
+ },
+ {
+  "id": "path-circulatory-059",
+  "difficulty": "easy",
+  "q": "Oedema is defined as:",
+  "options": [
+   "accumulation of blood in dilated vessels",
+   "pathological accumulation of excess fluid in the interstitial tissue spaces and serous sacs",
+   "accumulation of fat inside parenchymal cells",
+   "deposition of calcium in dead tissue"
+  ],
+  "answer": 1,
+  "why_en": "Oedema is the pathological accumulation of excess fluid in the interstitial tissue spaces and serous sacs.",
+  "why_ar": "الوذمة هي تراكم مرضي لسائل زائد في المسافات الخلالية والأكياس المصلية.",
+  "page": 45
  },
  {
   "id": "path-cell-injury-017",
@@ -2596,6 +3256,21 @@ window.QBANK["pathology-bank"] = [
   "page": 14
  },
  {
+  "id": "path-circulatory-031",
+  "difficulty": "hard",
+  "q": "Systemic embolism is derived from thrombi in the:",
+  "options": [
+   "systemic veins of the leg",
+   "pulmonary veins, left atria, mural thrombus of the left ventricle or aorta",
+   "portal vein tributaries",
+   "right atrium"
+  ],
+  "answer": 1,
+  "why_en": "Systemic emboli come from pulmonary veins, left atria, mural thrombus in the left ventricle or aorta, and impact anywhere in the systemic circulation.",
+  "why_ar": "الجلطات الجهازية بتيجي من الأوردة الرئوية والأذين الأيسر والجلطة الجدارية في البطين الأيسر أو الأورطى، وبتنحشر في أي مكان في الدورة الجهازية.",
+  "page": 40
+ },
+ {
   "id": "path-repair-048",
   "difficulty": "hard",
   "q": "A keloid may form as a complication of healing in:",
@@ -2641,6 +3316,21 @@ window.QBANK["pathology-bank"] = [
   "page": 8
  },
  {
+  "id": "path-circulatory-042",
+  "difficulty": "medium",
+  "q": "The effects of ischaemia include:",
+  "options": [
+   "increased oxygen delivery to the tissue",
+   "excess removal of waste products",
+   "increased nutrient supply",
+   "hypoxia, inadequate supply of nutrients and inadequate clearance of metabolic waste"
+  ],
+  "answer": 3,
+  "why_en": "Ischaemia causes hypoxia, inadequate nutrient supply and inadequate clearance of metabolic waste.",
+  "why_ar": "نقص التروية بيعمل نقص أكسجين ونقص مواد غذائية وسوء تصريف الفضلات الأيضية.",
+  "page": 42
+ },
+ {
   "id": "path-neoplasia-049",
   "difficulty": "hard",
   "q": "Emboli detached from tumours of the lungs reach other organs through:",
@@ -2654,6 +3344,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Lung tumour emboli travel via pulmonary veins to the left heart and then the systemic circulation.",
   "why_ar": "جلطات أورام الرئة بتمشي في الأوردة الرئوية للقلب الأيسر وبعدها للدورة الجهازية.",
   "page": 30
+ },
+ {
+  "id": "path-circulatory-035",
+  "difficulty": "hard",
+  "q": "Clinically, fat embolism presents with:",
+  "options": [
+   "respiratory distress, tachycardia, petechial skin rash and coma",
+   "jaundice and ascites",
+   "hemoptysis and clubbing",
+   "terminal hematuria"
+  ],
+  "answer": 0,
+  "why_en": "The clinical picture of fat embolism is respiratory distress, tachycardia, petechial skin rash and coma.",
+  "why_ar": "الصورة الإكلينيكية للجلطة الدهنية: ضيق نفس وتسارع نبض وطفح نقطي وغيبوبة.",
+  "page": 41
  },
  {
   "id": "path-inflammation-021",
@@ -2701,6 +3406,21 @@ window.QBANK["pathology-bank"] = [
   "page": 11
  },
  {
+  "id": "path-circulatory-009",
+  "difficulty": "hard",
+  "q": "In chronic venous congestion of the lung, the alveolar septa are widened due to:",
+  "options": [
+   "fibrosis only",
+   "accumulation of fat",
+   "interstitial edema and dilated congested capillaries",
+   "caseous necrosis"
+  ],
+  "answer": 2,
+  "why_en": "The septa widen because of interstitial edema and dilated congested capillaries.",
+  "why_ar": "الحواجز السنخية بتتوسع بسبب الوذمة الخلالية والشعيرات المتوسعة المحتقنة.",
+  "page": 37
+ },
+ {
   "id": "path-inflammation-059",
   "difficulty": "medium",
   "q": "Haemorrhagic inflammation is characterized by:",
@@ -2744,6 +3464,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Tumours of the ependyma and leptomeninges release cells into the CSF and produce metastases elsewhere in the CNS.",
   "why_ar": "أورام البطانة العصبية والسحايا بتطلق خلايا في السائل النخاعي فبتعمل نقائل في أماكن تانية في الجهاز العصبي المركزي.",
   "page": 31
+ },
+ {
+  "id": "path-circulatory-043",
+  "difficulty": "hard",
+  "q": "Which of the following is an arterial cause of ischaemia?",
+  "options": [
+   "Inadequate cardiac output from heart block",
+   "Compression of a vein by a tumour",
+   "Vasospasm as in Raynaud's phenomenon",
+   "Thrombosis of the portal vein"
+  ],
+  "answer": 2,
+  "why_en": "Arterial causes include luminal occlusion by thrombosis or embolism, wall causes such as vasospasm (Raynaud's), endarteritis obliterans and arteriosclerosis, and outside pressure such as ligature.",
+  "why_ar": "أسباب شريانية: انسداد اللمعة بتجلط أو جلطة، وأسباب في الجدار زي التشنج الوعائي في رينو، والتهاب الشرايين المسد، وتصلب الشرايين، وضغط خارجي زي الربط.",
+  "page": 42
  },
  {
   "id": "path-inflammation-025",
@@ -2836,6 +3571,21 @@ window.QBANK["pathology-bank"] = [
   "page": 1
  },
  {
+  "id": "path-circulatory-032",
+  "difficulty": "medium",
+  "q": "Portal embolism is derived from thrombi in the tributaries of the portal vein and impacts in the:",
+  "options": [
+   "lung",
+   "brain",
+   "spleen",
+   "liver"
+  ],
+  "answer": 3,
+  "why_en": "Portal emboli are derived from portal vein tributaries and impact into the liver.",
+  "why_ar": "الجلطات البابية جاية من فروع الوريد البابي وبتنحشر في الكبد.",
+  "page": 40
+ },
+ {
   "id": "path-repair-014",
   "difficulty": "medium",
   "q": "Permanent cells are characterized by:",
@@ -2864,6 +3614,36 @@ window.QBANK["pathology-bank"] = [
   "why_en": "The book lists bacterial toxins, chemicals, poisons, burns and high fever as causes of cellular swelling.",
   "why_ar": "أسباب تورم الخلية: سموم البكتيريا والكيماويات والسُموم والحروق والحرارة العالية.",
   "page": 20
+ },
+ {
+  "id": "path-circulatory-017",
+  "difficulty": "medium",
+  "q": "Lines of Zahn are formed by:",
+  "options": [
+   "fused platelets forming homogenous structureless pinkish lines",
+   "layers of fat and calcium",
+   "bands of fibrous tissue",
+   "columns of bacteria"
+  ],
+  "answer": 0,
+  "why_en": "Lines of Zahn are fused platelets forming homogenous structureless pinkish lines, with fibrin between them entangling red and white cells.",
+  "why_ar": "خطوط زان عبارة عن صفائح متحدة بتكوّن خطوط وردية متجانسة، وبينها شبكة فيبرين بتحبس الكرات الحمراء والبيضاء.",
+  "page": 38
+ },
+ {
+  "id": "path-circulatory-039",
+  "difficulty": "medium",
+  "q": "Amniotic fluid embolism occurs following:",
+  "options": [
+   "rupture of fetal membranes, with amniotic fluid and fetal elements such as hair and meconium",
+   "fracture of the femur",
+   "decompression sickness",
+   "ligation of a vein"
+  ],
+  "answer": 0,
+  "why_en": "It follows rupture of fetal membranes, when amniotic fluid with fetal elements such as hair and meconium enters the maternal circulation.",
+  "why_ar": "بيحصل بعد تمزق أغشية الجنين، لما السائل الأمنيوسي بعناصر الجنين زي الشعر والعقي يدخل دورة الأم.",
+  "page": 41
  },
  {
   "id": "path-neoplasia-009",
@@ -3286,6 +4066,21 @@ window.QBANK["pathology-bank"] = [
   "page": 3
  },
  {
+  "id": "path-circulatory-022",
+  "difficulty": "hard",
+  "q": "The fate of a septic thrombus is:",
+  "options": [
+   "fragmentation by proteolytic enzymes into septic emboli causing pyaemic abscesses",
+   "organization and canalization",
+   "dystrophic calcification only",
+   "complete resolution without emboli"
+  ],
+  "answer": 0,
+  "why_en": "A septic thrombus fragments by proteolytic enzymes into septic emboli, which cause pyaemic abscesses.",
+  "why_ar": "الجلطة القيحية بتتفتت بالإنزيمات المحللة لجلطات قيحية بتعمل خراريج بيايمية.",
+  "page": 39
+ },
+ {
   "id": "path-neoplasia-068",
   "difficulty": "medium",
   "q": "The malignant tumour of striated muscle is called:",
@@ -3301,6 +4096,21 @@ window.QBANK["pathology-bank"] = [
   "page": 33
  },
  {
+  "id": "path-circulatory-056",
+  "difficulty": "medium",
+  "q": "Moist gangrene occurs typically in:",
+  "options": [
+   "exposed parts such as the limb",
+   "the skin of the face",
+   "internal organs such as the intestine",
+   "the tips of the fingers only"
+  ],
+  "answer": 2,
+  "why_en": "Dry gangrene affects exposed parts such as the limb, while moist gangrene affects internal organs such as the intestine.",
+  "why_ar": "الغرغرينا الجافة بتحصل في الأجزاء المكشوفة زي الأطراف، والرطبة في الأعضاء الداخلية زي الأمعاء.",
+  "page": 45
+ },
+ {
   "id": "path-inflammation-056",
   "difficulty": "medium",
   "q": "Catarrhal rhinitis (common cold) and catarrhal appendicitis are examples of:",
@@ -3314,6 +4124,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Both are the book's examples of catarrhal inflammation.",
   "why_ar": "الاتنين أمثلة الكتاب على الالتهاب النزلي.",
   "page": 7
+ },
+ {
+  "id": "path-circulatory-028",
+  "difficulty": "medium",
+  "q": "According to physical state, the types of emboli include:",
+  "options": [
+   "detached thrombus, tumour, parasitic, amniotic fluid, fat and air emboli",
+   "pale, red and mixed emboli",
+   "occlusive and mural emboli",
+   "septic and aseptic emboli"
+  ],
+  "answer": 0,
+  "why_en": "By physical state the book lists thrombo-embolism, tumour, parasitic, amniotic fluid, fat and air emboli.",
+  "why_ar": "حسب الحالة الفيزيائية: جلطة منفصلة، ورمية، طفيلية، سائل أمنيوسي، دهنية، وهوائية.",
+  "page": 40
  },
  {
   "id": "path-repair-020",
@@ -3359,6 +4184,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Trophoblast gives vesicular mole (benign) and choriocarcinoma (malignant).",
   "why_ar": "التروفوبلاست بيدي الرحم العنقودي (vesicular mole) حميد وكوريو كارسينوما خبيث.",
   "page": 33
+ },
+ {
+  "id": "path-circulatory-038",
+  "difficulty": "hard",
+  "q": "Air embolism causes sudden death because the air mixes with blood forming froth that:",
+  "options": [
+   "blocks the coronary arteries completely",
+   "interferes with ventricular contractions, causing acute right-sided heart failure",
+   "causes cerebral infarction",
+   "produces a pyaemic abscess"
+  ],
+  "answer": 1,
+  "why_en": "Blood froth interferes with ventricular contractions, producing acute right-sided heart failure and sudden death.",
+  "why_ar": "رغوة الدم بتعطّل انقباض البطين فبتعمل فشل قلب أيمن حاد وموت مفاجئ.",
+  "page": 41
  },
  {
   "id": "path-inflammation-013",
@@ -3419,6 +4259,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "Embryonic cells give mature teratoma (benign) and immature teratoma (malignant).",
   "why_ar": "الخلايا الجنينية بتدي تيراتوما ناضجة حميدة وتيراتوما غير ناضجة خبيثة.",
   "page": 33
+ },
+ {
+  "id": "path-circulatory-054",
+  "difficulty": "hard",
+  "q": "Gangrenous tissue is stained black because hydrogen sulphide unites with:",
+  "options": [
+   "calcium forming calcium carbonate",
+   "fat forming fatty acids",
+   "bilirubin forming pigment",
+   "the iron of haemoglobin forming iron sulphide"
+  ],
+  "answer": 3,
+  "why_en": "Bacteria liberate hydrogen sulphide from proteins, and it unites with the iron of haemoglobin to form iron sulphide, staining the tissue black.",
+  "why_ar": "البكتيريا بتطلع كبريتيد الهيدروجين من البروتينات، وبيتحد مع حديد الهيموجلوبين ويكوّن كبريتيد الحديد اللي بيصبغ النسيج أسود.",
+  "page": 44
  },
  {
   "id": "path-inflammation-050",
@@ -3539,6 +4394,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "The necrosed cells are swollen and appear more eosinophilic than normal, with nuclear changes.",
   "why_ar": "الخلايا الميتة بتظهر متورمة وأكتر ميلاً للون الايوسين (eosinophilic) من الطبيعي، مع تغيرات في النواة.",
   "page": 22
+ },
+ {
+  "id": "path-circulatory-019",
+  "difficulty": "medium",
+  "q": "A mixed thrombus with alternating lamellae of red and pale layers is seen in:",
+  "options": [
+   "cardiac vegetations",
+   "venous thrombosis of the leg",
+   "capillary thrombosis",
+   "a laminated thrombus inside an aneurysm"
+  ],
+  "answer": 3,
+  "why_en": "Mixed thrombus has alternating red and pale lamellae, as in the laminated thrombus inside an aneurysm.",
+  "why_ar": "الجلطة المختلطة فيها طبقات حمراء وشاحبة متبادلة، زي الجلطة المصفحة داخل الأنيورزم.",
+  "page": 38
  },
  {
   "id": "path-repair-042",
@@ -3721,6 +4591,21 @@ window.QBANK["pathology-bank"] = [
   "page": 27
  },
  {
+  "id": "path-circulatory-036",
+  "difficulty": "hard",
+  "q": "The minimal amount of air required to make the blood stream into two separate columns is:",
+  "options": [
+   "5 cc",
+   "500 cc",
+   "50 cc",
+   "1000 cc"
+  ],
+  "answer": 2,
+  "why_en": "The book states a minimal 50 cc of air is required to separate the blood stream into two columns.",
+  "why_ar": "الكتاب بيقول إن أقل كمية هواء مطلوبة لتقسيم مجرى الدم لعمودين هي 50 سم مكعب.",
+  "page": 41
+ },
+ {
   "id": "path-neoplasia-085",
   "difficulty": "medium",
   "q": "The most common site of leiomyoma is the:",
@@ -3811,6 +4696,21 @@ window.QBANK["pathology-bank"] = [
   "page": 3
  },
  {
+  "id": "path-circulatory-057",
+  "difficulty": "hard",
+  "q": "Compared with dry gangrene, moist gangrene shows:",
+  "options": [
+   "slow putrefaction with mummification and marked demarcation",
+   "mild toxaemia and slow spread",
+   "rapid putrefaction, tissue oedema, severe toxaemia and a poor line of demarcation",
+   "auto separation and slow spread"
+  ],
+  "answer": 2,
+  "why_en": "Moist gangrene has rapid putrefaction, oedema, severe toxaemia, no auto separation, a poor line of demarcation and rapid spread.",
+  "why_ar": "الغرغرينا الرطبة فيها تعفن سريع ووذمة وتوكسيميا شديدة، ومفيش انفصال تلقائي، وخط ترسيم ضعيف، وانتشار سريع.",
+  "page": 45
+ },
+ {
   "id": "path-cell-injury-022",
   "difficulty": "hard",
   "q": "Fatty cysts in the liver form when:",
@@ -3824,6 +4724,21 @@ window.QBANK["pathology-bank"] = [
   "why_en": "The cells then rupture and the lipid vacuoles coalesce to form fatty cysts.",
   "why_ar": "الخلايا بتتقطع وفجوات الدهن بتتحد مع بعض فتكوّن أكياس دهنية.",
   "page": 21
+ },
+ {
+  "id": "path-circulatory-048",
+  "difficulty": "medium",
+  "q": "White (anaemic) infarcts occur:",
+  "options": [
+   "with venous occlusion in the lung",
+   "in tissues with double blood supply",
+   "with arterial occlusion in solid organs such as heart, spleen and kidney",
+   "only in loose tissues"
+  ],
+  "answer": 2,
+  "why_en": "White infarcts follow arterial occlusion in solid organs such as heart, spleen and kidney, where solidity limits hemorrhage.",
+  "why_ar": "الاحتشاء الأبيض بيحصل مع انسداد شرياني في الأعضاء الصلبة زي القلب والطحال والكلى، لأن صلابة النسيج بتحد من النزيف.",
+  "page": 43
  },
  {
   "id": "path-inflammation-044",
