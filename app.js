@@ -109,6 +109,194 @@
     return !!currentUser();
   }
 
+  // two letters for the avatar: "Abdelrahman Mohammed" -> AM, "sara" -> SA
+  function initialsOf(name, email) {
+    var src = String(name || '').trim();
+    if (!src && email) src = String(email).split('@')[0].replace(/[._\-]+/g, ' ');
+    var words = src.split(/\s+/).filter(Boolean);
+    if (!words.length) return '?';
+    if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+    return (words[0].charAt(0) + words[words.length - 1].charAt(0)).toUpperCase();
+  }
+
+  // a colour that is stable for one account and different between accounts
+  function hueOf(seed) {
+    var h = 2166136261;
+    var str = String(seed || 'quizme');
+    for (var i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = (h * 16777619) >>> 0;
+    }
+    return h % 360;
+  }
+
+  /* ---------- the student's own photo ----------
+     One small square per account in the public "avatars" bucket, under the
+     person's own user id. Nothing here blocks the page: the header paints the
+     initials first and a photo, when there is one, fades in over them. */
+
+  var AVATAR_BUCKET = 'avatars';
+  var AVATAR_PX = 256;
+  var avatarStamp = 0;      // bumps after an upload so the browser drops the old copy
+  var avatarFor = null;     // which account the photo on screen belongs to
+
+  function avatarUrl(uid) {
+    return SUPABASE_URL + '/storage/v1/object/public/' + AVATAR_BUCKET + '/' +
+      encodeURIComponent(uid) + '/avatar.jpg' + (avatarStamp ? '?v=' + avatarStamp : '');
+  }
+
+  function avatarProblem(message) {
+    var old = document.getElementById('toast');
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    var el = document.createElement('div');
+    el.id = 'toast';
+    el.className = 'toast';
+    el.setAttribute('role', 'status');
+    el.textContent = message;
+    document.body.appendChild(el);
+    setTimeout(function () {
+      if (el.parentNode) el.parentNode.removeChild(el);
+    }, 4200);
+  }
+
+  function showAvatarPhoto(uid) {
+    var el = document.getElementById('meAvatar');
+    var img = document.getElementById('mePhotoImg');
+    if (!el || !img || !uid) return;
+    var probe = new Image();
+    probe.onload = function () {
+      var still = currentUser();
+      if (!still || still.id !== uid) return;
+      img.src = probe.src;
+      img.hidden = false;
+      el.classList.add('is-photo');
+    };
+    probe.onerror = function () {
+      // no photo yet, or the bucket is not set up: the initials stay, nothing breaks
+      img.hidden = true;
+      img.removeAttribute('src');
+      el.classList.remove('is-photo');
+    };
+    probe.src = avatarUrl(uid);
+  }
+
+  function paintAvatar(authed) {
+    var el = document.getElementById('meAvatar');
+    var lab = document.getElementById('meInitials');
+    if (!el || !lab) return;
+    if (!authed) {
+      el.hidden = true;
+      el.classList.remove('is-photo');
+      avatarFor = null;
+      return;
+    }
+    var u = currentUser();
+    var name = displayName();
+    var seed = (u && u.id) || (u && u.email) || name || 'quizme';
+    lab.textContent = initialsOf(name, u && u.email);
+    el.style.setProperty('--me-hue', String(hueOf(seed)));
+    el.setAttribute('aria-label', name ? (name + ' · tap to change your photo') : 'Tap to change your photo');
+    el.hidden = false;
+    if (avatarFor !== u.id) {
+      avatarFor = u.id;
+      showAvatarPhoto(u.id);
+    }
+  }
+
+  /* shrink a phone photo to one small square before it goes anywhere */
+  function squareJpeg(source, width, height, px) {
+    var side = Math.min(width, height);
+    var sx = Math.max(0, (width - side) / 2);
+    var sy = Math.max(0, (height - side) / 2);
+    var canvas = document.createElement('canvas');
+    canvas.width = px;
+    canvas.height = px;
+    var ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, px, px);
+    ctx.drawImage(source, sx, sy, side, side, 0, 0, px, px);
+    return new Promise(function (resolve, reject) {
+      canvas.toBlob(function (blob) {
+        if (blob) resolve(blob);
+        else reject(new Error('encode'));
+      }, 'image/jpeg', 0.85);
+    });
+  }
+
+  function resizePhotoFallback(file) {
+    return new Promise(function (resolve, reject) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        squareJpeg(img, img.naturalWidth, img.naturalHeight, AVATAR_PX).then(function (blob) {
+          URL.revokeObjectURL(url);
+          resolve(blob);
+        }).catch(function (e) {
+          URL.revokeObjectURL(url);
+          reject(e);
+        });
+      };
+      img.onerror = function () {
+        URL.revokeObjectURL(url);
+        reject(new Error('decode'));
+      };
+      img.src = url;
+    });
+  }
+
+  function resizePhoto(file) {
+    if (window.createImageBitmap) {
+      return createImageBitmap(file, { imageOrientation: 'from-image' }).then(function (bmp) {
+        var out = squareJpeg(bmp, bmp.width, bmp.height, AVATAR_PX);
+        if (bmp.close) bmp.close();
+        return out;
+      }).catch(function () { return resizePhotoFallback(file); });
+    }
+    return resizePhotoFallback(file);
+  }
+
+  function saveAvatar(file) {
+    var u = currentUser();
+    var el = document.getElementById('meAvatar');
+    if (!u || !el) return;
+    if (!file || !file.type || file.type.indexOf('image/') !== 0) {
+      avatarProblem('That file is not a photo. Choose an image from your gallery.');
+      return;
+    }
+    el.classList.add('is-busy');
+    resizePhoto(file).then(function (blob) {
+      return sb.storage.from(AVATAR_BUCKET).upload(u.id + '/avatar.jpg', blob, {
+        upsert: true,
+        contentType: 'image/jpeg',
+        cacheControl: '60'
+      });
+    }).then(function (res) {
+      if (res && res.error) throw res.error;
+      el.classList.remove('is-busy');
+      avatarStamp = Date.now();
+      avatarFor = null;
+      paintAvatar(true);
+    }).catch(function () {
+      el.classList.remove('is-busy');
+      avatarProblem('Your photo did not save. Try again in a moment.');
+    });
+  }
+
+  function bindAvatarPicker() {
+    var el = document.getElementById('meAvatar');
+    var input = document.getElementById('mePhotoInput');
+    if (!el || !input) return;
+    el.addEventListener('click', function () {
+      if (!signedIn()) return;
+      input.value = '';
+      input.click();
+    });
+    input.addEventListener('change', function () {
+      var file = input.files && input.files[0];
+      if (file) saveAvatar(file);
+    });
+  }
+
   function getProgress() {
     return cloud;
   }
@@ -409,6 +597,7 @@
     var authed = signedIn();
 
     userChip.hidden = !authed;
+    paintAvatar(authed);
     topbar.classList.toggle('is-signed', authed);
     brandLink.setAttribute('href', authed ? '#/subjects' : '#/');
 
@@ -488,10 +677,10 @@
     subjects().forEach(function (s) { html += subjectCard(s); });
     html += '</div>';
 
-    html += suggestCard();
     html += '<div class="page__foot">';
     if (isAdmin) html += '<a class="linkbtn" href="#/admin">Admin</a><span class="foot__dot">·</span> ';
     html += '<button class="linkbtn" type="button" id="signOut">Sign out</button></div>';
+    html += suggestCard();
     html += '</div>';
     return html;
   }
@@ -1339,6 +1528,8 @@
     setMode(mode === 'signin' ? 'signup' : 'signin');
     nameInput.focus({ preventScroll: true });
   });
+
+  bindAvatarPicker();
 
   /* ================= boot ================= */
 
