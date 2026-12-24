@@ -150,7 +150,7 @@ window.QBANK_INDEX = {
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
           "pages": "1-69",
-          "count": 169
+          "count": 256
         }
       ]
     },
