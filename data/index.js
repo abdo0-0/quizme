@@ -202,6 +202,13 @@ window.QBANK_INDEX = {
           "name_en": "Acute rheumatic fever",
           "pages": "3-9",
           "count": 31
+        },
+        {
+          "id": "med-infective-endocarditis",
+          "name_ar": "التهاب الشغاف الجرثومي",
+          "name_en": "Infective endocarditis",
+          "pages": "10-16",
+          "count": 32
         }
       ]
     }
