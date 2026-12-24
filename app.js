@@ -1121,49 +1121,22 @@
       '<path d="M8 15.6h1.7l1-2.4 1.6 4 1.1-2.3h1.7"/></svg>';
   }
 
-  // a picture of its own for each subject: a small coloured tile, so a student
-  // finds a subject by its colour and its shape before reading the name
-  var SUBJECT_ART = {
-    'adult-nursing': ['#fb7185', '#e11d48',
-      '<path d="M24 39.8c-1.2-.9-12.8-8.9-12.8-17.4 0-4.7 3.5-8.2 7.9-8.2 2.3 0 4.3 1 5.5 2.7 1.2-1.7 3.2-2.7 5.5-2.7 4.4 0 7.9 3.5 7.9 8.2 0 8.5-11.6 16.5-12.8 17.4a1.7 1.7 0 0 1-1.2 0Z" fill="#fff"/>' +
-      '<path d="M15.6 25.2h4.1l2.1-4.6 3 8.4 2.2-4.6h4.4" fill="none" stroke="#e11d48" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>'],
-    'pathology': ['#a78bfa', '#7c3aed',
-      '<rect x="18.6" y="6.6" width="10.8" height="5" rx="2.4" fill="#fff"/>' +
-      '<path d="M20.6 11.2h6.8v6.6l6.4 13.4a3.1 3.1 0 0 1-2.8 4.5H17a3.1 3.1 0 0 1-2.8-4.5l6.4-13.4v-6.6Z" fill="#fff"/>' +
-      '<path d="M16.6 25.8h14.8l3.3 7.1a3.1 3.1 0 0 1-2.8 4.5H16.1a3.1 3.1 0 0 1-2.8-4.5l3.3-7.1Z" fill="#7c3aed" opacity=".5"/>' +
-      '<circle cx="20" cy="31.4" r="2.1" fill="#fff" opacity=".9"/>' +
-      '<circle cx="27.6" cy="33.4" r="1.5" fill="#fff" opacity=".8"/>'],
-    'internal-medicine': ['#60a5fa', '#2563eb',
-      '<path d="M15.4 11.2v7.4a6.6 6.6 0 0 0 13.2 0v-7.4" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/>' +
-      '<circle cx="15.4" cy="10.2" r="2.7" fill="#fff"/><circle cx="28.6" cy="10.2" r="2.7" fill="#fff"/>' +
-      '<path d="M22 25.4v4.2a5.6 5.6 0 0 0 11.2 0v-1.4" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/>' +
-      '<circle cx="33.2" cy="24.2" r="4.1" fill="#fff"/>'],
-    'nutrition': ['#4ade80', '#16a34a',
-      '<path d="M24 17.8c-3-2.3-7.6-1.7-9.6 2.2-1.9 3.8-.2 9.2 2.7 12.8 1.6 2.1 3.6 3.5 5.2 3.5.6 0 1.1-.2 1.7-.2s1.1.2 1.7.2c1.6 0 3.6-1.4 5.2-3.5 2.9-3.6 4.6-9 2.7-12.8-2-3.9-6.6-4.5-9.6-2.2Z" fill="#fff"/>' +
-      '<path d="M24 17.8c-.3-3.2 1.5-5.7 5-6.7.6 3-1.3 5.7-5 6.7Z" fill="#fff" opacity=".82"/>' +
-      '<path d="M24 17.4v-4.2" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'],
-    'cognitive': ['#fbbf24', '#d97706',
-      '<path d="M23.3 11.6c-2.7-1.6-6.1-.6-7.4 2.1-3 .2-5.2 2.7-5.2 5.7 0 1.6.6 3 1.7 4-.5.8-.8 1.7-.8 2.6 0 2.7 2.3 4.9 5.1 4.9.6 2 2.5 3.3 4.7 3.3h1.9V11.6Z" fill="#fff"/>' +
-      '<path d="M24.7 11.6c2.7-1.6 6.1-.6 7.4 2.1 3 .2 5.2 2.7 5.2 5.7 0 1.6-.6 3-1.7 4 .5.8.8 1.7.8 2.6 0 2.7-2.3 4.9-5.1 4.9-.6 2-2.5 3.3-4.7 3.3h-1.9V11.6Z" fill="#fff" opacity=".85"/>'],
-    'communication': ['#22d3ee', '#0891b2',
-      '<path d="M12.6 13.4h17.2a4.6 4.6 0 0 1 4.6 4.6v6.6a4.6 4.6 0 0 1-4.6 4.6h-7.9l-6.4 4.7v-4.7h-2.9a4.6 4.6 0 0 1-4.6-4.6V18a4.6 4.6 0 0 1 4.6-4.6Z" fill="#fff"/>' +
-      '<circle cx="17.4" cy="21.3" r="1.9" fill="#0891b2"/>' +
-      '<circle cx="24" cy="21.3" r="1.9" fill="#0891b2"/>' +
-      '<circle cx="30.6" cy="21.3" r="1.9" fill="#0891b2"/>'],
-    'english': ['#818cf8', '#4f46e5',
-      '<path d="M23.2 15.8c-2.8-2-6.7-2.7-10.8-2.1a1.8 1.8 0 0 0-1.5 1.8v17.4a1.8 1.8 0 0 0 2.1 1.8c3.6-.6 6.8 0 9.2 1.6a1.7 1.7 0 0 0 1 0V15.8Z" fill="#fff"/>' +
-      '<path d="M24.8 15.8c2.8-2 6.7-2.7 10.8-2.1a1.8 1.8 0 0 1 1.5 1.8v17.4a1.8 1.8 0 0 1-2.1 1.8c-3.6-.6-6.8 0-9.2 1.6a1.7 1.7 0 0 1-1 0V15.8Z" fill="#fff" opacity=".78"/>']
+  // each subject shows its own book cover, so a student finds a subject by the
+  // book they already carry before reading the name
+  var SUBJECT_COVER = {
+    'adult-nursing': 'assets/subjects/adult-nursing.jpg',
+    'pathology': 'assets/subjects/pathology.jpg',
+    'internal-medicine': 'assets/subjects/internal-medicine.jpg',
+    'nutrition': 'assets/subjects/nutrition.jpg',
+    'cognitive': 'assets/subjects/cognitive.jpg',
+    'communication': 'assets/subjects/communication.jpg',
+    'english': 'assets/subjects/english.jpg'
   };
 
   function subjectIcon(id) {
-    var art = SUBJECT_ART[id];
-    if (!art) return bookIcon();
-    var gid = 'sa-' + String(id).replace(/[^a-z0-9]/gi, '');
-    return '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">' +
-      '<defs><linearGradient id="' + gid + '" x1="0" y1="0" x2="1" y2="1">' +
-      '<stop offset="0" stop-color="' + art[0] + '"/><stop offset="1" stop-color="' + art[1] + '"/>' +
-      '</linearGradient></defs>' +
-      '<rect width="48" height="48" rx="13" fill="url(#' + gid + ')"/>' + art[2] + '</svg>';
+    var src = SUBJECT_COVER[id];
+    if (!src) return bookIcon();
+    return '<img src="' + src + '?v=' + (window.QBANK_V || '1') + '" alt="" loading="lazy" decoding="async">';
   }
 
   function suggestCard() {

@@ -1521,15 +1521,17 @@ a.subj:active { transform: scale(.994); }
   flex: 0 0 auto;
   display: grid;
   place-items: center;
-  inline-size: 42px;
-  block-size: 42px;
-  border-radius: 13px;
+  inline-size: 46px;
+  block-size: 60px;
+  border-radius: 9px;
   background: var(--accent-soft);
   color: var(--accent-ink);
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,.16), 0 0 0 1px rgba(0,0,0,.05);
 }
 
-.subj__icon { overflow: hidden; }
-.subj__icon svg { inline-size: 100%; block-size: 100%; display: block; }
+.subj__icon img { inline-size: 100%; block-size: 100%; object-fit: cover; display: block; }
+.subj__icon svg { inline-size: 20px; block-size: 20px; }
 
 .subj__body {
   flex: 1 1 auto;
