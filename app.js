@@ -1,0 +1,1165 @@
+/* Quizme · front page + question bank
+   Sections: constants · storage · theme · data · router · views · auth · boot
+   No dependencies, no build step. */
+
+(function () {
+  'use strict';
+
+  /* ================= constants ================= */
+
+  /* SUPABASE: real accounts and progress that follows the student across devices.
+     Both values are the public client credentials and are safe in the page. */
+  var SUPABASE_URL = 'https://fhknehpuzzqfavzpglth.supabase.co';
+  var SUPABASE_KEY = 'sb_publishable_E0MsTZIBkO7ctGkUPrxBdQ_FdJcabYw';
+  var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+  /* CONTACTS: the two chips at the bottom of the subjects screen.
+     Telegram lives here so it is a one-line change. */
+  var CONTACTS = {
+    whatsapp: 'https://wa.me/201068321397',
+    telegram: 'https://t.me/Abd0oMo'
+  };
+
+  var KEYS = {
+    theme: 'quizme.theme'
+  };
+
+  /* the offline mirror of this user's progress, keyed by their id, so a reload
+     with no connection still shows what they had */
+  function mirrorKey() {
+    var u = currentUser();
+    return 'quizme.mirror.' + (u ? u.id : 'anon');
+  }
+
+  /* one set per lecture: every question, in book order. The difficulty field
+     stays in the data files but nothing in the app reads it. */
+  var MODES = { all: { label: 'All questions', target: 50 } };
+  var LETTERS = ['A', 'B', 'C', 'D'];
+
+  /* ================= bidi ================= */
+
+  /* Latin and English terms sit inside Arabic sentences. Left alone, bidi resolves
+     the punctuation around them on its own and can pull a trailing ? to the wrong
+     side of the word. Wrapping each Latin run in <bdi dir="ltr"> isolates it, so
+     everything around it (the question mark, a comma, a bracket) stays in the
+     Arabic direction and lands at the end of the line. */
+  var LATIN_START = /[A-Za-z][A-Za-z0-9'\u2019\-\.\/+%]*/g;
+  var LATIN_MORE = /^ [A-Za-z0-9][A-Za-z0-9'\u2019\-\.\/+%]*/;
+
+  function rich(text) {
+    var s = String(text == null ? '' : text);
+    var out = '', last = 0, m;
+    LATIN_START.lastIndex = 0;
+    while ((m = LATIN_START.exec(s))) {
+      var start = m.index, end = m.index + m[0].length, more;
+      while ((more = LATIN_MORE.exec(s.slice(end)))) end += more[0].length;
+      out += esc(s.slice(last, start)) + '<bdi dir="ltr">' + esc(s.slice(start, end)) + '</bdi>';
+      last = end;
+      LATIN_START.lastIndex = end;
+    }
+    return out + esc(s.slice(last));
+  }
+
+  /* ================= storage ================= */
+
+  function readJSON(key) {
+    try {
+      var raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
+  }
+
+  function writeJSON(key, value) {
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+      return true;
+    } catch (e) { return false; }
+  }
+
+  function readRaw(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+
+  function dropKey(key) {
+    try { localStorage.removeItem(key); } catch (e) { /* nothing to do */ }
+  }
+
+  /* ================= session + progress ================= */
+
+  var session = null;   // supabase session, the single source of who is signed in
+  var cloud = {};       // lectureId -> { answers: { questionId: { picked, correct } } }
+  var dirty = {};       // lectureId -> true while a write is waiting to go out
+  var timers = {};      // lectureId -> debounce timer
+  var retryTimer = null;
+
+  function currentUser() {
+    return (session && session.user) ? session.user : null;
+  }
+
+  function displayName() {
+    var u = currentUser();
+    if (!u) return '';
+    var meta = u.user_metadata || {};
+    if (meta.name) return meta.name;
+    if (meta.full_name) return meta.full_name;
+    return u.email ? u.email.split('@')[0] : '';
+  }
+
+  function signedIn() {
+    return !!currentUser();
+  }
+
+  function getProgress() {
+    return cloud;
+  }
+
+  function lectureRecord(lectureId) {
+    return cloud[lectureId] || { answers: {} };
+  }
+
+  function saveAnswer(lectureId, questionId, picked, correct) {
+    var rec = cloud[lectureId] || (cloud[lectureId] = { answers: {} });
+    rec.answers = rec.answers || {};
+    rec.answers[questionId] = { picked: picked, correct: !!correct };
+    markDirty(lectureId);
+  }
+
+  function clearAnswers(lectureId, ids) {
+    var rec = cloud[lectureId];
+    if (!rec || !rec.answers) return;
+    ids.forEach(function (id) { delete rec.answers[id]; });
+    markDirty(lectureId);
+  }
+
+  function mirror() {
+    try { localStorage.setItem(mirrorKey(), JSON.stringify(cloud)); } catch (e) { /* no mirror, no harm */ }
+  }
+
+  /* every answered question marks its lecture dirty and schedules one write.
+     a fast run answers fifty questions and still sends a handful of upserts. */
+  function markDirty(lectureId) {
+    dirty[lectureId] = true;
+    mirror();
+    if (timers[lectureId]) clearTimeout(timers[lectureId]);
+    timers[lectureId] = setTimeout(function () { flush(lectureId); }, 900);
+  }
+
+  function flush(lectureId) {
+    var u = currentUser();
+    if (!u || !dirty[lectureId]) return;
+    dirty[lectureId] = false;
+    var row = {
+      user_id: u.id,
+      lecture_id: lectureId,
+      answers: (cloud[lectureId] || {}).answers || {},
+      updated_at: new Date().toISOString()
+    };
+    sb.from('progress').upsert(row, { onConflict: 'user_id,lecture_id' }).then(function (res) {
+      if (res && res.error) { dirty[lectureId] = true; scheduleRetry(); }
+    }).catch(function () { dirty[lectureId] = true; scheduleRetry(); });
+  }
+
+  function flushAll() {
+    Object.keys(dirty).forEach(function (id) { if (dirty[id]) flush(id); });
+  }
+
+  function scheduleRetry() {
+    if (retryTimer) return;
+    retryTimer = setTimeout(function () {
+      retryTimer = null;
+      if (!signedIn()) return;
+      flushAll();
+      if (Object.keys(dirty).some(function (id) { return dirty[id]; })) scheduleRetry();
+    }, 12000);
+  }
+
+  window.addEventListener('online', function () { if (signedIn()) { flushAll(); } });
+
+  function loadProgress() {
+    var u = currentUser();
+    if (!u) { cloud = {}; return Promise.resolve(); }
+    var mirrorKeyNow = mirrorKey();
+    return sb.from('progress').select('lecture_id, answers').then(function (res) {
+      if (res && res.error) {
+        var cached = readJSON(mirrorKeyNow);
+        cloud = (cached && typeof cached === 'object') ? cached : {};
+        return;
+      }
+      var next = {};
+      (res.data || []).forEach(function (row) {
+        next[row.lecture_id] = { answers: row.answers || {} };
+      });
+      cloud = next;
+      mirror();
+    }).catch(function () {
+      var cached = readJSON(mirrorKeyNow);
+      cloud = (cached && typeof cached === 'object') ? cached : {};
+    });
+  }
+
+  /* ================= theme ================= */
+
+  var root = document.documentElement;
+  var themeToggle = document.getElementById('themeToggle');
+  var metaTheme = document.querySelector('meta[name="theme-color"]');
+  var darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+  var COLORS = { light: '#f6f7f5', dark: '#080c0b' };
+
+  function applyTheme(theme, remember) {
+    root.dataset.theme = theme;
+    themeToggle.setAttribute('aria-checked', theme === 'dark' ? 'true' : 'false');
+    if (metaTheme) metaTheme.setAttribute('content', COLORS[theme]);
+    if (remember) {
+      try { localStorage.setItem(KEYS.theme, theme); } catch (e) { /* choice just won't persist */ }
+    }
+  }
+
+  applyTheme(root.dataset.theme === 'dark' ? 'dark' : 'light', false);
+
+  themeToggle.addEventListener('click', function () {
+    applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true);
+  });
+
+  darkQuery.addEventListener('change', function (event) {
+    if (!readRaw(KEYS.theme)) applyTheme(event.matches ? 'dark' : 'light', false);
+  });
+
+  /* ================= data ================= */
+
+  function subjects() {
+    return (window.QBANK_INDEX && window.QBANK_INDEX.subjects) || [];
+  }
+
+  function subjectById(id) {
+    return subjects().filter(function (s) { return s.id === id; })[0] || null;
+  }
+
+  function findLecture(lectureId) {
+    var list = subjects();
+    for (var i = 0; i < list.length; i++) {
+      var lectures = list[i].lectures || [];
+      for (var j = 0; j < lectures.length; j++) {
+        if (lectures[j].id === lectureId) {
+          return { subject: list[i], lecture: lectures[j], index: j };
+        }
+      }
+    }
+    return null;
+  }
+
+  function questions(lectureId) {
+    var all = window.QBANK || {};
+    var list = all[lectureId];
+    return Array.isArray(list) ? list : [];
+  }
+
+  function buildSet(lectureId, mode) {
+    var all = questions(lectureId);
+    var list = mode === 'all' ? all.slice() : all.filter(function (q) { return q.difficulty === mode; });
+    var cap = (MODES[mode] || MODES.all).target;
+    return list.slice(0, cap);
+  }
+
+  function lectureStats(lectureId) {
+    var qs = questions(lectureId);
+    var answers = lectureRecord(lectureId).answers || {};
+    var answered = 0;
+    var correct = 0;
+    qs.forEach(function (q) {
+      var a = answers[q.id];
+      if (a) {
+        answered += 1;
+        if (a.correct) correct += 1;
+      }
+    });
+    return { total: qs.length, answered: answered, correct: correct, answers: answers };
+  }
+
+  function subjectStats(subject) {
+    var out = { lectures: (subject.lectures || []).length, total: 0, answered: 0, correct: 0 };
+    (subject.lectures || []).forEach(function (l) {
+      var st = lectureStats(l.id);
+      out.total += st.total;
+      out.answered += st.answered;
+      out.correct += st.correct;
+    });
+    return out;
+  }
+
+  function lecturePages(lecture) {
+    if (lecture.pages) return lecture.pages;
+    var nums = questions(lecture.id)
+      .map(function (q) { return q.page; })
+      .filter(function (n) { return typeof n === 'number'; });
+    if (!nums.length) return '';
+    var min = Math.min.apply(null, nums);
+    var max = Math.max.apply(null, nums);
+    return min === max ? String(min) : min + '-' + max;
+  }
+
+  function pagesText(range) {
+    if (!range) return '';
+    return 'Book p. ' + esc(range);
+  }
+
+  /* ================= helpers ================= */
+
+  function esc(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function pct(part, whole) {
+    if (!whole) return 0;
+    return Math.max(0, Math.min(100, Math.round((part / whole) * 100)));
+  }
+
+  function view() { return document.getElementById('view'); }
+
+  function backLink(href, label) {
+    return '<a class="back" href="' + href + '">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>' +
+      '<span>' + esc(label) + '</span></a>';
+  }
+
+  function chevron() {
+    return '<svg class="row__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg>';
+  }
+
+  var WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35Z"/><path d="M12.05 1.9A10.02 10.02 0 0 0 3.5 17.03L1.9 22.1l5.2-1.52A10.02 10.02 0 1 0 12.05 1.9Zm0 1.8a8.22 8.22 0 1 1-4.2 15.27l-.33-.19-3.03.88.9-2.94-.2-.33A8.22 8.22 0 0 1 12.05 3.7Z"/></svg>';
+
+  var TG_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 4.3 18.5 19c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 12.2l-4.8-1.5c-1-.3-1-1 .2-1.5L20 3.2c.9-.3 1.6.2 1.6 1.1Z"/></svg>';
+
+  /* ================= router ================= */
+
+  var landing = document.getElementById('landing');
+  var appShell = document.getElementById('app');
+  var brandLink = document.getElementById('brandLink');
+  var userChip = document.getElementById('userChip');
+  var topbar = document.getElementById('topbar');
+
+  function parseRoute() {
+    var raw = (location.hash || '').replace(/^#\/?/, '');
+    var query = {};
+    var qAt = raw.indexOf('?');
+    if (qAt >= 0) {
+      raw.slice(qAt + 1).split('&').forEach(function (pair) {
+        var bits = pair.split('=');
+        if (bits[0]) query[decodeURIComponent(bits[0])] = decodeURIComponent(bits[1] || '');
+      });
+      raw = raw.slice(0, qAt);
+    }
+    return { parts: raw.split('/').filter(Boolean), query: query };
+  }
+
+  function go(hash) {
+    if (location.hash === hash) render();
+    else location.hash = hash;
+  }
+
+  function render(keepScroll) {
+    var route = parseRoute();
+    var authed = signedIn();
+
+    userChip.hidden = !authed;
+    topbar.classList.toggle('is-signed', authed);
+    brandLink.setAttribute('href', authed ? '#/subjects' : '#/');
+
+    if (!authed) {
+      landing.hidden = false;
+      appShell.hidden = true;
+      if (route.parts.length) { location.replace('#/'); return; }
+      if (!keepScroll) window.scrollTo(0, 0);
+      return;
+    }
+
+    landing.hidden = true;
+    appShell.hidden = false;
+
+    if (!route.parts.length) { location.replace('#/subjects'); return; }
+
+    var p = route.parts;
+    var html;
+
+    if (p[0] === 'subjects') {
+      html = viewSubjects();
+    } else if (p[0] === 's' && p[1]) {
+      html = viewSubject(p[1]);
+    } else if (p[0] === 'l' && p[1]) {
+      html = viewLecture(p[1]);
+    } else if (p[0] === 'v' && p[1]) {
+      html = viewReview(p[1], route.query);
+    } else if (p[0] === 'q' && p[1] && p[2]) {
+      html = viewQuiz(p[1], p[2], route.query);
+    } else if (p[0] === 'r' && p[1] && p[2]) {
+      html = viewResult(p[1], p[2]);
+    } else {
+      html = notFound();
+    }
+
+    view().innerHTML = html;
+    bind(route);
+    if (!keepScroll) window.scrollTo(0, 0);
+  }
+
+  window.addEventListener('hashchange', function () { render(); });
+
+  /* ================= views ================= */
+
+  function pageHead(title, en, sub, back) {
+    var html = '<div class="page">';
+    if (back) html += backLink(back.href, back.label);
+    html += '<header class="page__head">';
+    html += '<h1 class="page__title">' + esc(title) + '</h1>';
+    if (en) html += '<p class="page__en">' + esc(en) + '</p>';
+    if (sub) html += '<p class="page__sub">' + sub + '</p>';
+    html += '</header>';
+    return html;
+  }
+
+  function notFound() {
+    return '<div class="page"><header class="page__head"><h1 class="page__title">Page not found</h1>' +
+      '<p class="page__sub">Go back to the subjects and start from there.</p></header>' +
+      '<a class="btn btn--primary" href="#/subjects">All subjects</a></div>';
+  }
+
+  function viewSubjects() {
+    var user = { name: displayName() };
+    var html = '<div class="page">';
+
+    html += '<header class="page__head">';
+    html += '<p class="hello">Hi <span class="hello__name">' + esc(user.name) + '</span></p>';
+    html += '<h1 class="page__title">Choose your subject</h1>';
+    html += '<p class="page__sub">Each subject lists its lectures in order, and every lecture has its questions.</p>';
+    html += '</header>';
+
+    html += '<div class="stack">';
+    subjects().forEach(function (s) { html += subjectCard(s); });
+    html += '</div>';
+
+    html += suggestCard();
+    html += '<div class="page__foot"><button class="linkbtn" type="button" id="signOut">Sign out</button></div>';
+    html += '</div>';
+    return html;
+  }
+
+  function subjectCard(s) {
+    var st = subjectStats(s);
+    var meta = st.lectures + ' lectures';
+    if (st.total) meta += ' · ' + st.total + ' questions available';
+    else meta += ' · Questions are still being added';
+
+    var bar = st.answered
+      ? '<span class="subj__bar"><span class="subj__bar-fill" style="inline-size:' + pct(st.answered, st.total) + '%"></span></span>'
+      : '';
+
+    var body = '<span class="subj__body">' +
+      '<span class="subj__name">' + esc(s.name_en) + '</span>' +
+      '<span class="subj__meta">' + meta + '</span>' +
+      bar +
+      '</span>';
+
+    if (!s.available) {
+      return '<div class="subj subj--soon">' +
+        '<span class="subj__icon" aria-hidden="true">' + bookIcon() + '</span>' +
+        body + '<span class="pill">Soon</span></div>';
+    }
+
+    return '<a class="subj" href="#/s/' + esc(s.id) + '">' +
+      '<span class="subj__icon" aria-hidden="true">' + bookIcon() + '</span>' +
+      body + chevron() + '</a>';
+  }
+
+  function bookIcon() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M4 5.5A2 2 0 0 1 6 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>' +
+      '<path d="M8.5 8.5h8M8.5 12h8M8.5 15.5h4.5"/></svg>';
+  }
+
+  function suggestCard() {
+    var tgHref = CONTACTS.telegram || '#';
+    return '<section class="suggest">' +
+      '<h2 class="suggest__title">Got a suggestion?</h2>' +
+      '<p class="suggest__text">Send it to me and I will add it to the site.</p>' +
+      '<div class="chips">' +
+      '<a class="chip chip--wa" href="' + esc(CONTACTS.whatsapp) + '" target="_blank" rel="noopener">' + WA_ICON + '<span>WhatsApp</span></a>' +
+      '<a class="chip chip--tg" id="tgChip" href="' + esc(tgHref) + '"' + (CONTACTS.telegram ? ' target="_blank" rel="noopener"' : '') + '>' + TG_ICON + '<span>Telegram</span></a>' +
+      '</div></section>';
+  }
+
+  function viewSubject(subjectId) {
+    var s = subjectById(subjectId);
+    if (!s) return notFound();
+
+    var st = subjectStats(s);
+    var bits = [st.lectures + ' lectures'];
+    bits.push(st.total ? st.total + ' questions' : 'Questions are still being added');
+    if (st.answered) bits.push('Answered ' + st.answered + ' · ' + st.correct + ' correct');
+
+    var html = pageHead(s.name_en, '', bits.join(' · '), { href: '#/subjects', label: 'All subjects' });
+    html += '<ol class="lectures">';
+    (s.lectures || []).forEach(function (l, i) { html += lectureRow(l, i); });
+    html += '</ol></div>';
+    return html;
+  }
+
+  function lectureRow(lecture, index) {
+    var st = lectureStats(lecture.id);
+    var num = String(index + 1).padStart(2, '0');
+    var hasQ = st.total > 0;
+
+    var meta = !hasQ ? 'Questions are still being added'
+      : st.answered ? 'Answered ' + st.answered + ' of ' + st.total + ' · ' + st.correct + ' correct'
+      : st.total + ' questions';
+
+    var bar = st.answered
+      ? '<span class="lec__bar"><span class="lec__bar-fill" style="inline-size:' + pct(st.answered, st.total) + '%"></span></span>'
+      : '';
+
+    var body = '<span class="lec__body">' +
+      '<span class="lec__name">' + esc(lecture.name_en) + '</span>' +
+      '<span class="lec__meta">' + meta + '</span>' +
+      bar +
+      '</span>';
+
+    if (!hasQ) {
+      return '<li><div class="lec lec--soon">' +
+        '<span class="lec__no">' + num + '</span>' + body + '</div></li>';
+    }
+
+    return '<li><a class="lec" href="#/l/' + esc(lecture.id) + '">' +
+      '<span class="lec__no">' + num + '</span>' + body + chevron() + '</a></li>';
+  }
+
+  function viewLecture(lectureId) {
+    var found = findLecture(lectureId);
+    if (!found) return notFound();
+
+    var lecture = found.lecture;
+    var st = lectureStats(lectureId);
+    var rec = lectureRecord(lectureId);
+
+    var bits = [];
+    var range = lecturePages(lecture);
+    if (range) bits.push(pagesText(range));
+    bits.push(st.total ? st.total + ' questions available' : 'Questions are still being added');
+
+    var html = pageHead(lecture.name_en, '', bits.join(' · '),
+      { href: '#/s/' + found.subject.id, label: found.subject.name_en });
+
+    // resume
+    if (st.answered) {
+      var set = buildSet(lectureId, 'all');
+      var next = -1;
+      for (var i = 0; i < set.length; i++) {
+        if (!st.answers[set[i].id]) { next = i; break; }
+      }
+      if (next >= 0) {
+        html += '<a class="resume" href="#/q/' + esc(lectureId) + '/all?i=' + next + '">' +
+          '<span class="resume__label">Pick up where you left off</span>' +
+          '<span class="resume__meta">Question ' + (next + 1) + ' of ' + set.length + '</span>' +
+          '<span class="resume__go">' + chevron() + '</span></a>';
+      } else {
+        html += '<a class="resume" href="#/r/' + esc(lectureId) + '/all">' +
+          '<span class="resume__label">See your result</span>' +
+          '<span class="resume__meta">All ' + set.length + ' answered</span>' +
+          '<span class="resume__go">' + chevron() + '</span></a>';
+      }
+    }
+
+    // the action sits in the middle of whatever space is left, so a short
+    // lecture screen reads as a start screen instead of a half-empty page
+    html += '<div class="start">';
+    if (st.total) {
+      html += '<a class="btn btn--primary btn--block btn--start" href="#/q/' + esc(lectureId) + '/all">' +
+        (st.total === 1 ? 'Start' : 'Start the ' + st.total + ' questions') + '</a>';
+    } else {
+      html += '<p class="empty">Questions for this lecture are still being added.</p>';
+    }
+    var missed = reviewSet(lectureId).length;
+    if (missed) {
+      html += '<a class="wronglink" href="#/v/' + esc(lectureId) + '">' +
+        '<span class="wronglink__label">Questions you got wrong</span>' +
+        '<span class="wronglink__meta">' + missed + (missed === 1 ? ' question' : ' questions') + '</span>' +
+        chevron() + '</a>';
+    }
+    html += '</div>';
+
+    html += '</div>';
+    return html;
+  }
+
+  /* questions of this lecture that are stored as answered wrong, in book order */
+  function reviewSet(lectureId) {
+    var answers = lectureRecord(lectureId).answers || {};
+    return questions(lectureId).filter(function (q) {
+      var a = answers[q.id];
+      return a && !a.correct;
+    });
+  }
+
+  var TICK = '<span class="option__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-9"/></svg></span>';
+  var CROSS = '<span class="option__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>';
+
+  /* a read-only pass over the questions he got wrong. nothing here is stored:
+     the answer shown is the one already on record, so progress and the count
+     stay exactly as they were. */
+  function viewReview(lectureId, query) {
+    var found = findLecture(lectureId);
+    if (!found) return notFound();
+
+    var lecture = found.lecture;
+    var set = reviewSet(lectureId);
+    var back = { href: '#/l/' + lectureId, label: lecture.name_en };
+
+    if (!set.length) {
+      return pageHead(lecture.name_en, '', 'No wrong answers stored for this lecture yet.', back) +
+        '<p class="empty">Answer a set first, and whatever you miss shows up here.</p>' +
+        '<a class="btn btn--primary btn--block" href="#/l/' + lectureId + '">Back to the lecture</a></div>';
+    }
+
+    var index = query.i != null ? parseInt(query.i, 10) : 0;
+    if (!(index >= 0 && index < set.length)) index = 0;
+
+    var q = set[index];
+    var answers = lectureRecord(lectureId).answers || {};
+    var given = answers[q.id] || { picked: -1 };
+
+    var html = '<div class="page">';
+    html += backLink(back.href, back.label);
+    html += '<div class="quizbar"><span class="quizbar__count">Wrong answer ' + (index + 1) +
+      ' of ' + set.length + '</span><span class="quizbar__score">Review</span></div>';
+
+    html += '<article class="qcard qcard--quiz">';
+    html += '<h2 class="qcard__question">' + rich(q.q) + '</h2>';
+    html += '<ul class="options">';
+    q.options.forEach(function (opt, i2) {
+      var cls = 'option';
+      var mark = '';
+      if (i2 === q.answer) { cls += ' is-correct'; mark = TICK; }
+      else if (i2 === given.picked) { cls += ' is-wrong'; mark = CROSS; }
+      else { cls += ' is-dim'; }
+      html += '<li class="' + cls + '"><span class="option__key">' + LETTERS[i2] + '</span>' +
+        '<span class="option__text">' + rich(opt) + '</span>' + mark + '</li>';
+    });
+    html += '</ul>';
+    html += revealBlock(q);
+
+    var last = index + 1 >= set.length;
+    html += '<div class="qfoot qfoot--split">';
+    html += index > 0
+      ? '<a class="btn btn--ghost" href="#/v/' + esc(lectureId) + '?i=' + (index - 1) + '">Back</a>'
+      : '<span class="btn btn--ghost is-off" aria-disabled="true">Back</span>';
+    html += last
+      ? '<a class="btn btn--primary" href="#/l/' + esc(lectureId) + '">Done</a>'
+      : '<a class="btn btn--primary" href="#/v/' + esc(lectureId) + '?i=' + (index + 1) + '">Next</a>';
+    html += '</div>';
+
+    html += '</article></div>';
+    return html;
+  }
+
+  function viewQuiz(lectureId, mode, query) {
+    var found = findLecture(lectureId);
+    if (!found || !MODES[mode]) return notFound();
+
+    var set = buildSet(lectureId, mode);
+    var lecture = found.lecture;
+
+    if (!set.length) {
+      return pageHead(lecture.name_en, '', 'Questions for this lecture are still being added.',
+        { href: '#/l/' + lectureId, label: 'Back to the lecture' }) +
+        '<a class="btn btn--primary" href="#/l/' + lectureId + '">ارجع للمحاضرة</a></div>';
+    }
+
+    var answers = lectureRecord(lectureId).answers || {};
+    var index = query.i != null ? parseInt(query.i, 10) : -1;
+    if (!(index >= 0 && index < set.length)) {
+      index = 0;
+      for (var i = 0; i < set.length; i++) {
+        if (!answers[set[i].id]) { index = i; break; }
+      }
+    }
+
+    var q = set[index];
+    var given = answers[q.id];
+    var correctCount = set.filter(function (item) {
+      var a = answers[item.id];
+      return a && a.correct;
+    }).length;
+
+    var backHref = query.from === 'result' ? '#/r/' + lectureId + '/' + mode : '#/l/' + lectureId;
+    var backLabel = query.from === 'result' ? 'Result' : lecture.name_en;
+
+    var html = '<div class="page">';
+    html += backLink(backHref, backLabel);
+
+    html += '<div class="quizbar">';
+    html += '<span class="quizbar__count">Question ' + (index + 1) + ' of ' + set.length + '</span>';
+    html += '<span class="quizbar__score">' + correctCount + ' correct</span>';
+    html += '</div>';
+    html += '<div class="progress progress--thin"><span class="progress__bar" style="inline-size:' +
+      pct(index + (given ? 1 : 0), set.length) + '%"></span></div>';
+
+    html += '<article class="qcard qcard--quiz">';
+    html += '<h2 class="qcard__question">' + rich(q.q) + '</h2>';
+
+    html += '<div class="options options--live">';
+    q.options.forEach(function (opt, i2) {
+      var cls = 'option option--btn';
+      var mark = '';
+      if (given) {
+        if (i2 === q.answer) {
+          cls += ' is-correct';
+          mark = '<span class="option__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-9"/></svg></span>';
+        } else if (i2 === given.picked) {
+          cls += ' is-wrong';
+          mark = '<span class="option__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>';
+        } else {
+          cls += ' is-dim';
+        }
+      }
+      html += '<button type="button" class="' + cls + '" data-opt="' + i2 + '"' + (given ? ' disabled' : '') + '>' +
+        '<span class="option__key">' + LETTERS[i2] + '</span>' +
+        '<span class="option__text">' + rich(opt) + '</span>' +
+        mark +
+        '</button>';
+    });
+    html += '</div>';
+
+    if (given) {
+      html += revealBlock(q);
+      var last = index + 1 >= set.length;
+      html += '<div class="qfoot"><button class="btn btn--primary btn--block" id="nextBtn" data-next="' +
+        (last ? 'result' : String(index + 1)) + '">' +
+        (last ? 'See result' : 'Next question') + '</button></div>';
+    }
+
+    html += '</article></div>';
+    return html;
+  }
+
+  function revealBlock(q) {
+    return '<div class="reveal">' +
+      '<p class="reveal__en">' + rich(q.why_en) + '</p>' +
+      '<p class="reveal__ar" dir="rtl" lang="ar">' + rich(q.why_ar) + '</p>' +
+      '<p class="reveal__page">Book p. ' + esc(q.page) + '</p>' +
+      '</div>';
+  }
+
+  function viewResult(lectureId, mode) {
+    var found = findLecture(lectureId);
+    if (!found || !MODES[mode]) return notFound();
+
+    var lecture = found.lecture;
+    var set = buildSet(lectureId, mode);
+    var answers = lectureRecord(lectureId).answers || {};
+
+    if (!set.length) {
+      return pageHead(lecture.name_en, '', 'Questions for this lecture are still being added.',
+        { href: '#/l/' + lectureId, label: 'Back to the lecture' }) +
+        '<a class="btn btn--primary" href="#/l/' + lectureId + '">ارجع للمحاضرة</a></div>';
+    }
+
+    var answered = set.filter(function (q) { return answers[q.id]; });
+    var correct = answered.filter(function (q) { return answers[q.id].correct; });
+    var wrong = answered.filter(function (q) { return !answers[q.id].correct; });
+    var score = pct(correct.length, set.length);
+
+    var html = '<div class="page">';
+    html += backLink('#/l/' + lectureId, lecture.name_en);
+    html += '<header class="page__head">';
+    html += '<h1 class="page__title">Your result</h1>';
+    html += '</header>';
+
+    if (!answered.length) {
+      html += '<p class="empty">You have not started this set yet.</p>';
+      html += '<a class="btn btn--primary" href="#/q/' + esc(lectureId) + '/' + mode + '">Start now</a></div>';
+      return html;
+    }
+
+    html += '<section class="score">';
+    html += '<div class="score__top"><span class="score__big">' + correct.length + '<span class="score__slash">/</span>' + set.length + '</span>';
+    html += '<span class="score__pct">' + score + '%</span></div>';
+    html += '<div class="score__bar"><span class="score__fill" style="inline-size:' + score + '%"></span></div>';
+    html += '<p class="score__meta">' + answered.length + ' of ' + set.length +
+      ' answered · ' + wrong.length + ' wrong</p>';
+    html += '</section>';
+
+    if (wrong.length) {
+      html += '<h2 class="sec__label">Questions you got wrong</h2>';
+      html += '<ol class="wrong">';
+      wrong.forEach(function (q) {
+        var idx = set.indexOf(q);
+        var picked = answers[q.id].picked;
+        html += '<li><a class="wrong__item" href="#/q/' + esc(lectureId) + '/' + mode + '?i=' + idx + '&from=result">' +
+          '<span class="wrong__no">' + (idx + 1) + '</span>' +
+          '<span class="wrong__body">' +
+          '<span class="wrong__q">' + rich(q.q) + '</span>' +
+          '<span class="wrong__line wrong__line--bad">Your answer: ' + rich(q.options[picked]) + '</span>' +
+          '<span class="wrong__line wrong__line--good">Correct: ' + rich(q.options[q.answer]) + '</span>' +
+          '</span></a></li>';
+      });
+      html += '</ol>';
+    } else {
+      html += '<p class="score__perfect">No mistakes. Nice.</p>';
+    }
+
+    html += '<div class="result__actions">';
+    html += '<button class="btn btn--ghost btn--block" type="button" id="retryBtn">Try this set again</button>';
+    html += '<a class="btn btn--primary btn--block" href="#/l/' + esc(lectureId) + '">Back to the lecture</a>';
+    html += '</div></div>';
+    return html;
+  }
+
+  /* ================= binding ================= */
+
+  function bind(route) {
+    var p = route.parts;
+
+    var signOutBtn = document.getElementById('signOut');
+    if (signOutBtn) {
+      signOutBtn.addEventListener('click', function () {
+        flushAll();
+        sb.auth.signOut().then(function () {
+          session = null;
+          cloud = {};
+          dirty = {};
+          resetLandingForm();
+          go('#/');
+          render();
+        });
+      });
+    }
+
+    var tg = document.getElementById('tgChip');
+    if (tg && !CONTACTS.telegram) {
+      tg.addEventListener('click', function (e) { e.preventDefault(); });
+    }
+
+    if (p[0] === 'q' && p[1] && p[2]) bindQuiz(p[1], p[2], route.query);
+    if (p[0] === 'r' && p[1] && p[2]) bindResult(p[1], p[2]);
+  }
+
+  function bindQuiz(lectureId, mode, query) {
+    var set = buildSet(lectureId, mode);
+    if (!set.length) return;
+
+    var answers = lectureRecord(lectureId).answers || {};
+    var index = query.i != null ? parseInt(query.i, 10) : -1;
+    if (!(index >= 0 && index < set.length)) {
+      index = 0;
+      for (var i = 0; i < set.length; i++) {
+        if (!answers[set[i].id]) { index = i; break; }
+      }
+    }
+    var q = set[index];
+
+    // keep the question on screen after answering: pin the index in the hash
+    function hashAt(i) {
+      return '#/q/' + lectureId + '/' + mode + '?i=' + i + (query.from === 'result' ? '&from=result' : '');
+    }
+
+    view().querySelectorAll('.option--btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (btn.disabled) return;
+        var picked = parseInt(btn.getAttribute('data-opt'), 10);
+        saveAnswer(lectureId, q.id, picked, picked === q.answer);
+        var target = hashAt(index);
+        if (location.hash === target) render(true);
+        else location.hash = target;
+      });
+    });
+
+    var next = document.getElementById('nextBtn');
+    if (next) {
+      next.addEventListener('click', function () {
+        var target = next.getAttribute('data-next');
+        if (target === 'result') go('#/r/' + lectureId + '/' + mode);
+        else go(hashAt(target));
+      });
+    }
+  }
+
+  function bindResult(lectureId, mode) {
+    var retry = document.getElementById('retryBtn');
+    if (!retry) return;
+    retry.addEventListener('click', function () {
+      clearAnswers(lectureId, buildSet(lectureId, mode).map(function (q) { return q.id; }));
+      go('#/q/' + lectureId + '/' + mode);
+    });
+  }
+
+  /* ================= landing: sign up / sign in ================= */
+
+  var form = document.getElementById('signupForm');
+  var formView = document.getElementById('formView');
+  var cardTitle = document.getElementById('cardTitle');
+  var cardHint = document.getElementById('cardHint');
+  var submitBtn = document.getElementById('submitBtn');
+  var modeSwitch = document.getElementById('modeSwitch');
+  var modeToggle = document.getElementById('modeToggle');
+  var panel = document.getElementById('signup');
+
+  var nameInput = document.getElementById('name');
+  var nameField = document.getElementById('nameField');
+  var nameError = document.getElementById('nameError');
+
+  var emailInput = document.getElementById('email');
+  var emailField = document.getElementById('emailField');
+  var emailError = document.getElementById('emailError');
+
+  var passwordInput = document.getElementById('password');
+  var passwordField = document.getElementById('passwordField');
+  var passwordError = document.getElementById('passwordError');
+
+  var panelNote = document.getElementById('panelNote');
+  var ctaStart = document.getElementById('ctaStart');
+  var ctaSignin = document.getElementById('ctaSignin');
+
+  var mode = 'signup';
+
+  // Any name is fine: the only rule is that it is not empty.
+  function checkName(raw) {
+    var value = String(raw || '').replace(/\s+/g, ' ').trim();
+    if (!value) return { ok: false, value: value, msg: 'Enter your name.' };
+    return { ok: true, value: value, msg: '' };
+  }
+
+  function checkEmail(raw) {
+    var value = String(raw || '').trim();
+    if (!value) return { ok: false, value: value, msg: 'Enter your email.' };
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)) return { ok: false, value: value, msg: 'That email does not look right.' };
+    return { ok: true, value: value, msg: '' };
+  }
+
+  function checkPassword(raw) {
+    var value = String(raw || '');
+    if (!value) return { ok: false, value: value, msg: 'Enter your password.' };
+    if (value.length < 6) return { ok: false, value: value, msg: 'Use at least 6 characters.' };
+    return { ok: true, value: value, msg: '' };
+  }
+
+  /* supabase errors are for developers. these are for him. */
+  function authError(error) {
+    var msg = String((error && error.message) || '').toLowerCase();
+    if (/invalid login credentials|invalid_credentials/.test(msg)) return 'Email or password is not right.';
+    if (/email not confirmed/.test(msg)) return 'Confirm your email first. Check your inbox.';
+    if (/already registered|already been registered|user_already_exists/.test(msg)) return 'That email already has an account. Sign in instead.';
+    if (/password should be at least|weak password|password_too_short/.test(msg)) return 'Use at least 6 characters for the password.';
+    if (/invalid email|unable to validate email/.test(msg)) return 'That email does not look right.';
+    if (/rate limit|too many requests|over_email_send_rate_limit/.test(msg)) return 'Too many tries. Wait a minute and try again.';
+    if (/failed to fetch|network|load failed|timeout/.test(msg)) return 'No connection. Check your internet and try again.';
+    return 'Something went wrong. Try again.';
+  }
+
+  function setFieldState(field, errorEl, message) {
+    var input = field.querySelector('input');
+    if (message) {
+      errorEl.textContent = message;
+      errorEl.hidden = false;
+      field.classList.add('is-invalid');
+      input.setAttribute('aria-invalid', 'true');
+    } else {
+      errorEl.textContent = '';
+      errorEl.hidden = true;
+      field.classList.remove('is-invalid');
+      input.removeAttribute('aria-invalid');
+    }
+  }
+
+  function clearErrors() {
+    setFieldState(nameField, nameError, '');
+    setFieldState(emailField, emailError, '');
+    setFieldState(passwordField, passwordError, '');
+  }
+
+  nameInput.addEventListener('input', function () {
+    if (nameField.classList.contains('is-invalid')) {
+      setFieldState(nameField, nameError, checkName(nameInput.value).msg);
+    }
+  });
+
+  emailInput.addEventListener('input', function () {
+    if (emailField.classList.contains('is-invalid')) {
+      setFieldState(emailField, emailError, checkEmail(emailInput.value).msg);
+    }
+  });
+
+  passwordInput.addEventListener('input', function () {
+    if (passwordField.classList.contains('is-invalid')) {
+      setFieldState(passwordField, passwordError, checkPassword(passwordInput.value).msg);
+    }
+  });
+
+  nameInput.addEventListener('blur', function () {
+    if (nameInput.value.trim()) setFieldState(nameField, nameError, checkName(nameInput.value).msg);
+  });
+
+  emailInput.addEventListener('blur', function () {
+    if (emailInput.value.trim()) setFieldState(emailField, emailError, checkEmail(emailInput.value).msg);
+  });
+
+  var COPY = {
+    signup: {
+      title: 'Sign up',
+      hint: 'Name, email and a password.',
+      submit: 'Create account'
+    },
+    signin: {
+      title: 'Sign in',
+      hint: 'Your email and password.',
+      submit: 'Sign in'
+    }
+  };
+
+  function setMode(next, note) {
+    mode = next;
+    cardTitle.textContent = COPY[next].title;
+    cardHint.textContent = COPY[next].hint;
+    submitBtn.textContent = COPY[next].submit;
+    modeSwitch.hidden = next === 'signup';
+    nameField.hidden = next === 'signin';
+    passwordInput.setAttribute('autocomplete', next === 'signup' ? 'new-password' : 'current-password');
+    clearErrors();
+    panelNote.textContent = note || '';
+  }
+
+  function resetLandingForm() {
+    nameInput.value = '';
+    emailInput.value = '';
+    passwordInput.value = '';
+    submitBtn.disabled = false;
+    setMode('signup', '');
+  }
+
+  function focusPanel() {
+    var box = panel.getBoundingClientRect();
+    var visible = box.top < window.innerHeight - 120 && box.bottom > 120;
+    if (!visible) panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    window.setTimeout(function () { nameInput.focus({ preventScroll: true }); }, visible ? 0 : 260);
+  }
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    var name = checkName(nameInput.value);
+    var email = checkEmail(emailInput.value);
+    var password = checkPassword(passwordInput.value);
+
+    setFieldState(nameField, nameError, mode === 'signin' ? '' : name.msg);
+    setFieldState(emailField, emailError, email.msg);
+    setFieldState(passwordField, passwordError, password.msg);
+
+    if (mode !== 'signin' && !name.ok) { nameInput.focus(); return; }
+    if (!email.ok) { emailInput.focus(); return; }
+    if (!password.ok) { passwordInput.focus(); return; }
+
+    panelNote.textContent = '';
+    submitBtn.disabled = true;
+    var label = submitBtn.textContent;
+    submitBtn.textContent = mode === 'signin' ? 'Signing in...' : 'Creating your account...';
+
+    function done() {
+      submitBtn.disabled = false;
+      submitBtn.textContent = label;
+    }
+
+    if (mode === 'signin') {
+      sb.auth.signInWithPassword({ email: email.value, password: password.value }).then(function (res) {
+        done();
+        if (res.error) {
+          setFieldState(passwordField, passwordError, authError(res.error));
+          passwordInput.focus();
+          return;
+        }
+        passwordInput.value = '';
+        go('#/subjects');
+      }).catch(function () {
+        done();
+        setFieldState(passwordField, passwordError, 'No connection. Check your internet and try again.');
+      });
+      return;
+    }
+
+    sb.auth.signUp({
+      email: email.value,
+      password: password.value,
+      options: { data: { name: name.value } }
+    }).then(function (res) {
+      done();
+      if (res.error) {
+        var msg = authError(res.error);
+        if (/already has an account/.test(msg)) { setFieldState(emailField, emailError, msg); emailInput.focus(); }
+        else { setFieldState(passwordField, passwordError, msg); passwordInput.focus(); }
+        return;
+      }
+      passwordInput.value = '';
+      if (res.data && res.data.session) {
+        go('#/subjects');
+      } else {
+        setMode('signin', 'Account created. Check your email to confirm it, then sign in.');
+        emailInput.value = email.value;
+        passwordInput.focus();
+      }
+    }).catch(function () {
+      done();
+      setFieldState(passwordField, passwordError, 'No connection. Check your internet and try again.');
+    });
+  });
+
+  ctaStart.addEventListener('click', function (event) {
+    event.preventDefault();
+    if (mode !== 'signup') setMode('signup');
+    focusPanel();
+  });
+
+  ctaSignin.addEventListener('click', function () {
+    setMode('signin', '');
+    focusPanel();
+  });
+
+  modeToggle.addEventListener('click', function () {
+    setMode(mode === 'signin' ? 'signup' : 'signin');
+    nameInput.focus({ preventScroll: true });
+  });
+
+  /* ================= boot ================= */
+
+  /* one session check before the first paint, so a refresh keeps him signed in
+     and his progress is already there when the lecture list renders */
+  function boot() {
+    sb.auth.getSession().then(function (res) {
+      session = (res && res.data && res.data.session) || null;
+      return loadProgress();
+    }).catch(function () {
+      session = null;
+    }).then(function () {
+      render();
+    });
+
+    sb.auth.onAuthStateChange(function (event, next) {
+      var wasSignedIn = !!session;
+      session = next || null;
+      if (event === 'SIGNED_OUT') {
+        cloud = {};
+        dirty = {};
+        render();
+        return;
+      }
+      if (!session) return;
+      if (!wasSignedIn) {
+        loadProgress().then(function () { render(); });
+      }
+    });
+
+    // a tab that comes back after being hidden still has to send what it owes
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden && signedIn()) flushAll();
+    });
+    window.addEventListener('beforeunload', function () { flushAll(); });
+  }
+
+  boot();
+})();
