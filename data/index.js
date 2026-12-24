@@ -217,60 +217,11 @@ window.QBANK_INDEX = {
       "available": true,
       "lectures": [
         {
-          "id": "med-rheumatic-fever",
-          "name_ar": "الحمى الروماتيزمية",
-          "name_en": "Acute rheumatic fever",
-          "pages": "3-9",
-          "count": 31
-        },
-        {
-          "id": "med-infective-endocarditis",
-          "name_ar": "التهاب الشغاف الجرثومي",
-          "name_en": "Infective endocarditis",
-          "pages": "10-16",
-          "count": 32
-        },
-        {
-          "id": "med-heart-failure",
-          "name_ar": "فشل القلب",
-          "name_en": "Heart failure",
-          "pages": "17-23",
-          "count": 31
-        },
-        {
-          "id": "med-ischemic-heart-disease",
-          "name_ar": "أمراض القلب الإقفارية",
-          "name_en": "Ischemic heart disease",
-          "pages": "24-35",
-          "count": 42
-        },
-        {
           "id": "med-hypertension",
           "name_ar": "ارتفاع ضغط الدم",
           "name_en": "Systemic hypertension",
           "pages": "36-44",
           "count": 37
-        },
-        {
-          "id": "med-urinalysis-proteinuria",
-          "name_ar": "تحليل البول والبروتينية",
-          "name_en": "Urinalysis & proteinuria",
-          "pages": "46-50",
-          "count": 24
-        },
-        {
-          "id": "med-acute-kidney-injury",
-          "name_ar": "الفشل الكلوي الحاد",
-          "name_en": "Acute kidney injury",
-          "pages": "50-51",
-          "count": 19
-        },
-        {
-          "id": "med-chronic-kidney-disease",
-          "name_ar": "الفشل الكلوي المزمن",
-          "name_en": "Chronic kidney disease",
-          "pages": "52-53",
-          "count": 21
         },
         {
           "id": "med-pneumonia",
@@ -285,13 +236,6 @@ window.QBANK_INDEX = {
           "name_en": "Bronchial asthma",
           "pages": "57-59",
           "count": 22
-        },
-        {
-          "id": "med-copd",
-          "name_ar": "الانسداد الرئوي المزمن",
-          "name_en": "COPD",
-          "pages": "59-60",
-          "count": 14
         },
         {
           "id": "med-rheumatology",
@@ -389,7 +333,7 @@ window.QBANK_INDEX = {
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
           "pages": "2-153",
-          "count": 620
+          "count": 406
         }
       ]
     }
