@@ -225,10 +225,10 @@ a { color: inherit; }
   place-items: center;
   inline-size: 34px;
   block-size: 34px;
-  border-radius: 11px;
+  border-radius: 50%;
   background: var(--accent);
   color: var(--on-accent);
-  box-shadow: 0 8px 18px -10px var(--accent);
+  box-shadow: 0 8px 18px -10px var(--accent), inset 0 0 0 1px rgba(255, 255, 255, .18);
 }
 
 .brand__mark svg { inline-size: 20px; block-size: 20px; }
@@ -1905,3 +1905,108 @@ a.mode:active { transform: scale(.996); }
   color: var(--ink);
   font-size: 14px;
 }
+
+/* ================= the clinical identity =================
+   One motif, repeated quietly: a stethoscope drawn in SVG, a pulse line,
+   and a lab-coat collar across the top of the cards. Everything takes its
+   colour from the existing palette, so both themes come along for free. */
+
+/* a pulse drawn next to a counter or a label */
+.vitals {
+  flex: 0 0 auto;
+  inline-size: 22px;
+  block-size: 11px;
+  color: var(--accent);
+}
+
+/* the collar: a lapel across the top edge of a card */
+.collar {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  inline-size: 100%;
+  block-size: 12px;
+  color: var(--accent);
+  opacity: .3;
+  pointer-events: none;
+}
+
+.qcard,
+.score {
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme="dark"] .collar { opacity: .4; }
+
+/* the stethoscope behind the front page */
+.hero { overflow: hidden; }
+
+.hero__emblem {
+  position: absolute;
+  inset-block-start: 10px;
+  inset-inline-end: -56px;
+  inline-size: 200px;
+  block-size: 200px;
+  color: var(--accent);
+  opacity: .12;
+  pointer-events: none;
+  transform: rotate(-8deg);
+}
+
+.hero__emblem .steth { inline-size: 100%; block-size: 100%; display: block; }
+
+[data-theme="dark"] .hero__emblem { opacity: .16; }
+
+@media (min-width: 880px) {
+  .hero__emblem {
+    inset-block-start: 12px;
+    inset-inline-end: 2%;
+    inline-size: 330px;
+    block-size: 330px;
+    opacity: .11;
+  }
+}
+
+.hero__grid { position: relative; z-index: 1; }
+
+/* the pulse that runs under the headline */
+.eyebrow__pulse { display: inline-flex; align-items: center; }
+.eyebrow__pulse svg { inline-size: 19px; block-size: 10px; display: block; }
+
+.vitals-rule {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-block-start: 16px;
+  color: var(--accent);
+}
+
+.vitals-rule__line {
+  flex: 1 1 auto;
+  block-size: 1px;
+  background: linear-gradient(90deg, transparent, var(--line-strong));
+}
+
+.vitals-rule__line:last-child {
+  background: linear-gradient(90deg, var(--line-strong), transparent);
+}
+
+.vitals-rule__pulse { flex: 0 0 auto; inline-size: 64px; block-size: 18px; opacity: .85; }
+
+/* the question counter reads like a monitor readout */
+.quizbar__count { display: inline-flex; align-items: center; gap: 8px; }
+
+/* the score card gets the same collar and a pulse over the bar */
+.score .collar { opacity: .34; }
+
+.score__bar { position: relative; }
+
+.score__bar::after {
+  content: "";
+  position: absolute;
+  inset-block: -3px;
+  inset-inline-end: 0;
+  inline-size: 0;
+}
+
