@@ -1337,6 +1337,21 @@ html.is-locked { overflow: hidden; }
 
 .foot__dot { opacity: .55; }
 
+/* who made it: clear, and in the one colour the page uses for its own voice */
+.foot__credit {
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.6;
+  letter-spacing: .01em;
+}
+
+.foot__by {
+  color: var(--accent-ink);
+  font-weight: 800;
+  letter-spacing: .015em;
+  white-space: nowrap;
+}
+
 /* ---------- larger screens ---------- */
 
 @media (min-width: 560px) {
