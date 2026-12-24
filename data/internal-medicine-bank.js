@@ -1,469 +1,469 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["internal-medicine-bank"] = [
  {
-  "id": "med-rheumatic-fever-001",
+  "id": "med-heart-failure-001",
+  "difficulty": "medium",
+  "q": "In the book's classification, high cardiac output heart failure means that cardiac output is:",
+  "options": [
+   "Normal or increased in the face of increased needs",
+   "Low only during exercise",
+   "Always below 2 litres per minute",
+   "Low at rest and falls further with exertion"
+  ],
+  "answer": 0,
+  "why_ar": "الـ high cardiac output failure: النتاج طبيعي أو زايد في مواجهة احتياجات أعلى، زي الأنيميا والحمل والتسمم الدرقي.",
+  "why_en": "High output failure means output is normal or increased in the face of increased needs.",
+  "page": 17
+ },
+ {
+  "id": "med-heart-failure-002",
+  "difficulty": "medium",
+  "q": "Which conditions are listed as causes of high cardiac output heart failure?",
+  "options": [
+   "Ischemic heart disease and dilated cardiomyopathy",
+   "Anemia, pregnancy, hyperthyroidism and arteriovenous malformation",
+   "Mitral stenosis and aortic stenosis",
+   "Constrictive pericarditis and tamponade"
+  ],
+  "answer": 1,
+  "why_ar": "أسباب الـ high output: أنيميا، حمل، فرط نشاط الغدة الدرقية، و arteriovenous malformation.",
+  "why_en": "The listed causes are anemia, pregnancy, hyperthyroidism and arteriovenous malformation.",
+  "page": 17
+ },
+ {
+  "id": "med-heart-failure-003",
   "difficulty": "easy",
-  "q": "Acute rheumatic fever is a delayed reaction to infection with which organism?",
+  "q": "Systolic heart failure (HFrEF) is defined by an ejection fraction of:",
   "options": [
-   "Group B streptococci",
-   "Group A beta-hemolytic streptococci",
-   "Staphylococcus aureus",
-   "Streptococcus pneumoniae"
+   "Less than 40%",
+   "More than 50%",
+   "Between 50% and 60%",
+   "Exactly 45%"
   ],
-  "answer": 1,
-  "why_ar": "الكتاب بيقول إن الحمى الروماتيزمية رد فعل مناعي متأخر لعدوى group A beta-hemolytic streptococci.",
-  "why_en": "The book defines it as a delayed reaction to infection by group A beta-hemolytic streptococci.",
-  "page": 3
+  "answer": 0,
+  "why_ar": "الـ systolic failure (HFrEF): البطين مش قادر ينقبض كويس، والـ EF أقل من 40%.",
+  "why_en": "Systolic failure (HFrEF) is the inability of the ventricle to contract normally, with EF below 40%.",
+  "page": 17
  },
  {
-  "id": "med-rheumatic-fever-002",
+  "id": "med-heart-failure-004",
+  "difficulty": "medium",
+  "q": "Diastolic heart failure (HFpEF) is best described as:",
+  "options": [
+   "Failure of the right ventricle only",
+   "Inability of the ventricle to relax and fill normally, with EF above 50%",
+   "Failure caused by a high cardiac output",
+   "Inability of the ventricle to contract, with EF below 40%"
+  ],
+  "answer": 1,
+  "why_ar": "الـ diastolic failure (HFpEF): البطين مش قادر يرتخي ويتعمر بشكل طبيعي، والـ EF أعلى من 50%.",
+  "why_en": "Diastolic failure is the inability of the ventricle to relax and fill normally, with EF above 50%.",
+  "page": 17
+ },
+ {
+  "id": "med-heart-failure-005",
+  "difficulty": "hard",
+  "q": "Which group of conditions is listed as causing diastolic heart failure?",
+  "options": [
+   "Hypertension, restrictive cardiomyopathy, constrictive pericarditis and pericardial tamponade",
+   "Valvular stenosis and pulmonary stenosis",
+   "Ischemic heart disease and dilated cardiomyopathy",
+   "Anemia and hyperthyroidism"
+  ],
+  "answer": 0,
+  "why_ar": "أسباب الـ diastolic failure: ارتفاع الضغط، restrictive cardiomyopathy، constrictive pericarditis، و pericardial tamponade.",
+  "why_en": "Diastolic failure is caused by hypertension, restrictive cardiomyopathy, constrictive pericarditis and pericardial tamponade.",
+  "page": 17
+ },
+ {
+  "id": "med-heart-failure-006",
+  "difficulty": "medium",
+  "q": "Which set of features belongs to left-sided heart failure in the book's classification?",
+  "options": [
+   "Edema, ascites, hepatomegaly and anorexia",
+   "Dyspnea, poor exercise tolerance, orthopnea, paroxysmal nocturnal dyspnea, wheeze and nocturnal cough",
+   "Nausea, anorexia and raised JVP only",
+   "Claudication and cold extremities only"
+  ],
+  "answer": 1,
+  "why_ar": "الـ left-sided: dyspnea، ضعف تحمل المجهود، orthopnea، PND، wheeze، وكحة ليلية ممكن معاها بلغم رغوي وردي.",
+  "why_en": "Left-sided failure gives dyspnea, poor exercise tolerance, orthopnea, PND, wheeze and nocturnal cough, sometimes with pink frothy sputum.",
+  "page": 17
+ },
+ {
+  "id": "med-heart-failure-007",
+  "difficulty": "medium",
+  "q": "A patient has ascites, hepatomegaly, nausea and anorexia. Which side of the heart is failing?",
+  "options": [
+   "The right side",
+   "The left side",
+   "Both sides are unaffected",
+   "The left side only, with systemic congestion"
+  ],
+  "answer": 0,
+  "why_ar": "الـ right-sided: تورم، ascites، تضخم الكبد، غثيان وفقدان شهية.",
+  "why_en": "Right-sided failure is listed with edema, ascites, hepatomegaly, nausea and anorexia.",
+  "page": 17
+ },
+ {
+  "id": "med-heart-failure-008",
+  "difficulty": "medium",
+  "q": "When should cardiomyopathy be suspected as the cause of heart failure?",
+  "options": [
+   "When it follows a myocardial infarction",
+   "When it occurs without any obvious cause",
+   "When there is a loud murmur",
+   "Only in patients older than 70 years"
+  ],
+  "answer": 1,
+  "why_ar": "الكتاب بيقول: اشك في cardiomyopathy لو حصلت من غير سبب واضح.",
+  "why_en": "The book notes you should suspect cardiomyopathy when it occurs without any obvious cause.",
+  "page": 17
+ },
+ {
+  "id": "med-heart-failure-009",
+  "difficulty": "medium",
+  "q": "Which three compensatory mechanisms are shown in response to cardiac dysfunction?",
+  "options": [
+   "Increased heart rate, vasodilatation and fibrosis",
+   "Reduced heart rate, vasodilatation and atrophy",
+   "Increased heart rate, dilatation and myocardial hypertrophy",
+   "Reduced contractility, dilatation and anaemia"
+  ],
+  "answer": 2,
+  "why_ar": "آليات التعويض: زيادة معدل النبض، dilatation، و hypertrophy للعضلة القلبية.",
+  "why_en": "The compensatory mechanisms shown are increased heart rate, dilatation and myocardial hypertrophy.",
+  "page": 18
+ },
+ {
+  "id": "med-heart-failure-010",
+  "difficulty": "medium",
+  "q": "Which renal symptom is listed among the effects of low cardiac output?",
+  "options": [
+   "Oliguria with nocturnal enuresis",
+   "Polyuria with glycosuria",
+   "Hematuria with flank pain",
+   "Dysuria with urgency"
+  ],
+  "answer": 0,
+  "why_ar": "قلة النتاج بتقلل تدفق الدم للكلى، فتظهر oliguria مع nocturnal enuresis.",
+  "why_en": "Low cardiac output reduces renal perfusion, giving oliguria with nocturnal enuresis.",
+  "page": 18
+ },
+ {
+  "id": "med-heart-failure-011",
+  "difficulty": "hard",
+  "q": "Why does a patient with low cardiac output complain of abdominal pain after meals, distension and constipation?",
+  "options": [
+   "Reduced blood supply to the intestine",
+   "Gastrointestinal bleeding",
+   "Congestion of the liver with jaundice",
+   "Loss of bowel reflexes from neuropathy"
+  ],
+  "answer": 0,
+  "why_ar": "نقص النتاج بيقلل تروية الأمعاء، فيظهر ألم بطني بعد الأكل وانتفاخ وإمساك.",
+  "why_en": "Low cardiac output reduces intestinal perfusion, giving post-meal abdominal pain, distension and constipation.",
+  "page": 18
+ },
+ {
+  "id": "med-heart-failure-012",
+  "difficulty": "medium",
+  "q": "A patient with left-sided heart failure coughs up pink frothy sputum. This indicates:",
+  "options": [
+   "Pulmonary venous congestion",
+   "A chest infection only",
+   "A pulmonary embolus",
+   "Systemic venous congestion"
+  ],
+  "answer": 0,
+  "why_ar": "البلغم الرغوي الوردي من علامات pulmonary venous congestion، ومعاه dyspnea و orthopnea و basal crackles.",
+  "why_en": "Pink frothy sputum belongs to pulmonary venous congestion, along with dyspnea, orthopnea and basal crackles.",
+  "page": 18
+ },
+ {
+  "id": "med-heart-failure-013",
+  "difficulty": "medium",
+  "q": "How does the book describe the bilateral pitting edema of systemic venous congestion?",
+  "options": [
+   "It affects the face and is worse in the morning",
+   "It affects the upper limbs only",
+   "It is non-pitting and confined to the sacrum",
+   "It affects the lower limbs and is less in the morning"
+  ],
+  "answer": 3,
+  "why_ar": "الـ bilateral pitting edema في الأطراف السفلية وبيقل الصبح.",
+  "why_en": "The edema is bilateral and pitting in the lower limbs and is less in the morning.",
+  "page": 18
+ },
+ {
+  "id": "med-heart-failure-014",
+  "difficulty": "hard",
+  "q": "In the bedside assessment of hemodynamic profile, a narrow pulse pressure is defined as:",
+  "options": [
+   "Less than 25% of the systolic pressure",
+   "Less than 50% of the diastolic pressure",
+   "A systolic pressure below 100 mmHg",
+   "More than 40 mmHg"
+  ],
+  "answer": 0,
+  "why_ar": "الـ narrow pulse pressure يعني أقل من 25% من الـ systolic، وده من علامات ضعف الـ peripheral perfusion.",
+  "why_en": "A narrow pulse pressure is under 25% of systolic pressure, a marker of inadequate peripheral perfusion.",
+  "page": 19
+ },
+ {
+  "id": "med-heart-failure-015",
+  "difficulty": "medium",
+  "q": "How is pulse pressure calculated?",
+  "options": [
+   "Diastolic pressure divided by systolic pressure",
+   "Systolic pressure minus diastolic pressure",
+   "Mean arterial pressure minus systolic pressure",
+   "Systolic pressure plus diastolic pressure"
+  ],
+  "answer": 1,
+  "why_ar": "الـ pulse pressure = systolic − diastolic.",
+  "why_en": "Pulse pressure is systolic pressure minus diastolic pressure.",
+  "page": 19
+ },
+ {
+  "id": "med-heart-failure-016",
+  "difficulty": "hard",
+  "q": "A patient is congested and has cold extremities with a low cardiac index. Which bedside profile is this and what does it need?",
+  "options": [
+   "Dry and warm, needing outpatient treatment",
+   "Wet and warm, needing diuresis only",
+   "Dry and cold, needing inotropes only",
+   "Wet and cold, needing diuretics plus inotropes and/or vasodilators in a coronary care unit"
+  ],
+  "answer": 3,
+  "why_ar": "الـ wet/cold محتاج diuretics + inotropes و/أو vasodilators في الـ CCU.",
+  "why_en": "The wet and cold profile needs diuretics plus inotropes and/or vasodilators in the CCU.",
+  "page": 19
+ },
+ {
+  "id": "med-heart-failure-017",
+  "difficulty": "medium",
+  "q": "In the bedside profile, what does a 'wet' patient mean?",
+  "options": [
+   "The patient has adequate perfusion but no congestion",
+   "The patient has signs of congestion",
+   "The patient has a low cardiac index with warm extremities",
+   "The patient is hypovolemic"
+  ],
+  "answer": 1,
+  "why_ar": "الـ wet معناها وجود congestion (JVP عالي، hepatomegaly، ascites، edema، rales، S3)، والـ dry معناها مفيش احتباس.",
+  "why_en": "Wet means congestion is present; dry means it is absent.",
+  "page": 19
+ },
+ {
+  "id": "med-heart-failure-018",
+  "difficulty": "medium",
+  "q": "A patient in heart failure has a persistently slow pulse. Which three conditions should you look for?",
+  "options": [
+   "Anemia, pregnancy and fever",
+   "Hyperthyroidism, atrial fibrillation and sepsis",
+   "Aortic stenosis and hypertension",
+   "Hypothyroidism, complete heart block and digitalis use"
+  ],
+  "answer": 3,
+  "why_ar": "الـ heart failure مع bradycardia بيحصل في: hypothyroidism، CHB، والمرضى اللي بياخدوا digitalis.",
+  "why_en": "Heart failure with bradycardia is seen in hypothyroidism, complete heart block and patients on digitalis.",
+  "page": 20
+ },
+ {
+  "id": "med-heart-failure-019",
+  "difficulty": "medium",
+  "q": "How does ACC/AHA stage B differ from stage A heart failure?",
+  "options": [
+   "Stage B has symptoms at rest",
+   "Stage B has structural heart disease but no symptoms or signs of failure",
+   "Stage B is end-stage disease",
+   "Stage B has no structural disease at all"
+  ],
+  "answer": 1,
+  "why_ar": "Stage A: معرض للخطر من غير مرض هيكلي ومن غير أعراض. Stage B: فيه مرض هيكلي لكن من غير أعراض أو علامات.",
+  "why_en": "Stage A is at risk with no structural disease and no symptoms; stage B has structural disease without symptoms or signs.",
+  "page": 20
+ },
+ {
+  "id": "med-heart-failure-020",
   "difficulty": "easy",
-  "q": "Acute rheumatic fever occurs most commonly in which age group?",
+  "q": "What is the main use of plasma BNP in the emergency department?",
   "options": [
-   "Neonates in the first month of life",
-   "Adults over 40 years",
-   "Infants under 1 year",
-   "Preadolescent children aged 5-15 years"
-  ],
-  "answer": 3,
-  "why_ar": "أكثر شيوعاً في الأطفال قبل سن المراهقة من 5 لـ 15 سنة، ونادر جداً قبل 5 سنين أو بعد 15 سنة.",
-  "why_en": "It is a disease of the young, most common in preadolescent children aged 5-15 years.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-003",
-  "difficulty": "medium",
-  "q": "By which mechanism does a streptococcal throat infection lead to rheumatic fever?",
-  "options": [
-   "Toxin-mediated destruction of myocardial fibres",
-   "Molecular mimicry between bacterial and host tissue antigens",
-   "Immune complex deposition in the joints only",
-   "Direct bacterial invasion of the heart valves"
-  ],
-  "answer": 1,
-  "why_ar": "الميكانيزم هو molecular mimicry بين البكتيريا وأنسجة الجسم، فيحارب الجهاز المناعي أنسجته.",
-  "why_en": "The book gives the pathogenesis as molecular mimicry between bacteria and host tissues.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-004",
-  "difficulty": "medium",
-  "q": "How does the book describe the joint involvement (the J of the major criteria) in acute rheumatic fever?",
-  "options": [
-   "Small joints, fixed and deforming, with permanent erosion",
-   "Spinal joints only, with morning stiffness",
-   "Big joints, fleeting, responding to salicylates, leaving no consequences",
-   "One joint with purulent effusion that needs drainage"
-  ],
-  "answer": 2,
-  "why_ar": "Joints: مفاصل كبيرة، مؤقتة (fleeting)، تستجيب للساليسيلات، وبدون مضاعفات.",
-  "why_en": "Joints means big joints, fleeting, responding to salicylates, with no consequences.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-005",
-  "difficulty": "medium",
-  "q": "The heart involvement of rheumatic fever (pancarditis) causes valvular lesions through which layer?",
-  "options": [
-   "Myocarditis",
-   "Epicarditis",
-   "Pericarditis",
-   "Endocarditis"
-  ],
-  "answer": 3,
-  "why_ar": "في الـ pancarditis: الـ myocarditis بتعمل heart failure وarrhythmia، والـ endocarditis بتعمل valvular lesions.",
-  "why_en": "Pancarditis includes myocarditis, endocarditis (which causes the valvular lesions) and pericarditis.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-006",
-  "difficulty": "medium",
-  "q": "Where are the subcutaneous nodules of rheumatic fever typically found?",
-  "options": [
-   "Behind the mastoid and the olecranon process",
-   "Along the anterior chest wall",
-   "In the popliteal fossa only",
-   "Over the shins and the sacrum"
+   "Distinguishing cardiac from noncardiac causes of dyspnea",
+   "Diagnosing pulmonary embolism",
+   "Confirming a myocardial infarction",
+   "Measuring the ejection fraction"
   ],
   "answer": 0,
-  "why_ar": "الـ nodules subcutaneous وغير مؤلمة، وبتظهر خلف الـ mastoid وعند الـ olecranon.",
-  "why_en": "The nodules are subcutaneous and painless, behind the mastoid and the olecranon process.",
-  "page": 3
+  "why_ar": "الـ BNP بيفرق بين ضيق النفس القلبي وغير القلبي في الطوارئ، ومستوياته العالية بتتوقع نتائج أسوأ في الـ ACS.",
+  "why_en": "BNP distinguishes cardiac from noncardiac dyspnea in the emergency department.",
+  "page": 21
  },
  {
-  "id": "med-rheumatic-fever-007",
+  "id": "med-heart-failure-021",
+  "difficulty": "hard",
+  "q": "Which factors raise circulating BNP and NT-proBNP levels?",
+  "options": [
+   "Obesity",
+   "Increasing age, renal dysfunction and atrial fibrillation",
+   "Young age and low body weight",
+   "Beta blocker therapy"
+  ],
+  "answer": 1,
+  "why_ar": "المستويات بتزيد مع السن و dysfunction الكلى والـ AF، وبتقل مع السمنة.",
+  "why_en": "Levels rise with age, renal dysfunction and atrial fibrillation, and fall with obesity.",
+  "page": 21
+ },
+ {
+  "id": "med-heart-failure-022",
+  "difficulty": "hard",
+  "q": "When proBNP is cleaved, what is NT-proBNP?",
+  "options": [
+   "The biologically inactive fragment",
+   "The active hormone causing natriuresis",
+   "A fragment produced only by the right atrium",
+   "The form used instead of BNP in renal failure"
+  ],
+  "answer": 0,
+  "why_ar": "الـ proBNP بيتقسم لـ NT-proBNP غير نشط بيولوجياً، و BNP النشط.",
+  "why_en": "ProBNP is cleaved into the biologically inactive N-terminal proBNP and the biologically active BNP.",
+  "page": 21
+ },
+ {
+  "id": "med-heart-failure-023",
   "difficulty": "easy",
-  "q": "Erythema marginatum is described as:",
+  "q": "What blood pressure target does the book give in stage A heart failure?",
   "options": [
-   "A vesicular rash on the palms and soles",
-   "Rapidly enlarging macules on the trunk",
-   "A petechial rash over both ankles",
-   "Painful ulcers inside the mouth"
-  ],
-  "answer": 1,
-  "why_ar": "الـ erythema marginatum هي macules على الـ trunk وبتكبر بسرعة.",
-  "why_en": "It is described as rapidly enlarging macules on the trunk.",
-  "page": 3
- },
- {
-  "id": "med-rheumatic-fever-008",
-  "difficulty": "medium",
-  "q": "Sydenham chorea in rheumatic fever is characterised by:",
-  "options": [
-   "Symmetrical weakness of the legs",
-   "Loss of vibration sense in the feet",
-   "Fixed dilated pupils with ptosis",
-   "Abnormal movements of the hands, typically in females"
+   "Less than 150/90 mmHg",
+   "Less than 120/70 mmHg",
+   "Less than 140/100 mmHg",
+   "Less than 130/80 mmHg"
   ],
   "answer": 3,
-  "why_ar": "الـ Sydenham chorea هي حركات لا إرادية غير طبيعية في الأيدي، وبتشيع في الإناث.",
-  "why_en": "It is described as abnormal movements of the hands, occurring in females.",
-  "page": 3
+  "why_ar": "في stage A الهدف للضغط أقل من 130/80.",
+  "why_en": "In stage A the target blood pressure is below 130/80 mmHg.",
+  "page": 21
  },
  {
-  "id": "med-rheumatic-fever-009",
+  "id": "med-heart-failure-024",
+  "difficulty": "medium",
+  "q": "Which drug class is recommended for all patients in stage B heart failure?",
+  "options": [
+   "ACE inhibitors or ARBs",
+   "Digoxin",
+   "Calcium channel blockers",
+   "Loop diuretics"
+  ],
+  "answer": 0,
+  "why_ar": "في stage B: ACEI أو ARB لكل المرضى، وبيتا بلوكر لكل مريض عنده تاريخ MI أو EF منخفض.",
+  "why_en": "Stage B recommends ACE inhibitors or ARBs for all patients.",
+  "page": 22
+ },
+ {
+  "id": "med-heart-failure-025",
+  "difficulty": "hard",
+  "q": "Who should receive a beta blocker in stage B heart failure?",
+  "options": [
+   "No one, beta blockers are avoided in stage B",
+   "All patients with a history of myocardial infarction regardless of EF, and all with reduced EF regardless of infarction",
+   "Only patients with symptoms at rest",
+   "Only patients with atrial fibrillation"
+  ],
+  "answer": 1,
+  "why_ar": "البيتا بلوكر لكل مريض عنده MI بغض النظر عن الـ EF، ولكل مريض عنده EF منخفض بغض النظر عن الـ MI.",
+  "why_en": "Beta blockers are recommended for all patients with a history of MI regardless of EF, and for reduced EF regardless of MI history.",
+  "page": 22
+ },
+ {
+  "id": "med-heart-failure-026",
+  "difficulty": "hard",
+  "q": "Which drugs should be avoided in stage B heart failure?",
+  "options": [
+   "Non-dihydropyridine calcium channel blockers such as verapamil and diltiazem",
+   "ACE inhibitors",
+   "Beta blockers",
+   "Loop diuretics"
+  ],
+  "answer": 0,
+  "why_ar": "الكتاب بيقول نتجنب الـ non-dihydropyridine CCB زي verapamil و diltiazem في stage B.",
+  "why_en": "Non-dihydropyridine calcium channel blockers such as verapamil and diltiazem are to be avoided.",
+  "page": 22
+ },
+ {
+  "id": "med-heart-failure-027",
+  "difficulty": "hard",
+  "q": "When does the book recommend an implantable cardioverter defibrillator in stage B?",
+  "options": [
+   "Every patient with an EF below 50%",
+   "Patients with atrial fibrillation and a normal EF",
+   "Patients with symptomatic failure at rest",
+   "Asymptomatic ischemic cardiomyopathy after a recent MI more than 40 days old, with EF of 30% or less and life expectancy over 1 year"
+  ],
+  "answer": 3,
+  "why_ar": "الـ ICD في stage B: cardiomyopathy إقفارية بدون أعراض، بعد MI بأكثر من 40 يوم، EF ≤30%، ومتوقع عمر أكثر من سنة.",
+  "why_en": "An ICD is advised in asymptomatic ischemic cardiomyopathy with a recent MI older than 40 days, EF of 30% or less, and life expectancy over 1 year.",
+  "page": 22
+ },
+ {
+  "id": "med-heart-failure-028",
   "difficulty": "easy",
-  "q": "Which of the following is a minor manifestation of acute rheumatic fever?",
+  "q": "What is added to the stage A measures once a patient reaches stage C?",
   "options": [
-   "Prolonged PR interval",
-   "Subcutaneous nodules",
-   "Sydenham chorea",
-   "Erythema marginatum"
-  ],
-  "answer": 0,
-  "why_ar": "الـ prolonged PR interval واحد من الـ minor manifestations؛ الباقي كله major criteria.",
-  "why_en": "A prolonged PR interval is one of the minor manifestations; the others listed are major criteria.",
-  "page": 4
- },
- {
-  "id": "med-rheumatic-fever-010",
-  "difficulty": "medium",
-  "q": "Which set of findings is listed among the minor manifestations of rheumatic fever?",
-  "options": [
-   "Fever, arthralgia, and raised ESR and CRP",
-   "Erythema marginatum and a raised ASO titre",
-   "Fever, chorea, and a new heart murmur",
-   "Nodules and prolonged PR interval"
-  ],
-  "answer": 0,
-  "why_ar": "الـ minors: arthralgia، prolonged PR، fever، ARF/RHD سابق، وعلامات التهاب (WBC و ESR و CRP).",
-  "why_en": "Minor manifestations are arthralgia, prolonged PR interval, fever, previous ARF or rheumatic heart disease, and markers of inflammation.",
-  "page": 4
- },
- {
-  "id": "med-rheumatic-fever-011",
-  "difficulty": "medium",
-  "q": "When does chorea usually appear after the streptococcal pharyngitis?",
-  "options": [
-   "Within 24 hours",
-   "After 5 days",
-   "About 3 months later",
-   "After 2 years"
+   "Antibiotic prophylaxis",
+   "Calcium channel blockers",
+   "Diuretics and sodium restriction",
+   "Only a statin"
   ],
   "answer": 2,
-  "why_ar": "الـ chorea عادةً بتيجي بعد حوالي 3 شهور من التهاب الحلق، وممكن تيجي لوحدها من غير علامات تانية.",
-  "why_en": "Chorea usually occurs about 3 months after the inciting pharyngitis and may be unaccompanied by other manifestations.",
-  "page": 4
+  "why_ar": "في stage C بنضيف مدرات البول وتقليل الصوديوم، ولو الـ EF منخفض: ACEI/ARB/ARNI و بيتا بلوكر و aldosterone antagonist وغيرها.",
+  "why_en": "Stage C adds diuretics and sodium restriction to the stage A measures.",
+  "page": 22
  },
  {
-  "id": "med-rheumatic-fever-012",
+  "id": "med-heart-failure-029",
   "difficulty": "hard",
-  "q": "Which of these is true of erythema marginatum in acute rheumatic fever?",
+  "q": "Which drugs are listed as giving a mortality benefit in systolic dysfunction?",
   "options": [
-   "It leaves permanent scarring of the trunk",
-   "It is the first manifestation to disappear",
-   "It lasts longer during and after the attack and is relatively uncommon in children",
-   "It occurs in most children with carditis"
-  ],
-  "answer": 2,
-  "why_ar": "الـ erythema marginatum بتفضل مدة أطول، ومرتبطة بمرض أشد، لكنها قليلة نسبياً في الأطفال.",
-  "why_en": "It is present for a longer period, is often associated with severe disease, and is relatively uncommon in children.",
-  "page": 4
- },
- {
-  "id": "med-rheumatic-fever-013",
-  "difficulty": "medium",
-  "q": "A patient has both polyarthritis and arthralgia. How does the book say arthralgia should be counted?",
-  "options": [
-   "It replaces the need for streptococcal evidence",
-   "It is not counted as a minor criterion when the same manifestation is present as a major criterion",
-   "It counts as a major criterion",
-   "It counts twice because two joints are involved"
-  ],
-  "answer": 1,
-  "why_ar": "القاعدة: الـ minor criterion مينفعش تتحسب لو نفس المظهر موجود كـ major عند نفس المريض.",
-  "why_en": "A minor criterion should not be counted if the patient exhibits that manifestation as a major criterion.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-014",
-  "difficulty": "medium",
-  "q": "Which combination is enough to diagnose a primary episode of acute rheumatic fever?",
-  "options": [
-   "Three minor criteria plus a raised ASO titre",
-   "One major criterion alone",
-   "Two minor criteria alone",
-   "One major and two minor criteria plus evidence of recent streptococcal infection"
-  ],
-  "answer": 3,
-  "why_ar": "التشخيص الأولي: 2 major، أو 1 major + 2 minor، مع دليل على عدوى streptococcal حديثة.",
-  "why_en": "A primary episode needs either 2 major criteria, or 1 major plus 2 minor criteria, with evidence of recent streptococcal infection.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-015",
-  "difficulty": "hard",
-  "q": "How is a recurrent attack diagnosed in a patient who already has established rheumatic heart disease?",
-  "options": [
-   "One major plus one minor, without serology",
-   "Two minor manifestations plus recent evidence of a preceding streptococcal infection",
-   "Two major manifestations only",
-   "A raised ESR alone"
-  ],
-  "answer": 1,
-  "why_ar": "لو عنده rheumatic heart disease قديمة، التكرار بيتشخص بـ 2 minor + دليل على عدوى streptococcal سابقة.",
-  "why_en": "In established rheumatic heart disease a recurrence needs 2 minor manifestations plus recent evidence of a preceding GAS infection.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-016",
-  "difficulty": "hard",
-  "q": "A child presents with chorea only, and serology for antecedent streptococcal infection is negative. Which antibody is most likely to be positive?",
-  "options": [
-   "Antistreptokinase",
-   "ASO",
-   "Anti-DNase B",
-   "Anti-hyaluronidase"
-  ],
-  "answer": 2,
-  "why_ar": "الـ anti-DNase B هو الأطول بقاءً، فبيبقى إيجابي في حالات الـ chorea اللي بتيجي متأخرة.",
-  "why_en": "Anti-DNase B is the longest lasting antibody, so it is the one most likely positive in chorea.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-017",
-  "difficulty": "hard",
-  "q": "Why can rheumatic fever be diagnosed in some patients without strictly fulfilling the Jones criteria?",
-  "options": [
-   "The criteria apply only to adults",
-   "The latent period after infection may leave no documented evidence of the streptococcal infection",
-   "The ESR is always normal in rheumatic fever",
-   "Echocardiography replaces all clinical criteria"
-  ],
-  "answer": 1,
-  "why_ar": "الفترة الكامنة الطويلة بين العدوى وظهور الأعراض بتخلي توثيق العدوى صعب، زي في الـ chorea أو الـ indolent carditis.",
-  "why_en": "The prolonged latent period between infection and presentation may make documentation of antecedent streptococcal infection difficult.",
-  "page": 5
- },
- {
-  "id": "med-rheumatic-fever-018",
-  "difficulty": "medium",
-  "q": "Which investigation documents recent group A streptococcal infection?",
-  "options": [
-   "Streptococcal antibody tests such as ASO",
-   "Serum complement C3",
-   "Blood culture for streptococci",
-   "Troponin level"
-  ],
-  "answer": 0,
-  "why_ar": "توثيق العدوى بيتم باختبارات الأجسام المضادة زي ASO و anti-DNase B، مش بالـ blood culture.",
-  "why_en": "Recent infection is documented with streptococcal antibody tests such as ASO, antistreptokinase, antihyaluronidase and anti-DNase B.",
-  "page": 6
- },
- {
-  "id": "med-rheumatic-fever-019",
-  "difficulty": "hard",
-  "q": "When do streptococcal antibodies peak after the acute infection?",
-  "options": [
-   "After 6 months",
-   "Only after 1 year",
-   "Within 12 hours",
-   "About 2 to 3 weeks"
-  ],
-  "answer": 3,
-  "why_ar": "الأجسام المضادة بتوصل لأعلى مستوى بعد حوالي 2-3 أسابيع من العدوى الحادة.",
-  "why_en": "Antibodies peak about 2 to 3 weeks after the acute infection.",
-  "page": 6
- },
- {
-  "id": "med-rheumatic-fever-020",
-  "difficulty": "hard",
-  "q": "About what percentage of patients with acute rheumatic fever mount an ASO response?",
-  "options": [
-   "About 99%",
-   "About 50%",
-   "About 30%",
-   "About 83%"
-  ],
-  "answer": 3,
-  "why_ar": "حوالي 83% بس من مرضى ARF بيعملوا ASO response، عشان كده ممكن نحتاج anti-DNase B.",
-  "why_en": "Only about 83% of patients with rheumatic fever mount an ASO response.",
-  "page": 6
- },
- {
-  "id": "med-rheumatic-fever-021",
-  "difficulty": "medium",
-  "q": "Primary prevention of rheumatic fever must be started within what period of the streptococcal infection?",
-  "options": [
-   "9 days",
-   "6 weeks",
-   "3 months",
-   "24 hours"
-  ],
-  "answer": 0,
-  "why_ar": "الـ primary prevention لازم تبدأ في خلال 9 أيام من عدوى الـ group A streptococcus.",
-  "why_en": "Primary prevention is given within 9 days of group A streptococcal infection.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-022",
-  "difficulty": "medium",
-  "q": "What is the dose of benzathine benzylpenicillin for primary prevention in an adult?",
-  "options": [
-   "1.2 million units as a single IM injection",
-   "600,000 units orally for 10 days",
-   "2 g intravenously once",
-   "250 mg twice daily for 10 days"
-  ],
-  "answer": 0,
-  "why_ar": "الـ benzathine benzylpenicillin بيتاخد جرعة واحدة IM 1.2 مليون وحدة، ونص الجرعة لو الوزن أقل من 30 كجم.",
-  "why_en": "It is given as a single IM injection of 1.2 million units, halved for patients under 30 kg.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-023",
-  "difficulty": "medium",
-  "q": "A patient cannot have an injection. Which oral regimen does the book give for primary prevention?",
-  "options": [
-   "Amoxicillin 500 mg once only",
-   "Erythromycin 250 mg twice daily for 3 days",
-   "Phenoxymethylpenicillin (penicillin VK) 250-500 mg twice daily for 10 days",
-   "Sulfadiazine 1 g daily for 6 weeks"
-  ],
-  "answer": 2,
-  "why_ar": "البديل الفموي هو penicillin VK بجرعة 250-500 مجم مرتين يومياً لمدة 10 أيام.",
-  "why_en": "The oral option listed is phenoxymethylpenicillin (penicillin VK) 250-500 mg twice daily for 10 days.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-024",
-  "difficulty": "hard",
-  "q": "What salicylate dose does the book give for the anti-inflammatory treatment of acute rheumatic fever?",
-  "options": [
-   "10-20 mg/kg/day for 6 weeks",
-   "300 mg once daily",
-   "80-100 mg/kg/day in 4 divided doses for 2 weeks, then 60-70 mg/kg/day",
-   "1-2 mg/kg/day in divided doses"
-  ],
-  "answer": 2,
-  "why_ar": "الساليسيلات بتبدأ 80-100 مجم/كجم/يوم على 4 جرعات لمدة أسبوعين، وبعدها 60-70 مجم/كجم/يوم لـ 2-4 أسابيع.",
-  "why_en": "Salicylates are given at 80-100 mg/kg/day in 4 divided doses for 2 weeks, then reduced to 60-70 mg/kg/day.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-025",
-  "difficulty": "medium",
-  "q": "How quickly does the fever and joint pain of acute rheumatic fever respond to salicylates?",
-  "options": [
-   "It does not respond at all",
-   "After 6 weeks",
-   "After 2 weeks",
-   "Within 1 to 2 days"
-  ],
-  "answer": 3,
-  "why_ar": "الاستجابة للساليسيلات سريعة، في خلال 1-2 يوم.",
-  "why_en": "The response to salicylates is rapid, within 1-2 days.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-026",
-  "difficulty": "hard",
-  "q": "When are corticosteroids used in the treatment of acute rheumatic fever?",
-  "options": [
-   "For every patient with arthritis",
-   "For acute rheumatic carditis, at 1-2 mg/kg/day for 2 weeks then tapered quickly",
-   "For patients who cannot take penicillin",
-   "For chorea alone"
-  ],
-  "answer": 1,
-  "why_ar": "الكورتيزون لـ acute rheumatic carditis بجرعة 1-2 مجم/كجم/يوم لمدة أسبوعين مع تقليل سريع، وميثيل بريدنيزولون IV لو الحالة مهددة للحياة.",
-  "why_en": "Corticosteroids are for acute rheumatic carditis at 1-2 mg/kg/day for 2 weeks, tapered quickly; IV methylprednisolone is used in life-threatening carditis.",
-  "page": 7
- },
- {
-  "id": "med-rheumatic-fever-027",
-  "difficulty": "hard",
-  "q": "Which drugs does the book mention as beneficial for Sydenham chorea?",
-  "options": [
-   "Penicillin and sulfadiazine",
-   "Aspirin and codeine",
-   "Haloperidol and IV immunoglobulin",
+   "Amlodipine and isosorbide",
+   "ACE inhibitors or ARBs, beta blockers, spironolactone and hydralazine with nitrates",
+   "Ivabradine and digoxin alone",
    "Digoxin and furosemide"
   ],
-  "answer": 2,
-  "why_ar": "الـ chorea بيتحسن مع haloperidol والـ IVIG.",
-  "why_en": "Haloperidol and IVIG appear to be beneficial for chorea.",
-  "page": 7
+  "answer": 1,
+  "why_ar": "اللي بيقلل الوفيات في systolic dysfunction: ACEI/ARB، بيتا بلوكر، spironolactone، hydralazine/nitrates، والـ ICD.",
+  "why_en": "The mortality benefits come from ACE inhibitors or ARBs, beta blockers, spironolactone, hydralazine with nitrates, and an implantable defibrillator.",
+  "page": 23
  },
  {
-  "id": "med-rheumatic-fever-028",
-  "difficulty": "easy",
-  "q": "Which regimen is used for secondary prevention of rheumatic fever?",
+  "id": "med-heart-failure-030",
+  "difficulty": "medium",
+  "q": "How does the book describe stage D heart failure?",
   "options": [
-   "Benzathine benzylpenicillin once only",
-   "Penicillin V for 10 days only",
-   "Benzathine benzylpenicillin IM every 3-4 weeks",
-   "No prophylaxis is needed after the first attack"
+   "Refractory failure needing specialised interventions, with a 4-year mortality above 50%",
+   "Structural disease without symptoms",
+   "At risk of failure with a normal heart",
+   "Failure controlled by diet alone"
   ],
-  "answer": 2,
-  "why_ar": "الوقاية الثانوية لمنع rheumatic heart disease: بنزاثين بنزيل بنسلين IM كل 3-4 أسابيع.",
-  "why_en": "Secondary prevention uses benzathine benzylpenicillin as a single IM injection every 3-4 weeks.",
-  "page": 8
+  "answer": 0,
+  "why_ar": "Stage D: فشل مقاوم محتاج تدخلات متخصصة (inotropes، VAD، زراعة، أو رعاية في نهاية الحياة)، والوفيات في 4 سنين أكثر من 50%.",
+  "why_en": "Stage D is refractory failure requiring specialised interventions, with 4-year mortality above 50%.",
+  "page": 22
  },
  {
-  "id": "med-rheumatic-fever-029",
+  "id": "med-heart-failure-031",
   "difficulty": "hard",
-  "q": "How long is secondary prophylaxis continued for a patient with mild mitral regurgitation after rheumatic fever?",
+  "q": "Which bedside findings indicate congestion and are used to estimate filling pressures?",
   "options": [
-   "6 months after the attack",
-   "5 years after the last attack or until 18 years of age",
-   "10 years after the last attack or until 25 years of age, whichever is longer",
-   "Life-long in every case"
-  ],
-  "answer": 2,
-  "why_ar": "مريض عنده carditis خفيف (mitral regurgitation خفيف أو healed carditis): 10 سنين بعد آخر هجمة أو لحد 25 سنة، الأطول.",
-  "why_en": "With carditis (mild mitral regurgitation or healed carditis) prophylaxis continues 10 years after the last attack or until 25 years, whichever is longer.",
-  "page": 8
- },
- {
-  "id": "med-rheumatic-fever-030",
-  "difficulty": "hard",
-  "q": "How long is secondary prophylaxis continued for a patient who had rheumatic fever without proven carditis?",
-  "options": [
-   "Until the ESR returns to normal",
-   "5 years after the last attack or until 18 years of age, whichever is longer",
-   "Life-long",
-   "10 years after the last attack or until 25 years of age"
+   "Claudication and muscle wasting",
+   "Raised JVP, hepatojugular reflux, hepatomegaly, ascites, rales and an S3 gallop",
+   "Cool extremities, narrow pulse pressure and hyponatremia",
+   "Pulsus alternans and altered mental state"
   ],
   "answer": 1,
-  "why_ar": "من غير carditis: 5 سنين بعد آخر هجمة أو لحد 18 سنة، الأطول بينهم.",
-  "why_en": "Without proven carditis it continues for 5 years after the last attack or until 18 years of age, whichever is longer.",
-  "page": 8
- },
- {
-  "id": "med-rheumatic-fever-031",
-  "difficulty": "medium",
-  "q": "Which patients need life-long secondary prophylaxis?",
-  "options": [
-   "All patients older than 25 years",
-   "Those with a raised ASO titre",
-   "Those who had arthralgia only",
-   "Those with more severe valvular disease or after valve surgery"
-  ],
-  "answer": 3,
-  "why_ar": "الوقاية مدى الحياة للحالات الأشد في الصمامات أو بعد جراحة الصمام.",
-  "why_en": "Life-long prophylaxis is for more severe valvular disease and after valve surgery.",
-  "page": 8
+  "why_ar": "علامات الاحتباس (JVP عالي، hepatojugular reflux، كبد متضخم، ascites، rales، S3) بتستخدم لتقدير الـ PCWP و CVP.",
+  "why_en": "Raised JVP, hepatojugular reflux, hepatomegaly, ascites, rales and S3 gallop indicate congestion and estimate PCWP and CVP.",
+  "page": 19
  },
  {
   "id": "med-infective-endocarditis-001",
@@ -944,5 +944,470 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "أقوى دواعي الجراحة: heart failure أو انفجار الصمام، الصمامات الصناعية، الخراج، AV block، الفطريات، والتجلطات المتكررة رغم المضاد الحيوي.",
   "why_en": "Strong indications are CHF or a ruptured valve, prosthetic valves, abscess, AV block, fungal endocarditis, and recurrent emboli on antibiotics.",
   "page": 16
+ },
+ {
+  "id": "med-rheumatic-fever-001",
+  "difficulty": "easy",
+  "q": "Acute rheumatic fever is a delayed reaction to infection with which organism?",
+  "options": [
+   "Group B streptococci",
+   "Group A beta-hemolytic streptococci",
+   "Staphylococcus aureus",
+   "Streptococcus pneumoniae"
+  ],
+  "answer": 1,
+  "why_ar": "الكتاب بيقول إن الحمى الروماتيزمية رد فعل مناعي متأخر لعدوى group A beta-hemolytic streptococci.",
+  "why_en": "The book defines it as a delayed reaction to infection by group A beta-hemolytic streptococci.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-002",
+  "difficulty": "easy",
+  "q": "Acute rheumatic fever occurs most commonly in which age group?",
+  "options": [
+   "Neonates in the first month of life",
+   "Adults over 40 years",
+   "Infants under 1 year",
+   "Preadolescent children aged 5-15 years"
+  ],
+  "answer": 3,
+  "why_ar": "أكثر شيوعاً في الأطفال قبل سن المراهقة من 5 لـ 15 سنة، ونادر جداً قبل 5 سنين أو بعد 15 سنة.",
+  "why_en": "It is a disease of the young, most common in preadolescent children aged 5-15 years.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-003",
+  "difficulty": "medium",
+  "q": "By which mechanism does a streptococcal throat infection lead to rheumatic fever?",
+  "options": [
+   "Toxin-mediated destruction of myocardial fibres",
+   "Molecular mimicry between bacterial and host tissue antigens",
+   "Immune complex deposition in the joints only",
+   "Direct bacterial invasion of the heart valves"
+  ],
+  "answer": 1,
+  "why_ar": "الميكانيزم هو molecular mimicry بين البكتيريا وأنسجة الجسم، فيحارب الجهاز المناعي أنسجته.",
+  "why_en": "The book gives the pathogenesis as molecular mimicry between bacteria and host tissues.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-004",
+  "difficulty": "medium",
+  "q": "How does the book describe the joint involvement (the J of the major criteria) in acute rheumatic fever?",
+  "options": [
+   "Small joints, fixed and deforming, with permanent erosion",
+   "Spinal joints only, with morning stiffness",
+   "Big joints, fleeting, responding to salicylates, leaving no consequences",
+   "One joint with purulent effusion that needs drainage"
+  ],
+  "answer": 2,
+  "why_ar": "Joints: مفاصل كبيرة، مؤقتة (fleeting)، تستجيب للساليسيلات، وبدون مضاعفات.",
+  "why_en": "Joints means big joints, fleeting, responding to salicylates, with no consequences.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-005",
+  "difficulty": "medium",
+  "q": "The heart involvement of rheumatic fever (pancarditis) causes valvular lesions through which layer?",
+  "options": [
+   "Myocarditis",
+   "Epicarditis",
+   "Pericarditis",
+   "Endocarditis"
+  ],
+  "answer": 3,
+  "why_ar": "في الـ pancarditis: الـ myocarditis بتعمل heart failure وarrhythmia، والـ endocarditis بتعمل valvular lesions.",
+  "why_en": "Pancarditis includes myocarditis, endocarditis (which causes the valvular lesions) and pericarditis.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-006",
+  "difficulty": "medium",
+  "q": "Where are the subcutaneous nodules of rheumatic fever typically found?",
+  "options": [
+   "Behind the mastoid and the olecranon process",
+   "Along the anterior chest wall",
+   "In the popliteal fossa only",
+   "Over the shins and the sacrum"
+  ],
+  "answer": 0,
+  "why_ar": "الـ nodules subcutaneous وغير مؤلمة، وبتظهر خلف الـ mastoid وعند الـ olecranon.",
+  "why_en": "The nodules are subcutaneous and painless, behind the mastoid and the olecranon process.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-007",
+  "difficulty": "easy",
+  "q": "Erythema marginatum is described as:",
+  "options": [
+   "A vesicular rash on the palms and soles",
+   "Rapidly enlarging macules on the trunk",
+   "A petechial rash over both ankles",
+   "Painful ulcers inside the mouth"
+  ],
+  "answer": 1,
+  "why_ar": "الـ erythema marginatum هي macules على الـ trunk وبتكبر بسرعة.",
+  "why_en": "It is described as rapidly enlarging macules on the trunk.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-008",
+  "difficulty": "medium",
+  "q": "Sydenham chorea in rheumatic fever is characterised by:",
+  "options": [
+   "Symmetrical weakness of the legs",
+   "Loss of vibration sense in the feet",
+   "Fixed dilated pupils with ptosis",
+   "Abnormal movements of the hands, typically in females"
+  ],
+  "answer": 3,
+  "why_ar": "الـ Sydenham chorea هي حركات لا إرادية غير طبيعية في الأيدي، وبتشيع في الإناث.",
+  "why_en": "It is described as abnormal movements of the hands, occurring in females.",
+  "page": 3
+ },
+ {
+  "id": "med-rheumatic-fever-009",
+  "difficulty": "easy",
+  "q": "Which of the following is a minor manifestation of acute rheumatic fever?",
+  "options": [
+   "Prolonged PR interval",
+   "Subcutaneous nodules",
+   "Sydenham chorea",
+   "Erythema marginatum"
+  ],
+  "answer": 0,
+  "why_ar": "الـ prolonged PR interval واحد من الـ minor manifestations؛ الباقي كله major criteria.",
+  "why_en": "A prolonged PR interval is one of the minor manifestations; the others listed are major criteria.",
+  "page": 4
+ },
+ {
+  "id": "med-rheumatic-fever-010",
+  "difficulty": "medium",
+  "q": "Which set of findings is listed among the minor manifestations of rheumatic fever?",
+  "options": [
+   "Fever, arthralgia, and raised ESR and CRP",
+   "Erythema marginatum and a raised ASO titre",
+   "Fever, chorea, and a new heart murmur",
+   "Nodules and prolonged PR interval"
+  ],
+  "answer": 0,
+  "why_ar": "الـ minors: arthralgia، prolonged PR، fever، ARF/RHD سابق، وعلامات التهاب (WBC و ESR و CRP).",
+  "why_en": "Minor manifestations are arthralgia, prolonged PR interval, fever, previous ARF or rheumatic heart disease, and markers of inflammation.",
+  "page": 4
+ },
+ {
+  "id": "med-rheumatic-fever-011",
+  "difficulty": "medium",
+  "q": "When does chorea usually appear after the streptococcal pharyngitis?",
+  "options": [
+   "Within 24 hours",
+   "After 5 days",
+   "About 3 months later",
+   "After 2 years"
+  ],
+  "answer": 2,
+  "why_ar": "الـ chorea عادةً بتيجي بعد حوالي 3 شهور من التهاب الحلق، وممكن تيجي لوحدها من غير علامات تانية.",
+  "why_en": "Chorea usually occurs about 3 months after the inciting pharyngitis and may be unaccompanied by other manifestations.",
+  "page": 4
+ },
+ {
+  "id": "med-rheumatic-fever-012",
+  "difficulty": "hard",
+  "q": "Which of these is true of erythema marginatum in acute rheumatic fever?",
+  "options": [
+   "It leaves permanent scarring of the trunk",
+   "It is the first manifestation to disappear",
+   "It lasts longer during and after the attack and is relatively uncommon in children",
+   "It occurs in most children with carditis"
+  ],
+  "answer": 2,
+  "why_ar": "الـ erythema marginatum بتفضل مدة أطول، ومرتبطة بمرض أشد، لكنها قليلة نسبياً في الأطفال.",
+  "why_en": "It is present for a longer period, is often associated with severe disease, and is relatively uncommon in children.",
+  "page": 4
+ },
+ {
+  "id": "med-rheumatic-fever-013",
+  "difficulty": "medium",
+  "q": "A patient has both polyarthritis and arthralgia. How does the book say arthralgia should be counted?",
+  "options": [
+   "It replaces the need for streptococcal evidence",
+   "It is not counted as a minor criterion when the same manifestation is present as a major criterion",
+   "It counts as a major criterion",
+   "It counts twice because two joints are involved"
+  ],
+  "answer": 1,
+  "why_ar": "القاعدة: الـ minor criterion مينفعش تتحسب لو نفس المظهر موجود كـ major عند نفس المريض.",
+  "why_en": "A minor criterion should not be counted if the patient exhibits that manifestation as a major criterion.",
+  "page": 5
+ },
+ {
+  "id": "med-rheumatic-fever-014",
+  "difficulty": "medium",
+  "q": "Which combination is enough to diagnose a primary episode of acute rheumatic fever?",
+  "options": [
+   "Three minor criteria plus a raised ASO titre",
+   "One major criterion alone",
+   "Two minor criteria alone",
+   "One major and two minor criteria plus evidence of recent streptococcal infection"
+  ],
+  "answer": 3,
+  "why_ar": "التشخيص الأولي: 2 major، أو 1 major + 2 minor، مع دليل على عدوى streptococcal حديثة.",
+  "why_en": "A primary episode needs either 2 major criteria, or 1 major plus 2 minor criteria, with evidence of recent streptococcal infection.",
+  "page": 5
+ },
+ {
+  "id": "med-rheumatic-fever-015",
+  "difficulty": "hard",
+  "q": "How is a recurrent attack diagnosed in a patient who already has established rheumatic heart disease?",
+  "options": [
+   "One major plus one minor, without serology",
+   "Two minor manifestations plus recent evidence of a preceding streptococcal infection",
+   "Two major manifestations only",
+   "A raised ESR alone"
+  ],
+  "answer": 1,
+  "why_ar": "لو عنده rheumatic heart disease قديمة، التكرار بيتشخص بـ 2 minor + دليل على عدوى streptococcal سابقة.",
+  "why_en": "In established rheumatic heart disease a recurrence needs 2 minor manifestations plus recent evidence of a preceding GAS infection.",
+  "page": 5
+ },
+ {
+  "id": "med-rheumatic-fever-016",
+  "difficulty": "hard",
+  "q": "A child presents with chorea only, and serology for antecedent streptococcal infection is negative. Which antibody is most likely to be positive?",
+  "options": [
+   "Antistreptokinase",
+   "ASO",
+   "Anti-DNase B",
+   "Anti-hyaluronidase"
+  ],
+  "answer": 2,
+  "why_ar": "الـ anti-DNase B هو الأطول بقاءً، فبيبقى إيجابي في حالات الـ chorea اللي بتيجي متأخرة.",
+  "why_en": "Anti-DNase B is the longest lasting antibody, so it is the one most likely positive in chorea.",
+  "page": 5
+ },
+ {
+  "id": "med-rheumatic-fever-017",
+  "difficulty": "hard",
+  "q": "Why can rheumatic fever be diagnosed in some patients without strictly fulfilling the Jones criteria?",
+  "options": [
+   "The criteria apply only to adults",
+   "The latent period after infection may leave no documented evidence of the streptococcal infection",
+   "The ESR is always normal in rheumatic fever",
+   "Echocardiography replaces all clinical criteria"
+  ],
+  "answer": 1,
+  "why_ar": "الفترة الكامنة الطويلة بين العدوى وظهور الأعراض بتخلي توثيق العدوى صعب، زي في الـ chorea أو الـ indolent carditis.",
+  "why_en": "The prolonged latent period between infection and presentation may make documentation of antecedent streptococcal infection difficult.",
+  "page": 5
+ },
+ {
+  "id": "med-rheumatic-fever-018",
+  "difficulty": "medium",
+  "q": "Which investigation documents recent group A streptococcal infection?",
+  "options": [
+   "Streptococcal antibody tests such as ASO",
+   "Serum complement C3",
+   "Blood culture for streptococci",
+   "Troponin level"
+  ],
+  "answer": 0,
+  "why_ar": "توثيق العدوى بيتم باختبارات الأجسام المضادة زي ASO و anti-DNase B، مش بالـ blood culture.",
+  "why_en": "Recent infection is documented with streptococcal antibody tests such as ASO, antistreptokinase, antihyaluronidase and anti-DNase B.",
+  "page": 6
+ },
+ {
+  "id": "med-rheumatic-fever-019",
+  "difficulty": "hard",
+  "q": "When do streptococcal antibodies peak after the acute infection?",
+  "options": [
+   "After 6 months",
+   "Only after 1 year",
+   "Within 12 hours",
+   "About 2 to 3 weeks"
+  ],
+  "answer": 3,
+  "why_ar": "الأجسام المضادة بتوصل لأعلى مستوى بعد حوالي 2-3 أسابيع من العدوى الحادة.",
+  "why_en": "Antibodies peak about 2 to 3 weeks after the acute infection.",
+  "page": 6
+ },
+ {
+  "id": "med-rheumatic-fever-020",
+  "difficulty": "hard",
+  "q": "About what percentage of patients with acute rheumatic fever mount an ASO response?",
+  "options": [
+   "About 99%",
+   "About 50%",
+   "About 30%",
+   "About 83%"
+  ],
+  "answer": 3,
+  "why_ar": "حوالي 83% بس من مرضى ARF بيعملوا ASO response، عشان كده ممكن نحتاج anti-DNase B.",
+  "why_en": "Only about 83% of patients with rheumatic fever mount an ASO response.",
+  "page": 6
+ },
+ {
+  "id": "med-rheumatic-fever-021",
+  "difficulty": "medium",
+  "q": "Primary prevention of rheumatic fever must be started within what period of the streptococcal infection?",
+  "options": [
+   "9 days",
+   "6 weeks",
+   "3 months",
+   "24 hours"
+  ],
+  "answer": 0,
+  "why_ar": "الـ primary prevention لازم تبدأ في خلال 9 أيام من عدوى الـ group A streptococcus.",
+  "why_en": "Primary prevention is given within 9 days of group A streptococcal infection.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-022",
+  "difficulty": "medium",
+  "q": "What is the dose of benzathine benzylpenicillin for primary prevention in an adult?",
+  "options": [
+   "1.2 million units as a single IM injection",
+   "600,000 units orally for 10 days",
+   "2 g intravenously once",
+   "250 mg twice daily for 10 days"
+  ],
+  "answer": 0,
+  "why_ar": "الـ benzathine benzylpenicillin بيتاخد جرعة واحدة IM 1.2 مليون وحدة، ونص الجرعة لو الوزن أقل من 30 كجم.",
+  "why_en": "It is given as a single IM injection of 1.2 million units, halved for patients under 30 kg.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-023",
+  "difficulty": "medium",
+  "q": "A patient cannot have an injection. Which oral regimen does the book give for primary prevention?",
+  "options": [
+   "Amoxicillin 500 mg once only",
+   "Erythromycin 250 mg twice daily for 3 days",
+   "Phenoxymethylpenicillin (penicillin VK) 250-500 mg twice daily for 10 days",
+   "Sulfadiazine 1 g daily for 6 weeks"
+  ],
+  "answer": 2,
+  "why_ar": "البديل الفموي هو penicillin VK بجرعة 250-500 مجم مرتين يومياً لمدة 10 أيام.",
+  "why_en": "The oral option listed is phenoxymethylpenicillin (penicillin VK) 250-500 mg twice daily for 10 days.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-024",
+  "difficulty": "hard",
+  "q": "What salicylate dose does the book give for the anti-inflammatory treatment of acute rheumatic fever?",
+  "options": [
+   "10-20 mg/kg/day for 6 weeks",
+   "300 mg once daily",
+   "80-100 mg/kg/day in 4 divided doses for 2 weeks, then 60-70 mg/kg/day",
+   "1-2 mg/kg/day in divided doses"
+  ],
+  "answer": 2,
+  "why_ar": "الساليسيلات بتبدأ 80-100 مجم/كجم/يوم على 4 جرعات لمدة أسبوعين، وبعدها 60-70 مجم/كجم/يوم لـ 2-4 أسابيع.",
+  "why_en": "Salicylates are given at 80-100 mg/kg/day in 4 divided doses for 2 weeks, then reduced to 60-70 mg/kg/day.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-025",
+  "difficulty": "medium",
+  "q": "How quickly does the fever and joint pain of acute rheumatic fever respond to salicylates?",
+  "options": [
+   "It does not respond at all",
+   "After 6 weeks",
+   "After 2 weeks",
+   "Within 1 to 2 days"
+  ],
+  "answer": 3,
+  "why_ar": "الاستجابة للساليسيلات سريعة، في خلال 1-2 يوم.",
+  "why_en": "The response to salicylates is rapid, within 1-2 days.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-026",
+  "difficulty": "hard",
+  "q": "When are corticosteroids used in the treatment of acute rheumatic fever?",
+  "options": [
+   "For every patient with arthritis",
+   "For acute rheumatic carditis, at 1-2 mg/kg/day for 2 weeks then tapered quickly",
+   "For patients who cannot take penicillin",
+   "For chorea alone"
+  ],
+  "answer": 1,
+  "why_ar": "الكورتيزون لـ acute rheumatic carditis بجرعة 1-2 مجم/كجم/يوم لمدة أسبوعين مع تقليل سريع، وميثيل بريدنيزولون IV لو الحالة مهددة للحياة.",
+  "why_en": "Corticosteroids are for acute rheumatic carditis at 1-2 mg/kg/day for 2 weeks, tapered quickly; IV methylprednisolone is used in life-threatening carditis.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-027",
+  "difficulty": "hard",
+  "q": "Which drugs does the book mention as beneficial for Sydenham chorea?",
+  "options": [
+   "Penicillin and sulfadiazine",
+   "Aspirin and codeine",
+   "Haloperidol and IV immunoglobulin",
+   "Digoxin and furosemide"
+  ],
+  "answer": 2,
+  "why_ar": "الـ chorea بيتحسن مع haloperidol والـ IVIG.",
+  "why_en": "Haloperidol and IVIG appear to be beneficial for chorea.",
+  "page": 7
+ },
+ {
+  "id": "med-rheumatic-fever-028",
+  "difficulty": "easy",
+  "q": "Which regimen is used for secondary prevention of rheumatic fever?",
+  "options": [
+   "Benzathine benzylpenicillin once only",
+   "Penicillin V for 10 days only",
+   "Benzathine benzylpenicillin IM every 3-4 weeks",
+   "No prophylaxis is needed after the first attack"
+  ],
+  "answer": 2,
+  "why_ar": "الوقاية الثانوية لمنع rheumatic heart disease: بنزاثين بنزيل بنسلين IM كل 3-4 أسابيع.",
+  "why_en": "Secondary prevention uses benzathine benzylpenicillin as a single IM injection every 3-4 weeks.",
+  "page": 8
+ },
+ {
+  "id": "med-rheumatic-fever-029",
+  "difficulty": "hard",
+  "q": "How long is secondary prophylaxis continued for a patient with mild mitral regurgitation after rheumatic fever?",
+  "options": [
+   "6 months after the attack",
+   "5 years after the last attack or until 18 years of age",
+   "10 years after the last attack or until 25 years of age, whichever is longer",
+   "Life-long in every case"
+  ],
+  "answer": 2,
+  "why_ar": "مريض عنده carditis خفيف (mitral regurgitation خفيف أو healed carditis): 10 سنين بعد آخر هجمة أو لحد 25 سنة، الأطول.",
+  "why_en": "With carditis (mild mitral regurgitation or healed carditis) prophylaxis continues 10 years after the last attack or until 25 years, whichever is longer.",
+  "page": 8
+ },
+ {
+  "id": "med-rheumatic-fever-030",
+  "difficulty": "hard",
+  "q": "How long is secondary prophylaxis continued for a patient who had rheumatic fever without proven carditis?",
+  "options": [
+   "Until the ESR returns to normal",
+   "5 years after the last attack or until 18 years of age, whichever is longer",
+   "Life-long",
+   "10 years after the last attack or until 25 years of age"
+  ],
+  "answer": 1,
+  "why_ar": "من غير carditis: 5 سنين بعد آخر هجمة أو لحد 18 سنة، الأطول بينهم.",
+  "why_en": "Without proven carditis it continues for 5 years after the last attack or until 18 years of age, whichever is longer.",
+  "page": 8
+ },
+ {
+  "id": "med-rheumatic-fever-031",
+  "difficulty": "medium",
+  "q": "Which patients need life-long secondary prophylaxis?",
+  "options": [
+   "All patients older than 25 years",
+   "Those with a raised ASO titre",
+   "Those who had arthralgia only",
+   "Those with more severe valvular disease or after valve surgery"
+  ],
+  "answer": 3,
+  "why_ar": "الوقاية مدى الحياة للحالات الأشد في الصمامات أو بعد جراحة الصمام.",
+  "why_en": "Life-long prophylaxis is for more severe valvular disease and after valve surgery.",
+  "page": 8
  }
 ];
