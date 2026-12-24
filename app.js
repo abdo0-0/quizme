@@ -1470,7 +1470,7 @@
       '<div class="reveal__head">' + VITALS + '<span>Explanation</span></div>' +
       '<p class="reveal__en">' + rich(q.why_en) + '</p>' +
       '<p class="reveal__ar" dir="rtl" lang="ar">' + rich(q.why_ar) + '</p>' +
-      '<p class="reveal__page">Book p. ' + esc(q.page) + '</p>' +
+      '<p class="reveal__page">' + (typeof q.page === 'number' ? 'Book p. ' : '') + esc(q.page) + '</p>' +
       '</div>';
   }
 

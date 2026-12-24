@@ -366,6 +366,36 @@ window.QBANK_INDEX = {
           "count": 200
         }
       ]
+    },
+    {
+      "id": "communication",
+      "name_ar": "التواصل",
+      "name_en": "Communication skills",
+      "available": true,
+      "lectures": [
+        {
+          "id": "communication-bank",
+          "name_ar": "بنك شامل · المحاضرات المقررة",
+          "name_en": "Comprehensive bank",
+          "pages": "3-108",
+          "count": 141
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "name_ar": "الإنجليزي",
+      "name_en": "English",
+      "available": true,
+      "lectures": [
+        {
+          "id": "english-bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank",
+          "pages": "46-127",
+          "count": 296
+        }
+      ]
     }
   ]
 };
