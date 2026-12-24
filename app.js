@@ -1472,8 +1472,19 @@
       '<div class="adm__photo" id="photoTools" hidden></div>' +
       '</div>';
 
+    // the last thing on the page, and the only action that cannot be undone.
+    // never on your own account: the server refuses it, and offering it would be a lie
+    var meNow = currentUser();
+    var isMe = !!(meNow && student.user_id && meNow.id === student.user_id);
+    var danger = isMe ? '' : '<section class="adm__danger" id="kickZone" hidden>' +
+      '<h2 class="adm__dangertitle">Remove this student</h2>' +
+      '<p class="adm__dangertext">Deleting the account also deletes their progress and their photo, ' +
+      'and it cannot be undone. Their email can sign up again afterwards, as a new account with nothing in it.</p>' +
+      '<button type="button" class="adm__kick" id="kickBtn">Remove ' + esc(student.name || 'this student') + '</button>' +
+      '</section>';
+
     if (!detail.length) {
-      return html + '<p class="empty">No answers stored for this student yet.</p>';
+      return html + '<p class="empty">No answers stored for this student yet.</p>' + danger;
     }
 
     var rows = detail.map(function (d) {
@@ -1500,16 +1511,7 @@
 
     // the last thing on the page, and the only action that cannot be undone.
     // never on your own account: the server refuses it, and offering it would be a lie
-    var meNow = currentUser();
-    var isMe = !!(meNow && student.user_id && meNow.id === student.user_id);
-    if (!isMe) html += '<section class="adm__danger" id="kickZone" hidden>' +
-      '<h2 class="adm__dangertitle">Remove this student</h2>' +
-      '<p class="adm__dangertext">Deleting the account also deletes their progress and their photo, ' +
-      'and it cannot be undone. Their email can sign up again afterwards, as a new account with nothing in it.</p>' +
-      '<button type="button" class="adm__kick" id="kickBtn">Remove ' + esc(student.name || 'this student') + '</button>' +
-      '</section>';
-
-    return html;
+    return html + danger;
   }
 
   /* questions of this lecture that are stored as answered wrong, in book order */
