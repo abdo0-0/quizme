@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Quizme · Nursing question bank</title>
+<meta name="description" content="A nursing question bank for second year: multiple choice questions on every lecture, with the right answer and a short explanation.">
+<meta name="theme-color" content="#f6f7f5">
+
+<script>
+/* Theme is set before first paint so the page never flashes the wrong mode.
+   No stored choice -> follow the device setting. */
+(function () {
+  try {
+    var saved = localStorage.getItem('quizme.theme');
+    var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.dataset.theme = (saved === 'light' || saved === 'dark') ? saved : (dark ? 'dark' : 'light');
+  } catch (e) { /* storage blocked: system preference already applies */ }
+})();
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <div class="shell topbar__inner">
+
+    <!-- BRAND: the site name lives here, in one place. Change this word to rename the site. -->
+    <a class="brand" id="brandLink" href="#/">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 12h3.2l2-4.6 3.1 9.2 2.4-6 1.6 3.4H21"/>
+        </svg>
+      </span>
+      <span class="brand__name">Quizme</span>
+    </a>
+
+    <!-- OWNER IDENTITY: shown in the top bar once someone is signed in.
+         Change the name and the number here (and the wa.me link) in one place. -->
+    <a class="id" id="userChip" href="https://wa.me/201068321397" target="_blank" rel="noopener"
+       aria-label="Message Abdelrahman on WhatsApp" hidden>
+      <span class="id__avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35Z"/>
+          <path d="M12.05 1.9A10.02 10.02 0 0 0 3.5 17.03L1.9 22.1l5.2-1.52A10.02 10.02 0 1 0 12.05 1.9Zm0 1.8a8.22 8.22 0 1 1-4.2 15.27l-.33-.19-3.03.88.9-2.94-.2-.33A8.22 8.22 0 0 1 12.05 3.7Z"/>
+        </svg>
+      </span>
+      <span class="id__text">
+        <span class="id__name">Abdelrahman Mohammed</span>
+        <span class="id__phone" dir="ltr">+20 10 6832 1397</span>
+      </span>
+    </a>
+
+    <button class="theme" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
+      <span class="theme__knob" aria-hidden="true"></span>
+      <span class="theme__icon theme__icon--sun" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.1"/>
+          <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/>
+        </svg>
+      </span>
+      <span class="theme__icon theme__icon--moon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4Z"/>
+        </svg>
+      </span>
+    </button>
+
+  </div>
+</header>
+
+<!-- ---------- signed out: the front page ---------- -->
+
+<main id="landing">
+
+  <section class="hero">
+    <div class="shell hero__grid">
+
+      <div class="hero__copy">
+        <p class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Second year · Nursing
+        </p>
+
+        <h1 class="hero__title">
+          The nursing question bank
+          <span class="hero__title-accent">in one place.</span>
+        </h1>
+
+        <p class="hero__lede">
+          Multiple choice questions on every lecture, with the right answer and a short explanation for each one.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#signup" id="ctaStart">
+            Start now
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 6l6 6-6 6"/>
+            </svg>
+          </a>
+          <button class="btn btn--quiet" type="button" id="ctaSignin">
+            Already have an account? Sign in
+          </button>
+        </div>
+
+        <ul class="hero__meta">
+          <li>Works on your phone</li>
+          <li>Nothing to download</li>
+          <li>Your data stays on your device</li>
+        </ul>
+      </div>
+
+      <div class="hero__panel" id="signup">
+
+        <section class="card" aria-labelledby="cardTitle" aria-live="polite">
+
+          <div class="card__head" id="formView">
+            <h2 class="card__title" id="cardTitle">Sign up</h2>
+            <p class="card__hint" id="cardHint">Name, email and a password.</p>
+          </div>
+
+          <form class="form" id="signupForm" novalidate autocomplete="on">
+            <div class="field" id="nameField">
+              <label class="field__label" for="name">Name</label>
+              <input class="field__input" id="name" name="name" type="text"
+                     autocomplete="name" aria-describedby="nameError" maxlength="60">
+              <p class="field__error" id="nameError" role="alert" hidden></p>
+            </div>
+
+            <div class="field" id="emailField">
+              <label class="field__label" for="email">Email</label>
+              <input class="field__input" id="email" name="email" type="email"
+                     autocomplete="email" inputmode="email" spellcheck="false"
+                     dir="ltr" aria-describedby="emailError" maxlength="120">
+              <p class="field__error" id="emailError" role="alert" hidden></p>
+            </div>
+
+            <div class="field" id="passwordField">
+              <label class="field__label" for="password">Password</label>
+              <input class="field__input" id="password" name="password" type="password"
+                     autocomplete="current-password" dir="ltr"
+                     aria-describedby="passwordHelp passwordError" maxlength="72">
+              <p class="field__help" id="passwordHelp">At least 6 characters.</p>
+              <p class="field__error" id="passwordError" role="alert" hidden></p>
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit" id="submitBtn">Create account</button>
+
+            <p class="card__switch" id="modeSwitch" hidden>
+              <button class="linkbtn" type="button" id="modeToggle">Back to sign up</button>
+            </p>
+
+            <p class="card__fine" id="cardFine">
+              Your progress is saved to your account, so it follows you to any device you sign in on.
+            </p>
+          </form>
+
+        </section>
+
+        <p class="panel__note" id="panelNote" role="status"></p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sample" aria-labelledby="sampleTitle">
+    <div class="shell sample__grid">
+
+      <div class="sample__copy">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Question preview</p>
+        <h2 class="section__title" id="sampleTitle">One question at a time, then you know why.</h2>
+        <p class="section__lede">
+          Not just a score. Every question shows the right answer and the reason, so it stays with you.
+        </p>
+
+        <ul class="features">
+          <li class="feature">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 5.5A2 2 0 0 1 6 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>
+                <path d="M8.5 8.5h8M8.5 12h8M8.5 15.5h4.5"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="feature__title">Questions for every lecture</h3>
+              <p class="feature__text">Split by lecture and topic, so you know exactly what you are missing.</p>
+            </div>
+          </li>
+          <li class="feature">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20.5a8.5 8.5 0 1 0-8.5-8.5"/>
+                <path d="M12 8v4.4l2.8 1.7"/>
+                <path d="M3.2 12.4 1.6 9.9M3.4 12.1l2.9-.6"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="feature__title">Less time reviewing</h3>
+              <p class="feature__text">Go back to just the questions you got wrong before the exam.</p>
+            </div>
+          </li>
+          <li class="feature">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3.2l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.4l5.9-.8z"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="feature__title">Every answer explains itself</h3>
+              <p class="feature__text">A short explanation in English, with the Arabic line under it.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <article class="qcard" aria-label="Sample question">
+        <div class="qcard__top">
+          <span class="qcard__chip">Adult Nursing</span>
+          <span class="qcard__count">Question 7 of 50</span>
+        </div>
+
+        <h3 class="qcard__question">
+          What is the correct definition of a hernia?
+        </h3>
+
+        <ul class="options">
+          <li class="option is-correct">
+            <span class="option__key">A</span>
+            <span class="option__text">An abnormal protrusion of an organ or tissue through an opening or a weak area</span>
+            <span class="option__check" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-9"/></svg>
+            </span>
+          </li>
+          <li class="option">
+            <span class="option__key">B</span>
+            <span class="option__text">Acute inflammation of the abdominal wall that needs <span class="term">antibiotics</span> and surgery</span>
+          </li>
+          <li class="option">
+            <span class="option__key">C</span>
+            <span class="option__text">Complete obstruction of the small bowel caused by old adhesions</span>
+          </li>
+          <li class="option">
+            <span class="option__key">D</span>
+            <span class="option__text">Reflux of stomach contents into the esophagus</span>
+          </li>
+        </ul>
+
+        <div class="qcard__foot">
+          <p class="qcard__why">
+            <span class="qcard__why-label">Why?</span>
+            A hernia is an abnormal protrusion of an organ or tissue through an opening or a weak area in muscle or connective tissue.
+          </p>
+          <div class="progress" role="img" aria-label="Progress: 7 of 50">
+            <span class="progress__bar" style="inline-size: 18%"></span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ---------- signed in: the app ---------- -->
+
+<main id="app" hidden>
+  <div class="view" id="view"></div>
+</main>
+
+<footer class="foot">
+  <div class="shell foot__inner">
+    <p class="foot__text">
+      Your data is saved in this browser only. If you clear your browser data, the account goes with it and you sign up again.
+    </p>
+    <p class="foot__sign">2026</p>
+  </div>
+</footer>
+
+<!-- question data: one file per lecture, plain script tags -->
+<script src="data/index.js"></script>
+<!-- lecture banks: one file per lecture, in book order.
+     to add a lecture, drop data/<lecture-slug>.js next to the others and add one
+     line below. the lecture id must match the id in data/index.js. a lecture
+     with no file simply shows "Questions are still being added" and nothing breaks. -->
+<script src="data/adult-preoperative.js"></script>
+<script src="data/adult-cholecystitis.js"></script>
+<script src="data/adult-appendicitis.js"></script>
+<script src="data/adult-abscess-gangrene.js"></script>
+<script src="data/adult-hernia.js"></script>
+<script src="data/adult-pneumonia.js"></script>
+<script src="data/adult-copd.js"></script>
+<script src="data/adult-hypertension.js"></script>
+<script src="data/adult-heart-failure.js"></script>
+<script src="data/adult-dvt.js"></script>
+<script src="data/adult-anemia.js"></script>
+<script src="data/adult-diabetes.js"></script>
+<script src="data/adult-thyroid.js"></script>
+<script src="data/adult-hepatitis.js"></script>
+<script src="data/adult-cirrhosis.js"></script>
+<script src="data/adult-peptic-ulcer.js"></script>
+<script src="data/adult-oncology.js"></script>
+
+<!-- supabase-js v2, pinned. the only external dependency on the page. -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
