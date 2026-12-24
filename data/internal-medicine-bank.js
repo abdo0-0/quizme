@@ -16,6 +16,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 27
  },
  {
+  "id": "med-hemostatic-disorders-003",
+  "difficulty": "hard",
+  "q": "Henoch-Schönlein purpura is described as:",
+  "options": [
+   "A platelet production defect",
+   "A factor VIII deficiency",
+   "An IgG mediated vasculitis of large arteries in adults",
+   "An IgA mediated vasculitis of small vessels affecting skin, gut, kidneys and joints, most common in childhood"
+  ],
+  "answer": 3,
+  "why_ar": "الـ HSP التهاب أوعية صغيرة بوساطة IgA، بيصيب الجلد والأمعاء والكلى والمفاصل، وهو أشهر التهاب أوعية في الأطفال.",
+  "why_en": "HSP is an IgA mediated small vessel vasculitis affecting skin, gut, kidneys and joints, and is the most common vasculitis of childhood.",
+  "page": 150
+ },
+ {
   "id": "med-rheumatic-fever-013",
   "difficulty": "medium",
   "q": "A patient has both polyarthritis and arthralgia. How does the book say arthralgia should be counted?",
@@ -74,6 +89,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الالتهاب الخاطف بيحصل أكتر في العدوى المزدوجة B و D (2-20%) وفي الحوامل المصابات بفيروس E.",
   "why_en": "Fulminant hepatitis occurs more frequently with hepatitis B and D co-infection and in pregnant women with hepatitis E.",
   "page": 103
+ },
+ {
+  "id": "med-blood-transfusion-001",
+  "difficulty": "easy",
+  "q": "What is the minimum weight for a blood donor?",
+  "options": [
+   "Above 40 kg",
+   "Above 60 kg",
+   "Above 50 kg",
+   "Above 70 kg"
+  ],
+  "answer": 2,
+  "why_ar": "شروط المتبرع: السن من 17 لـ 70، والوزن أكثر من 50 كجم، والهيموجلوبين أكثر من 13 للرجال و12 للستات.",
+  "why_en": "Donors must weigh above 50 kg, be aged 17-70 and have a haemoglobin above 13 g/dL for men and 12 for women.",
+  "page": 142
  },
  {
   "id": "med-rheumatic-fever-027",
@@ -256,6 +286,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 37
  },
  {
+  "id": "med-blood-transfusion-020",
+  "difficulty": "easy",
+  "q": "At what platelet count does post-transfusion purpura become clinically important, and at what count is occult bleeding a danger?",
+  "options": [
+   "At 150 x 10^9/L, with danger at 100",
+   "At 10 x 10^9/L, with danger at 5",
+   "At 300 x 10^9/L, with danger at 200",
+   "At 50 x 10^9/L, with danger of hidden bleeding at 20 x 10^9/L"
+  ],
+  "answer": 3,
+  "why_ar": "في الـ post-transfusion purpura: الإدارة بتبقى مهمة عند 50 × 10^9/لتر، وخطر النزيف الخفي عند 20.",
+  "why_en": "Management becomes important at a platelet count of 50 x 10^9/L, with danger of occult bleeding at 20.",
+  "page": 147
+ },
+ {
   "id": "med-infective-endocarditis-017",
   "difficulty": "medium",
   "q": "Blood cultures grow Streptococcus bovis in a patient with endocarditis. What is the most appropriate next step?",
@@ -299,6 +344,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ GLP-1 analogues: غثيان وقيء وإسهال وصداع ودوخة، مع حذر في التهاب البنكرياس.",
   "why_en": "GLP-1 analogues cause nausea, vomiting, diarrhoea, headache and dizziness, with caution in pancreatitis.",
   "page": 88
+ },
+ {
+  "id": "med-blood-transfusion-017",
+  "difficulty": "hard",
+  "q": "Which deficiency is a rare cause of severe anaphylaxis to blood products?",
+  "options": [
+   "IgG deficiency",
+   "IgA deficiency in the recipient",
+   "Iron deficiency",
+   "Complement deficiency"
+  ],
+  "answer": 1,
+  "why_ar": "نقص IgA عند المريض سبب نادر لصدمة تحسسية شديدة، لأن أغلب مشتقات الدم فيها آثار IgA.",
+  "why_en": "IgA deficiency in the recipient is a rare cause of very severe anaphylaxis to blood products.",
+  "page": 147
  },
  {
   "id": "med-chronic-kidney-disease-001",
@@ -389,6 +449,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في الكبار أقل من 5% بيتحول لمزمن، لكن في الرضع والأطفال العدوى غالباً بتتحول لمزمن. أما فيروس C فأغلب حالاته بتتحول لمزمن.",
   "why_en": "In adults less than 5% become chronic, while infection in infants and children often does.",
   "page": 98
+ },
+ {
+  "id": "med-blood-transfusion-021",
+  "difficulty": "hard",
+  "q": "How is post-transfusion purpura treated?",
+  "options": [
+   "High-dose corticosteroids, high-dose intravenous immunoglobulin and plasma exchange",
+   "Antibiotics",
+   "Fresh frozen plasma",
+   "Platelet transfusion alone"
+  ],
+  "answer": 0,
+  "why_ar": "العلاج: كورتيزون بجرعة عالية، وأجسام مناعية وريدية 2 جم/كجم أو 0.4 جم/كجم لمدة 5 أيام، وتبادل بلازما، مع متابعة الصفائح.",
+  "why_en": "Treatment is high-dose corticosteroids, high-dose IV immunoglobulin and plasma exchange.",
+  "page": 147
  },
  {
   "id": "med-asthma-001",
@@ -496,6 +571,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 51
  },
  {
+  "id": "med-diarrhea-008",
+  "difficulty": "easy",
+  "q": "Which symptoms accompanying diarrhoea suggest a more serious illness?",
+  "options": [
+   "One episode of cramping",
+   "Mild bloating",
+   "Blood or pus in the stool, persistent vomiting and dehydration",
+   "Increased appetite"
+  ],
+  "answer": 2,
+  "why_ar": "وجود دم أو صديد في البراز، أو قيء مستمر، أو جفاف، معناه إن الحالة أخطر ومحتاجة تقييم.",
+  "why_en": "Blood or pus in the stool, persistent vomiting and dehydration suggest a more serious illness.",
+  "page": 131
+ },
+ {
   "id": "med-urinalysis-proteinuria-020",
   "difficulty": "hard",
   "q": "An osmole excretion rate above 1000 mOsm per day indicates:",
@@ -571,6 +661,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 67
  },
  {
+  "id": "med-hemostatic-disorders-024",
+  "difficulty": "hard",
+  "q": "When is heparin used in disseminated intravascular coagulation, and when are antifibrinolytics contraindicated?",
+  "options": [
+   "Heparin for all cases, and antifibrinolytics for all cases",
+   "Heparin when DIC presents with thrombosis or acrocyanosis, and antifibrinolytics are contraindicated except in life-threatening bleeding that fails component therapy",
+   "Heparin never, and antifibrinolytics always",
+   "Heparin only in children"
+  ],
+  "answer": 1,
+  "why_ar": "الهيبارين لما الـ DIC يبان بشكل تجلط أو زُرقة أطراف، ومضادات التحلل ممنوعة إلا في نزيف مهدد للحياة فشل معاه نقل المكونات.",
+  "why_en": "Heparin is used when DIC manifests with thrombosis or acrocyanosis, and antifibrinolytics are contraindicated except in life-threatening bleeding failing component therapy.",
+  "page": 153
+ },
+ {
   "id": "med-pneumonia-018",
   "difficulty": "medium",
   "q": "What oxygen target does the book give in pneumonia?",
@@ -629,6 +734,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الالتهاب الكبدي حاد لو اتحل في خلال 6 شهور، ومزمن لو زاد عن كده.",
   "why_en": "Hepatitis is acute if it resolves within six months and chronic if it lasts longer.",
   "page": 97
+ },
+ {
+  "id": "med-anemia-013",
+  "difficulty": "easy",
+  "q": "Which finding is described in iron deficiency anemia?",
+  "options": [
+   "Bone deformities of the skull",
+   "A smooth red glazed tongue",
+   "Abnormal fissuring of the angles of the lips, known as angular stomatitis",
+   "Kayser-Fleischer rings"
+  ],
+  "answer": 2,
+  "why_ar": "نقص الحديد ممكن يعمل تشقق في زوايا الشفايف (angular stomatitis)، واللسان الأحمر الأملس من علامات نقص B12.",
+  "why_en": "Iron deficiency can cause angular stomatitis, while a smooth red glazed tongue belongs to B12 deficiency.",
+  "page": 139
  },
  {
   "id": "med-ischemic-heart-disease-002",
@@ -736,6 +856,66 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 67
  },
  {
+  "id": "med-blood-transfusion-018",
+  "difficulty": "hard",
+  "q": "How is transfusion-related acute lung injury (TRALI) described?",
+  "options": [
+   "An allergic wheeze that resolves with antihistamine",
+   "Rapid pulmonary failure within 1 to 4 hours with diffuse chest x-ray opacity, caused by donor plasma antibodies against the patient's leucocytes",
+   "A pneumothorax from a central line",
+   "Pulmonary oedema from fluid overload after 24 hours"
+  ],
+  "answer": 1,
+  "why_ar": "الـ TRALI: فشل رئوي سريع في 1-4 ساعات مع تعتيم منتشر بالأشعة، سببه أجسام مضادة في بلازما المتبرع ضد كريات المريض البيضاء، ومفيش علاج نوعي.",
+  "why_en": "TRALI is rapid pulmonary failure within 1-4 hours with diffuse opacity, from donor plasma antibodies against the patient's leucocytes, with no specific therapy.",
+  "page": 147
+ },
+ {
+  "id": "med-diarrhea-016",
+  "difficulty": "hard",
+  "q": "Which foods does the book suggest during diarrhoea?",
+  "options": [
+   "A diet of solid food only",
+   "High potassium foods such as diluted fruit juice, potatoes without skin and bananas, and high sodium foods such as broths and soups",
+   "Creamy and fried foods",
+   "High dairy foods and sugary drinks"
+  ],
+  "answer": 1,
+  "why_ar": "بنشجع الأكل الغني بالبوتاسيوم زي العصير المخفف والبطاطس من غير قشر والموز، والغني بالصوديوم زي الشوربة والمرقة، ونقلل الكريمي والمقلي والألبان والسكريات.",
+  "why_en": "The diet favours high potassium foods such as diluted juice, potatoes without skin and bananas, and high sodium foods such as broths and soups.",
+  "page": 132
+ },
+ {
+  "id": "med-anemia-016",
+  "difficulty": "hard",
+  "q": "Pernicious anemia is caused by:",
+  "options": [
+   "Iron malabsorption",
+   "Dietary lack of folate",
+   "A lack of intrinsic factor needed to absorb vitamin B12",
+   "Chronic blood loss"
+  ],
+  "answer": 2,
+  "why_ar": "الأنيميا الخبيثة سببها نقص العامل الداخلي، إما بأجسام مضادة لخلايا الجدار المعدي أو للعامل نفسه.",
+  "why_en": "Pernicious anemia results from a lack of intrinsic factor, from autoimmunity against parietal cells or against intrinsic factor itself.",
+  "page": 139
+ },
+ {
+  "id": "med-blood-transfusion-002",
+  "difficulty": "medium",
+  "q": "What is the maximum age for a first blood donation?",
+  "options": [
+   "45 years",
+   "50 years",
+   "70 years",
+   "60 years"
+  ],
+  "answer": 3,
+  "why_ar": "السن من 17 لـ 70، لكن أول تبرع يكون بحد أقصى 60 سنة.",
+  "why_en": "Donors are aged 17-70, with a maximum of 60 years at the first donation.",
+  "page": 142
+ },
+ {
   "id": "med-rheumatic-fever-019",
   "difficulty": "hard",
   "q": "When do streptococcal antibodies peak after the acute infection?",
@@ -749,6 +929,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الأجسام المضادة بتوصل لأعلى مستوى بعد حوالي 2-3 أسابيع من العدوى الحادة.",
   "why_en": "Antibodies peak about 2 to 3 weeks after the acute infection.",
   "page": 6
+ },
+ {
+  "id": "med-diarrhea-006",
+  "difficulty": "medium",
+  "q": "Which cause of chronic diarrhoea is described as malabsorptive, with coeliac disease as an example?",
+  "options": [
+   "Increased gut motility",
+   "Impaired digestive function",
+   "Bacterial toxin production",
+   "Impaired nutrient absorption"
+  ],
+  "answer": 3,
+  "why_ar": "الإسهال الـ malabsorptive سببه ضعف امتصاص العناصر، والـ maldigestive سببه ضعف الهضم، والكبدي مثال للـ malabsorptive.",
+  "why_en": "Malabsorptive diarrhoea comes from impaired nutrient absorption, with coeliac disease as the example given.",
+  "page": 130
  },
  {
   "id": "med-pneumonia-010",
@@ -779,6 +974,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "خراج المخ: مضاد حيوي وريدياً بجرعة عالية + تصريف جراحي، لمدة 6-8 أسابيع، وكل المرضى بياخدوا مضاد تشنجات.",
   "why_en": "Treatment is high-dose parenteral antibiotics with neurosurgical drainage for 6-8 weeks, and all patients receive anticonvulsants.",
   "page": 70
+ },
+ {
+  "id": "med-hemostatic-disorders-020",
+  "difficulty": "medium",
+  "q": "What are the two functions of von Willebrand factor?",
+  "options": [
+   "It carries factor VIII and tethers platelets to exposed collagen",
+   "It activates thrombin and fibrinogen",
+   "It binds vitamin K and calcium",
+   "It inhibits plasmin and antithrombin"
+  ],
+  "answer": 0,
+  "why_ar": "عامل فون ويلبراند بيعمل حاجتين: ناقل لعامل VIII، ورابط بيوصل الصفائح بالكولاجين المكشوف.",
+  "why_en": "Von Willebrand factor carries factor VIII and acts as an adhesive ligand tethering platelets to exposed collagen.",
+  "page": 152
  },
  {
   "id": "med-rheumatology-010",
@@ -991,6 +1201,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 67
  },
  {
+  "id": "med-blood-transfusion-005",
+  "difficulty": "medium",
+  "q": "Which conditions exclude a person from donating blood?",
+  "options": [
+   "A history of appendicectomy",
+   "Known cardiovascular disease including hypertension, significant respiratory disease, epilepsy, insulin-dependent diabetes and chronic renal failure",
+   "A cold in the past month",
+   "Mild iron deficiency corrected by diet"
+  ],
+  "answer": 1,
+  "why_ar": "من موانع التبرع: أمراض القلب والضغط، أمراض الصدر المهمة، الصرع وأمراض الجهاز العصبي، أمراض الجهاز الهضمي بسوء امتصاص، السكري المعتمد على الأنسولين، والفشل الكلوي المزمن.",
+  "why_en": "Exclusions include cardiovascular disease including hypertension, significant respiratory disease, epilepsy and CNS disorders, insulin-dependent diabetes and chronic renal failure.",
+  "page": 142
+ },
+ {
   "id": "med-urinalysis-proteinuria-012",
   "difficulty": "hard",
   "q": "Why can the urine dipstick miss significant protein loss in a patient with myeloma?",
@@ -1096,6 +1321,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 15
  },
  {
+  "id": "med-anemia-001",
+  "difficulty": "easy",
+  "q": "Which four main components make up blood?",
+  "options": [
+   "Plasma, red blood cells, white blood cells and platelets",
+   "Red cells, white cells, platelets and lymph",
+   "Serum, albumin, globulin and fibrinogen",
+   "Plasma, serum, red cells and platelets"
+  ],
+  "answer": 0,
+  "why_ar": "الدم بيتكون من بلازما وكريات حمراء وكريات بيضاء وصفائح.",
+  "why_en": "Blood has four main components: plasma, red cells, white cells and platelets.",
+  "page": 135
+ },
+ {
   "id": "med-typhoid-brucellosis-017",
   "difficulty": "hard",
   "q": "Which regimen does the book give for brucellosis?",
@@ -1156,6 +1396,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 93
  },
  {
+  "id": "med-diarrhea-011",
+  "difficulty": "easy",
+  "q": "What is oral rehydration solution?",
+  "options": [
+   "A saline enema",
+   "A glucose drink with no salt",
+   "Water containing salt and glucose, which the small intestine absorbs to replace lost water and electrolytes",
+   "Plain water with sugar only"
+  ],
+  "answer": 2,
+  "why_ar": "محلول الإرواء الفموي ماء فيه ملح وجلوكوز، والأمعاء الدقيقة بتمتصه لتعويض الماء والأملاح المفقودة.",
+  "why_en": "ORS is water containing salt and glucose, absorbed by the small intestine to replace lost water and electrolytes.",
+  "page": 132
+ },
+ {
   "id": "med-heart-failure-022",
   "difficulty": "hard",
   "q": "When proBNP is cleaved, what is NT-proBNP?",
@@ -1169,6 +1424,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ proBNP بيتقسم لـ NT-proBNP غير نشط بيولوجياً، و BNP النشط.",
   "why_en": "ProBNP is cleaved into the biologically inactive N-terminal proBNP and the biologically active BNP.",
   "page": 21
+ },
+ {
+  "id": "med-hemostatic-disorders-025",
+  "difficulty": "hard",
+  "q": "Which coagulation abnormality is described in liver disease?",
+  "options": [
+   "Isolated factor VIII deficiency",
+   "Increased synthesis of all clotting factors",
+   "A platelet count that is always normal",
+   "Decreased synthesis of clotting factors, impaired vitamin K dependent carboxylation and increased fibrinolytic activity"
+  ],
+  "answer": 3,
+  "why_ar": "في أمراض الكبد: قلة تصنيع عوامل التخثر، خلل في تفعيل فيتامين K، خلل في الفيبرينوجين، DIC، وزيادة التحلل، مع نقص صفائح من تضخم الطحال.",
+  "why_en": "Liver disease decreases clotting factor synthesis, impairs vitamin K dependent carboxylation and increases fibrinolytic activity.",
+  "page": 153
  },
  {
   "id": "med-ischemic-heart-disease-029",
@@ -1274,6 +1544,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "أقوى دواعي الجراحة: heart failure أو انفجار الصمام، الصمامات الصناعية، الخراج، AV block، الفطريات، والتجلطات المتكررة رغم المضاد الحيوي.",
   "why_en": "Strong indications are CHF or a ruptured valve, prosthetic valves, abscess, AV block, fungal endocarditis, and recurrent emboli on antibiotics.",
   "page": 16
+ },
+ {
+  "id": "med-hemostatic-disorders-005",
+  "difficulty": "easy",
+  "q": "Which set of features is characteristic of scurvy?",
+  "options": [
+   "Corkscrew hairs, perifollicular haemorrhage and gingival bleeding",
+   "Joint hypermobility and stretchy skin",
+   "Bleeding into joints after minor trauma",
+   "Petechiae on the legs with abdominal pain"
+  ],
+  "answer": 0,
+  "why_ar": "الاسقربوط: شعر ملولب، نزيف حول بصيلات الشعر، ونزيف اللثة.",
+  "why_en": "Scurvy shows corkscrew hairs, perifollicular haemorrhage and gingival bleeding.",
+  "page": 150
  },
  {
   "id": "med-cirrhosis-portal-hypertension-015",
@@ -1591,6 +1876,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 8
  },
  {
+  "id": "med-anemia-008",
+  "difficulty": "hard",
+  "q": "Which conditions are listed as causes of microangiopathic hemolytic anemia?",
+  "options": [
+   "Hereditary spherocytosis and elliptocytosis",
+   "G6PD deficiency",
+   "Thrombotic thrombocytopenic purpura and disseminated intravascular coagulation",
+   "Warm autoimmune hemolysis"
+  ],
+  "answer": 2,
+  "why_ar": "الأنيميا الانحلالية الميكانيكية بتشمل TTP و DIC، ومعاها العدوى زي الملاريا والصمامات الصناعية.",
+  "why_en": "Microangiopathic hemolytic anemias include thrombotic thrombocytopenic purpura and disseminated intravascular coagulation.",
+  "page": 137
+ },
+ {
   "id": "med-pneumonia-004",
   "difficulty": "medium",
   "q": "How is pneumonia classified according to the area of lung involved?",
@@ -1619,6 +1919,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "أسباب الـ high output: أنيميا، حمل، فرط نشاط الغدة الدرقية، و arteriovenous malformation.",
   "why_en": "The listed causes are anemia, pregnancy, hyperthyroidism and arteriovenous malformation.",
   "page": 17
+ },
+ {
+  "id": "med-anemia-004",
+  "difficulty": "hard",
+  "q": "Hereditary spherocytosis causes hemolysis because:",
+  "options": [
+   "An enzyme of glycolysis is missing",
+   "A membrane defect makes the red cells sequestered and destroyed by the spleen",
+   "Antibodies coat the red cells",
+   "Hemoglobin is replaced by an abnormal globin"
+  ],
+  "answer": 1,
+  "why_ar": "في الـ spherocytosis فيه خلل في غشاء الكرية، فبتحتجز في الطحال وبتتكسر.",
+  "why_en": "Hereditary spherocytosis is a membrane defect that causes the erythrocytes to be sequestered and destroyed by the spleen.",
+  "page": 137
+ },
+ {
+  "id": "med-anemia-011",
+  "difficulty": "medium",
+  "q": "Which anemia is described as the most common type overall?",
+  "options": [
+   "Iron deficiency anemia",
+   "Aplastic anemia",
+   "Sickle cell anemia",
+   "Megaloblastic anemia"
+  ],
+  "answer": 0,
+  "why_ar": "نقص الحديد هو أشهر نوع أنيميا على الإطلاق.",
+  "why_en": "Iron deficiency anemia is the most common type of anemia overall.",
+  "page": 138
  },
  {
   "id": "med-pneumonia-001",
@@ -1846,6 +2176,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 124
  },
  {
+  "id": "med-anemia-024",
+  "difficulty": "hard",
+  "q": "In a patient with coronary artery disease who is not bleeding, at what haemoglobin level is transfusion recommended?",
+  "options": [
+   "Below 7 to 8 g/dL",
+   "At any level if symptomatic",
+   "Below 10 g/dL",
+   "Below 12 g/dL"
+  ],
+  "answer": 0,
+  "why_ar": "في مرضى الشرايين التاجية غير النازفين، الدم بيتعطى لما الهيموجلوبين يقل عن 7-8 جم/دل. أما غيرهم فتحت 6-8.",
+  "why_en": "In coronary artery disease without active bleeding, transfusion is recommended below 7-8 g/dL.",
+  "page": 141
+ },
+ {
   "id": "med-rheumatology-021",
   "difficulty": "easy",
   "q": "Systemic lupus erythematosus is caused by:",
@@ -1874,6 +2219,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "ACEI/ARB في الـ stable angina بتتضاف لو فيه heart failure أو systolic dysfunction أو EF منخفض، والـ ARB لو فيه كحة من الـ ACEI.",
   "why_en": "ACE inhibitors or ARBs are used in stable angina only with congestive failure, systolic dysfunction or a low ejection fraction.",
   "page": 34
+ },
+ {
+  "id": "med-anemia-012",
+  "difficulty": "hard",
+  "q": "Worldwide, what is the most common cause of iron deficiency anemia?",
+  "options": [
+   "Repeated blood donation",
+   "Poor dietary intake alone",
+   "Parasitic infestation such as hookworms, amebiasis, schistosomiasis and whipworms",
+   "Chronic kidney disease"
+  ],
+  "answer": 2,
+  "why_ar": "عالمياً أشهر سبب لنقص الحديد هو الطفيليات: الديدان الخطافية، الأميبا، البلهارسيا، والديدان السوطية.",
+  "why_en": "Worldwide the most common cause is parasitic infestation with hookworms, amebiasis, schistosomiasis and whipworms.",
+  "page": 139
  },
  {
   "id": "med-urinalysis-proteinuria-013",
@@ -1936,6 +2296,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 106
  },
  {
+  "id": "med-hemostatic-disorders-019",
+  "difficulty": "medium",
+  "q": "Haemophilia B is caused by deficiency of:",
+  "options": [
+   "Von Willebrand factor",
+   "Factor IX, and it behaves clinically like haemophilia A",
+   "Factor XI",
+   "Factor VIII"
+  ],
+  "answer": 1,
+  "why_ar": "الهيموفيليا B (مرض الكريسماس) نقص عامل IX، وراثة مرتبطة بـ X، وسلوكها الإكلينيكي زي A.",
+  "why_en": "Haemophilia B is factor IX deficiency, inherited X-linked, and behaves clinically like haemophilia A.",
+  "page": 151
+ },
+ {
+  "id": "med-anemia-019",
+  "difficulty": "medium",
+  "q": "Which drugs are listed as causes of macrocytic anemia?",
+  "options": [
+   "Methotrexate and zidovudine",
+   "Ferrous sulfate and folic acid",
+   "Insulin and metformin",
+   "Penicillin and paracetamol"
+  ],
+  "answer": 0,
+  "why_ar": "من الأدوية اللي بتعمل macrocytosis: الميثوتريكسات والزيدوفودين والمعادن الثقيلة، لأنها بتأثر على تكرار DNA.",
+  "why_en": "Drugs such as methotrexate and zidovudine can inhibit DNA replication and cause macrocytosis.",
+  "page": 139
+ },
+ {
   "id": "med-rheumatic-fever-026",
   "difficulty": "hard",
   "q": "When are corticosteroids used in the treatment of acute rheumatic fever?",
@@ -1949,6 +2339,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الكورتيزون لـ acute rheumatic carditis بجرعة 1-2 مجم/كجم/يوم لمدة أسبوعين مع تقليل سريع، وميثيل بريدنيزولون IV لو الحالة مهددة للحياة.",
   "why_en": "Corticosteroids are for acute rheumatic carditis at 1-2 mg/kg/day for 2 weeks, tapered quickly; IV methylprednisolone is used in life-threatening carditis.",
   "page": 7
+ },
+ {
+  "id": "med-anemia-014",
+  "difficulty": "medium",
+  "q": "Which anemia is the most common cause of macrocytic anemia?",
+  "options": [
+   "Megaloblastic anemia from vitamin B12 or folate deficiency",
+   "Iron deficiency anemia",
+   "Thalassemia",
+   "Aplastic anemia"
+  ],
+  "answer": 0,
+  "why_ar": "الأنيميا الضخمة الكريات الميجالوبلاستيك أشهر سبب للـ macrocytic anemia، وسببها نقص B12 أو الفوليك.",
+  "why_en": "Megaloblastic anemia from vitamin B12 or folate deficiency is the most common cause of macrocytic anemia.",
+  "page": 139
  },
  {
   "id": "med-pneumonia-006",
@@ -2131,6 +2536,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 118
  },
  {
+  "id": "med-blood-transfusion-024",
+  "difficulty": "medium",
+  "q": "How is iron overload from repeated transfusions managed?",
+  "options": [
+   "Regular venesection",
+   "A low protein diet",
+   "Iron binding agents such as desferrioxamine, aiming to keep ferritin below 1000 micrograms per litre",
+   "Diuretics"
+  ],
+  "answer": 2,
+  "why_ar": "الحديد الزائد بيتعالج بعوامل ربط الحديد زي الديسفيروكسامين، والهدف إن الفيريتين يفضل أقل من 1000 ميكروجرام/لتر.",
+  "why_en": "Iron chelation with agents such as desferrioxamine aims to keep serum ferritin below 1000 micrograms per litre.",
+  "page": 148
+ },
+ {
   "id": "med-heart-failure-030",
   "difficulty": "medium",
   "q": "How does the book describe stage D heart failure?",
@@ -2144,6 +2564,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "Stage D: فشل مقاوم محتاج تدخلات متخصصة (inotropes، VAD، زراعة، أو رعاية في نهاية الحياة)، والوفيات في 4 سنين أكثر من 50%.",
   "why_en": "Stage D is refractory failure requiring specialised interventions, with 4-year mortality above 50%.",
   "page": 22
+ },
+ {
+  "id": "med-anemia-005",
+  "difficulty": "hard",
+  "q": "Which enzyme deficiencies cause hemolysis through increased oxidative stress?",
+  "options": [
+   "Glucose-6-phosphate dehydrogenase and glutathione synthetase deficiency",
+   "Pyruvate kinase and hexokinase deficiency",
+   "Pyruvate carboxylase deficiency",
+   "Adenosine deaminase deficiency"
+  ],
+  "answer": 0,
+  "why_ar": "نقص G6PD ونقص glutathione synthetase بيعملوا إجهاد تأكسدي. أما نقص pyruvate kinase و hexokinase فبيأثر على الجليكوليز.",
+  "why_en": "G6PD and glutathione synthetase deficiency increase oxidative stress, while pyruvate kinase and hexokinase affect glycolysis.",
+  "page": 137
  },
  {
   "id": "med-chronic-kidney-disease-018",
@@ -2296,6 +2731,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 3
  },
  {
+  "id": "med-diarrhea-007",
+  "difficulty": "hard",
+  "q": "Which endocrine conditions are listed as causes of diarrhoea?",
+  "options": [
+   "Cushing syndrome, acromegaly and Graves' disease",
+   "Addison's disease, diabetes and carcinoid tumours",
+   "Hypothyroidism and hypoparathyroidism",
+   "Diabetes insipidus and SIADH"
+  ],
+  "answer": 1,
+  "why_ar": "من الأسباب الهرمونية للإسهال: مرض أديسون، السكري، والأورام السرطانية الكارسينويدية.",
+  "why_en": "Endocrine causes of diarrhoea are Addison's disease, diabetes and carcinoid tumours.",
+  "page": 131
+ },
+ {
   "id": "med-heart-failure-003",
   "difficulty": "easy",
   "q": "Systolic heart failure (HFrEF) is defined by an ejection fraction of:",
@@ -2354,6 +2804,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ INH بيسبب التهاب أعصاب طرفي، فبنعطي معاه بيريدوكسين (فيتامين B6) للوقاية.",
   "why_en": "Pyridoxine is given with isoniazid to prevent its peripheral neuropathy.",
   "page": 74
+ },
+ {
+  "id": "med-hemostatic-disorders-023",
+  "difficulty": "hard",
+  "q": "Which causes are listed for disseminated intravascular coagulation?",
+  "options": [
+   "A single dose of aspirin",
+   "Vitamin K deficiency alone",
+   "Meningococcemia and other infections, massive head injury or burns, snake venom, severe TTP, pancreatitis and placental abruption",
+   "Iron deficiency and thalassemia"
+  ],
+  "answer": 2,
+  "why_ar": "أسباب الـ DIC: عدوى زي الميننجوكوك، إصابات الرأس والحروق الشديدة، سموم الأفاعي، TTP/HUS، التهاب البنكرياس، انفصال المشيمة، وتفاعل نقل دم انحلالي.",
+  "why_en": "DIC is caused by infections such as meningococcemia, massive tissue injury, snake venom, severe TTP, pancreatitis and placental abruption.",
+  "page": 152
  },
  {
   "id": "med-rheumatic-fever-015",
@@ -2641,6 +3106,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 76
  },
  {
+  "id": "med-blood-transfusion-016",
+  "difficulty": "medium",
+  "q": "Which situation predisposes to fluid overload during transfusion?",
+  "options": [
+   "A slow transfusion rate",
+   "A low haemoglobin",
+   "Too much fluid, too rapid a transfusion, or impaired renal function",
+   "An RhD negative recipient"
+  ],
+  "answer": 2,
+  "why_ar": "الحمل الزائد بيحصل لو السوائل كتير أو النقل سريع أو وظائف الكلى ضعيفة، وبيعمل فشل قلب ووذمة رئوية.",
+  "why_en": "Fluid overload occurs with too much fluid, a rapid transfusion or impaired renal function, causing heart failure and pulmonary oedema.",
+  "page": 146
+ },
+ {
   "id": "med-heart-failure-029",
   "difficulty": "hard",
   "q": "Which drugs are listed as giving a mortality benefit in systolic dysfunction?",
@@ -2716,6 +3196,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 58
  },
  {
+  "id": "med-diarrhea-002",
+  "difficulty": "medium",
+  "q": "Acute diarrhoea lasts less than:",
+  "options": [
+   "14 days",
+   "4 weeks",
+   "3 days",
+   "2 months"
+  ],
+  "answer": 0,
+  "why_ar": "الإسهال الحاد أقل من 14 يوم، والمزمن أكتر من 4 أسابيع.",
+  "why_en": "Acute diarrhoea lasts less than 14 days, while chronic diarrhoea lasts more than four weeks.",
+  "page": 129
+ },
+ {
   "id": "med-diabetes-004",
   "difficulty": "easy",
   "q": "Maturity onset diabetes of the young is caused by:",
@@ -2729,6 +3224,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ MODY سببه عيب وراثي في خلايا بيتا.",
   "why_en": "MODY is caused by a genetic defect of the beta cells.",
   "page": 81
+ },
+ {
+  "id": "med-hemostatic-disorders-014",
+  "difficulty": "hard",
+  "q": "Which congenital defect is described in Bernard-Soulier syndrome?",
+  "options": [
+   "Defective platelet aggregation from a GPIIb/IIIa defect",
+   "Defective platelet adhesion from an abnormality in the GPIb/V/IX complex",
+   "A deficiency of factor VIII",
+   "A deficiency of von Willebrand factor"
+  ],
+  "answer": 1,
+  "why_ar": "برنار-سولييه: خلل في الالتصاق بسبب عيب في مركب GPIb/V/IX. أما جلانزمان فهو عيب في GPIIb/IIIa والتجمع.",
+  "why_en": "Bernard-Soulier syndrome is a defect of platelet adhesion from an abnormality in the GPIb/V/IX complex.",
+  "page": 151
  },
  {
   "id": "med-acute-kidney-injury-015",
@@ -2821,6 +3331,66 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 41
  },
  {
+  "id": "med-diarrhea-009",
+  "difficulty": "medium",
+  "q": "When does the book advise a stool test in diarrhoea?",
+  "options": [
+   "For every case of diarrhoea",
+   "In severe cases, especially if symptoms persist for longer than a week",
+   "Never, stool tests are obsolete",
+   "Only after 3 months"
+  ],
+  "answer": 1,
+  "why_ar": "تحليل البراز بيتعمل في الحالات الأشد، خصوصاً لو الأعراض فضلت أكتر من أسبوع.",
+  "why_en": "A stool test is used in severe cases, especially if symptoms persist longer than a week.",
+  "page": 131
+ },
+ {
+  "id": "med-diarrhea-004",
+  "difficulty": "easy",
+  "q": "Which organism is the most common cause of acute diarrhoea in children?",
+  "options": [
+   "Rotavirus",
+   "Shigella",
+   "Entamoeba histolytica",
+   "Giardia"
+  ],
+  "answer": 0,
+  "why_ar": "الروتا فيروس هو أشهر سبب للإسهال الحاد في الأطفال، ومعاه النوروفيروس والإنفلونزا.",
+  "why_en": "Rotavirus is the most common cause of acute diarrhoea in children.",
+  "page": 130
+ },
+ {
+  "id": "med-diarrhea-001",
+  "difficulty": "easy",
+  "q": "How does the WHO define diarrhoea?",
+  "options": [
+   "Any loose stool in 24 hours",
+   "Two stools a day that are softer than usual",
+   "More than six stools a day for one week",
+   "Three or more loose or liquid stools per day, or more stools than is normal for that person"
+  ],
+  "answer": 3,
+  "why_ar": "تعريف منظمة الصحة العالمية: 3 مرات أو أكتر براز رخو أو سائل في اليوم، أو أكثر من الطبيعي للشخص.",
+  "why_en": "The WHO defines diarrhoea as three or more loose or liquid stools a day, or more stools than is normal for that person.",
+  "page": 129
+ },
+ {
+  "id": "med-diarrhea-005",
+  "difficulty": "easy",
+  "q": "Which bacteria are listed as causes of acute diarrhoea from contaminated food or water?",
+  "options": [
+   "Vibrio cholerae only",
+   "Clostridium tetani and Bacillus",
+   "Salmonella, Campylobacter, Shigella and Escherichia coli",
+   "Streptococcus and Staphylococcus"
+  ],
+  "answer": 2,
+  "why_ar": "البكتيريا المسببة: سالمونيلا، كامبيلوباكتر، شيغيلا، وإيكولاي.",
+  "why_en": "Bacteria causing acute diarrhoea include Salmonella, Campylobacter, Shigella and Escherichia coli.",
+  "page": 130
+ },
+ {
   "id": "med-diabetes-007",
   "difficulty": "medium",
   "q": "Which patients are at high risk of gestational diabetes?",
@@ -2911,6 +3481,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 93
  },
  {
+  "id": "med-anemia-023",
+  "difficulty": "hard",
+  "q": "What is pica, and which deficiency does it suggest?",
+  "options": [
+   "Loss of taste, suggesting zinc deficiency",
+   "Eating non-food items such as ice, paper or dirt, suggesting iron deficiency",
+   "Excessive thirst, suggesting diabetes",
+   "A craving for salt, suggesting Addison's disease"
+  ],
+  "answer": 1,
+  "why_ar": "الـ pica هو أكل أشياء غير غذائية زي التلج أو الورق أو التراب، وممكن يكون من أعراض نقص الحديد.",
+  "why_en": "Pica is the consumption of non-food items such as ice, paper or dirt and may be a symptom of iron deficiency.",
+  "page": 140
+ },
+ {
   "id": "med-chronic-kidney-disease-016",
   "difficulty": "medium",
   "q": "Secondary hyperparathyroidism in CKD develops because of:",
@@ -2971,6 +3556,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 67
  },
  {
+  "id": "med-hemostatic-disorders-018",
+  "difficulty": "hard",
+  "q": "Which management points are given for haemophilia A?",
+  "options": [
+   "Give aspirin for pain",
+   "Platelet transfusion is the main treatment",
+   "Avoid NSAIDs and intramuscular injections, use pressure and elevation for minor bleeding, desmopressin for minor bleeds and recombinant factor VIII for major bleeds",
+   "Use intramuscular injections for factor replacement"
+  ],
+  "answer": 2,
+  "why_ar": "نتجنب الـ NSAIDs والحقن العضلي، والنزيف الخفيف بالضغط والرفع، والديسموبريسين بيرفع العامل، والنزيف الكبير محتاج عامل VIII مخلق.",
+  "why_en": "Avoid NSAIDs and IM injections, use pressure and elevation for minor bleeds, desmopressin to raise factor VIII, and recombinant factor VIII for major bleeds.",
+  "page": 151
+ },
+ {
   "id": "med-heart-failure-005",
   "difficulty": "hard",
   "q": "Which group of conditions is listed as causing diastolic heart failure?",
@@ -3029,6 +3629,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الجرعة الوقائية بتتاخد خلال 30 دقيقة قبل فتح الجلد، ولو العملية أطول من 4 ساعات بتتكرر قبل إغلاق الجلد.",
   "why_en": "Prophylaxis is given within 30 minutes before skin incision, and a second dose is given intraoperatively if the operation exceeds 4 hours.",
   "page": 15
+ },
+ {
+  "id": "med-hemostatic-disorders-027",
+  "difficulty": "medium",
+  "q": "Which conditions prolong the prothrombin time?",
+  "options": [
+   "Von Willebrand disease",
+   "Aspirin use",
+   "Heparin and haemophilia",
+   "Warfarin, vitamin K deficiency, liver disease and DIC"
+  ],
+  "answer": 3,
+  "why_ar": "الـ PT بيطول مع الوارفارين، نقص فيتامين K، أمراض الكبد، و DIC. أما الهيبارين والهيموفيليا فبيطولوا الـ APTT.",
+  "why_en": "PT is prolonged by warfarin, vitamin K deficiency, liver disease and DIC, while heparin and haemophilia prolong the APTT.",
+  "page": 153
  },
  {
   "id": "med-infective-endocarditis-005",
@@ -3391,6 +4006,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 8
  },
  {
+  "id": "med-blood-transfusion-004",
+  "difficulty": "hard",
+  "q": "Why are pregnant and lactating women excluded from blood donation?",
+  "options": [
+   "Because of the risk of transmitting hormones",
+   "Because their blood is always anemic",
+   "Because of their high iron requirements, and donation is delayed for 9 months after pregnancy",
+   "Because their blood pressure is unstable"
+  ],
+  "answer": 2,
+  "why_ar": "الحوامل والمرضعات مستبعدات لاحتياجهم العالي للحديد، والتبرع بيتأجل 9 شهور بعد الولادة.",
+  "why_en": "They are excluded because of high iron requirements, and donation is delayed for 9 months after pregnancy.",
+  "page": 142
+ },
+ {
   "id": "med-cns-infections-023",
   "difficulty": "hard",
   "q": "Which empirical antibiotics are used for a brain abscess?",
@@ -3404,6 +4034,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "العلاج التجريبي: cefotaxime أو ceftriaxone مع metronidazole، وفي إصابات الرأس النافذة نضيف ceftazidime و vancomycin.",
   "why_en": "Empirical therapy is cefotaxime or ceftriaxone with metronidazole.",
   "page": 70
+ },
+ {
+  "id": "med-anemia-010",
+  "difficulty": "hard",
+  "q": "Which cause of microcytic anemia is described as sideroblastic?",
+  "options": [
+   "Thalassemia",
+   "Lead toxicity, among the acquired causes",
+   "Iron deficiency",
+   "Anemia of chronic disease"
+  ],
+  "answer": 1,
+  "why_ar": "الأنيميا الـ sideroblastic ممكن تكون وراثية أو مكتسبة، والتسمم بالرصاص من الأسباب المكتسبة.",
+  "why_en": "Sideroblastic anemia can be hereditary or acquired, with lead toxicity among the acquired causes.",
+  "page": 138
+ },
+ {
+  "id": "med-blood-transfusion-022",
+  "difficulty": "hard",
+  "q": "Which patients are at risk of transfusion-associated graft-versus-host disease?",
+  "options": [
+   "Patients with iron overload",
+   "Immunodeficient marrow transplant recipients and immunocompetent patients given blood from a compatible HLA relative, especially a first-degree relative",
+   "Patients with a raised white cell count",
+   "Patients who received platelets only"
+  ],
+  "answer": 1,
+  "why_ar": "الـ TA-GVHD بيحصل في ناقصي المناعة بعد زراعة نخاع، وفي الأصحاء اللي بياخدوا دم من قريب متوافق في الـ HLA، وغالباً بيموت، والأعراض بعد 10-12 يوم.",
+  "why_en": "It occurs in immunodeficient marrow transplant recipients and in immunocompetent patients transfused from an HLA-compatible relative, usually a first-degree relative.",
+  "page": 148
  },
  {
   "id": "med-ischemic-heart-disease-041",
@@ -3691,6 +4351,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 85
  },
  {
+  "id": "med-hemostatic-disorders-022",
+  "difficulty": "hard",
+  "q": "Which laboratory pattern is described in von Willebrand disease?",
+  "options": [
+   "A prolonged thrombin time with a low fibrinogen",
+   "A prolonged PT with a normal aPTT",
+   "Normal platelet count, normal PT and normal aPTT, which is prolonged only if factor VIII is very low",
+   "Low platelets with a prolonged PT"
+  ],
+  "answer": 2,
+  "why_ar": "في فون ويلبراند: عدد الصفائح طبيعي (ونقص بسيط في النوع 2B)، والـ PT و aPTT طبيعيين، والـ aPTT بيطول بس لو عامل VIII واطي جداً.",
+  "why_en": "Von Willebrand disease gives a normal platelet count, normal PT and normal aPTT, prolonged only if factor VIII is very low.",
+  "page": 152
+ },
+ {
   "id": "med-thyroid-020",
   "difficulty": "hard",
   "q": "Which tumour marker is measured in medullary thyroid cancer?",
@@ -3766,6 +4441,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 17
  },
  {
+  "id": "med-hemostatic-disorders-009",
+  "difficulty": "hard",
+  "q": "Which drugs are listed as causes of immune platelet destruction?",
+  "options": [
+   "Heparin and other drugs, along with SLE, CLL and viruses",
+   "Warfarin and vitamin K",
+   "Aspirin and other NSAIDs",
+   "Cytotoxic drugs and radiotherapy"
+  ],
+  "answer": 0,
+  "why_ar": "التحطيم المناعي للصفائح: ITP، وأمراض مناعية زي SLE و CLL، وأدوية زي الهيبارين، وفيروسات.",
+  "why_en": "Immune destruction is caused by ITP, other autoimmune conditions such as SLE and CLL, drugs such as heparin, and viruses.",
+  "page": 151
+ },
+ {
   "id": "med-infective-endocarditis-015",
   "difficulty": "hard",
   "q": "Why is transesophageal echocardiography preferred over transthoracic echocardiography in native valve endocarditis?",
@@ -3779,6 +4469,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ TEE حساسيتها 95% في الـ native valve مقابل 60-65% للـ TTE.",
   "why_en": "TEE has about 95% sensitivity in native valve endocarditis versus 60-65% for TTE.",
   "page": 13
+ },
+ {
+  "id": "med-hemostatic-disorders-013",
+  "difficulty": "hard",
+  "q": "What is the action of eltrombopag?",
+  "options": [
+   "It destroys platelet antibodies",
+   "It is an oral thrombopoietin receptor agonist that stimulates thrombopoiesis",
+   "It replaces factor VIII",
+   "It is an antiplatelet drug"
+  ],
+  "answer": 1,
+  "why_ar": "الإلترومبوباج ناهض فموي لمستقبل الثرومبوبويتين، وبيحفز تكوين الصفائح.",
+  "why_en": "Eltrombopag is an oral thrombopoietin receptor agonist that stimulates thrombopoiesis.",
+  "page": 151
  },
  {
   "id": "med-rheumatic-fever-010",
@@ -3796,6 +4501,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 4
  },
  {
+  "id": "med-blood-transfusion-009",
+  "difficulty": "easy",
+  "q": "What does the crossmatch test detect?",
+  "options": [
+   "The patient's platelet count",
+   "The presence of hepatitis in the donor",
+   "The donor's blood group only",
+   "A reaction between the patient's serum and the donor's red cells"
+  ],
+  "answer": 3,
+  "why_ar": "الـ crossmatch بيكشف التفاعل بين سيرم المريض وكريات المتبرع، ومعاه تحديد فصيلة ABO و RhD للمريض، وبياخد حوالي ساعة.",
+  "why_en": "The crossmatch detects a reaction between the patient's serum and donor red cells.",
+  "page": 144
+ },
+ {
   "id": "med-hypertension-015",
   "difficulty": "hard",
   "q": "Which set of features suggests primary rather than secondary hypertension?",
@@ -3809,6 +4529,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "علامات الـ primary: بداية في العقد الرابع أو الخامس، تاريخ عائلي، فحص ومعمل طبيعي، وسيطرة بدواء أو دوائين.",
   "why_en": "Primary hypertension starts in the fourth or fifth decade with a family history, normal examination and laboratory tests, and control with one or two drugs.",
   "page": 39
+ },
+ {
+  "id": "med-blood-transfusion-014",
+  "difficulty": "hard",
+  "q": "In an unconscious or anaesthetised patient, what may be the only signs of an incompatible transfusion?",
+  "options": [
+   "Hypotension and uncontrollable bleeding due to disseminated intravascular coagulation",
+   "Fever and a rash",
+   "Back pain and anxiety",
+   "Jaundice and dark urine"
+  ],
+  "answer": 0,
+  "why_ar": "في المريض فاقد الوعي أو تحت التخدير، ممكن يبان بس هبوط ضغط ونزيف غير قابل للسيطرة بسبب DIC، فمتابعة أول كل وحدة ضرورية.",
+  "why_en": "In an unconscious or anaesthetised patient, hypotension and uncontrollable bleeding from DIC may be the only signs.",
+  "page": 146
  },
  {
   "id": "med-heart-failure-007",
@@ -3989,6 +4724,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "علامات نقص النشاط: بطء نبض، ارتفاع بسيط في الضغط الانبساطي، تضخم الغدة، carpal tunnel، وأطراف باردة.",
   "why_en": "Hypothyroidism gives bradycardia, mild diastolic hypertension, goitre, carpal tunnel syndrome and cold extremities.",
   "page": 90
+ },
+ {
+  "id": "med-anemia-020",
+  "difficulty": "medium",
+  "q": "Which condition is listed as a cause of non-megaloblastic macrocytic anemia?",
+  "options": [
+   "Alcoholism and liver disease",
+   "Pernicious anemia",
+   "Folate deficiency",
+   "B12 deficiency"
+  ],
+  "answer": 0,
+  "why_ar": "الـ macrocytosis غير الميجالوبلاستيك بيحصل في إدمان الكحول وأمراض الكبد ونقص نشاط الغدة، من غير خلل في تصنيع DNA.",
+  "why_en": "Non-megaloblastic macrocytic anemia occurs with alcoholism and liver disease.",
+  "page": 139
  },
  {
   "id": "med-cirrhosis-portal-hypertension-033",
@@ -4336,6 +5086,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 59
  },
  {
+  "id": "med-diarrhea-015",
+  "difficulty": "medium",
+  "q": "When are antibiotics useful in diarrhoea?",
+  "options": [
+   "Only when the cause is a bacterial infection",
+   "Only in viral diarrhoea",
+   "Only when there is dehydration",
+   "In every case of diarrhoea"
+  ],
+  "answer": 0,
+  "why_ar": "المضادات الحيوية بتفيد بس لو السبب بكتيري، ولو السبب دواء ممكن نغيره.",
+  "why_en": "Antibiotics can only treat diarrhoea due to bacterial infections.",
+  "page": 132
+ },
+ {
   "id": "med-hypertension-036",
   "difficulty": "hard",
   "q": "In resistant hypertension, which secondary cause is particularly common?",
@@ -4606,6 +5371,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 52
  },
  {
+  "id": "med-blood-transfusion-025",
+  "difficulty": "hard",
+  "q": "Which sign suggests iron overload in a transfusion-dependent patient?",
+  "options": [
+   "Low ferritin",
+   "A raised platelet count",
+   "Polycythaemia",
+   "Organ failure, particularly of the heart and liver"
+  ],
+  "answer": 3,
+  "why_ar": "زيادة الحديد بتترسب وتعمل فشل في الأعضاء، خصوصاً القلب والكبد، لأن الجسم مالوش آلية للتخلص من الحديد الزائد.",
+  "why_en": "Iron overload causes organ failure, particularly of the heart and liver.",
+  "page": 148
+ },
+ {
+  "id": "med-blood-transfusion-011",
+  "difficulty": "easy",
+  "q": "Which observations are recorded at each stage of a transfusion?",
+  "options": [
+   "Only the temperature",
+   "General appearance, temperature, pulse, blood pressure, respiratory rate and fluid balance",
+   "The urine colour only",
+   "Only the blood pressure and pulse"
+  ],
+  "answer": 1,
+  "why_ar": "بنسجل المظهر العام والحرارة والنبض والضغط والتنفس وتوازن السوائل (داخل وخارج).",
+  "why_en": "The record includes general appearance, temperature, pulse, blood pressure, respiratory rate and fluid balance.",
+  "page": 144
+ },
+ {
   "id": "med-acute-kidney-injury-014",
   "difficulty": "hard",
   "q": "Why should the bladder be decompressed slowly after relieving an obstruction?",
@@ -4664,6 +5459,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الهيموكروماتوزيس بيخزن حديد، ومرض ويلسون بيخزن نحاس في الكبد والمخ، وكلاهما وراثي متنحٍ.",
   "why_en": "Haemochromatosis stores excess iron and Wilson's disease stores copper, both autosomal recessive.",
   "page": 100
+ },
+ {
+  "id": "med-hemostatic-disorders-026",
+  "difficulty": "hard",
+  "q": "Which combination of clotting results points to disseminated intravascular coagulation?",
+  "options": [
+   "A prolonged thrombin time with a normal fibrinogen",
+   "An isolated prolonged APTT with normal platelets",
+   "Very prolonged PT and APTT with low platelets and raised D-dimers",
+   "A normal PT with a prolonged bleeding time"
+  ],
+  "answer": 2,
+  "why_ar": "لو الـ PT و APTT طويلين جداً مع نقص صفائح وارتفاع D-dimers، فده DIC.",
+  "why_en": "Very prolonged PT and APTT with low platelets and raised D-dimers suggests DIC.",
+  "page": 153
  },
  {
   "id": "med-chronic-kidney-disease-008",
@@ -4799,6 +5609,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "من علامات الربو: صفير منتشر بالسمع، وانخفاض غير مفسر في الـ FEV1 أو الـ PEF، و eosinophilia في الدم.",
   "why_en": "Widespread wheeze with an unexplained low FEV1 or peak flow supports asthma, as does unexplained blood eosinophilia.",
   "page": 58
+ },
+ {
+  "id": "med-hemostatic-disorders-011",
+  "difficulty": "hard",
+  "q": "Why are platelet transfusions avoided in immune thrombocytopenic purpura?",
+  "options": [
+   "They suppress the marrow permanently",
+   "They cause an allergic reaction in every patient",
+   "They cause thrombosis",
+   "The transfused platelets are quickly destroyed by the autoantibodies"
+  ],
+  "answer": 3,
+  "why_ar": "الصفائح المنقولة بتتكسر بسرعة بالأجسام المضادة، فبنستخدمها بس أثناء استئصال الطحال أو النزيف المهدد للحياة. والـ IVIG ممكن يرفع العدد مؤقتاً.",
+  "why_en": "Transfused platelets are quickly destroyed by autoantibodies, so they are reserved for splenectomy or life-threatening haemorrhage.",
+  "page": 151
  },
  {
   "id": "med-cirrhosis-portal-hypertension-008",
@@ -4996,6 +5821,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 63
  },
  {
+  "id": "med-diarrhea-010",
+  "difficulty": "hard",
+  "q": "Which blood test result suggests bleeding ulceration or inflammatory bowel disease in chronic diarrhoea?",
+  "options": [
+   "A raised platelet count with a normal ESR",
+   "A low CRP with a high albumin",
+   "A high serum calcium",
+   "Anemia on a full blood count, with a raised ESR and CRP"
+  ],
+  "answer": 3,
+  "why_ar": "الأنيميا في صورة الدم قد تدل على سوء تغذية أو تقرح نازف أو التهاب أمعاء، وارتفاع ESR و CRP يدعم الـ IBD.",
+  "why_en": "Anemia suggests malnutrition, bleeding ulceration or inflammatory bowel disease, and raised ESR and CRP support IBD.",
+  "page": 131
+ },
+ {
   "id": "med-ischemic-heart-disease-022",
   "difficulty": "medium",
   "q": "By how much does aspirin alone reduce mortality in acute myocardial infarction?",
@@ -5009,6 +5849,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الأسبرين لوحده بيقلل الوفيات 25% في الـ AMI، و50% في الـ unstable angina.",
   "why_en": "Aspirin alone reduces mortality by 25% in acute myocardial infarction.",
   "page": 29
+ },
+ {
+  "id": "med-hemostatic-disorders-004",
+  "difficulty": "hard",
+  "q": "At what body store of vitamin C do the features of scurvy appear?",
+  "options": [
+   "Below 50 mg",
+   "Below 1000 mg",
+   "Below 350 mg, out of a total body store of about 1500 mg",
+   "Below 100 mg"
+  ],
+  "answer": 2,
+  "why_ar": "مخزون فيتامين C في الجسم حوالي 1500 مجم، والأعراض بتظهر لما يقل عن 350 مجم: شعر ملولب، نزيف حول البصيلات، ونزيف اللثة.",
+  "why_en": "Total body vitamin C is about 1500 mg and deficiency features appear below 350 mg.",
+  "page": 150
  },
  {
   "id": "med-typhoid-brucellosis-010",
@@ -5069,6 +5924,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الحالات الشديدة: co-amoxiclav وريدياً أو cephalosporin، مع clarithromycin وريدياً، لمدة 7 أيام.",
   "why_en": "Severe cases get IV co-amoxiclav or a cephalosporin plus IV clarithromycin for 7 days.",
   "page": 57
+ },
+ {
+  "id": "med-blood-transfusion-019",
+  "difficulty": "medium",
+  "q": "When do delayed haemolytic transfusion reactions appear, and with what features?",
+  "options": [
+   "After 6 weeks, with pancytopenia",
+   "After 24 hours, with a rash only",
+   "Within minutes, with shock",
+   "5 to 10 days after transfusion, with fever, anemia and jaundice"
+  ],
+  "answer": 3,
+  "why_ar": "التفاعلات الانحلالية المتأخرة بتظهر بعد 5-10 أيام بحرارة وأنيميا ويرقان، ونادراً صدمة وفشل كلوي و DIC.",
+  "why_en": "Delayed haemolytic reactions appear 5-10 days after transfusion with fever, anemia and jaundice.",
+  "page": 147
+ },
+ {
+  "id": "med-blood-transfusion-003",
+  "difficulty": "easy",
+  "q": "What is the minimum interval between blood donations?",
+  "options": [
+   "2 weeks",
+   "12 weeks, with 16 weeks advised, and a maximum of three donations a year",
+   "6 months",
+   "4 weeks"
+  ],
+  "answer": 1,
+  "why_ar": "أقل مدة بين التبرعين 12 أسبوع (ويفضل 16)، وبحد أقصى 3 تبرعات في السنة.",
+  "why_en": "The minimum interval is 12 weeks, 16 advised, with a maximum of three donations a year.",
+  "page": 142
  },
  {
   "id": "med-ischemic-heart-disease-010",
@@ -5236,6 +6121,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 15
  },
  {
+  "id": "med-anemia-009",
+  "difficulty": "easy",
+  "q": "Iron deficiency anemia belongs to which morphological category, and why?",
+  "options": [
+   "Megaloblastic, because B12 is low",
+   "Normocytic, because blood is lost acutely",
+   "Macrocytic, because DNA synthesis fails",
+   "Microcytic, because heme synthesis fails"
+  ],
+  "answer": 3,
+  "why_ar": "نقص الحديد أنيميا صغيرة الكريات (microcytic) لأن تصنيع الـ heme بيقل، والكريات بتبان شاحبة وصغيرة.",
+  "why_en": "Iron deficiency is microcytic because heme synthesis fails, and the cells appear hypochromic and microcytic.",
+  "page": 138
+ },
+ {
   "id": "med-diabetes-021",
   "difficulty": "medium",
   "q": "How are the calories of the diabetic diet divided between the macronutrients?",
@@ -5264,6 +6164,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ cinacalcet ناهض لمستقبل الكالسيوم في الغدة الجار درقية، وبيستخدم لو الـ PTH فضل عالي رغم الـ binders والفيتامين د.",
   "why_en": "Cinacalcet is a parathyroid calcium-sensing receptor agonist used when PTH remains high despite binders and vitamin D.",
   "page": 53
+ },
+ {
+  "id": "med-anemia-018",
+  "difficulty": "hard",
+  "q": "Which blood film finding is typical of megaloblastic anemia?",
+  "options": [
+   "Target cells",
+   "Sickle shaped cells",
+   "Neutrophil hypersegmentation with six to ten lobes",
+   "Spherocytes"
+  ],
+  "answer": 2,
+  "why_ar": "في الميجالوبلاستيك: تقسيم غير طبيعي للخلايا، وعدلات مفرطة التقسيم بـ 6 لـ 10 فصوص.",
+  "why_en": "Megaloblastic anemia often shows neutrophil hypersegmentation with six to ten lobes.",
+  "page": 139
  },
  {
   "id": "med-ischemic-heart-disease-039",
@@ -5446,6 +6361,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 64
  },
  {
+  "id": "med-blood-transfusion-007",
+  "difficulty": "medium",
+  "q": "When is plasma transfusion indicated?",
+  "options": [
+   "Anemia from iron deficiency",
+   "Severe burns, infections or liver failure",
+   "Severe traumatic hemorrhage",
+   "Low platelet count from chemotherapy"
+  ],
+  "answer": 1,
+  "why_ar": "البلازما في الحروق الشديدة والعدوى وفشل الكبد، والكريات الحمراء لفقد الدم والأنيميا، والصفائح لنقصها، والدم الكامل للنزيف الرضي الشديد.",
+  "why_en": "Plasma is indicated for severe burns, infections or liver failure.",
+  "page": 143
+ },
+ {
   "id": "med-acute-kidney-injury-017",
   "difficulty": "hard",
   "q": "Which intoxications are indications for dialysis?",
@@ -5506,6 +6436,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 42
  },
  {
+  "id": "med-hemostatic-disorders-008",
+  "difficulty": "medium",
+  "q": "Which causes of thrombocytopenia act by reduced marrow production?",
+  "options": [
+   "Immune thrombocytopenic purpura",
+   "Disseminated intravascular coagulation",
+   "Hypersplenism",
+   "Aplastic anemia, megaloblastic anemia, marrow infiltration and marrow suppression by cytotoxics or radiotherapy"
+  ],
+  "answer": 3,
+  "why_ar": "نقص الإنتاج: فشل النخاع، الأنيميا الضخمة، ارتشاح النخاع، وكبت النخاع بالأدوية أو الإشعاع.",
+  "why_en": "Reduced production comes from aplastic and megaloblastic anemia, marrow infiltration, and marrow suppression by cytotoxics or radiotherapy.",
+  "page": 150
+ },
+ {
   "id": "med-heart-failure-015",
   "difficulty": "medium",
   "q": "How is pulse pressure calculated?",
@@ -5519,6 +6464,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ pulse pressure = systolic − diastolic.",
   "why_en": "Pulse pressure is systolic pressure minus diastolic pressure.",
   "page": 19
+ },
+ {
+  "id": "med-blood-transfusion-012",
+  "difficulty": "hard",
+  "q": "Which error most often leads to an acute intravascular haemolytic reaction?",
+  "options": [
+   "An IgA deficiency in the recipient",
+   "Bacterial contamination of the pack",
+   "Fluid overload",
+   "An ABO incompatible transfusion, usually from errors in the request form, sampling or labelling"
+  ],
+  "answer": 3,
+  "why_ar": "أشهر سبب هو نقل دم غير متوافق في نظام ABO، وده بيجي من أخطاء في طلب الدم أو سحب العينة أو كتابة الملصق أو التأكد من هوية المريض.",
+  "why_en": "The most common cause is ABO incompatible transfusion, almost always from errors in the request form, sampling, labelling or identity checks.",
+  "page": 146
  },
  {
   "id": "med-rheumatic-fever-023",
@@ -5671,6 +6631,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 41
  },
  {
+  "id": "med-hemostatic-disorders-001",
+  "difficulty": "easy",
+  "q": "Which three processes stop bleeding after injury?",
+  "options": [
+   "Clot retraction, fibrinolysis and fibrosis",
+   "Vasoconstriction, gap-plugging by platelets, and the coagulation cascade",
+   "Phagocytosis, inflammation and repair",
+   "Vasodilation, platelet inhibition and anticoagulation"
+  ],
+  "answer": 1,
+  "why_ar": "بعد الإصابة: انقباض الأوعية، وسد الفجوة بالصفائح، وشلال التخثر.",
+  "why_en": "After injury, vasoconstriction, gap-plugging by platelets and the coagulation cascade halt bleeding.",
+  "page": 149
+ },
+ {
+  "id": "med-diarrhea-003",
+  "difficulty": "medium",
+  "q": "Chronic diarrhoea is defined as diarrhoea lasting more than:",
+  "options": [
+   "14 days",
+   "4 weeks",
+   "6 months",
+   "7 days"
+  ],
+  "answer": 1,
+  "why_ar": "الإسهال المزمن أكتر من 4 أسابيع.",
+  "why_en": "Chronic diarrhoea lasts more than four weeks.",
+  "page": 129
+ },
+ {
   "id": "med-cirrhosis-portal-hypertension-032",
   "difficulty": "easy",
   "q": "Why must ascites be treated gradually?",
@@ -5791,6 +6781,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 70
  },
  {
+  "id": "med-anemia-007",
+  "difficulty": "easy",
+  "q": "Which findings are typical of hemolytic anemia?",
+  "options": [
+   "Koilonychia with pica",
+   "A high platelet count with pallor",
+   "A low bilirubin with a normal LDH",
+   "Jaundice with a raised lactate dehydrogenase"
+  ],
+  "answer": 3,
+  "why_ar": "الأنيميا الانحلالية بتتميز باليرقان وارتفاع LDH.",
+  "why_en": "Hemolytic anemias generally feature jaundice and elevated lactate dehydrogenase levels.",
+  "page": 137
+ },
+ {
   "id": "med-tuberculosis-021",
   "difficulty": "easy",
   "q": "Which side effect is specific to ethambutol?",
@@ -5866,6 +6871,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 24
  },
  {
+  "id": "med-blood-transfusion-006",
+  "difficulty": "easy",
+  "q": "Which infections does the WHO recommend screening all donated blood for?",
+  "options": [
+   "HIV, hepatitis B, hepatitis C, syphilis and, where relevant, Chagas disease, malaria and CMV",
+   "Measles and mumps",
+   "Brucellosis and toxoplasmosis only",
+   "Only HIV and hepatitis B"
+  ],
+  "answer": 0,
+  "why_ar": "الـ WHO بتوصي بفحص كل الدم للـ HIV و B و C والزهري، وحسب الحاجة لمرض شاغاس والملاريا والفيروس المضخم للخلايا.",
+  "why_en": "The WHO recommends testing for HIV, hepatitis B and C, syphilis, and where relevant T. cruzi, malaria and CMV.",
+  "page": 142
+ },
+ {
   "id": "med-infective-endocarditis-020",
   "difficulty": "medium",
   "q": "Which of the following is a major criterion in the modified Duke criteria?",
@@ -5924,6 +6944,36 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "البلغم الرغوي الوردي من علامات pulmonary venous congestion، ومعاه dyspnea و orthopnea و basal crackles.",
   "why_en": "Pink frothy sputum belongs to pulmonary venous congestion, along with dyspnea, orthopnea and basal crackles.",
   "page": 18
+ },
+ {
+  "id": "med-anemia-022",
+  "difficulty": "medium",
+  "q": "Which physical sign is specific to iron deficiency?",
+  "options": [
+   "Bone deformities",
+   "Jaundice",
+   "Leg ulcers",
+   "Koilonychia"
+  ],
+  "answer": 3,
+  "why_ar": "الـ koilonychia (تقعر الأظافر) من علامات نقص الحديد، أما اليرقان فانحلالي، وتشوهات العظام في التلاسيميا الكبرى، وقرح الساق في الأنيميا المنجلية.",
+  "why_en": "Koilonychia occurs in iron deficiency, while jaundice indicates hemolysis, bone deformities indicate thalassemia major, and leg ulcers indicate sickle cell disease.",
+  "page": 140
+ },
+ {
+  "id": "med-blood-transfusion-015",
+  "difficulty": "hard",
+  "q": "Where does bacterial contamination of blood products usually come from?",
+  "options": [
+   "The intravenous cannula only",
+   "Bacteria from the donor's skin, donor bacteraemia, defects in the plastic pack, or thawing plasma in a water bath",
+   "The anticoagulant solution",
+   "The recipient's skin"
+  ],
+  "answer": 1,
+  "why_ar": "التلوث البكتيري بيجي من جلد المتبرع (غالباً ستافيلوكوكس)، أو بكتيريميا عند المتبرع زي يرسينيا، أو عيب في الكيس، أو إذابة البلازما في حمام ماء.",
+  "why_en": "Contamination comes from donor skin bacteria, donor bacteraemia, defects in the plastic pack, or thawing plasma in a water bath.",
+  "page": 146
  },
  {
   "id": "med-ischemic-heart-disease-001",
@@ -6016,6 +7066,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 119
  },
  {
+  "id": "med-hemostatic-disorders-012",
+  "difficulty": "medium",
+  "q": "What does splenectomy achieve in immune thrombocytopenic purpura?",
+  "options": [
+   "It cures up to 80% of patients who relapse",
+   "It is used only as a diagnostic test",
+   "It cures all patients",
+   "It has no role"
+  ],
+  "answer": 0,
+  "why_ar": "استئصال الطحال بيشفي لحد 80% من الحالات اللي بترجع، ولو فشل بنستخدم مثبطات مناعة زي أزاثيوبرين أو سيكلوفوسفاميد.",
+  "why_en": "Splenectomy cures up to 80% of relapsed patients, and immunosuppression is used if it fails.",
+  "page": 151
+ },
+ {
   "id": "med-pneumonia-016",
   "difficulty": "medium",
   "q": "Which antibiotic regimen does the book give for mild pneumonia with a CURB-65 of 0 to 1?",
@@ -6061,6 +7126,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 48
  },
  {
+  "id": "med-hemostatic-disorders-002",
+  "difficulty": "easy",
+  "q": "Which findings are described in Ehlers-Danlos syndromes?",
+  "options": [
+   "Bone fractures with blue sclerae",
+   "Photosensitive rash with joint pain",
+   "Joint hypermobility, stretchy skin, fragile skin that bruises easily, and mitral valve prolapse",
+   "Neurological deficit with purpura"
+  ],
+  "answer": 2,
+  "why_ar": "في Ehlers-Danlos: مرونة زيادة في المفاصل، جلد مطاطي وهش بيكدم بسهولة، ومشاكل داخلية زي mitral valve prolapse.",
+  "why_en": "Ehlers-Danlos gives joint hypermobility, stretchy and fragile skin, and internal problems such as mitral valve prolapse.",
+  "page": 150
+ },
+ {
   "id": "med-acute-kidney-injury-006",
   "difficulty": "medium",
   "q": "Which two mechanisms account for more than half of all in-hospital acute kidney injury?",
@@ -6091,6 +7171,51 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 17
  },
  {
+  "id": "med-anemia-021",
+  "difficulty": "medium",
+  "q": "Acute blood loss, aplastic anemia and hemolysis all produce anemia of which cell size?",
+  "options": [
+   "Microcytic",
+   "Normocytic",
+   "Macrocytic",
+   "Megaloblastic"
+  ],
+  "answer": 1,
+  "why_ar": "الأنيميا طبيعية الحجم: نزيف حاد، أنيميا المرض المزمن، فشل النخاع، والانحلال.",
+  "why_en": "Normocytic anemia follows acute blood loss, chronic disease, aplastic anemia and hemolysis.",
+  "page": 139
+ },
+ {
+  "id": "med-anemia-026",
+  "difficulty": "medium",
+  "q": "When is parenteral iron used instead of oral iron?",
+  "options": [
+   "Only when the patient refuses tablets",
+   "As the first choice in every patient",
+   "Only in children",
+   "When oral iron is ineffective, too slow such as before surgery, or absorption is impeded by inflammation"
+  ],
+  "answer": 3,
+  "why_ar": "الحديد بالحقن لما الفموي مش فعال أو بطيء زي قبل الجراحة أو الامتصاص ضعيف بسبب التهاب، وهو مفيد في نزيف ما بعد الولادة والقولون التقرحي وفشل القلب.",
+  "why_en": "Parenteral iron is used when oral iron is ineffective, too slow such as preoperatively, or absorption is impeded by inflammation.",
+  "page": 141
+ },
+ {
+  "id": "med-anemia-025",
+  "difficulty": "hard",
+  "q": "When are erythropoiesis-stimulating agents recommended in chronic kidney disease?",
+  "options": [
+   "In every patient with CKD",
+   "Only when haemoglobin is below 10 g/dL or there are symptoms of anemia, together with parenteral iron",
+   "Only when haemoglobin is above 12 g/dL",
+   "Only in dialysis patients with a normal iron store"
+  ],
+  "answer": 1,
+  "why_ar": "منشطات تكوين الكريات مش بتستخدم في الأنيميا الخفيفة أو المتوسطة، وفي الكلى بتستخدم لما الهيموجلوبين أقل من 10 أو فيه أعراض، ومعاها حديد وريدياً.",
+  "why_en": "They are not recommended in CKD unless haemoglobin is below 10 g/dL or there are symptoms, and are used with parenteral iron.",
+  "page": 141
+ },
+ {
   "id": "med-tuberculosis-018",
   "difficulty": "medium",
   "q": "Which stain is used to examine a specimen for acid-fast bacilli?",
@@ -6106,6 +7231,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 74
  },
  {
+  "id": "med-hemostatic-disorders-006",
+  "difficulty": "easy",
+  "q": "What is the normal platelet count?",
+  "options": [
+   "50 to 100 x 10^9",
+   "500 to 1000 x 10^9",
+   "150 to 450 x 10^9 per mm3",
+   "10 to 50 x 10^9"
+  ],
+  "answer": 2,
+  "why_ar": "العدد الطبيعي للصفائح من 150 لـ 450 × 10^9/mm3.",
+  "why_en": "The normal platelet count is 150-450 x 10^9/mm3.",
+  "page": 150
+ },
+ {
   "id": "med-heart-failure-013",
   "difficulty": "medium",
   "q": "How does the book describe the bilateral pitting edema of systemic venous congestion?",
@@ -6119,6 +7259,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "الـ bilateral pitting edema في الأطراف السفلية وبيقل الصبح.",
   "why_en": "The edema is bilateral and pitting in the lower limbs and is less in the morning.",
   "page": 18
+ },
+ {
+  "id": "med-hemostatic-disorders-017",
+  "difficulty": "hard",
+  "q": "Which test is used to diagnose haemophilia A?",
+  "options": [
+   "APTT with a factor VIII assay",
+   "Prothrombin time with a factor VII assay",
+   "Bleeding time only",
+   "Thrombin time"
+  ],
+  "answer": 0,
+  "why_ar": "تشخيص الهيموفيليا A بالـ APTT مع قياس عامل VIII.",
+  "why_en": "Diagnosis uses the APTT and a factor VIII assay.",
+  "page": 151
  },
  {
   "id": "med-diabetes-003",
@@ -6149,6 +7304,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "العلاج المستقر بيشمل LABA و LAMA، وممكن يتجمعوا مع الكورتيزون الاستنشاقي.",
   "why_en": "Chronic stable COPD treatment includes a long-acting beta2 agonist and a long-acting muscarinic antagonist.",
   "page": 60
+ },
+ {
+  "id": "med-diarrhea-013",
+  "difficulty": "medium",
+  "q": "What is the role of zinc in childhood diarrhoea?",
+  "options": [
+   "It may reduce the severity and duration of diarrhoea",
+   "It stops peristalsis",
+   "It replaces oral rehydration solution",
+   "It is an antibiotic"
+  ],
+  "answer": 0,
+  "why_ar": "الزنك ممكن يقلل شدة ومدة الإسهال في الأطفال.",
+  "why_en": "Zinc supplementation may reduce the severity and duration of diarrhoea in children.",
+  "page": 132
  },
  {
   "id": "med-infective-endocarditis-001",
@@ -6256,6 +7426,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 96
  },
  {
+  "id": "med-diarrhea-012",
+  "difficulty": "hard",
+  "q": "According to the WHO, what proportion of non-severe diarrhoea cases can be treated safely with oral rehydration solution?",
+  "options": [
+   "About 70%",
+   "Over 90%",
+   "Less than 30%",
+   "About 50%"
+  ],
+  "answer": 1,
+  "why_ar": "منظمة الصحة العالمية بتقول إن الـ ORS بيعالج بأمان وفاعلية أكثر من 90% من حالات الإسهال غير الشديدة.",
+  "why_en": "The WHO states that ORS can safely and effectively treat over 90% of non-severe diarrhoea cases.",
+  "page": 132
+ },
+ {
   "id": "med-copd-009",
   "difficulty": "easy",
   "q": "Which blood gas picture is expected in COPD?",
@@ -6284,6 +7469,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "سرطان الرئة مذكور من مضاعفات الـ COPD.",
   "why_en": "Lung carcinoma is listed among the complications of COPD.",
   "page": 60
+ },
+ {
+  "id": "med-anemia-003",
+  "difficulty": "medium",
+  "q": "Fanconi anemia is described as:",
+  "options": [
+   "A hemolytic anemia from a membrane defect",
+   "An acquired iron deficiency",
+   "A megaloblastic anemia from B12 deficiency",
+   "A hereditary disorder featuring aplastic anemia with other abnormalities"
+  ],
+  "answer": 3,
+  "why_ar": "أنيميا فانكوني مرض وراثي فيه فشل نخاع عظمي مع تشوهات تانية.",
+  "why_en": "Fanconi anemia is a hereditary disorder featuring aplastic anemia and various other abnormalities.",
+  "page": 136
  },
  {
   "id": "med-heart-failure-014",
@@ -6466,6 +7666,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 59
  },
  {
+  "id": "med-blood-transfusion-008",
+  "difficulty": "hard",
+  "q": "A single unit of RhD positive red cells is transfused to an RhD negative person. What may result?",
+  "options": [
+   "Permanent immunity with no risk",
+   "Immediate anaphylaxis in every case",
+   "Production of anti-RhD antibody, which can cause haemolytic disease of the newborn in a later pregnancy",
+   "Destruction of the donor's own red cells only"
+  ],
+  "answer": 2,
+  "why_ar": "الوحدة الموجبة للشخص السالب بتحفزه لتكوين anti-RhD، وده بيعمل مرض انحلالي للمولود في الحمل الجاي وتكسير سريع لأي نقل موجب بعد كده.",
+  "why_en": "It provokes anti-RhD antibody, which can cause haemolytic disease of the newborn in a subsequent pregnancy and rapid destruction of later RhD positive transfusions.",
+  "page": 143
+ },
+ {
   "id": "med-acute-kidney-injury-019",
   "difficulty": "hard",
   "q": "What is the long-term consequence of an episode of AKI even after full recovery?",
@@ -6479,6 +7694,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "حتى بعد الشفاء، نوبات الـ AKI بترفع خطر التقدم لـ CKD.",
   "why_en": "Episodes of AKI raise the risk of CKD progression even after recovery.",
   "page": 51
+ },
+ {
+  "id": "med-anemia-002",
+  "difficulty": "easy",
+  "q": "Which type of anemia results from replacement of bone marrow by tumour, fibrosis or granulomas?",
+  "options": [
+   "Aplastic anemia",
+   "Iron deficiency anemia",
+   "Myelophthisic anemia",
+   "Sickle cell anemia"
+  ],
+  "answer": 2,
+  "why_ar": "الـ myelophthisic anemia بيحصل لما النخاع يتحل محله ورم أو تليف أو حبيبات، فبيقل تصنيع الدم.",
+  "why_en": "Myelophthisic anemia results from replacement of the marrow by malignant tumours, fibrosis or granulomas.",
+  "page": 137
  },
  {
   "id": "med-rheumatic-fever-014",
@@ -6676,6 +7906,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 60
  },
  {
+  "id": "med-anemia-006",
+  "difficulty": "medium",
+  "q": "Warm autoimmune hemolytic anemia is mediated mainly by which antibody?",
+  "options": [
+   "IgM",
+   "IgA",
+   "IgE",
+   "IgG"
+  ],
+  "answer": 3,
+  "why_ar": "الأنيميا الانحلالية الدافئة بوساطة IgG وهي الأشهر في المناعية، أما الباردة فبوساطة IgM.",
+  "why_en": "Warm autoimmune hemolytic anemia is mediated primarily by IgG, while cold agglutinin disease is mediated by IgM.",
+  "page": 137
+ },
+ {
   "id": "med-diabetes-012",
   "difficulty": "hard",
   "q": "How often should a patient with type 2 diabetes on oral medication measure blood glucose at home?",
@@ -6779,6 +8024,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "من مضاعفات الـ pneumonia: انصباب بلوري، empyema، خراج رئة، فشل تنفسي، تسمم دم، خراج مخ، pericarditis، myocarditis، و cholestatic jaundice.",
   "why_en": "Cholestatic jaundice is listed among the complications, with effusion, empyema, abscess, respiratory failure, septicaemia, brain abscess, pericarditis and myocarditis.",
   "page": 57
+ },
+ {
+  "id": "med-hemostatic-disorders-021",
+  "difficulty": "easy",
+  "q": "What is the most common inherited bleeding disorder?",
+  "options": [
+   "Bernard-Soulier syndrome",
+   "Haemophilia A",
+   "Haemophilia B",
+   "Von Willebrand disease"
+  ],
+  "answer": 3,
+  "why_ar": "مرض فون ويلبراند أشهر اضطراب نزفي وراثي.",
+  "why_en": "Von Willebrand disease is the most common inherited bleeding disorder.",
+  "page": 152
  },
  {
   "id": "med-cns-infections-008",
@@ -7036,6 +8296,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 112
  },
  {
+  "id": "med-anemia-017",
+  "difficulty": "hard",
+  "q": "Which neurological picture is described in vitamin B12 deficiency?",
+  "options": [
+   "A pure motor neuropathy with no sensory loss",
+   "Peripheral neuropathy with subacute combined degeneration of the cord and balance difficulty",
+   "A cerebellar tumour",
+   "Cranial nerve palsy only"
+  ],
+  "answer": 1,
+  "why_ar": "نقص B12 بيعمل اعتلال أعصاب طرفي وتنكس تحت حاد للحبل الشوكي، مع اختلال التوازن بسبب إصابة الأعمدة الخلفية.",
+  "why_en": "B12 deficiency gives peripheral neuropathy and subacute combined degeneration of the cord with balance difficulty.",
+  "page": 139
+ },
+ {
   "id": "med-cirrhosis-portal-hypertension-012",
   "difficulty": "medium",
   "q": "What causes palmar erythema in cirrhosis?",
@@ -7291,6 +8566,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 72
  },
  {
+  "id": "med-blood-transfusion-010",
+  "difficulty": "medium",
+  "q": "At which point after starting a transfusion is the patient checked, besides before starting and every hour?",
+  "options": [
+   "15 minutes after starting, on completion, and 4 hours after completing",
+   "Only at the end",
+   "24 hours later",
+   "Every 5 minutes throughout"
+  ],
+  "answer": 0,
+  "why_ar": "المتابعة: قبل البدء، أول ما يبدأ، بعد 15 دقيقة، كل ساعة، عند الانتهاء، وبعد 4 ساعات من الانتهاء.",
+  "why_en": "The patient is checked before starting, as soon as it starts, 15 minutes after starting, at least hourly, on completion and 4 hours after completion.",
+  "page": 144
+ },
+ {
+  "id": "med-blood-transfusion-023",
+  "difficulty": "medium",
+  "q": "How is TA-GVHD prevented when a relative must donate?",
+  "options": [
+   "Gamma irradiation of the cellular blood components",
+   "Leucodepletion by filtration alone",
+   "Using plasma instead of red cells",
+   "Warming the blood before transfusion"
+  ],
+  "answer": 0,
+  "why_ar": "الوقاية: ممنوع نستخدم أقارب من الدرجة الأولى كمتبرعين إلا لو الدم اتعرّض لأشعة جاما لقتل الخلايا الليمفاوية.",
+  "why_en": "First-degree relatives should not be used as donors unless cellular components are gamma irradiated.",
+  "page": 148
+ },
+ {
   "id": "med-copd-010",
   "difficulty": "hard",
   "q": "Which CT findings are described in COPD?",
@@ -7441,6 +8746,36 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 70
  },
  {
+  "id": "med-hemostatic-disorders-016",
+  "difficulty": "medium",
+  "q": "Haemophilia A is caused by deficiency of which factor, and how is it inherited?",
+  "options": [
+   "Factor VIII, inherited as X-linked recessive in about 1 in 10,000 male births",
+   "Factor VIII, inherited as autosomal recessive",
+   "Von Willebrand factor, inherited as X-linked",
+   "Factor IX, inherited as autosomal dominant"
+  ],
+  "answer": 0,
+  "why_ar": "الهيموفيليا A نقص عامل VIII، وراثة متنحية مرتبطة بالكروموسوم X، وحوالي 1 في 10,000 مولود ذكر.",
+  "why_en": "Haemophilia A is factor VIII deficiency, inherited X-linked recessive in about 1 in 10,000 male births.",
+  "page": 151
+ },
+ {
+  "id": "med-hemostatic-disorders-010",
+  "difficulty": "medium",
+  "q": "When is treatment started in immune thrombocytopenic purpura, and with what?",
+  "options": [
+   "In every patient, with platelet transfusion",
+   "With heparin",
+   "Only below 100 x 10^9/L, with splenectomy",
+   "If symptomatic or platelets below 20 x 10^9/L, with prednisolone 1 mg/kg a day"
+  ],
+  "answer": 3,
+  "why_ar": "العلاج لو فيه أعراض أو الصفائح أقل من 20، ببريدنيزولون 1 مجم/كجم/يوم، والهدف أعلى من 30.",
+  "why_en": "Treatment starts if symptomatic or platelets are below 20 x 10^9/L, with prednisolone 1 mg/kg daily, aiming above 30.",
+  "page": 151
+ },
+ {
   "id": "med-acute-kidney-injury-016",
   "difficulty": "hard",
   "q": "Which of these is an indication for urgent dialysis in AKI?",
@@ -7561,6 +8896,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 13
  },
  {
+  "id": "med-blood-transfusion-013",
+  "difficulty": "medium",
+  "q": "How much incompatible blood can cause a severe reaction?",
+  "options": [
+   "At least 500 mL",
+   "Only a full unit",
+   "10 to 50 mL",
+   "At least 200 mL"
+  ],
+  "answer": 2,
+  "why_ar": "حتى 10-50 مل من الدم غير المتوافق ممكن تعمل تفاعل شديد، والأعراض بتظهر في خلال دقايق.",
+  "why_en": "Even 10-50 mL of incompatible blood can cause a severe reaction.",
+  "page": 146
+ },
+ {
   "id": "med-ischemic-heart-disease-027",
   "difficulty": "medium",
   "q": "Thrombolytic drugs work by:",
@@ -7619,6 +8969,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "في نقص نشاط الغدة: TSH حساس للكشف، وأجسام مضادة للـ thyroid peroxidase إيجابية، وصورة دم للأنيميا.",
   "why_en": "Thyroid peroxidase antibodies are positive in hypothyroidism, and a full blood count is done for anemia.",
   "page": 91
+ },
+ {
+  "id": "med-anemia-015",
+  "difficulty": "hard",
+  "q": "Why does folate deficiency differ from B12 deficiency?",
+  "options": [
+   "Folate deficiency causes microcytosis",
+   "B12 deficiency does not cause anemia",
+   "Folate deficiency causes neurological damage and B12 does not",
+   "Folate deficiency does not produce neurological symptoms, while B12 deficiency does"
+  ],
+  "answer": 3,
+  "why_ar": "نقص الفوليك مابيعملش أعراض عصبية، لكن نقص B12 بيعمل اعتلال أعصاب طرفي وتنكس الحبل الشوكي.",
+  "why_en": "Folate deficiency does not produce neurological symptoms, while B12 deficiency does.",
+  "page": 139
  },
  {
   "id": "med-pneumonia-009",
@@ -7741,6 +9106,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 76
  },
  {
+  "id": "med-diarrhea-014",
+  "difficulty": "medium",
+  "q": "How does loperamide work?",
+  "options": [
+   "It is an antibiotic",
+   "It absorbs toxins in the gut",
+   "It replaces lost electrolytes",
+   "It is an antimotility drug that reduces stool passage"
+  ],
+  "answer": 3,
+  "why_ar": "اللوبراميد مضاد للحركة الدودية، فبيقلل مرور البراز. والبزموث سبساليسيلات من مضادات الإسهال كمان.",
+  "why_en": "Loperamide is an antimotility drug that reduces stool passage.",
+  "page": 132
+ },
+ {
   "id": "med-rheumatology-001",
   "difficulty": "easy",
   "q": "Rheumatoid arthritis is characterised by:",
@@ -7769,6 +9149,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "3 أو أكتر = pneumonia شديد، والوفيات 15-40%، والكتاب بيقول نفكر في الـ ITU.",
   "why_en": "Three or more indicates severe pneumonia with 15-40% mortality and consideration of intensive care.",
   "page": 57
+ },
+ {
+  "id": "med-hemostatic-disorders-015",
+  "difficulty": "easy",
+  "q": "How does aspirin impair platelet function?",
+  "options": [
+   "It inhibits vitamin K",
+   "It irreversibly inactivates platelet cyclooxygenase, blocking thromboxane A2 synthesis",
+   "It destroys platelets in the spleen",
+   "It blocks the ADP receptor"
+  ],
+  "answer": 1,
+  "why_ar": "الأسبرين بيثبط الـ cyclooxygenase في الصفائح بشكل غير عكوس، فبيمنع تكوين الثرومبوكسان A2.",
+  "why_en": "Aspirin irreversibly inactivates platelet cyclooxygenase, inhibiting thromboxane A2 synthesis.",
+  "page": 151
  },
  {
   "id": "med-pneumonia-007",
@@ -7846,6 +9241,21 @@ window.QBANK["internal-medicine-bank"] = [
   "page": 82
  },
  {
+  "id": "med-hemostatic-disorders-028",
+  "difficulty": "medium",
+  "q": "What is the normal thrombin time, and what prolongs it?",
+  "options": [
+   "10 to 15 seconds, prolonged by heparin, DIC and dysfibrinogenaemia",
+   "5 to 8 seconds, prolonged by aspirin",
+   "60 seconds, prolonged by anaemia",
+   "30 to 45 seconds, prolonged by warfarin"
+  ],
+  "answer": 0,
+  "why_ar": "زمن الثرومبين الطبيعي 10-15 ثانية، وبيطول مع الهيبارين و DIC وخلل الفيبرينوجين.",
+  "why_en": "The thrombin time is normally 10-15 seconds and is prolonged by heparin, DIC and dysfibrinogenaemia.",
+  "page": 153
+ },
+ {
   "id": "med-cirrhosis-portal-hypertension-001",
   "difficulty": "easy",
   "q": "What happens to the liver in cirrhosis?",
@@ -7859,6 +9269,21 @@ window.QBANK["internal-medicine-bank"] = [
   "why_ar": "التليف الكبدي: ضعف في وظائف الكبد بسبب نسيج ليفي بيحل محل خلايا الكبد الطبيعية، وبيتطور على شهور أو سنين.",
   "why_en": "Cirrhosis is impaired liver function caused by scar tissue replacing normal hepatocytes, developing over months or years.",
   "page": 110
+ },
+ {
+  "id": "med-hemostatic-disorders-007",
+  "difficulty": "hard",
+  "q": "At what platelet count does spontaneous bleeding begin?",
+  "options": [
+   "Below 50,000",
+   "Below 10,000 to 20,000",
+   "Below 1000",
+   "Below 100,000"
+  ],
+  "answer": 1,
+  "why_ar": "أقل من 100,000 بيطول وقت النزيف، وأقل من 50,000 نزيف بعد الرض أو الجراحة، وأقل من 10-20 ألف نزيف تلقائي، وأقل من 5 آلاف خطر نزيف داخل المخ.",
+  "why_en": "Spontaneous bleeding starts below 10,000-20,000, while intracranial bleeding risk rises below 5,000.",
+  "page": 150
  },
  {
   "id": "med-copd-012",
