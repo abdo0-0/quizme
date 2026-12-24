@@ -20,7 +20,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -39,6 +39,15 @@
 
     <!-- OWNER IDENTITY: shown in the top bar once someone is signed in.
          Change the name and the number here (and the wa.me link) in one place. -->
+    <div class="idwrap">
+    <!-- YOUR AVATAR: tap it to pick a photo from the phone. The photo is stored
+         with the account; initials show until one is chosen. Filled in by app.js. -->
+    <button class="me" id="meAvatar" type="button" aria-label="Add your photo" hidden>
+      <span class="me__initials" id="meInitials" aria-hidden="true"></span>
+      <img class="me__img" id="mePhotoImg" alt="" hidden>
+    </button>
+    <input id="mePhotoInput" type="file" accept="image/*" hidden>
+
     <a class="id" id="userChip" href="https://wa.me/201068321397" target="_blank" rel="noopener"
        aria-label="Message Abdelrahman on WhatsApp" hidden>
       <span class="id__avatar" aria-hidden="true">
@@ -52,6 +61,7 @@
         <span class="id__phone" dir="ltr">+20 10 6832 1397</span>
       </span>
     </a>
+    </div>
 
     <button class="theme" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
       <span class="theme__knob" aria-hidden="true"></span>
@@ -272,7 +282,7 @@
 <footer class="foot">
   <div class="shell foot__inner">
     <p class="foot__text">
-      Your data is saved in this browser only. If you clear your browser data, the account goes with it and you sign up again.
+      Your progress is saved to your account, so it follows you to any device.
     </p>
     <p class="foot__sign">2026</p>
   </div>
@@ -304,6 +314,6 @@
 
 <!-- supabase-js v2, pinned. the only external dependency on the page. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
