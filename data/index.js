@@ -344,6 +344,76 @@ window.QBANK_INDEX = {
       "available": true,
       "lectures": [
         {
+          "id": "nut-introduction",
+          "name_ar": "مقدمة التغذية",
+          "name_en": "Introduction",
+          "pages": "1-2",
+          "count": 4
+        },
+        {
+          "id": "nut-energy",
+          "name_ar": "الطاقة",
+          "name_en": "Energy",
+          "pages": "3-5",
+          "count": 10
+        },
+        {
+          "id": "nut-macronutrients",
+          "name_ar": "المغذيات الكبرى",
+          "name_en": "Macronutrients",
+          "pages": "6-17",
+          "count": 32
+        },
+        {
+          "id": "nut-micronutrients",
+          "name_ar": "المغذيات الصغرى",
+          "name_en": "Micronutrients",
+          "pages": "18-36",
+          "count": 61
+        },
+        {
+          "id": "nut-vulnerable",
+          "name_ar": "تغذية الفئات الخاصة",
+          "name_en": "Feeding of vulnerable groups",
+          "pages": "37-45",
+          "count": 31
+        },
+        {
+          "id": "nut-malnutrition",
+          "name_ar": "سوء التغذية",
+          "name_en": "Malnutrition",
+          "pages": "46-54",
+          "count": 22
+        },
+        {
+          "id": "nut-obesity",
+          "name_ar": "السمنة",
+          "name_en": "Obesity",
+          "pages": "55-57",
+          "count": 11
+        },
+        {
+          "id": "nut-assessment",
+          "name_ar": "تقييم الحالة الغذائية",
+          "name_en": "Assessment of nutritional status",
+          "pages": "58-64",
+          "count": 19
+        },
+        {
+          "id": "nut-enteral-parenteral",
+          "name_ar": "التغذية الوريدية والأنبوبية",
+          "name_en": "Enteral & parenteral nutrition",
+          "pages": "65-67",
+          "count": 8
+        },
+        {
+          "id": "nut-dietetics",
+          "name_ar": "الحميات العلاجية",
+          "name_en": "Dietetics",
+          "pages": "68-82",
+          "count": 41
+        },
+        {
           "id": "nutrition-bank",
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
@@ -358,6 +428,69 @@ window.QBANK_INDEX = {
       "name_en": "Cognitive skills",
       "available": true,
       "lectures": [
+        {
+          "id": "cog-introduction",
+          "name_ar": "مقدمة المهارات المعرفية",
+          "name_en": "Introduction",
+          "pages": "4-10",
+          "count": 14
+        },
+        {
+          "id": "cog-memory",
+          "name_ar": "الذاكرة",
+          "name_en": "Memory & information processing",
+          "pages": "11-26",
+          "count": 28
+        },
+        {
+          "id": "cog-attention",
+          "name_ar": "الانتباه",
+          "name_en": "Attention",
+          "pages": "27-73",
+          "count": 59
+        },
+        {
+          "id": "cog-categorization",
+          "name_ar": "التصنيف",
+          "name_en": "Categorization",
+          "pages": "74-83",
+          "count": 15
+        },
+        {
+          "id": "cog-flexibility",
+          "name_ar": "المرونة",
+          "name_en": "Flexibility",
+          "pages": "84-90",
+          "count": 11
+        },
+        {
+          "id": "cog-reasoning",
+          "name_ar": "مهارات الاستدلال",
+          "name_en": "Reasoning skills",
+          "pages": "91-100",
+          "count": 25
+        },
+        {
+          "id": "cog-problem-solving",
+          "name_ar": "حل المشكلات",
+          "name_en": "Problem solving",
+          "pages": "101-108",
+          "count": 14
+        },
+        {
+          "id": "cog-critical-thinking",
+          "name_ar": "التفكير الناقد",
+          "name_en": "Critical thinking",
+          "pages": "109-120",
+          "count": 20
+        },
+        {
+          "id": "cog-abstract-thinking",
+          "name_ar": "التفكير المجرد",
+          "name_en": "Abstract thinking",
+          "pages": "121-132",
+          "count": 14
+        },
         {
           "id": "cognitive-bank",
           "name_ar": "بنك شامل · المنهج كله",
@@ -374,9 +507,58 @@ window.QBANK_INDEX = {
       "available": true,
       "lectures": [
         {
+          "id": "com-health-communication",
+          "name_ar": "التواصل الصحي",
+          "name_en": "Health communication",
+          "pages": "3-10",
+          "count": 29
+        },
+        {
+          "id": "com-telehealth",
+          "name_ar": "التطبيب عن بعد",
+          "name_en": "Tele-health",
+          "pages": "22-25",
+          "count": 20
+        },
+        {
+          "id": "com-health-team",
+          "name_ar": "الفريق الصحي",
+          "name_en": "Health team",
+          "pages": "48-52",
+          "count": 19
+        },
+        {
+          "id": "com-self-awareness",
+          "name_ar": "الوعي بالذات",
+          "name_en": "Self-awareness",
+          "pages": "75-77",
+          "count": 16
+        },
+        {
+          "id": "com-loss-grief",
+          "name_ar": "الفقد والحزن",
+          "name_en": "Loss & grief",
+          "pages": "81-84",
+          "count": 19
+        },
+        {
+          "id": "com-counseling",
+          "name_ar": "الإرشاد",
+          "name_en": "Counseling",
+          "pages": "88-92",
+          "count": 19
+        },
+        {
+          "id": "com-stress",
+          "name_ar": "الضغط",
+          "name_en": "Stress",
+          "pages": "104-108",
+          "count": 19
+        },
+        {
           "id": "communication-bank",
-          "name_ar": "بنك شامل · المحاضرات المقررة",
-          "name_en": "Comprehensive bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank · whole book",
           "pages": "3-108",
           "count": 141
         }
