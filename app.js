@@ -175,6 +175,52 @@
 
   window.addEventListener('online', function () { if (signedIn()) { flushAll(); } });
 
+  /* ================= admin ================= */
+
+  var isAdmin = false;
+
+  /* asked once per session; if the functions are not installed the call errors
+     and this stays false, so the route is closed for everyone */
+  function checkAdmin() {
+    if (!signedIn()) { isAdmin = false; return Promise.resolve(); }
+    return sb.rpc('is_admin').then(function (res) {
+      isAdmin = !!(res && !res.error && res.data === true);
+    }).catch(function () { isAdmin = false; });
+  }
+
+  function fmtDate(iso) {
+    if (!iso) return '—';
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return '—';
+    return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  }
+
+  function fmtAgo(iso) {
+    if (!iso) return 'never';
+    var ms = Date.now() - new Date(iso).getTime();
+    if (!(ms >= 0)) return 'just now';
+    var mins = Math.floor(ms / 60000);
+    if (mins < 1) return 'just now';
+    if (mins < 60) return mins + 'm ago';
+    var hours = Math.floor(mins / 60);
+    if (hours < 24) return hours + 'h ago';
+    var days = Math.floor(hours / 24);
+    if (days < 30) return days + 'd ago';
+    return fmtDate(iso);
+  }
+
+  function pctOf(part, whole) {
+    return whole ? Math.round((part / whole) * 100) : 0;
+  }
+
+  function adminError(error) {
+    var msg = String((error && error.message) || '');
+    if (/does not exist|schema cache|PGRST202/i.test(msg)) return 'The admin functions are not installed yet. Run the SQL block once in Supabase, then reload.';
+    if (/not allowed|42501/i.test(msg)) return 'This account is not the admin.';
+    if (/failed to fetch|network/i.test(msg)) return 'No connection. Check your internet and try again.';
+    return 'Could not load the students.';
+  }
+
   function loadProgress() {
     var u = currentUser();
     if (!u) { cloud = {}; return Promise.resolve(); }
@@ -388,6 +434,10 @@
       html = viewSubject(p[1]);
     } else if (p[0] === 'l' && p[1]) {
       html = viewLecture(p[1]);
+    } else if (p[0] === 'admin' && p[1]) {
+      html = isAdmin ? viewAdminStudent(p[1]) : notFound();
+    } else if (p[0] === 'admin') {
+      html = isAdmin ? viewAdmin() : notFound();
     } else if (p[0] === 'v' && p[1]) {
       html = viewReview(p[1], route.query);
     } else if (p[0] === 'q' && p[1] && p[2]) {
@@ -439,7 +489,9 @@
     html += '</div>';
 
     html += suggestCard();
-    html += '<div class="page__foot"><button class="linkbtn" type="button" id="signOut">Sign out</button></div>';
+    html += '<div class="page__foot">';
+    if (isAdmin) html += '<a class="linkbtn" href="#/admin">Admin</a><span class="foot__dot">·</span> ';
+    html += '<button class="linkbtn" type="button" id="signOut">Sign out</button></div>';
     html += '</div>';
     return html;
   }
@@ -587,6 +639,94 @@
     html += '</div>';
 
     html += '</div>';
+    return html;
+  }
+
+  /* ================= admin views ================= */
+
+  function viewAdmin() {
+    var html = pageHead('Students', '', 'Everyone who signed up, what they did, and how they scored.',
+      { href: '#/subjects', label: 'All subjects' });
+    html += '<div class="adm" id="admList"><p class="empty">Loading…</p></div>';
+    html += '</div>';
+    return html;
+  }
+
+  function viewAdminStudent(userId) {
+    var html = pageHead('Student', '', '',
+      { href: '#/admin', label: 'All students' });
+    html += '<div class="adm" id="admOne"><p class="empty">Loading…</p></div>';
+    html += '</div>';
+    return html;
+  }
+
+  function adminListHtml(rows) {
+    if (!rows.length) return '<p class="empty">No accounts yet.</p>';
+
+    var answered = 0;
+    var correct = 0;
+    rows.forEach(function (r) { answered += r.answered || 0; correct += r.correct || 0; });
+
+    var html = '<p class="adm__sum">' + rows.length + (rows.length === 1 ? ' student' : ' students') +
+      ' · ' + answered + ' answered · ' + pctOf(correct, answered) + '% right overall</p>';
+
+    html += '<div class="adm__list">';
+    rows.forEach(function (r) {
+      var pct = pctOf(r.correct || 0, r.answered || 0);
+      html += '<a class="adm__card" href="#/admin/' + esc(r.user_id) + '">' +
+        '<span class="adm__top">' +
+        '<span class="adm__name">' + esc(r.name || 'No name') + '</span>' +
+        '<span class="adm__pct">' + (r.answered ? pct + '%' : '—') + '</span>' +
+        '</span>' +
+        '<span class="adm__mail" dir="ltr">' + esc(r.email || '') + '</span>' +
+        '<span class="adm__meta">Signed up ' + esc(fmtDate(r.signed_up)) + ' · active ' + esc(fmtAgo(r.last_active)) + '</span>' +
+        '<span class="adm__stats">' + (r.lectures || 0) + ' lectures · ' + (r.answered || 0) +
+        ' answered · ' + (r.correct || 0) + ' correct</span>' +
+        '</a>';
+    });
+    html += '</div>';
+    return html;
+  }
+
+  function adminStudentHtml(student, detail) {
+    if (!student) return '<p class="empty">That account is not in the list any more.</p>';
+
+    var answered = student.answered || 0;
+    var correct = student.correct || 0;
+
+    var html = '<div class="adm__one">' +
+      '<p class="adm__name">' + esc(student.name || 'No name') + '</p>' +
+      '<p class="adm__mail" dir="ltr">' + esc(student.email || '') + '</p>' +
+      '<p class="adm__meta">Signed up ' + esc(fmtDate(student.signed_up)) + ' · active ' + esc(fmtAgo(student.last_active)) + '</p>' +
+      '<p class="adm__stats">' + answered + ' answered · ' + correct + ' correct · ' +
+      (answered ? pctOf(correct, answered) + '% right' : 'nothing answered yet') + '</p>' +
+      '</div>';
+
+    if (!detail.length) {
+      return html + '<p class="empty">No answers stored for this student yet.</p>';
+    }
+
+    var rows = detail.map(function (d) {
+      var found = findLecture(d.lecture_id);
+      return {
+        name: found ? found.lecture.name_en : d.lecture_id,
+        answered: d.answered || 0,
+        correct: d.correct || 0,
+        pct: pctOf(d.correct || 0, d.answered || 0)
+      };
+    }).sort(function (a, b) { return a.pct - b.pct; });
+
+    html += '<h2 class="sec__label">Weakest first</h2><ol class="adm__lecs">';
+    rows.forEach(function (r, i) {
+      html += '<li class="adm__lec">' +
+        '<span class="adm__lecrow">' +
+        '<span class="adm__lecname">' + esc(r.name) + (i === 0 && r.pct < 100 ? ' <em class="adm__weak">weakest</em>' : '') + '</span>' +
+        '<span class="adm__lecnum">' + r.correct + '/' + r.answered + ' · ' + r.pct + '%</span>' +
+        '</span>' +
+        '<span class="adm__bar"><span class="adm__bar-fill" style="inline-size:' + r.pct + '%"></span></span>' +
+        '</li>';
+    });
+    html += '</ol>';
     return html;
   }
 
@@ -838,8 +978,34 @@
       tg.addEventListener('click', function (e) { e.preventDefault(); });
     }
 
+    if (p[0] === 'admin') bindAdmin(p[1]);
     if (p[0] === 'q' && p[1] && p[2]) bindQuiz(p[1], p[2], route.query);
     if (p[0] === 'r' && p[1] && p[2]) bindResult(p[1], p[2]);
+  }
+
+  function bindAdmin(userId) {
+    var box = document.getElementById(userId ? 'admOne' : 'admList');
+    if (!box) return;
+
+    if (userId) {
+      Promise.all([sb.rpc('admin_students'), sb.rpc('admin_student_detail', { target: userId })]).then(function (out) {
+        var list = (out[0] && out[0].data) || [];
+        var detail = (out[1] && out[1].data) || [];
+        var student = null;
+        list.forEach(function (r) { if (r.user_id === userId) student = r; });
+        box.innerHTML = adminStudentHtml(student, detail);
+      }).catch(function () {
+        box.innerHTML = '<p class="empty">Could not load this student.</p>';
+      });
+      return;
+    }
+
+    sb.rpc('admin_students').then(function (res) {
+      if (res && res.error) { box.innerHTML = '<p class="empty">' + esc(adminError(res.error)) + '</p>'; return; }
+      box.innerHTML = adminListHtml((res && res.data) || []);
+    }).catch(function () {
+      box.innerHTML = '<p class="empty">No connection. Check your internet and try again.</p>';
+    });
   }
 
   function bindQuiz(lectureId, mode, query) {
@@ -1136,6 +1302,8 @@
     }).catch(function () {
       session = null;
     }).then(function () {
+      return checkAdmin();
+    }).then(function () {
       render();
     });
 
@@ -1150,7 +1318,7 @@
       }
       if (!session) return;
       if (!wasSignedIn) {
-        loadProgress().then(function () { render(); });
+        loadProgress().then(function () { return checkAdmin(); }).then(function () { render(); });
       }
     });
 
