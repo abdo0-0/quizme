@@ -627,14 +627,19 @@
     return whole ? Math.round((part / whole) * 100) : 0;
   }
 
-  function adminError(error) {
-    var msg = String((error && error.message) || '');
+  /* The rule here: never tell an admin they are not the admin unless the
+     server said exactly that. Our own functions raise 'not allowed' with
+     code 42501; anything else is a different problem and gets its own line. */
+  function adminError(error, fallback) {
+    var msg = String((error && (error.message || error.error_description)) || '');
+    var code = String((error && (error.code || error.statusCode)) || '');
     if (/does not exist|schema cache|PGRST202/i.test(msg)) return 'The admin functions are not installed yet. Run the SQL block once in Supabase, then reload.';
-    var code = String((error && error.code) || '');
+    if (/direct deletion from storage/i.test(msg)) return 'Photo storage refused the delete. The storage policies for the avatars bucket need to be applied in Supabase, then reload.';
+    if (/bucket/i.test(msg)) return 'Photo storage is not set up yet.';
+    if (/row-level security|permission denied|new row violates|not authorized|unauthor/i.test(msg)) return 'Photo storage refused this action. Check the storage policies for the avatars bucket.';
     if (code === '42501' || /^not allowed$/i.test(msg.trim())) return 'This account is not the admin.';
-    if (/storage|bucket|object/i.test(msg)) return 'The photo could not be removed: ' + msg;
     if (/failed to fetch|network/i.test(msg)) return 'No connection. Check your internet and try again.';
-    return 'Could not load the students.';
+    return fallback || 'Could not load the students.';
   }
 
   function loadProgress() {
@@ -1621,10 +1626,10 @@
   }
 
   /* ---------- removing a photo ----------
-     Two taps, never one: the admin asks, then confirms. The delete itself runs
-     in a server function, because the bucket only lets a person touch their
-     own folder and this is the one case where the admin must touch someone
-     else's. */
+     Two taps, never one: the admin asks, then confirms. The object goes through
+     the Storage API, which the bucket policies now allow an admin to do on
+     another person's folder. The old admin_remove_avatar function is no longer
+     called: it deleted from storage.objects directly, which Supabase rejects. */
   var removingFor = null;
 
   function paintPhotoTools(state) {
@@ -1654,33 +1659,23 @@
     if (btn) btn.addEventListener('click', function () { paintPhotoTools('ask'); });
   }
 
-  /* Supabase refuses a direct delete from storage.objects, so the bucket object
-     is removed through the Storage API. Admin delete rights come from the
-     storage policies, not from this call. */
+  /* the photo is one object in a public bucket, so the Storage API removes it;
+     the bucket policies let an admin touch another person's folder */
   function removeAvatarFile(uid) {
-    return sb.storage.from('avatars').remove([uid + '/avatar.jpg']).then(function (res) {
-      if (res && res.error) return res;
-      var data = res && res.data;
-      return { data: !!(data && data.length), error: null };
-    });
+    return sb.storage.from(AVATAR_BUCKET).remove([uid + '/avatar.jpg']);
   }
 
   function removeStudentPhoto(uid) {
     paintPhotoTools('busy');
     removeAvatarFile(uid).then(function (res) {
       if (res && res.error) {
-        var msg = String((res.error && res.error.message) || '');
-        if (/does not exist|schema cache|PGRST202/i.test(msg)) {
-          notice('Removing photos is not switched on yet. Run the photo SQL block in Supabase, then reload.');
-        } else {
-          notice(adminError(res.error));
-        }
+        notice(adminError(res.error, 'The photo could not be removed. Try again in a moment.'));
         paintPhotoTools('idle');
         return;
       }
       // drop the browser's copy of the old file, then draw the circle again
       avatarStamp = Date.now();
-      var had = res && res.data !== false;
+      var had = !!(res && res.data && res.data.length);
       notice(had ? 'Photo removed.' : 'That student had no photo stored.');
       bindAdmin(uid);
     }).catch(function () {
@@ -1736,12 +1731,7 @@
     };
     removeAvatarFile(uid).then(function (res) {
       if (res && res.error) {
-        var msg = String((res.error && res.error.message) || '');
-        if (/does not exist|schema cache|PGRST202/i.test(msg)) {
-          gone('Removing students is not switched on yet. Run the SQL block in Supabase, then reload.');
-        } else {
-          gone(adminError(res.error));
-        }
+        gone(adminError(res.error, 'The photo could not be removed, so nothing was deleted.'));
         return;
       }
       return sb.rpc('admin_delete_student', { target: uid }).then(function (out) {
@@ -1752,7 +1742,7 @@
           } else if (/own account|yourself|self/i.test(m2)) {
             gone('That is your own account, so it was not deleted.');
           } else {
-            gone(adminError(out.error));
+            gone(adminError(out.error, 'The student could not be removed. Nothing was deleted.'));
           }
           return;
         }
