@@ -66,6 +66,6 @@ window.QBANK_SUMMARIES = {
       { "n": "06", "title": "Counseling", "pages": "86-92", "file": "communication/12-counseling.pdf" },
       { "n": "07", "title": "Stress and Stress Management", "pages": "104-108", "file": "communication/14-stress-and-stress-management.pdf" }
     ],
-    "subject": null
+    "subject": { "title": "Communication Skills: the whole subject", "file": "communication/00-whole-subject.pdf" }
   }
 };
