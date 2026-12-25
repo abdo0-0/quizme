@@ -36,7 +36,8 @@ window.QBANK_SUMMARIES = {
       { "n": "05", "title": "Flexibility", "pages": "85-90", "file": "cognitive/05-flexibility.pdf" },
       { "n": "06", "title": "Reasoning", "pages": "92-100", "file": "cognitive/06-reasoning.pdf" },
       { "n": "07", "title": "Problem Solving", "pages": "102-107", "file": "cognitive/07-problem-solving.pdf" },
-      { "n": "08", "title": "Critical Thinking", "pages": "110-120", "file": "cognitive/08-critical-thinking.pdf" }
+      { "n": "08", "title": "Critical Thinking", "pages": "110-120", "file": "cognitive/08-critical-thinking.pdf" },
+      { "n": "09", "title": "Abstract Thinking", "pages": "122-132", "file": "cognitive/09-abstract-thinking.pdf" }
     ],
     "subject": null
   }
