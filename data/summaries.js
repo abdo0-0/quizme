@@ -39,6 +39,6 @@ window.QBANK_SUMMARIES = {
       { "n": "08", "title": "Critical Thinking", "pages": "110-120", "file": "cognitive/08-critical-thinking.pdf" },
       { "n": "09", "title": "Abstract Thinking", "pages": "122-132", "file": "cognitive/09-abstract-thinking.pdf" }
     ],
-    "subject": null
+    "subject": { "title": "Cognitive Skills: the whole subject", "file": "cognitive/00-whole-subject.pdf" }
   }
 };
