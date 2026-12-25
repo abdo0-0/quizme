@@ -73,7 +73,8 @@ window.QBANK_SUMMARIES = {
       { "n": "01", "title": "Systemic Hypertension", "pages": "36-44", "file": "internal-medicine/01-systemic-hypertension.pdf" },
       { "n": "02", "title": "Pneumonia", "pages": "55-57", "file": "internal-medicine/02-pneumonia.pdf" },
       { "n": "03", "title": "Bronchial Asthma", "pages": "57-59", "file": "internal-medicine/03-bronchial-asthma.pdf" },
-      { "n": "04", "title": "Rheumatoid Arthritis", "pages": "62-63", "file": "internal-medicine/04-rheumatoid-arthritis.pdf" }
+      { "n": "04", "title": "Rheumatoid Arthritis", "pages": "62-63", "file": "internal-medicine/04-rheumatoid-arthritis.pdf" },
+      { "n": "05", "title": "Gout", "pages": "63-64", "file": "internal-medicine/05-gout.pdf" }
     ],
     "subject": null
   }
