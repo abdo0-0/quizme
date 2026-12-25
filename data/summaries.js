@@ -62,7 +62,8 @@ window.QBANK_SUMMARIES = {
       { "n": "01", "title": "Health Communication", "pages": "1-10", "file": "communication/01-health-communication.pdf" },
       { "n": "02", "title": "Professional Relationship", "pages": "12-18", "file": "communication/02-professional-relationship.pdf" },
       { "n": "03", "title": "Tele-health", "pages": "20-25", "file": "communication/03-tele-health.pdf" },
-      { "n": "04", "title": "Documentation and Reporting", "pages": "27-34", "file": "communication/04-documentation-reporting.pdf" }
+      { "n": "04", "title": "Documentation and Reporting", "pages": "27-34", "file": "communication/04-documentation-reporting.pdf" },
+      { "n": "05", "title": "Emergency Communication", "pages": "37-44", "file": "communication/05-emergency-communication.pdf" }
     ],
     "subject": null
   }
