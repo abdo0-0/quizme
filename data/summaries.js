@@ -93,6 +93,6 @@ window.QBANK_SUMMARIES = {
       { "n": "21", "title": "Blood Transfusion", "pages": "142-148", "file": "internal-medicine/21-blood-transfusion.pdf" },
       { "n": "22", "title": "Disorders of Haemostasis", "pages": "149-153", "file": "internal-medicine/22-disorders-of-haemostasis.pdf" }
     ],
-    "subject": null
+    "subject": { "title": "Internal Medicine: the whole subject", "file": "internal-medicine/00-whole-subject.pdf" }
   }
 };
