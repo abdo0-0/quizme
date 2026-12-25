@@ -51,7 +51,8 @@ window.QBANK_SUMMARIES = {
       { "n": "06", "title": "Malnutrition", "pages": "46-54", "file": "nutrition/06-malnutrition.pdf" },
       { "n": "07", "title": "Obesity", "pages": "55-57", "file": "nutrition/07-obesity.pdf" },
       { "n": "08", "title": "Assessment of Nutritional Status", "pages": "58-64", "file": "nutrition/08-assessment.pdf" },
-      { "n": "09", "title": "Enteral and Parenteral Nutrition", "pages": "65-67", "file": "nutrition/09-enteral-parenteral.pdf" }
+      { "n": "09", "title": "Enteral and Parenteral Nutrition", "pages": "65-67", "file": "nutrition/09-enteral-parenteral.pdf" },
+      { "n": "10", "title": "Dietetics", "pages": "68-82", "file": "nutrition/10-dietetics.pdf" }
     ],
     "subject": null
   }
