@@ -106,6 +106,6 @@ window.QBANK_SUMMARIES = {
       { "n": "07", "title": "Granulomatous Inflammation and Tuberculosis", "pages": "54-60", "file": "pathology/07-granulomatous-inflammation-and-tuberculosis.pdf" },
       { "n": "08", "title": "Bilharziasis", "pages": "61-69", "file": "pathology/08-bilharziasis.pdf" }
     ],
-    "subject": null
+    "subject": { "title": "Pathology: the whole subject", "file": "pathology/00-whole-subject.pdf" }
   }
 };
