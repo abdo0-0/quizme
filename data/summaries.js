@@ -13,7 +13,8 @@ window.QBANK_SUMMARIES = {
       { "n": "04", "title": "Abscess and Gangrene", "pages": "53-67", "file": "adult-nursing/04-abscess-gangrene.pdf" },
       { "n": "05", "title": "Hernia", "pages": "68-78", "file": "adult-nursing/05-hernia.pdf" },
       { "n": "06", "title": "Pneumonia", "pages": "79-93", "file": "adult-nursing/06-pneumonia.pdf" },
-      { "n": "07", "title": "COPD", "pages": "94-105", "file": "adult-nursing/07-copd.pdf" }
+      { "n": "07", "title": "COPD", "pages": "94-105", "file": "adult-nursing/07-copd.pdf" },
+      { "n": "08", "title": "Hypertension", "pages": "106-118", "file": "adult-nursing/08-hypertension.pdf" }
     ],
     "subject": null
   }
