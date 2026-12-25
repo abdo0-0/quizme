@@ -60,7 +60,8 @@ window.QBANK_SUMMARIES = {
   "communication": {
     "lectures": [
       { "n": "01", "title": "Health Communication", "pages": "1-10", "file": "communication/01-health-communication.pdf" },
-      { "n": "02", "title": "Professional Relationship", "pages": "12-18", "file": "communication/02-professional-relationship.pdf" }
+      { "n": "02", "title": "Professional Relationship", "pages": "12-18", "file": "communication/02-professional-relationship.pdf" },
+      { "n": "03", "title": "Tele-health", "pages": "20-25", "file": "communication/03-tele-health.pdf" }
     ],
     "subject": null
   }
