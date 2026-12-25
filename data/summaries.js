@@ -71,7 +71,8 @@ window.QBANK_SUMMARIES = {
       { "n": "10", "title": "Self-Awareness", "pages": "74-78", "file": "communication/10-self-awareness.pdf" },
       { "n": "11", "title": "Loss and Grief", "pages": "80-84", "file": "communication/11-loss-and-grief.pdf" },
       { "n": "12", "title": "Counseling", "pages": "86-92", "file": "communication/12-counseling.pdf" },
-      { "n": "13", "title": "Anxiety", "pages": "94-100", "file": "communication/13-anxiety.pdf" }
+      { "n": "13", "title": "Anxiety", "pages": "94-100", "file": "communication/13-anxiety.pdf" },
+      { "n": "14", "title": "Stress and Stress Management", "pages": "104-108", "file": "communication/14-stress-and-stress-management.pdf" }
     ],
     "subject": null
   }
