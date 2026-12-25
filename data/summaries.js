@@ -94,5 +94,11 @@ window.QBANK_SUMMARIES = {
       { "n": "22", "title": "Disorders of Haemostasis", "pages": "149-153", "file": "internal-medicine/22-disorders-of-haemostasis.pdf" }
     ],
     "subject": { "title": "Internal Medicine: the whole subject", "file": "internal-medicine/00-whole-subject.pdf" }
+  },
+  "pathology": {
+    "lectures": [
+      { "n": "01", "title": "Inflammation", "pages": "1-10", "file": "pathology/01-inflammation.pdf" }
+    ],
+    "subject": null
   }
 };
