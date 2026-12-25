@@ -80,7 +80,8 @@ window.QBANK_SUMMARIES = {
       { "n": "08", "title": "Tuberculosis", "pages": "70-74", "file": "internal-medicine/08-tuberculosis.pdf" },
       { "n": "09", "title": "Typhoid Fever", "pages": "75-77", "file": "internal-medicine/09-typhoid-fever.pdf" },
       { "n": "10", "title": "Brucellosis", "pages": "78-79", "file": "internal-medicine/10-brucellosis.pdf" },
-      { "n": "11", "title": "Diabetes Mellitus", "pages": "80-88", "file": "internal-medicine/11-diabetes-mellitus.pdf" }
+      { "n": "11", "title": "Diabetes Mellitus", "pages": "80-88", "file": "internal-medicine/11-diabetes-mellitus.pdf" },
+      { "n": "12", "title": "Thyroid Disorders", "pages": "89-93", "file": "internal-medicine/12-thyroid-disorders.pdf" }
     ],
     "subject": null
   }
