@@ -32,7 +32,8 @@ window.QBANK_SUMMARIES = {
       { "n": "01", "title": "Introduction to Cognitive Skills", "pages": "6-11", "file": "cognitive/01-introduction.pdf" },
       { "n": "02", "title": "Memory and Information Processing", "pages": "12-26", "file": "cognitive/02-memory.pdf" },
       { "n": "03", "title": "Attention", "pages": "27-73", "file": "cognitive/03-attention.pdf" },
-      { "n": "04", "title": "Categorization", "pages": "75-83", "file": "cognitive/04-categorization.pdf" }
+      { "n": "04", "title": "Categorization", "pages": "75-83", "file": "cognitive/04-categorization.pdf" },
+      { "n": "05", "title": "Flexibility", "pages": "85-90", "file": "cognitive/05-flexibility.pdf" }
     ],
     "subject": null
   }
