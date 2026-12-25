@@ -20,7 +20,8 @@ window.QBANK_SUMMARIES = {
       { "n": "11", "title": "Anemia", "pages": "141-164", "file": "adult-nursing/11-anemia.pdf" },
       { "n": "12", "title": "Diabetes Mellitus", "pages": "165-178", "file": "adult-nursing/12-diabetes.pdf" },
       { "n": "13", "title": "Thyroid Disorders", "pages": "179-195", "file": "adult-nursing/13-thyroid.pdf" },
-      { "n": "14", "title": "Hepatitis", "pages": "196-211", "file": "adult-nursing/14-hepatitis.pdf" }
+      { "n": "14", "title": "Hepatitis", "pages": "196-211", "file": "adult-nursing/14-hepatitis.pdf" },
+      { "n": "15", "title": "Liver Cirrhosis", "pages": "212-223", "file": "adult-nursing/15-cirrhosis.pdf" }
     ],
     "subject": null
   }
