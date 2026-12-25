@@ -71,7 +71,8 @@ window.QBANK_SUMMARIES = {
   "internal-medicine": {
     "lectures": [
       { "n": "01", "title": "Systemic Hypertension", "pages": "36-44", "file": "internal-medicine/01-systemic-hypertension.pdf" },
-      { "n": "02", "title": "Pneumonia", "pages": "55-57", "file": "internal-medicine/02-pneumonia.pdf" }
+      { "n": "02", "title": "Pneumonia", "pages": "55-57", "file": "internal-medicine/02-pneumonia.pdf" },
+      { "n": "03", "title": "Bronchial Asthma", "pages": "57-59", "file": "internal-medicine/03-bronchial-asthma.pdf" }
     ],
     "subject": null
   }
