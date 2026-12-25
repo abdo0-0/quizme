@@ -77,7 +77,8 @@ window.QBANK_SUMMARIES = {
       { "n": "05", "title": "Gout", "pages": "63-64", "file": "internal-medicine/05-gout.pdf" },
       { "n": "06", "title": "Systemic Lupus Erythematosus", "pages": "64-65", "file": "internal-medicine/06-systemic-lupus-erythematosus.pdf" },
       { "n": "07", "title": "CNS Infections", "pages": "66-70", "file": "internal-medicine/07-cns-infections.pdf" },
-      { "n": "08", "title": "Tuberculosis", "pages": "70-74", "file": "internal-medicine/08-tuberculosis.pdf" }
+      { "n": "08", "title": "Tuberculosis", "pages": "70-74", "file": "internal-medicine/08-tuberculosis.pdf" },
+      { "n": "09", "title": "Typhoid Fever", "pages": "75-77", "file": "internal-medicine/09-typhoid-fever.pdf" }
     ],
     "subject": null
   }
