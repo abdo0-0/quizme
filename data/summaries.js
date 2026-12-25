@@ -10,7 +10,8 @@ window.QBANK_SUMMARIES = {
       { "n": "01", "title": "Perioperative Nursing Care", "pages": "1-30", "file": "adult-nursing/01-perioperative-care.pdf" },
       { "n": "02", "title": "Cholecystitis and Cholecystectomy", "pages": "31-43", "file": "adult-nursing/02-cholecystitis.pdf" },
       { "n": "03", "title": "Appendicitis", "pages": "44-52", "file": "adult-nursing/03-appendicitis.pdf" },
-      { "n": "04", "title": "Abscess and Gangrene", "pages": "53-67", "file": "adult-nursing/04-abscess-gangrene.pdf" }
+      { "n": "04", "title": "Abscess and Gangrene", "pages": "53-67", "file": "adult-nursing/04-abscess-gangrene.pdf" },
+      { "n": "05", "title": "Hernia", "pages": "68-78", "file": "adult-nursing/05-hernia.pdf" }
     ],
     "subject": null
   }
