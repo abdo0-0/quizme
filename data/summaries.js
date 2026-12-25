@@ -26,5 +26,11 @@ window.QBANK_SUMMARIES = {
       { "n": "17", "title": "Oncology Nursing", "pages": "233-250", "file": "adult-nursing/17-oncology.pdf" }
     ],
     "subject": { "title": "Adult Nursing: the whole subject", "file": "adult-nursing/00-whole-subject.pdf" }
+  },
+  "cognitive": {
+    "lectures": [
+      { "n": "02", "title": "Memory and Information Processing", "pages": "12-26", "file": "cognitive/02-memory.pdf" }
+    ],
+    "subject": null
   }
 };
