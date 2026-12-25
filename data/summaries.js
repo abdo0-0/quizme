@@ -89,7 +89,8 @@ window.QBANK_SUMMARIES = {
       { "n": "17", "title": "Liver Cirrhosis", "pages": "110-118", "file": "internal-medicine/17-liver-cirrhosis.pdf" },
       { "n": "18", "title": "Portal Hypertension", "pages": "118-130", "file": "internal-medicine/18-portal-hypertension.pdf" },
       { "n": "19", "title": "Diarrhoea", "pages": "129-133", "file": "internal-medicine/19-diarrhoea.pdf" },
-      { "n": "20", "title": "Anaemia", "pages": "135-141", "file": "internal-medicine/20-anaemia.pdf" }
+      { "n": "20", "title": "Anaemia", "pages": "135-141", "file": "internal-medicine/20-anaemia.pdf" },
+      { "n": "21", "title": "Blood Transfusion", "pages": "142-148", "file": "internal-medicine/21-blood-transfusion.pdf" }
     ],
     "subject": null
   }
