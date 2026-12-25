@@ -49,7 +49,8 @@ window.QBANK_SUMMARIES = {
       { "n": "04", "title": "Micronutrients", "pages": "18-36", "file": "nutrition/04-micronutrients.pdf" },
       { "n": "05", "title": "Feeding of Vulnerable Groups", "pages": "37-45", "file": "nutrition/05-feeding-vulnerable-groups.pdf" },
       { "n": "06", "title": "Malnutrition", "pages": "46-54", "file": "nutrition/06-malnutrition.pdf" },
-      { "n": "07", "title": "Obesity", "pages": "55-57", "file": "nutrition/07-obesity.pdf" }
+      { "n": "07", "title": "Obesity", "pages": "55-57", "file": "nutrition/07-obesity.pdf" },
+      { "n": "08", "title": "Assessment of Nutritional Status", "pages": "58-64", "file": "nutrition/08-assessment.pdf" }
     ],
     "subject": null
   }
