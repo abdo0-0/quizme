@@ -99,7 +99,8 @@ window.QBANK_SUMMARIES = {
     "lectures": [
       { "n": "01", "title": "Inflammation", "pages": "1-10", "file": "pathology/01-inflammation.pdf" },
       { "n": "02", "title": "Repair and Wound Healing", "pages": "11-18", "file": "pathology/02-repair.pdf" },
-      { "n": "03", "title": "Cell Injury and Cellular Adaptation", "pages": "19-23", "file": "pathology/03-cell-injury-and-cellular-adaptation.pdf" }
+      { "n": "03", "title": "Cell Injury and Cellular Adaptation", "pages": "19-23", "file": "pathology/03-cell-injury-and-cellular-adaptation.pdf" },
+      { "n": "04", "title": "Neoplasia and Carcinogenesis", "pages": "24-35", "file": "pathology/04-neoplasia-and-carcinogenesis.pdf" }
     ],
     "subject": null
   }
