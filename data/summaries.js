@@ -72,7 +72,8 @@ window.QBANK_SUMMARIES = {
       { "n": "11", "title": "Loss and Grief", "pages": "80-84", "file": "communication/11-loss-and-grief.pdf" },
       { "n": "12", "title": "Counseling", "pages": "86-92", "file": "communication/12-counseling.pdf" },
       { "n": "13", "title": "Anxiety", "pages": "94-100", "file": "communication/13-anxiety.pdf" },
-      { "n": "14", "title": "Stress and Stress Management", "pages": "104-108", "file": "communication/14-stress-and-stress-management.pdf" }
+      { "n": "14", "title": "Stress and Stress Management", "pages": "104-108", "file": "communication/14-stress-and-stress-management.pdf" },
+      { "n": "15", "title": "Coping and Adjustment", "pages": "110-115", "file": "communication/15-coping-and-adjustment.pdf" }
     ],
     "subject": null
   }
