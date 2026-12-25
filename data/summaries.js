@@ -25,6 +25,6 @@ window.QBANK_SUMMARIES = {
       { "n": "16", "title": "Peptic Ulcer Disease", "pages": "224-232", "file": "adult-nursing/16-peptic-ulcer.pdf" },
       { "n": "17", "title": "Oncology Nursing", "pages": "233-250", "file": "adult-nursing/17-oncology.pdf" }
     ],
-    "subject": null
+    "subject": { "title": "Adult Nursing: the whole subject", "file": "adult-nursing/00-whole-subject.pdf" }
   }
 };
