@@ -1,0 +1,15 @@
+/* Quizme · lecture summaries.
+   One entry per lecture PDF, plus an optional whole-subject summary.
+   `file` is the path inside the public summaries bucket; the app turns it
+   into a link. Add a line here when a summary is uploaded and it appears on
+   that subject's page under "Lecture summaries". */
+
+window.QBANK_SUMMARIES = {
+  "adult-nursing": {
+    "lectures": [
+      { "n": "01", "title": "Perioperative Nursing Care", "pages": "1-30", "file": "adult-nursing/01-perioperative-care.pdf" },
+      { "n": "02", "title": "Cholecystitis and Cholecystectomy", "pages": "31-43", "file": "adult-nursing/02-cholecystitis.pdf" }
+    ],
+    "subject": null
+  }
+};

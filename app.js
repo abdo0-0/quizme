@@ -1175,10 +1175,47 @@
     if (st.answered) bits.push('Answered ' + st.answered + ' · ' + st.correct + ' correct');
 
     var html = pageHead(s.name_en, '', bits.join(' · '), { href: '#/subjects', label: 'All subjects' });
+
+    html += summariesBlock(s.id);
+
+    html += '<h2 class="sec__label">Questions</h2>';
     html += '<ol class="lectures">';
     (s.lectures || []).forEach(function (l, i) { html += lectureRow(l, i); });
     html += '</ol></div>';
     return html;
+  }
+
+  /* ---------- lecture summaries ----------
+     PDFs live in the public summaries bucket, so a link opens the file in the
+     phone's own viewer with nothing to sign in to. One line in
+     data/summaries.js is all it takes to put a summary on this page. */
+  var SUMMARIES_BASE = 'https://fhknehpuzzqfavzpglth.supabase.co/storage/v1/object/public/summaries/';
+
+  function summariesBlock(subjectId) {
+    var all = window.QBANK_SUMMARIES || {};
+    var pack = all[subjectId];
+    if (!pack) return '';
+
+    var rows = '';
+    (pack.lectures || []).forEach(function (x) {
+      rows += '<li><a class="sum" href="' + SUMMARIES_BASE + x.file + '" target="_blank" rel="noopener">' +
+        '<span class="sum__no">' + esc(x.n) + '</span>' +
+        '<span class="sum__body"><span class="sum__name">' + esc(x.title) + '</span>' +
+        '<span class="sum__meta">Book p. ' + esc(x.pages) + '</span></span>' +
+        '<span class="sum__pdf">PDF</span></a></li>';
+    });
+    if (pack.subject) {
+      rows += '<li><a class="sum sum--all" href="' + SUMMARIES_BASE + pack.subject.file + '" target="_blank" rel="noopener">' +
+        '<span class="sum__no">\u2605</span>' +
+        '<span class="sum__body"><span class="sum__name">' + esc(pack.subject.title) + '</span>' +
+        '<span class="sum__meta">The whole subject in one file</span></span>' +
+        '<span class="sum__pdf">PDF</span></a></li>';
+    }
+    if (!rows) return '';
+
+    var count = (pack.lectures || []).length + (pack.subject ? 1 : 0);
+    return '<h2 class="sec__label">Lecture summaries <span class="sec__count">' + count + '</span></h2>' +
+      '<ol class="sums">' + rows + '</ol>';
   }
 
   function lectureRow(lecture, index) {
