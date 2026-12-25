@@ -66,7 +66,8 @@ window.QBANK_SUMMARIES = {
       { "n": "05", "title": "Emergency Communication", "pages": "37-44", "file": "communication/05-emergency-communication.pdf" },
       { "n": "06", "title": "Health Team", "pages": "46-52", "file": "communication/06-health-team.pdf" },
       { "n": "07", "title": "Collaboration in Health Care", "pages": "54-57", "file": "communication/07-collaboration.pdf" },
-      { "n": "08", "title": "Crisis and Crisis Intervention", "pages": "60-65", "file": "communication/08-crisis-intervention.pdf" }
+      { "n": "08", "title": "Crisis and Crisis Intervention", "pages": "60-65", "file": "communication/08-crisis-intervention.pdf" },
+      { "n": "09", "title": "Patient Rights", "pages": "67-71", "file": "communication/09-patient-rights.pdf" }
     ],
     "subject": null
   }
