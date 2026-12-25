@@ -97,7 +97,8 @@ window.QBANK_SUMMARIES = {
   },
   "pathology": {
     "lectures": [
-      { "n": "01", "title": "Inflammation", "pages": "1-10", "file": "pathology/01-inflammation.pdf" }
+      { "n": "01", "title": "Inflammation", "pages": "1-10", "file": "pathology/01-inflammation.pdf" },
+      { "n": "02", "title": "Repair and Wound Healing", "pages": "11-18", "file": "pathology/02-repair.pdf" }
     ],
     "subject": null
   }
