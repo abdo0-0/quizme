@@ -81,7 +81,8 @@ window.QBANK_SUMMARIES = {
       { "n": "09", "title": "Typhoid Fever", "pages": "75-77", "file": "internal-medicine/09-typhoid-fever.pdf" },
       { "n": "10", "title": "Brucellosis", "pages": "78-79", "file": "internal-medicine/10-brucellosis.pdf" },
       { "n": "11", "title": "Diabetes Mellitus", "pages": "80-88", "file": "internal-medicine/11-diabetes-mellitus.pdf" },
-      { "n": "12", "title": "Thyroid Disorders", "pages": "89-93", "file": "internal-medicine/12-thyroid-disorders.pdf" }
+      { "n": "12", "title": "Thyroid Disorders", "pages": "89-93", "file": "internal-medicine/12-thyroid-disorders.pdf" },
+      { "n": "13", "title": "Lipid Disorders", "pages": "93-96", "file": "internal-medicine/13-lipid-disorders.pdf" }
     ],
     "subject": null
   }
