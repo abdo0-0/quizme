@@ -15,7 +15,8 @@ window.QBANK_SUMMARIES = {
       { "n": "06", "title": "Pneumonia", "pages": "79-93", "file": "adult-nursing/06-pneumonia.pdf" },
       { "n": "07", "title": "COPD", "pages": "94-105", "file": "adult-nursing/07-copd.pdf" },
       { "n": "08", "title": "Hypertension", "pages": "106-118", "file": "adult-nursing/08-hypertension.pdf" },
-      { "n": "09", "title": "Heart Failure", "pages": "119-128", "file": "adult-nursing/09-heart-failure.pdf" }
+      { "n": "09", "title": "Heart Failure", "pages": "119-128", "file": "adult-nursing/09-heart-failure.pdf" },
+      { "n": "10", "title": "Deep Vein Thrombosis", "pages": "129-139", "file": "adult-nursing/10-dvt.pdf" }
     ],
     "subject": null
   }
