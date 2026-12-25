@@ -52,28 +52,19 @@ window.QBANK_SUMMARIES = {
       { "n": "07", "title": "Obesity", "pages": "55-57", "file": "nutrition/07-obesity.pdf" },
       { "n": "08", "title": "Assessment of Nutritional Status", "pages": "58-64", "file": "nutrition/08-assessment.pdf" },
       { "n": "09", "title": "Enteral and Parenteral Nutrition", "pages": "65-67", "file": "nutrition/09-enteral-parenteral.pdf" },
-      { "n": "10", "title": "Dietetics", "pages": "68-82", "file": "nutrition/10-dietetics.pdf" },
-      { "n": "11", "title": "Sanitation and Food Safety", "pages": "83-88", "file": "nutrition/11-sanitation-food-safety.pdf" }
+      { "n": "10", "title": "Dietetics", "pages": "68-82", "file": "nutrition/10-dietetics.pdf" }
     ],
     "subject": { "title": "Applied Nutrition: the whole subject", "file": "nutrition/00-whole-subject.pdf" }
   },
   "communication": {
     "lectures": [
       { "n": "01", "title": "Health Communication", "pages": "1-10", "file": "communication/01-health-communication.pdf" },
-      { "n": "02", "title": "Professional Relationship", "pages": "12-18", "file": "communication/02-professional-relationship.pdf" },
-      { "n": "03", "title": "Tele-health", "pages": "20-25", "file": "communication/03-tele-health.pdf" },
-      { "n": "04", "title": "Documentation and Reporting", "pages": "27-34", "file": "communication/04-documentation-reporting.pdf" },
-      { "n": "05", "title": "Emergency Communication", "pages": "37-44", "file": "communication/05-emergency-communication.pdf" },
-      { "n": "06", "title": "Health Team", "pages": "46-52", "file": "communication/06-health-team.pdf" },
-      { "n": "07", "title": "Collaboration in Health Care", "pages": "54-57", "file": "communication/07-collaboration.pdf" },
-      { "n": "08", "title": "Crisis and Crisis Intervention", "pages": "60-65", "file": "communication/08-crisis-intervention.pdf" },
-      { "n": "09", "title": "Patient Rights", "pages": "67-71", "file": "communication/09-patient-rights.pdf" },
-      { "n": "10", "title": "Self-Awareness", "pages": "74-78", "file": "communication/10-self-awareness.pdf" },
-      { "n": "11", "title": "Loss and Grief", "pages": "80-84", "file": "communication/11-loss-and-grief.pdf" },
-      { "n": "12", "title": "Counseling", "pages": "86-92", "file": "communication/12-counseling.pdf" },
-      { "n": "13", "title": "Anxiety", "pages": "94-100", "file": "communication/13-anxiety.pdf" },
-      { "n": "14", "title": "Stress and Stress Management", "pages": "104-108", "file": "communication/14-stress-and-stress-management.pdf" },
-      { "n": "15", "title": "Coping and Adjustment", "pages": "110-115", "file": "communication/15-coping-and-adjustment.pdf" }
+      { "n": "02", "title": "Tele-health", "pages": "20-25", "file": "communication/03-tele-health.pdf" },
+      { "n": "03", "title": "Health Team", "pages": "46-52", "file": "communication/06-health-team.pdf" },
+      { "n": "04", "title": "Self-Awareness", "pages": "74-78", "file": "communication/10-self-awareness.pdf" },
+      { "n": "05", "title": "Loss and Grief", "pages": "80-84", "file": "communication/11-loss-and-grief.pdf" },
+      { "n": "06", "title": "Counseling", "pages": "86-92", "file": "communication/12-counseling.pdf" },
+      { "n": "07", "title": "Stress and Stress Management", "pages": "104-108", "file": "communication/14-stress-and-stress-management.pdf" }
     ],
     "subject": null
   }
