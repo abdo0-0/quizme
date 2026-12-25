@@ -83,7 +83,8 @@ window.QBANK_SUMMARIES = {
       { "n": "11", "title": "Diabetes Mellitus", "pages": "80-88", "file": "internal-medicine/11-diabetes-mellitus.pdf" },
       { "n": "12", "title": "Thyroid Disorders", "pages": "89-93", "file": "internal-medicine/12-thyroid-disorders.pdf" },
       { "n": "13", "title": "Lipid Disorders", "pages": "93-96", "file": "internal-medicine/13-lipid-disorders.pdf" },
-      { "n": "14", "title": "Hepatitis", "pages": "97-101", "file": "internal-medicine/14-hepatitis.pdf" }
+      { "n": "14", "title": "Hepatitis", "pages": "97-101", "file": "internal-medicine/14-hepatitis.pdf" },
+      { "n": "15", "title": "Hepatitis: Features and Diagnosis", "pages": "102-106", "file": "internal-medicine/15-hepatitis-features-and-diagnosis.pdf" }
     ],
     "subject": null
   }
