@@ -8,7 +8,8 @@ window.QBANK_SUMMARIES = {
   "adult-nursing": {
     "lectures": [
       { "n": "01", "title": "Perioperative Nursing Care", "pages": "1-30", "file": "adult-nursing/01-perioperative-care.pdf" },
-      { "n": "02", "title": "Cholecystitis and Cholecystectomy", "pages": "31-43", "file": "adult-nursing/02-cholecystitis.pdf" }
+      { "n": "02", "title": "Cholecystitis and Cholecystectomy", "pages": "31-43", "file": "adult-nursing/02-cholecystitis.pdf" },
+      { "n": "03", "title": "Appendicitis", "pages": "44-52", "file": "adult-nursing/03-appendicitis.pdf" }
     ],
     "subject": null
   }

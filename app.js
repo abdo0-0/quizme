@@ -1009,6 +1009,14 @@
 
   window.addEventListener('hashchange', function () { render(); });
 
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    while (t && t !== document && !(t.className && String(t.className).indexOf('sec__toggle') !== -1)) t = t.parentNode;
+    if (!t || t === document) return;
+    e.preventDefault();
+    toggleSection(t);
+  });
+
   /* ================= views ================= */
 
   function pageHead(title, en, sub, back) {
@@ -1178,11 +1186,57 @@
 
     html += summariesBlock(s.id);
 
-    html += '<h2 class="sec__label">Questions</h2>';
-    html += '<ol class="lectures">';
-    (s.lectures || []).forEach(function (l, i) { html += lectureRow(l, i); });
-    html += '</ol></div>';
+    var rows = '';
+    (s.lectures || []).forEach(function (l, i) { rows += lectureRow(l, i); });
+    html += secSection(s.id, 'questions', 'Questions', (s.lectures || []).length, '<ol class="lectures">' + rows + '</ol>');
+    html += '</div>';
     return html;
+  }
+
+  /* ---------- collapsible sections ----------
+     A subject page opens as a short list of section rows; what is inside a
+     section only appears once that row is tapped. Which rows are open is
+     remembered per subject, so coming back from a PDF leaves them open. */
+  function openSections(subjectId) {
+    try {
+      var raw = localStorage.getItem('qb_sec_' + subjectId);
+      var list = raw ? JSON.parse(raw) : [];
+      return Object.prototype.toString.call(list) === '[object Array]' ? list : [];
+    } catch (e) { return []; }
+  }
+
+  function secIsOpen(subjectId, key) {
+    return openSections(subjectId).indexOf(key) !== -1;
+  }
+
+  function secSection(subjectId, key, label, count, inner) {
+    var open = secIsOpen(subjectId, key);
+    return '<section class="sec' + (open ? ' sec--open' : '') + '">' +
+      '<button type="button" class="sec__toggle" data-sec="' + esc(key) + '" data-subject="' + esc(subjectId) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+      '<span class="sec__name">' + esc(label) + '</span>' +
+      (count ? '<span class="sec__count">' + count + '</span>' : '') +
+      '<svg class="sec__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+      '</button>' +
+      '<div class="sec__body"' + (open ? '' : ' hidden') + '>' + inner + '</div>' +
+      '</section>';
+  }
+
+  function toggleSection(btn) {
+    var sec = btn.parentNode;
+    if (!sec) return;
+    var body = sec.querySelector('.sec__body');
+    var open = sec.classList.toggle('sec--open');
+    if (body) body.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+
+    var id = btn.getAttribute('data-subject');
+    var key = btn.getAttribute('data-sec');
+    if (!id || !key) return;
+    try {
+      var list = openSections(id).filter(function (k) { return k !== key; });
+      if (open) list.push(key);
+      localStorage.setItem('qb_sec_' + id, JSON.stringify(list));
+    } catch (e) {}
   }
 
   /* ---------- lecture summaries ----------
@@ -1214,8 +1268,7 @@
     if (!rows) return '';
 
     var count = (pack.lectures || []).length + (pack.subject ? 1 : 0);
-    return '<h2 class="sec__label">Lecture summaries <span class="sec__count">' + count + '</span></h2>' +
-      '<ol class="sums">' + rows + '</ol>';
+    return secSection(subjectId, 'summaries', 'Lecture summaries', count, '<ol class="sums">' + rows + '</ol>');
   }
 
   function lectureRow(lecture, index) {
