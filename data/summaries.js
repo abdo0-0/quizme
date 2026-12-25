@@ -86,7 +86,8 @@ window.QBANK_SUMMARIES = {
       { "n": "14", "title": "Hepatitis", "pages": "97-101", "file": "internal-medicine/14-hepatitis.pdf" },
       { "n": "15", "title": "Hepatitis: Features and Diagnosis", "pages": "102-106", "file": "internal-medicine/15-hepatitis-features-and-diagnosis.pdf" },
       { "n": "16", "title": "Hepatitis: Prevention and Treatment", "pages": "106-110", "file": "internal-medicine/16-hepatitis-prevention-and-treatment.pdf" },
-      { "n": "17", "title": "Liver Cirrhosis", "pages": "110-118", "file": "internal-medicine/17-liver-cirrhosis.pdf" }
+      { "n": "17", "title": "Liver Cirrhosis", "pages": "110-118", "file": "internal-medicine/17-liver-cirrhosis.pdf" },
+      { "n": "18", "title": "Portal Hypertension", "pages": "118-130", "file": "internal-medicine/18-portal-hypertension.pdf" }
     ],
     "subject": null
   }
