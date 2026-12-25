@@ -44,7 +44,8 @@ window.QBANK_SUMMARIES = {
   "nutrition": {
     "lectures": [
       { "n": "01", "title": "Introduction", "pages": "1-2", "file": "nutrition/01-introduction.pdf" },
-      { "n": "02", "title": "Energy", "pages": "3-5", "file": "nutrition/02-energy.pdf" }
+      { "n": "02", "title": "Energy", "pages": "3-5", "file": "nutrition/02-energy.pdf" },
+      { "n": "03", "title": "Macronutrients", "pages": "6-17", "file": "nutrition/03-macronutrients.pdf" }
     ],
     "subject": null
   }
