@@ -30,7 +30,8 @@ window.QBANK_SUMMARIES = {
   "cognitive": {
     "lectures": [
       { "n": "01", "title": "Introduction to Cognitive Skills", "pages": "6-11", "file": "cognitive/01-introduction.pdf" },
-      { "n": "02", "title": "Memory and Information Processing", "pages": "12-26", "file": "cognitive/02-memory.pdf" }
+      { "n": "02", "title": "Memory and Information Processing", "pages": "12-26", "file": "cognitive/02-memory.pdf" },
+      { "n": "03", "title": "Attention", "pages": "27-73", "file": "cognitive/03-attention.pdf" }
     ],
     "subject": null
   }
