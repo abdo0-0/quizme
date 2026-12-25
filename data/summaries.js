@@ -56,5 +56,11 @@ window.QBANK_SUMMARIES = {
       { "n": "11", "title": "Sanitation and Food Safety", "pages": "83-88", "file": "nutrition/11-sanitation-food-safety.pdf" }
     ],
     "subject": { "title": "Applied Nutrition: the whole subject", "file": "nutrition/00-whole-subject.pdf" }
+  },
+  "communication": {
+    "lectures": [
+      { "n": "01", "title": "Health Communication", "pages": "1-10", "file": "communication/01-health-communication.pdf" }
+    ],
+    "subject": null
   }
 };
