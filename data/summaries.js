@@ -18,7 +18,8 @@ window.QBANK_SUMMARIES = {
       { "n": "09", "title": "Heart Failure", "pages": "119-128", "file": "adult-nursing/09-heart-failure.pdf" },
       { "n": "10", "title": "Deep Vein Thrombosis", "pages": "129-139", "file": "adult-nursing/10-dvt.pdf" },
       { "n": "11", "title": "Anemia", "pages": "141-164", "file": "adult-nursing/11-anemia.pdf" },
-      { "n": "12", "title": "Diabetes Mellitus", "pages": "165-178", "file": "adult-nursing/12-diabetes.pdf" }
+      { "n": "12", "title": "Diabetes Mellitus", "pages": "165-178", "file": "adult-nursing/12-diabetes.pdf" },
+      { "n": "13", "title": "Thyroid Disorders", "pages": "179-195", "file": "adult-nursing/13-thyroid.pdf" }
     ],
     "subject": null
   }
