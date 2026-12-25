@@ -40,5 +40,12 @@ window.QBANK_SUMMARIES = {
       { "n": "09", "title": "Abstract Thinking", "pages": "122-132", "file": "cognitive/09-abstract-thinking.pdf" }
     ],
     "subject": { "title": "Cognitive Skills: the whole subject", "file": "cognitive/00-whole-subject.pdf" }
+  },
+  "nutrition": {
+    "lectures": [
+      { "n": "01", "title": "Introduction", "pages": "1-2", "file": "nutrition/01-introduction.pdf" },
+      { "n": "02", "title": "Energy", "pages": "3-5", "file": "nutrition/02-energy.pdf" }
+    ],
+    "subject": null
   }
 };
