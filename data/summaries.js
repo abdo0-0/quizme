@@ -69,7 +69,8 @@ window.QBANK_SUMMARIES = {
       { "n": "08", "title": "Crisis and Crisis Intervention", "pages": "60-65", "file": "communication/08-crisis-intervention.pdf" },
       { "n": "09", "title": "Patient Rights", "pages": "67-71", "file": "communication/09-patient-rights.pdf" },
       { "n": "10", "title": "Self-Awareness", "pages": "74-78", "file": "communication/10-self-awareness.pdf" },
-      { "n": "11", "title": "Loss and Grief", "pages": "80-84", "file": "communication/11-loss-and-grief.pdf" }
+      { "n": "11", "title": "Loss and Grief", "pages": "80-84", "file": "communication/11-loss-and-grief.pdf" },
+      { "n": "12", "title": "Counseling", "pages": "86-92", "file": "communication/12-counseling.pdf" }
     ],
     "subject": null
   }
