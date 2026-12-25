@@ -67,5 +67,11 @@ window.QBANK_SUMMARIES = {
       { "n": "07", "title": "Stress and Stress Management", "pages": "104-108", "file": "communication/14-stress-and-stress-management.pdf" }
     ],
     "subject": { "title": "Communication Skills: the whole subject", "file": "communication/00-whole-subject.pdf" }
+  },
+  "internal-medicine": {
+    "lectures": [
+      { "n": "01", "title": "Systemic Hypertension", "pages": "36-44", "file": "internal-medicine/01-systemic-hypertension.pdf" }
+    ],
+    "subject": null
   }
 };
