@@ -55,6 +55,6 @@ window.QBANK_SUMMARIES = {
       { "n": "10", "title": "Dietetics", "pages": "68-82", "file": "nutrition/10-dietetics.pdf" },
       { "n": "11", "title": "Sanitation and Food Safety", "pages": "83-88", "file": "nutrition/11-sanitation-food-safety.pdf" }
     ],
-    "subject": null
+    "subject": { "title": "Applied Nutrition: the whole subject", "file": "nutrition/00-whole-subject.pdf" }
   }
 };
