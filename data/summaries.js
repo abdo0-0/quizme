@@ -102,7 +102,8 @@ window.QBANK_SUMMARIES = {
       { "n": "03", "title": "Cell Injury and Cellular Adaptation", "pages": "19-23", "file": "pathology/03-cell-injury-and-cellular-adaptation.pdf" },
       { "n": "04", "title": "Neoplasia and Carcinogenesis", "pages": "24-35", "file": "pathology/04-neoplasia-and-carcinogenesis.pdf" },
       { "n": "05", "title": "Circulatory System Disturbances", "pages": "36-46", "file": "pathology/05-circulatory-system-disturbances.pdf" },
-      { "n": "06", "title": "Bacterial Infection", "pages": "47-53", "file": "pathology/06-bacterial-infection.pdf" }
+      { "n": "06", "title": "Bacterial Infection", "pages": "47-53", "file": "pathology/06-bacterial-infection.pdf" },
+      { "n": "07", "title": "Granulomatous Inflammation and Tuberculosis", "pages": "54-60", "file": "pathology/07-granulomatous-inflammation-and-tuberculosis.pdf" }
     ],
     "subject": null
   }
