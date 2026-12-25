@@ -47,7 +47,8 @@ window.QBANK_SUMMARIES = {
       { "n": "02", "title": "Energy", "pages": "3-5", "file": "nutrition/02-energy.pdf" },
       { "n": "03", "title": "Macronutrients", "pages": "6-17", "file": "nutrition/03-macronutrients.pdf" },
       { "n": "04", "title": "Micronutrients", "pages": "18-36", "file": "nutrition/04-micronutrients.pdf" },
-      { "n": "05", "title": "Feeding of Vulnerable Groups", "pages": "37-45", "file": "nutrition/05-feeding-vulnerable-groups.pdf" }
+      { "n": "05", "title": "Feeding of Vulnerable Groups", "pages": "37-45", "file": "nutrition/05-feeding-vulnerable-groups.pdf" },
+      { "n": "06", "title": "Malnutrition", "pages": "46-54", "file": "nutrition/06-malnutrition.pdf" }
     ],
     "subject": null
   }
