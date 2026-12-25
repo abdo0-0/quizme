@@ -75,7 +75,8 @@ window.QBANK_SUMMARIES = {
       { "n": "03", "title": "Bronchial Asthma", "pages": "57-59", "file": "internal-medicine/03-bronchial-asthma.pdf" },
       { "n": "04", "title": "Rheumatoid Arthritis", "pages": "62-63", "file": "internal-medicine/04-rheumatoid-arthritis.pdf" },
       { "n": "05", "title": "Gout", "pages": "63-64", "file": "internal-medicine/05-gout.pdf" },
-      { "n": "06", "title": "Systemic Lupus Erythematosus", "pages": "64-65", "file": "internal-medicine/06-systemic-lupus-erythematosus.pdf" }
+      { "n": "06", "title": "Systemic Lupus Erythematosus", "pages": "64-65", "file": "internal-medicine/06-systemic-lupus-erythematosus.pdf" },
+      { "n": "07", "title": "CNS Infections", "pages": "66-70", "file": "internal-medicine/07-cns-infections.pdf" }
     ],
     "subject": null
   }
