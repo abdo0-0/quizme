@@ -1265,9 +1265,16 @@
         '<span class="sum__meta">The whole subject in one file</span></span>' +
         '<span class="sum__pdf">PDF</span></a></li>';
     }
+    (pack.extras || []).forEach(function (x) {
+      rows += '<li><a class="sum sum--extra" href="' + SUMMARIES_BASE + x.file + '" target="_blank" rel="noopener">' +
+        '<span class="sum__no">\u270e</span>' +
+        '<span class="sum__body"><span class="sum__name">' + esc(x.title) + '</span>' +
+        '<span class="sum__meta">' + esc(x.meta || '') + '</span></span>' +
+        '<span class="sum__pdf">PDF</span></a></li>';
+    });
     if (!rows) return '';
 
-    var count = (pack.lectures || []).length + (pack.subject ? 1 : 0);
+    var count = (pack.lectures || []).length + (pack.subject ? 1 : 0) + (pack.extras || []).length;
     return secSection(subjectId, 'summaries', 'Lecture summaries', count, '<ol class="sums">' + rows + '</ol>');
   }
 
