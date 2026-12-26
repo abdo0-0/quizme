@@ -7,20 +7,20 @@
 :root {
   color-scheme: light;
 
-  --bg: #f6f7f5;
-  --bg-2: #eaeeeb;
-  --surface: #ffffff;
-  --surface-2: #fbfcfb;
-  --field-bg: #fbfcfb;
-  --topbar-bg: rgba(246, 247, 245, .88);
+  --bg: #e8ece8;
+  --bg-2: #dde3de;
+  --surface: #f8faf8;
+  --surface-2: #eef2ef;
+  --field-bg: #f1f5f1;
+  --topbar-bg: rgba(232, 236, 232, .9);
 
-  --ink: #0b1512;
-  --ink-2: #3b4d47;
-  --muted: #5b6d66;
-  --placeholder: #93a29c;
+  --ink: #08120f;
+  --ink-2: #2f403a;
+  --muted: #4c5d57;
+  --placeholder: #78877f;
 
-  --line: rgba(11, 21, 18, .09);
-  --line-strong: rgba(11, 21, 18, .16);
+  --line: rgba(11, 21, 18, .12);
+  --line-strong: rgba(11, 21, 18, .2);
   --hairline: rgba(255, 255, 255, .9);
 
   --accent: #0b7a66;
