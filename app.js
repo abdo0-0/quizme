@@ -745,15 +745,14 @@
     }
   }
 
-  applyTheme(root.dataset.theme === 'dark' ? 'dark' : 'light', false);
+  applyTheme(root.dataset.theme === 'light' ? 'light' : 'dark', false);
 
   themeToggle.addEventListener('click', function () {
     applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true);
   });
 
-  darkQuery.addEventListener('change', function (event) {
-    if (!readRaw(KEYS.theme)) applyTheme(event.matches ? 'dark' : 'light', false);
-  });
+  /* dark is the default for everyone who has not chosen; the system setting no longer flips it */
+
 
   /* ================= data ================= */
 

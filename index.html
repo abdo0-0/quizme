@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" dir="ltr" data-theme="light">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -28,13 +28,12 @@
 (function () {
   try {
     var saved = localStorage.getItem('quizme.theme');
-    var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    document.documentElement.dataset.theme = (saved === 'light' || saved === 'dark') ? saved : (dark ? 'dark' : 'light');
+    document.documentElement.dataset.theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
   } catch (e) { /* storage blocked: system preference already applies */ }
 })();
 </script>
 
-<link rel="stylesheet" href="styles.css?v=80">
+<link rel="stylesheet" href="styles.css?v=81">
 </head>
 <body>
 
@@ -382,7 +381,7 @@
 </footer>
 
 <!-- question data: one file per lecture, plain script tags -->
-<script>window.QBANK_V='80';</script>
+<script>window.QBANK_V='81';</script>
 <script>
 /* A phone can keep an old copy of this page for ten minutes. If the copy the
    server has is a different version, load that one instead, once per tab. */
@@ -401,8 +400,8 @@
   } catch (e) {}
 })();
 </script>
-<script src="data/index.js?v=80"></script>
-<script src="data/summaries.js?v=80"></script>
+<script src="data/index.js?v=81"></script>
+<script src="data/summaries.js?v=81"></script>
 <!-- lecture banks: one file per lecture, in book order.
      a lecture's file is fetched the moment that lecture is opened, so the front
      page never waits for 17 files. to add a lecture, drop data/<slug>.js next to
@@ -411,6 +410,6 @@
 
 <!-- supabase-js v2, pinned. the only external dependency on the page. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
-<script src="app.js?v=80"></script>
+<script src="app.js?v=81"></script>
 </body>
 </html>
