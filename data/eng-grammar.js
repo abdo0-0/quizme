@@ -407,6 +407,21 @@ window.QBANK["eng-grammar"] = [
     page: "4"
   },
   {
+    id: "eng-rev-118",
+    difficulty: "medium",
+    q: "I was walking along the road when I ......... Dave.",
+    options: [
+      "see",
+      "saw",
+      "seen",
+      "none is correct"
+    ],
+    answer: 1,
+    why_ar: "ماضي بسيط بيقطع حدث مستمر في الماضي: كنت بمشي وشفت ديف = saw.",
+    why_en: "Past simple for the action that interrupts the past continuous: I was walking when I saw Dave.",
+    page: "4"
+  },
+  {
     id: "eng-rev-028",
     difficulty: "medium",
     q: "When Karen arrived, we ......... dinner.",
@@ -1109,21 +1124,6 @@ window.QBANK["eng-grammar"] = [
     answer: 2,
     why_ar: "ask after = يسأل عن أخبارك.",
     why_en: "Ask after someone means to ask how they are.",
-    page: "9"
-  },
-  {
-    id: "eng-rev-075",
-    difficulty: "medium",
-    q: "We are quite willing to abide ......... their decision.",
-    options: [
-      "to",
-      "for",
-      "with",
-      "by"
-    ],
-    answer: 3,
-    why_ar: "abide by = يلتزم بقرار.",
-    why_en: "Abide by means to accept and follow.",
     page: "9"
   },
   {

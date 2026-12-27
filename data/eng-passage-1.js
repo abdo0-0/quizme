@@ -10,9 +10,9 @@ window.QBANK["eng-passage-1"] = [
       "While eating",
       "After eating"
     ],
-    answer: 1,
-    why_ar: "القطعة بتقول: لما الشخص يبدأ ياكل، الهضم يبدأ يشتغل.",
-    why_en: "The passage opens with 'When a person begins to eat food, the body's digestive system begins to work'.",
+    answer: 0,
+    why_ar: "مفتاح الإجابة في الورقة بيختار Before eating: القطعة بتقول إن اللعاب بيبدأ يتكوّن لما الشخص يشوف أو يشم الأكل، يعني الهضم بيبدأ قبل الأكل.",
+    why_en: "The paper's key marks Before eating: saliva starts to form when a person sees or smells food, so the digestive system starts before the food is eaten.",
     page: "13"
   },
   {
@@ -56,36 +56,6 @@ window.QBANK["eng-passage-1"] = [
     why_ar: "القطعة بتذكر الفم والمرئ والمعدة والأمعاء الدقيقة، والإجابة الكاملة هي اللي فيها كل الأعضاء.",
     why_en: "The passage names the mouth, esophagus, stomach and small intestine; the key takes the full list of digestive organs.",
     page: "14"
-  },
-  {
-    id: "eng-rev-099",
-    difficulty: "medium",
-    q: "According to the digestive system passage, the stomach empties the food mixture into the:",
-    options: [
-      "large intestine",
-      "oesophagus",
-      "windpipe",
-      "small intestine"
-    ],
-    answer: 3,
-    why_ar: "الفقرة بتقول إن المعدة بتفضي الخليط في الأمعاء الدقيقة.",
-    why_en: "The passage says the stomach empties into the small intestine.",
-    page: "13"
-  },
-  {
-    id: "eng-rev-100",
-    difficulty: "easy",
-    q: "According to the passage, the flap that stops food from going down the windpipe is the:",
-    options: [
-      "epiglottis",
-      "oesophagus",
-      "saliva",
-      "tongue"
-    ],
-    answer: 0,
-    why_ar: "الفقرة بتسمي السدادة epiglottis.",
-    why_en: "The passage names the flap the epiglottis.",
-    page: "13"
   }
 ];
 

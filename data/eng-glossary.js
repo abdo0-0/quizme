@@ -2,21 +2,6 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["eng-glossary"] = [
   {
-    id: "eng-gloss-035",
-    difficulty: "medium",
-    q: "Which term is defined as: 'action taken by a nurse to improve patient outcomes'?",
-    options: [
-      "Medication administration",
-      "Discharge planning",
-      "Therapeutic procedure",
-      "Nursing intervention"
-    ],
-    answer: 3,
-    why_ar: "التعريف ده بتاع Nursing intervention (تدخل تمريضي).",
-    why_en: "That is the definition of Nursing intervention in Appendix B.",
-    page: "127"
-  },
-  {
     id: "eng-gloss-001",
     difficulty: "easy",
     q: "In Appendix B, what does 'Acute' mean?",
@@ -62,21 +47,6 @@ window.QBANK["eng-glossary"] = [
     page: "127"
   },
   {
-    id: "eng-gloss-041",
-    difficulty: "medium",
-    q: "Which term is defined as: 'assessment and treatment of skin injuries'?",
-    options: [
-      "Discharge planning",
-      "Pain management",
-      "Wound care",
-      "Nursing intervention"
-    ],
-    answer: 2,
-    why_ar: "التعريف ده بتاع Wound care (العناية بالجروح).",
-    why_en: "That is the definition of Wound care in Appendix B.",
-    page: "127"
-  },
-  {
     id: "eng-gloss-004",
     difficulty: "easy",
     q: "In Appendix B, what does 'Complication' mean?",
@@ -104,21 +74,6 @@ window.QBANK["eng-glossary"] = [
     answer: 0,
     why_ar: "Consent معناها «موافقة مستنيرة»، والتعريف في الملحق: patient's informed permission for medical procedures or treatment.",
     why_en: "Appendix B defines Consent as: patient's informed permission for medical procedures or treatment.",
-    page: "127"
-  },
-  {
-    id: "eng-gloss-042",
-    difficulty: "medium",
-    q: "Which term is defined as: 'continuous observation of a patient's condition and vital signs'?",
-    options: [
-      "Monitoring",
-      "Inflammation",
-      "Hypotension",
-      "Complication"
-    ],
-    answer: 0,
-    why_ar: "التعريف ده بتاع Monitoring (مراقبة).",
-    why_en: "That is the definition of Monitoring in Appendix B.",
     page: "127"
   },
   {
@@ -197,21 +152,6 @@ window.QBANK["eng-glossary"] = [
     page: "127"
   },
   {
-    id: "eng-gloss-046",
-    difficulty: "medium",
-    q: "Which term is defined as: 'elimination of all microorganisms from equipment or surfaces'?",
-    options: [
-      "Therapeutic procedure",
-      "Emergency care",
-      "Rehabilitation",
-      "Sterilization"
-    ],
-    answer: 3,
-    why_ar: "التعريف ده بتاع Sterilization (تعقيم).",
-    why_en: "That is the definition of Sterilization in Appendix B.",
-    page: "127"
-  },
-  {
     id: "eng-gloss-011",
     difficulty: "easy",
     q: "In Appendix B, what does 'Emergency care' mean?",
@@ -224,21 +164,6 @@ window.QBANK["eng-glossary"] = [
     answer: 3,
     why_ar: "Emergency care معناها «رعاية طارئة»، والتعريف في الملحق: immediate treatment for acute or life-threatening conditions.",
     why_en: "Appendix B defines Emergency care as: immediate treatment for acute or life-threatening conditions.",
-    page: "127"
-  },
-  {
-    id: "eng-gloss-044",
-    difficulty: "medium",
-    q: "Which term is defined as: 'excessive loss of body fluids'?",
-    options: [
-      "Therapeutic procedure",
-      "Dehydration",
-      "Discharge planning",
-      "Emergency care"
-    ],
-    answer: 1,
-    why_ar: "التعريف ده بتاع Dehydration (جفاف).",
-    why_en: "That is the definition of Dehydration in Appendix B.",
     page: "127"
   },
   {
@@ -347,36 +272,6 @@ window.QBANK["eng-glossary"] = [
     page: "127"
   },
   {
-    id: "eng-gloss-032",
-    difficulty: "medium",
-    q: "Which term is defined as: 'measurements indicating basic body functions'?",
-    options: [
-      "Inflammation",
-      "Vital signs",
-      "Complication",
-      "Emergency care"
-    ],
-    answer: 1,
-    why_ar: "التعريف ده بتاع Vital signs (علامات حيوية).",
-    why_en: "That is the definition of Vital signs in Appendix B.",
-    page: "127"
-  },
-  {
-    id: "eng-gloss-034",
-    difficulty: "medium",
-    q: "Which term is defined as: 'measures used to prevent spread of disease'?",
-    options: [
-      "Postoperative care",
-      "Infection control",
-      "Medication administration",
-      "Therapeutic procedure"
-    ],
-    answer: 1,
-    why_ar: "التعريف ده بتاع Infection control (مكافحة العدوى).",
-    why_en: "That is the definition of Infection control in Appendix B.",
-    page: "127"
-  },
-  {
     id: "eng-gloss-019",
     difficulty: "easy",
     q: "In Appendix B, what does 'Medication administration' mean?",
@@ -392,21 +287,6 @@ window.QBANK["eng-glossary"] = [
     page: "127"
   },
   {
-    id: "eng-gloss-040",
-    difficulty: "medium",
-    q: "Which term is defined as: 'methods used to reduce or control pain'?",
-    options: [
-      "Pain management",
-      "Therapeutic procedure",
-      "Preoperative care",
-      "Discharge planning"
-    ],
-    answer: 0,
-    why_ar: "التعريف ده بتاع Pain management (إدارة الألم).",
-    why_en: "That is the definition of Pain management in Appendix B.",
-    page: "127"
-  },
-  {
     id: "eng-gloss-020",
     difficulty: "easy",
     q: "In Appendix B, what does 'Monitoring' mean?",
@@ -419,21 +299,6 @@ window.QBANK["eng-glossary"] = [
     answer: 3,
     why_ar: "Monitoring معناها «مراقبة»، والتعريف في الملحق: continuous observation of a patient's condition and vital signs.",
     why_en: "Appendix B defines Monitoring as: continuous observation of a patient's condition and vital signs.",
-    page: "127"
-  },
-  {
-    id: "eng-gloss-038",
-    difficulty: "medium",
-    q: "Which term is defined as: 'nursing care provided after surgery'?",
-    options: [
-      "Postoperative care",
-      "Medication administration",
-      "Therapeutic procedure",
-      "Nursing intervention"
-    ],
-    answer: 0,
-    why_ar: "التعريف ده بتاع Postoperative care (رعاية ما بعد الجراحة).",
-    why_en: "That is the definition of Postoperative care in Appendix B.",
     page: "127"
   },
   {
@@ -467,21 +332,6 @@ window.QBANK["eng-glossary"] = [
     page: "127"
   },
   {
-    id: "eng-gloss-033",
-    difficulty: "medium",
-    q: "Which term is defined as: 'patient's informed permission for medical procedures or treatment'?",
-    options: [
-      "Hypotension",
-      "Sterilization",
-      "Consent",
-      "Follow-up"
-    ],
-    answer: 2,
-    why_ar: "التعريف ده بتاع Consent (موافقة مستنيرة).",
-    why_en: "That is the definition of Consent in Appendix B.",
-    page: "127"
-  },
-  {
     id: "eng-gloss-023",
     difficulty: "easy",
     q: "In Appendix B, what does 'Postoperative care' mean?",
@@ -497,21 +347,6 @@ window.QBANK["eng-glossary"] = [
     page: "127"
   },
   {
-    id: "eng-gloss-036",
-    difficulty: "medium",
-    q: "Which term is defined as: 'predicted outcome of a disease or condition'?",
-    options: [
-      "Rehabilitation",
-      "Prognosis",
-      "Discharge planning",
-      "Sterilization"
-    ],
-    answer: 1,
-    why_ar: "التعريف ده بتاع Prognosis (توقع سير المرض).",
-    why_en: "That is the definition of Prognosis in Appendix B.",
-    page: "127"
-  },
-  {
     id: "eng-gloss-024",
     difficulty: "easy",
     q: "In Appendix B, what does 'Preoperative care' mean?",
@@ -524,36 +359,6 @@ window.QBANK["eng-glossary"] = [
     answer: 2,
     why_ar: "Preoperative care معناها «تحضير ما قبل الجراحة»، والتعريف في الملحق: preparation of the patient before surgery.",
     why_en: "Appendix B defines Preoperative care as: preparation of the patient before surgery.",
-    page: "127"
-  },
-  {
-    id: "eng-gloss-039",
-    difficulty: "medium",
-    q: "Which term is defined as: 'preparation for patient care after leaving the hospital'?",
-    options: [
-      "Therapeutic procedure",
-      "Discharge planning",
-      "Medication administration",
-      "Nursing intervention"
-    ],
-    answer: 1,
-    why_ar: "التعريف ده بتاع Discharge planning (تخطيط الخروج).",
-    why_en: "That is the definition of Discharge planning in Appendix B.",
-    page: "127"
-  },
-  {
-    id: "eng-gloss-037",
-    difficulty: "medium",
-    q: "Which term is defined as: 'preparation of the patient before surgery'?",
-    options: [
-      "Preoperative care",
-      "Medication administration",
-      "Postoperative care",
-      "Therapeutic procedure"
-    ],
-    answer: 0,
-    why_ar: "التعريف ده بتاع Preoperative care (تحضير ما قبل الجراحة).",
-    why_en: "That is the definition of Preoperative care in Appendix B.",
     page: "127"
   },
   {
@@ -587,21 +392,6 @@ window.QBANK["eng-glossary"] = [
     page: "127"
   },
   {
-    id: "eng-gloss-043",
-    difficulty: "medium",
-    q: "Which term is defined as: 'safe process of giving prescribed drugs to patients'?",
-    options: [
-      "Medication administration",
-      "Nursing intervention",
-      "Discharge planning",
-      "Therapeutic procedure"
-    ],
-    answer: 0,
-    why_ar: "التعريف ده بتاع Medication administration (إعطاء الأدوية).",
-    why_en: "That is the definition of Medication administration in Appendix B.",
-    page: "127"
-  },
-  {
     id: "eng-gloss-027",
     difficulty: "easy",
     q: "In Appendix B, what does 'Sterilization' mean?",
@@ -614,36 +404,6 @@ window.QBANK["eng-glossary"] = [
     answer: 0,
     why_ar: "Sterilization معناها «تعقيم»، والتعريف في الملحق: elimination of all microorganisms from equipment or surfaces.",
     why_en: "Appendix B defines Sterilization as: elimination of all microorganisms from equipment or surfaces.",
-    page: "127"
-  },
-  {
-    id: "eng-gloss-045",
-    difficulty: "medium",
-    q: "Which term is defined as: 'swelling caused by fluid accumulation in tissues'?",
-    options: [
-      "Edema",
-      "Nursing intervention",
-      "Assessment",
-      "Preoperative care"
-    ],
-    answer: 0,
-    why_ar: "التعريف ده بتاع Edema (وذمة / تورم).",
-    why_en: "That is the definition of Edema in Appendix B.",
-    page: "127"
-  },
-  {
-    id: "eng-gloss-031",
-    difficulty: "medium",
-    q: "Which term is defined as: 'systematic collection of patient information to evaluate health status'?",
-    options: [
-      "Medication administration",
-      "Sterilization",
-      "Pain management",
-      "Assessment"
-    ],
-    answer: 3,
-    why_ar: "التعريف ده بتاع Assessment (تقييم).",
-    why_en: "That is the definition of Assessment in Appendix B.",
     page: "127"
   },
   {

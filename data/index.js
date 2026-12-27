@@ -583,21 +583,21 @@ window.QBANK_INDEX = {
           "name_ar": "المصطلحات · الجذور والبادئات",
           "name_en": "Terminology: roots, prefixes, pronunciation",
           "pages": "46-51",
-          "count": 125
+          "count": 41
         },
         {
           "id": "eng-glossary",
           "name_ar": "المصطلحات الطبية · الملحق ب",
           "name_en": "Medical glossary",
           "pages": "127",
-          "count": 46
+          "count": 30
         },
         {
           "id": "eng-passage-1",
           "name_ar": "قطعة ١ · الجهاز الهضمي",
           "name_en": "Passage 1: the digestive system",
           "pages": "13-14",
-          "count": 6
+          "count": 4
         },
         {
           "id": "eng-passage-2",
@@ -614,18 +614,11 @@ window.QBANK_INDEX = {
           "count": 5
         },
         {
-          "id": "eng-email",
-          "name_ar": "الإيميل",
-          "name_en": "The email",
-          "pages": "10-12",
-          "count": 34
-        },
-        {
           "id": "english-bank",
           "name_ar": "بنك شامل · الامتحان كله",
           "name_en": "Comprehensive bank",
           "pages": "1-127",
-          "count": 309
+          "count": 173
         }
       ]
     }
