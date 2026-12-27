@@ -4439,5 +4439,192 @@ window.QBANK["english-bank"] = [
   "why_ar": "نتيجة في الماضي = didn't go.",
   "why_en": "Simple past negative to keep the past sequence.",
   "page": "3"
+ },
+ {
+  "id": "eng-rev-101",
+  "difficulty": "easy",
+  "q": "I'm going .........",
+  "options": [
+   "mangos",
+   "orange",
+   "bananas",
+   "none is correct"
+  ],
+  "answer": 2,
+  "why_ar": "bananas جمع عادي، أما mango فجمعها الصحيح mangoes مش mangos.",
+  "why_en": "Bananas is a regular plural; the plural of mango is mangoes, so mangos is wrong.",
+  "page": "8"
+ },
+ {
+  "id": "eng-rev-102",
+  "difficulty": "medium",
+  "q": "We are quite willing to abide ......... their decision, whatever it may be.",
+  "options": [
+   "to",
+   "for",
+   "by",
+   "none is correct"
+  ],
+  "answer": 2,
+  "why_ar": "abide by = يلتزم بقرار أو قاعدة.",
+  "why_en": "Abide takes by: to abide by a decision is to accept and obey it.",
+  "page": "9"
+ },
+ {
+  "id": "eng-rev-103",
+  "difficulty": "medium",
+  "q": "They were warned ......... the danger.",
+  "options": [
+   "about",
+   "from",
+   "of",
+   "against"
+  ],
+  "answer": 2,
+  "why_ar": "warn of = ينبّه من خطر موجود.",
+  "why_en": "Warn someone of a danger that exists; warn against is for an action.",
+  "page": "9"
+ },
+ {
+  "id": "eng-rev-104",
+  "difficulty": "medium",
+  "q": "The man was trembling ......... cold.",
+  "options": [
+   "from",
+   "of",
+   "with",
+   "at"
+  ],
+  "answer": 2,
+  "why_ar": "trembling with cold = بيرتجف من البرد، و with بتيجي مع سبب رد الفعل.",
+  "why_en": "With names the cause of a physical reaction: trembling with cold, shaking with fear.",
+  "page": "9"
+ },
+ {
+  "id": "eng-term-117",
+  "difficulty": "easy",
+  "q": "The letter P in the word 'ptosis' is:",
+  "options": [
+   "pronounced /p/",
+   "silent",
+   "pronounced /f/",
+   "pronounced /b/"
+  ],
+  "answer": 1,
+  "why_ar": "حرف p في ptosis صامت، زي pneumonia.",
+  "why_en": "In ptosis the p is silent, as in pneumonia.",
+  "page": "12"
+ },
+ {
+  "id": "eng-rev-105",
+  "difficulty": "easy",
+  "q": "According to the digestive system passage, the body's digestive system begins to work:",
+  "options": [
+   "Before eating",
+   "While eating",
+   "After eating"
+  ],
+  "answer": 1,
+  "why_ar": "القطعة بتقول: لما الشخص يبدأ ياكل، الهضم يبدأ يشتغل.",
+  "why_en": "The passage opens with 'When a person begins to eat food, the body's digestive system begins to work'.",
+  "page": "13"
+ },
+ {
+  "id": "eng-rev-106",
+  "difficulty": "medium",
+  "q": "According to the passage, the saliva is responsible for:",
+  "options": [
+   "Food digestion",
+   "Food particles breaking",
+   "Making food easy to digest"
+  ],
+  "answer": 1,
+  "why_ar": "اللعاب بيكسر كيماويات الأكل، يعني تكسير جزيئات الأكل.",
+  "why_en": "The saliva begins to break down the chemicals in the food, so it breaks the food particles.",
+  "page": "13"
+ },
+ {
+  "id": "eng-rev-107",
+  "difficulty": "medium",
+  "q": "The stomach has three responsibilities which are:",
+  "options": [
+   "Storing food, breaking particles and sending the rest to the intestine",
+   "Storing food, breaking particles and evacuation",
+   "Storing food, breaking particles and supporting large intestine"
+  ],
+  "answer": 0,
+  "why_ar": "المعدة بتخزن الأكل، تحوّله لخليط سائل، وبعدين تفرغه في الأمعاء الدقيقة.",
+  "why_en": "The last sentence gives the three: it stores the food, breaks it into a liquid mixture, and empties it into the small intestine.",
+  "page": "14"
+ },
+ {
+  "id": "eng-rev-108",
+  "difficulty": "medium",
+  "q": "The major organs of the digestive system are:",
+  "options": [
+   "Mouth, esophagus, stomach, liver, pancreas, large intestine and small intestine",
+   "Mouth, esophagus and stomach",
+   "Mouth, esophagus, stomach and liver"
+  ],
+  "answer": 0,
+  "why_ar": "القطعة بتذكر الفم والمرئ والمعدة والأمعاء الدقيقة، والإجابة الكاملة هي اللي فيها كل الأعضاء.",
+  "why_en": "The passage names the mouth, esophagus, stomach and small intestine; the key takes the full list of digestive organs.",
+  "page": "14"
+ },
+ {
+  "id": "eng-rev-109",
+  "difficulty": "easy",
+  "q": "According to the passage, the concept of physical fitness is to:",
+  "options": [
+   "have a strong body and soundly functioning organs",
+   "maintaining a strong body",
+   "be in a good mood"
+  ],
+  "answer": 0,
+  "why_ar": "اللياقة = جسم قوي وأعضاء شغالة كويس.",
+  "why_en": "The first sentence: physical fitness implies the development and maintenance of a strong body and soundly functioning organs.",
+  "page": "14"
+ },
+ {
+  "id": "eng-rev-110",
+  "difficulty": "medium",
+  "q": "Physical fitness can't be identified according to a single scale due to:",
+  "options": [
+   "Individual differences",
+   "Health problems",
+   "Physical fitness"
+  ],
+  "answer": 0,
+  "why_ar": "اللياقة بتختلف من شخص لشخص ومن وقت لوقت، يعني فروق فردية.",
+  "why_en": "It varies considerably in different people and in the same person at different times, so individual differences.",
+  "page": "15"
+ },
+ {
+  "id": "eng-rev-111",
+  "difficulty": "medium",
+  "q": "According to the passage, physical fitness is an equivalent to:",
+  "options": [
+   "resistance",
+   "immunity from diseases",
+   "Both"
+  ],
+  "answer": 2,
+  "why_ar": "مفتاح المدرس بياخد الاتنين مع بعض: المقاومة والمناعة.",
+  "why_en": "The key takes resistance and immunity together; the passage lists both as the pair fitness is measured against.",
+  "page": "15"
+ },
+ {
+  "id": "eng-rev-112",
+  "difficulty": "medium",
+  "q": "The word 'some' in line 6 can be replaced by:",
+  "options": [
+   "Many",
+   "Much",
+   "none"
+  ],
+  "answer": 2,
+  "why_ar": "لا many ولا much بتنفع مع degree، فالإجابة none.",
+  "why_en": "Neither many nor much fits 'some degree'; the key marks none.",
+  "page": "17"
  }
 ];

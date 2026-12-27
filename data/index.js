@@ -10,6 +10,7 @@ window.QBANK_INDEX = {
       "name_ar": "تمريض البالغين",
       "name_en": "Adult Nursing",
       "available": true,
+      "done": true,
       "lectures": [
         {
           "id": "adult-preoperative",
@@ -571,11 +572,60 @@ window.QBANK_INDEX = {
       "available": true,
       "lectures": [
         {
+          "id": "eng-grammar",
+          "name_ar": "القواعد",
+          "name_en": "Grammar",
+          "pages": "1-9",
+          "count": 83
+        },
+        {
+          "id": "eng-terminology",
+          "name_ar": "المصطلحات · الجذور والبادئات",
+          "name_en": "Terminology: roots, prefixes, pronunciation",
+          "pages": "46-51",
+          "count": 125
+        },
+        {
+          "id": "eng-glossary",
+          "name_ar": "المصطلحات الطبية · الملحق ب",
+          "name_en": "Medical glossary",
+          "pages": "127",
+          "count": 46
+        },
+        {
+          "id": "eng-passage-1",
+          "name_ar": "قطعة ١ · الجهاز الهضمي",
+          "name_en": "Passage 1: the digestive system",
+          "pages": "13-14",
+          "count": 6
+        },
+        {
+          "id": "eng-passage-2",
+          "name_ar": "قطعة ٢ · اللياقة البدنية",
+          "name_en": "Passage 2: physical fitness",
+          "pages": "14-18",
+          "count": 10
+        },
+        {
+          "id": "eng-passage-3",
+          "name_ar": "قطعة ٣ · الخلايا والأنسجة",
+          "name_en": "Passage 3: cells, tissues and organs",
+          "pages": "18-19",
+          "count": 5
+        },
+        {
+          "id": "eng-email",
+          "name_ar": "الإيميل",
+          "name_en": "The email",
+          "pages": "10-12",
+          "count": 34
+        },
+        {
           "id": "english-bank",
-          "name_ar": "بنك شامل · المنهج كله",
+          "name_ar": "بنك شامل · الامتحان كله",
           "name_en": "Comprehensive bank",
-          "pages": "46-127",
-          "count": 296
+          "pages": "1-127",
+          "count": 309
         }
       ]
     }

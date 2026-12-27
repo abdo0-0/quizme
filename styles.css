@@ -2930,3 +2930,56 @@ body .topbar .id { display: none !important; }
   from { opacity: 0; transform: translateY(-4px); }
   to { opacity: 1; transform: none; }
 }
+
+/* ---------- english: the reading passage above its questions ---------- */
+.passage {
+  margin-block-end: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.passage__sum {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 11px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.passage__sum::-webkit-details-marker { display: none; }
+
+.passage__kick {
+  color: var(--accent-ink);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.passage__title { color: var(--ink); font-size: 13.5px; font-weight: 600; }
+
+.passage__hint {
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.passage[open] .passage__sum { border-block-end: 1px solid var(--line); }
+
+.passage__body {
+  padding: 13px 14px 15px;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* the exam a subject has already sat */
+.subj__done {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}

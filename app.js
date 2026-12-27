@@ -33,7 +33,7 @@
 
   /* one set per lecture: every question, in book order. The difficulty field
      stays in the data files but nothing in the app reads it. */
-  var MODES = { all: { label: 'All questions', target: 50 } };
+  var MODES = { all: { label: 'All questions', target: 1000 } };
   var LETTERS = ['A', 'B', 'C', 'D'];
 
   /* ================= bidi ================= */
@@ -1119,7 +1119,8 @@
       : '';
 
     var body = '<span class="subj__body">' +
-      '<span class="subj__name">' + esc(s.name_en) + '</span>' +
+      '<span class="subj__name">' + esc(s.name_en) +
+      (s.done ? ' <span class="subj__done">(Done \ud83c\udf89\ud83d\udea8)</span>' : '') + '</span>' +
       '<span class="subj__meta">' + meta + '</span>' +
       bar +
       '</span>';
@@ -1308,6 +1309,20 @@
       '<span class="lec__no">' + num + '</span>' + body + chevron() + '</a></li>';
   }
 
+  /* a reading passage sits above its own questions, closed once he has seen it */
+  function passageBlock(lectureId, open) {
+    var pack = (window.QBANK_PASSAGES || {})[lectureId];
+    if (!pack) return '';
+    return '<details class="passage"' + (open ? ' open' : '') + '>' +
+      '<summary class="passage__sum">' +
+      '<span class="passage__kick">The passage</span>' +
+      '<span class="passage__title">' + esc(pack.title || '') + '</span>' +
+      '<span class="passage__hint">' + (open ? 'tap to fold' : 'tap to read') + '</span>' +
+      '</summary>' +
+      '<div class="passage__body">' + esc(pack.text || '') + '</div>' +
+      '</details>';
+  }
+
   function viewLecture(lectureId) {
     var found = findLecture(lectureId);
     if (!found) return notFound();
@@ -1323,6 +1338,7 @@
 
     var html = pageHead(lecture.name_en, '', bits.join(' · '),
       { href: '#/s/' + found.subject.id, label: found.subject.name_en });
+    html += passageBlock(lectureId, false);
 
     // resume
     if (st.answered) {
@@ -1738,6 +1754,7 @@
     html += '</div>';
     html += '<div class="progress progress--thin"><span class="progress__bar" style="inline-size:' +
       pct(index + (given ? 1 : 0), set.length) + '%"></span></div>';
+    html += passageBlock(lectureId, index === 0);
 
     html += '<article class="qcard qcard--quiz" data-q="' + esc(q.id) + '">';
     html += COLLAR;
