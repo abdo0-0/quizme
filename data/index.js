@@ -141,73 +141,286 @@ window.QBANK_INDEX = {
       ]
     },
     {
-      "id": "pathology",
-      "name_ar": "الباثولوجي",
-      "name_en": "Pathology",
+      "id": "english",
+      "name_ar": "الإنجليزي",
+      "name_en": "English",
       "available": true,
       "lectures": [
         {
-          "id": "path-inflammation",
-          "name_ar": "الالتهاب",
-          "name_en": "Inflammation",
-          "pages": "1-10",
-          "count": 71
+          "id": "eng-grammar",
+          "name_ar": "القواعد",
+          "name_en": "Grammar",
+          "pages": "1-9",
+          "count": 83
         },
         {
-          "id": "path-repair",
-          "name_ar": "الإصلاح",
-          "name_en": "Repair",
-          "pages": "11-18",
-          "count": 50
+          "id": "eng-terminology",
+          "name_ar": "المصطلحات · الجذور والبادئات",
+          "name_en": "Terminology: roots, prefixes, pronunciation",
+          "pages": "46-51",
+          "count": 41
         },
         {
-          "id": "path-cell-injury",
-          "name_ar": "إصابة الخلية والتكيّفات",
-          "name_en": "Cell injury & adaptation",
-          "pages": "19-23",
-          "count": 48
+          "id": "eng-glossary",
+          "name_ar": "المصطلحات الطبية · الملحق ب",
+          "name_en": "Medical glossary",
+          "pages": "127",
+          "count": 30
         },
         {
-          "id": "path-neoplasia",
-          "name_ar": "الأورام",
-          "name_en": "Neoplasia",
-          "pages": "24-35",
-          "count": 87
+          "id": "eng-passage-1",
+          "name_ar": "قطعة ١ · الجهاز الهضمي",
+          "name_en": "Passage 1: the digestive system",
+          "pages": "13-14",
+          "count": 4
         },
         {
-          "id": "path-circulatory",
-          "name_ar": "اضطرابات الدورة الدموية",
-          "name_en": "Circulatory disturbances",
-          "pages": "36-46",
+          "id": "eng-passage-2",
+          "name_ar": "قطعة ٢ · اللياقة البدنية",
+          "name_en": "Passage 2: physical fitness",
+          "pages": "14-18",
+          "count": 10
+        },
+        {
+          "id": "eng-passage-3",
+          "name_ar": "قطعة ٣ · الخلايا والأنسجة",
+          "name_en": "Passage 3: cells, tissues and organs",
+          "pages": "18-19",
+          "count": 5
+        },
+        {
+          "id": "english-bank",
+          "name_ar": "بنك شامل · الامتحان كله",
+          "name_en": "Comprehensive bank",
+          "pages": "1-127",
+          "count": 173
+        }
+      ]
+    },
+    {
+      "id": "cognitive",
+      "name_ar": "المهارات المعرفية",
+      "name_en": "Cognitive skills",
+      "available": true,
+      "lectures": [
+        {
+          "id": "cog-introduction",
+          "name_ar": "مقدمة المهارات المعرفية",
+          "name_en": "Introduction",
+          "pages": "4-10",
+          "count": 14
+        },
+        {
+          "id": "cog-memory",
+          "name_ar": "الذاكرة",
+          "name_en": "Memory & information processing",
+          "pages": "11-26",
+          "count": 28
+        },
+        {
+          "id": "cog-attention",
+          "name_ar": "الانتباه",
+          "name_en": "Attention",
+          "pages": "27-73",
+          "count": 59
+        },
+        {
+          "id": "cog-categorization",
+          "name_ar": "التصنيف",
+          "name_en": "Categorization",
+          "pages": "74-83",
+          "count": 15
+        },
+        {
+          "id": "cog-flexibility",
+          "name_ar": "المرونة",
+          "name_en": "Flexibility",
+          "pages": "84-90",
+          "count": 11
+        },
+        {
+          "id": "cog-reasoning",
+          "name_ar": "مهارات الاستدلال",
+          "name_en": "Reasoning skills",
+          "pages": "91-100",
+          "count": 25
+        },
+        {
+          "id": "cog-problem-solving",
+          "name_ar": "حل المشكلات",
+          "name_en": "Problem solving",
+          "pages": "101-108",
+          "count": 14
+        },
+        {
+          "id": "cog-critical-thinking",
+          "name_ar": "التفكير الناقد",
+          "name_en": "Critical thinking",
+          "pages": "109-120",
+          "count": 20
+        },
+        {
+          "id": "cog-abstract-thinking",
+          "name_ar": "التفكير المجرد",
+          "name_en": "Abstract thinking",
+          "pages": "121-132",
+          "count": 14
+        },
+        {
+          "id": "cognitive-bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank · whole book",
+          "pages": "1-132",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "nutrition",
+      "name_ar": "التغذية",
+      "name_en": "Applied Nutrition",
+      "available": true,
+      "lectures": [
+        {
+          "id": "nut-introduction",
+          "name_ar": "مقدمة التغذية",
+          "name_en": "Introduction",
+          "pages": "1-2",
+          "count": 4
+        },
+        {
+          "id": "nut-energy",
+          "name_ar": "الطاقة",
+          "name_en": "Energy",
+          "pages": "3-5",
+          "count": 10
+        },
+        {
+          "id": "nut-macronutrients",
+          "name_ar": "المغذيات الكبرى",
+          "name_en": "Macronutrients",
+          "pages": "6-17",
+          "count": 32
+        },
+        {
+          "id": "nut-micronutrients",
+          "name_ar": "المغذيات الصغرى",
+          "name_en": "Micronutrients",
+          "pages": "18-36",
           "count": 61
         },
         {
-          "id": "path-bacterial",
-          "name_ar": "العدوى البكتيرية",
-          "name_en": "Bacterial infection",
-          "pages": "47-53",
-          "count": 46
+          "id": "nut-vulnerable",
+          "name_ar": "تغذية الفئات الخاصة",
+          "name_en": "Feeding of vulnerable groups",
+          "pages": "37-45",
+          "count": 31
         },
         {
-          "id": "path-granuloma-tb",
-          "name_ar": "الالتهاب الحبيبي والسل",
-          "name_en": "Granuloma & TB",
-          "pages": "54-60",
-          "count": 58
+          "id": "nut-malnutrition",
+          "name_ar": "سوء التغذية",
+          "name_en": "Malnutrition",
+          "pages": "46-54",
+          "count": 22
         },
         {
-          "id": "path-bilharziasis",
-          "name_ar": "البلهارسيا",
-          "name_en": "Bilharziasis",
-          "pages": "61-69",
-          "count": 60
+          "id": "nut-obesity",
+          "name_ar": "السمنة",
+          "name_en": "Obesity",
+          "pages": "55-57",
+          "count": 11
         },
         {
-          "id": "pathology-bank",
+          "id": "nut-assessment",
+          "name_ar": "تقييم الحالة الغذائية",
+          "name_en": "Assessment of nutritional status",
+          "pages": "58-64",
+          "count": 19
+        },
+        {
+          "id": "nut-enteral-parenteral",
+          "name_ar": "التغذية الوريدية والأنبوبية",
+          "name_en": "Enteral & parenteral nutrition",
+          "pages": "65-67",
+          "count": 8
+        },
+        {
+          "id": "nut-dietetics",
+          "name_ar": "الحميات العلاجية",
+          "name_en": "Dietetics",
+          "pages": "68-82",
+          "count": 41
+        },
+        {
+          "id": "nutrition-bank",
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
-          "pages": "1-69",
-          "count": 481
+          "pages": "1-82",
+          "count": 239
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "name_ar": "التواصل",
+      "name_en": "Communication skills",
+      "available": true,
+      "lectures": [
+        {
+          "id": "com-health-communication",
+          "name_ar": "التواصل الصحي",
+          "name_en": "Health communication",
+          "pages": "3-10",
+          "count": 29
+        },
+        {
+          "id": "com-telehealth",
+          "name_ar": "التطبيب عن بعد",
+          "name_en": "Tele-health",
+          "pages": "22-25",
+          "count": 20
+        },
+        {
+          "id": "com-health-team",
+          "name_ar": "الفريق الصحي",
+          "name_en": "Health team",
+          "pages": "48-52",
+          "count": 19
+        },
+        {
+          "id": "com-self-awareness",
+          "name_ar": "الوعي بالذات",
+          "name_en": "Self-awareness",
+          "pages": "75-77",
+          "count": 16
+        },
+        {
+          "id": "com-loss-grief",
+          "name_ar": "الفقد والحزن",
+          "name_en": "Loss & grief",
+          "pages": "81-84",
+          "count": 19
+        },
+        {
+          "id": "com-counseling",
+          "name_ar": "الإرشاد",
+          "name_en": "Counseling",
+          "pages": "88-92",
+          "count": 19
+        },
+        {
+          "id": "com-stress",
+          "name_ar": "الضغط",
+          "name_en": "Stress",
+          "pages": "104-108",
+          "count": 19
+        },
+        {
+          "id": "communication-bank",
+          "name_ar": "بنك شامل · المنهج كله",
+          "name_en": "Comprehensive bank · whole book",
+          "pages": "3-108",
+          "count": 141
         }
       ]
     },
@@ -339,286 +552,73 @@ window.QBANK_INDEX = {
       ]
     },
     {
-      "id": "nutrition",
-      "name_ar": "التغذية",
-      "name_en": "Applied Nutrition",
+      "id": "pathology",
+      "name_ar": "الباثولوجي",
+      "name_en": "Pathology",
       "available": true,
       "lectures": [
         {
-          "id": "nut-introduction",
-          "name_ar": "مقدمة التغذية",
-          "name_en": "Introduction",
-          "pages": "1-2",
-          "count": 4
+          "id": "path-inflammation",
+          "name_ar": "الالتهاب",
+          "name_en": "Inflammation",
+          "pages": "1-10",
+          "count": 71
         },
         {
-          "id": "nut-energy",
-          "name_ar": "الطاقة",
-          "name_en": "Energy",
-          "pages": "3-5",
-          "count": 10
+          "id": "path-repair",
+          "name_ar": "الإصلاح",
+          "name_en": "Repair",
+          "pages": "11-18",
+          "count": 50
         },
         {
-          "id": "nut-macronutrients",
-          "name_ar": "المغذيات الكبرى",
-          "name_en": "Macronutrients",
-          "pages": "6-17",
-          "count": 32
+          "id": "path-cell-injury",
+          "name_ar": "إصابة الخلية والتكيّفات",
+          "name_en": "Cell injury & adaptation",
+          "pages": "19-23",
+          "count": 48
         },
         {
-          "id": "nut-micronutrients",
-          "name_ar": "المغذيات الصغرى",
-          "name_en": "Micronutrients",
-          "pages": "18-36",
+          "id": "path-neoplasia",
+          "name_ar": "الأورام",
+          "name_en": "Neoplasia",
+          "pages": "24-35",
+          "count": 87
+        },
+        {
+          "id": "path-circulatory",
+          "name_ar": "اضطرابات الدورة الدموية",
+          "name_en": "Circulatory disturbances",
+          "pages": "36-46",
           "count": 61
         },
         {
-          "id": "nut-vulnerable",
-          "name_ar": "تغذية الفئات الخاصة",
-          "name_en": "Feeding of vulnerable groups",
-          "pages": "37-45",
-          "count": 31
+          "id": "path-bacterial",
+          "name_ar": "العدوى البكتيرية",
+          "name_en": "Bacterial infection",
+          "pages": "47-53",
+          "count": 46
         },
         {
-          "id": "nut-malnutrition",
-          "name_ar": "سوء التغذية",
-          "name_en": "Malnutrition",
-          "pages": "46-54",
-          "count": 22
+          "id": "path-granuloma-tb",
+          "name_ar": "الالتهاب الحبيبي والسل",
+          "name_en": "Granuloma & TB",
+          "pages": "54-60",
+          "count": 58
         },
         {
-          "id": "nut-obesity",
-          "name_ar": "السمنة",
-          "name_en": "Obesity",
-          "pages": "55-57",
-          "count": 11
+          "id": "path-bilharziasis",
+          "name_ar": "البلهارسيا",
+          "name_en": "Bilharziasis",
+          "pages": "61-69",
+          "count": 60
         },
         {
-          "id": "nut-assessment",
-          "name_ar": "تقييم الحالة الغذائية",
-          "name_en": "Assessment of nutritional status",
-          "pages": "58-64",
-          "count": 19
-        },
-        {
-          "id": "nut-enteral-parenteral",
-          "name_ar": "التغذية الوريدية والأنبوبية",
-          "name_en": "Enteral & parenteral nutrition",
-          "pages": "65-67",
-          "count": 8
-        },
-        {
-          "id": "nut-dietetics",
-          "name_ar": "الحميات العلاجية",
-          "name_en": "Dietetics",
-          "pages": "68-82",
-          "count": 41
-        },
-        {
-          "id": "nutrition-bank",
+          "id": "pathology-bank",
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
-          "pages": "1-82",
-          "count": 239
-        }
-      ]
-    },
-    {
-      "id": "cognitive",
-      "name_ar": "المهارات المعرفية",
-      "name_en": "Cognitive skills",
-      "available": true,
-      "lectures": [
-        {
-          "id": "cog-introduction",
-          "name_ar": "مقدمة المهارات المعرفية",
-          "name_en": "Introduction",
-          "pages": "4-10",
-          "count": 14
-        },
-        {
-          "id": "cog-memory",
-          "name_ar": "الذاكرة",
-          "name_en": "Memory & information processing",
-          "pages": "11-26",
-          "count": 28
-        },
-        {
-          "id": "cog-attention",
-          "name_ar": "الانتباه",
-          "name_en": "Attention",
-          "pages": "27-73",
-          "count": 59
-        },
-        {
-          "id": "cog-categorization",
-          "name_ar": "التصنيف",
-          "name_en": "Categorization",
-          "pages": "74-83",
-          "count": 15
-        },
-        {
-          "id": "cog-flexibility",
-          "name_ar": "المرونة",
-          "name_en": "Flexibility",
-          "pages": "84-90",
-          "count": 11
-        },
-        {
-          "id": "cog-reasoning",
-          "name_ar": "مهارات الاستدلال",
-          "name_en": "Reasoning skills",
-          "pages": "91-100",
-          "count": 25
-        },
-        {
-          "id": "cog-problem-solving",
-          "name_ar": "حل المشكلات",
-          "name_en": "Problem solving",
-          "pages": "101-108",
-          "count": 14
-        },
-        {
-          "id": "cog-critical-thinking",
-          "name_ar": "التفكير الناقد",
-          "name_en": "Critical thinking",
-          "pages": "109-120",
-          "count": 20
-        },
-        {
-          "id": "cog-abstract-thinking",
-          "name_ar": "التفكير المجرد",
-          "name_en": "Abstract thinking",
-          "pages": "121-132",
-          "count": 14
-        },
-        {
-          "id": "cognitive-bank",
-          "name_ar": "بنك شامل · المنهج كله",
-          "name_en": "Comprehensive bank · whole book",
-          "pages": "1-132",
-          "count": 200
-        }
-      ]
-    },
-    {
-      "id": "communication",
-      "name_ar": "التواصل",
-      "name_en": "Communication skills",
-      "available": true,
-      "lectures": [
-        {
-          "id": "com-health-communication",
-          "name_ar": "التواصل الصحي",
-          "name_en": "Health communication",
-          "pages": "3-10",
-          "count": 29
-        },
-        {
-          "id": "com-telehealth",
-          "name_ar": "التطبيب عن بعد",
-          "name_en": "Tele-health",
-          "pages": "22-25",
-          "count": 20
-        },
-        {
-          "id": "com-health-team",
-          "name_ar": "الفريق الصحي",
-          "name_en": "Health team",
-          "pages": "48-52",
-          "count": 19
-        },
-        {
-          "id": "com-self-awareness",
-          "name_ar": "الوعي بالذات",
-          "name_en": "Self-awareness",
-          "pages": "75-77",
-          "count": 16
-        },
-        {
-          "id": "com-loss-grief",
-          "name_ar": "الفقد والحزن",
-          "name_en": "Loss & grief",
-          "pages": "81-84",
-          "count": 19
-        },
-        {
-          "id": "com-counseling",
-          "name_ar": "الإرشاد",
-          "name_en": "Counseling",
-          "pages": "88-92",
-          "count": 19
-        },
-        {
-          "id": "com-stress",
-          "name_ar": "الضغط",
-          "name_en": "Stress",
-          "pages": "104-108",
-          "count": 19
-        },
-        {
-          "id": "communication-bank",
-          "name_ar": "بنك شامل · المنهج كله",
-          "name_en": "Comprehensive bank · whole book",
-          "pages": "3-108",
-          "count": 141
-        }
-      ]
-    },
-    {
-      "id": "english",
-      "name_ar": "الإنجليزي",
-      "name_en": "English",
-      "available": true,
-      "lectures": [
-        {
-          "id": "eng-grammar",
-          "name_ar": "القواعد",
-          "name_en": "Grammar",
-          "pages": "1-9",
-          "count": 83
-        },
-        {
-          "id": "eng-terminology",
-          "name_ar": "المصطلحات · الجذور والبادئات",
-          "name_en": "Terminology: roots, prefixes, pronunciation",
-          "pages": "46-51",
-          "count": 41
-        },
-        {
-          "id": "eng-glossary",
-          "name_ar": "المصطلحات الطبية · الملحق ب",
-          "name_en": "Medical glossary",
-          "pages": "127",
-          "count": 30
-        },
-        {
-          "id": "eng-passage-1",
-          "name_ar": "قطعة ١ · الجهاز الهضمي",
-          "name_en": "Passage 1: the digestive system",
-          "pages": "13-14",
-          "count": 4
-        },
-        {
-          "id": "eng-passage-2",
-          "name_ar": "قطعة ٢ · اللياقة البدنية",
-          "name_en": "Passage 2: physical fitness",
-          "pages": "14-18",
-          "count": 10
-        },
-        {
-          "id": "eng-passage-3",
-          "name_ar": "قطعة ٣ · الخلايا والأنسجة",
-          "name_en": "Passage 3: cells, tissues and organs",
-          "pages": "18-19",
-          "count": 5
-        },
-        {
-          "id": "english-bank",
-          "name_ar": "بنك شامل · الامتحان كله",
-          "name_en": "Comprehensive bank",
-          "pages": "1-127",
-          "count": 173
+          "pages": "1-69",
+          "count": 481
         }
       ]
     }
