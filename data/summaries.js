@@ -110,5 +110,10 @@ window.QBANK_SUMMARIES = {
       { "n": "08", "title": "Bilharziasis", "pages": "61-69", "file": "pathology/08-bilharziasis.pdf" }
     ],
     "subject": { "title": "Pathology: the whole subject", "file": "pathology/00-whole-subject.pdf" }
+  },
+  "english": {
+    "extras": [
+      { "title": "Revision pack: the whole paper", "meta": "16 pages \u00b7 grammar, terminology, the three passages, the email", "file": "english/00-revision-pack.pdf" }
+    ]
   }
 };
