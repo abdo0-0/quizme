@@ -211,18 +211,18 @@ window.QBANK["eng-extra"] = [
     "q": "The patient ......... much better since this morning.",
     "options": [
       "is feeling",
-      "feel",
+      "has been feeling",
       "feels",
       "felt"
     ],
-    "answer": 0,
-    "why_ar": "عشان دي حالة مؤقتة بتحصل دلوقتي في الوقت الحالي.",
-    "why_en": "Present continuous is used for a temporary situation happening around now.",
+    "answer": 1,
+    "why_ar": "since this morning معناها من الصبح لحد دلوقتي، فالمطلوب مضارع تام مستمر.",
+    "why_en": "Since this morning calls for the present perfect continuous: has been feeling.",
     "x_ar": [
-      "صح، ده زمن مضارع مستمر بيعبر عن حالة مؤقتة.",
-      "غلط، مينفعش فعل في المصدر مع الفاعل المفرد.",
-      "غلط، ده مضارع بسيط بيعبر عن حقيقة ثابتة مش حالة مؤقتة.",
-      "غلط، ده ماضي بسيط والحدث لسه مستمر."
+      "غلط، is feeling مش بيتحمل since + نقطة بداية.",
+      "صح، من الصبح لحد دلوقتي = has been feeling.",
+      "غلط، feels مضارع بسيط ومش بيعبّر عن الاستمرار.",
+      "غلط، felt ماضي والكلام عن حالة مستمرة لحد دلوقتي."
     ]
   },
   {
@@ -1368,7 +1368,7 @@ window.QBANK["eng-extra"] = [
   {
     "id": "eng-extra-069",
     "difficulty": "medium",
-    "q": "He told me that he was hungry, so he ......... any dinner.",
+    "q": "He told me that he wasn't hungry, so he ......... any dinner.",
     "options": [
       "doesn't eat",
       "won't eat",
@@ -1376,13 +1376,13 @@ window.QBANK["eng-extra"] = [
       "hasn't eaten"
     ],
     "answer": 2,
-    "why_ar": "بما إننا في سياق الماضي، بنختار الفعل في زمن الماضي.",
-    "why_en": "The simple past 'didn't eat' matches the reported speech.",
+    "why_ar": "ماضي بسيط جوه الكلام المنقول، ومتسق مع المعنى: مكانش جعان فمكلش.",
+    "why_en": "Simple past inside reported speech, and it matches the meaning.",
     "x_ar": [
-      "غلط، ده مضارع.",
-      "غلط، ده مستقبل.",
-      "صح، ده ماضي بسيط.",
-      "غلط، ده مضارع تام."
+      "غلط، doesn't eat مضارع والكلام في الماضي.",
+      "غلط، won't eat مستقبل.",
+      "صح، ماضي بسيط في سياق الكلام المنقول: didn't eat.",
+      "غلط، hasn't eaten مضارع تام ومش محتاجينه هنا."
     ]
   },
   {
@@ -1552,17 +1552,17 @@ window.QBANK["eng-extra"] = [
     "options": [
       "notice",
       "noticed",
-      "have noticed",
-      "am noticing"
+      "had noticed",
+      "have noticed"
     ],
-    "answer": 1,
-    "why_ar": "الماضي البسيط هو الاختيار الصح بعد سؤال منقول.",
-    "why_en": "Past simple is used to report the action.",
+    "answer": 2,
+    "why_ar": "الملاحظة حصلت قبل السؤال نفسه، فالمطلوب ماضي تام: had noticed.",
+    "why_en": "The noticing happened before the reported question, so it takes the past perfect.",
     "x_ar": [
-      "غلط، ده مضارع.",
-      "صح، ده الماضي البسيط.",
-      "غلط، ده مضارع تام.",
-      "غلط، ده مضارع مستمر."
+      "غلط، notice مضارع والكلام كله في الماضي.",
+      "غلط، noticed ماضي بسيط، لكن الملاحظة أقدم من السؤال.",
+      "صح، اللي حصل قبل السؤال المنقول بيبقى ماضي تام: had noticed.",
+      "غلط، have noticed مضارع تام ومش مناسب بعد asked."
     ]
   },
   {

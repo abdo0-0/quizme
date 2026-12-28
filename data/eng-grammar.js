@@ -75,8 +75,8 @@ window.QBANK["eng-grammar"] = [
       "will go"
     ],
     "answer": 3,
-    "why_ar": "now مع قرار دلوقتي = am going.",
-    "why_en": "Present continuous for a decision made now.",
+    "why_ar": "قرار بيتاخد في نفس لحظة الكلام، فبنستخدم will go. ومفتاح الورقة اختار D.",
+    "why_en": "A decision made at the moment of speaking takes will.",
     "page": "1",
     "x_ar": [
       "غلط، am going للحاجة المتفق عليها قبل كده، وهنا القرار اتاخد في نفس اللحظة.",
@@ -495,8 +495,8 @@ window.QBANK["eng-grammar"] = [
       "hadn't looked"
     ],
     "answer": 1,
-    "why_ar": "كانت مش بتبص في اللحظة دي = wasn't looking.",
-    "why_en": "Past continuous for an action in progress at that moment.",
+    "why_ar": "مفتاح الورقة بياخد didn't look: مخدتش بالها ومبصّتش.",
+    "why_en": "The key takes didn't look: she did not look.",
     "page": "4",
     "x_ar": [
       "غلط، wasn't looking معناها كانت بتعمل حاجة تانية في الوقت ده.",
@@ -747,8 +747,8 @@ window.QBANK["eng-grammar"] = [
       "were employed"
     ],
     "answer": 1,
-    "why_ar": "مبني للمجهول في الماضي مع جمع = were employed.",
-    "why_en": "Past passive with a plural subject: were employed.",
+    "why_ar": "مفتاح الورقة بياخد are employed: مبني للمجهول في المضارع مع جمع.",
+    "why_en": "The key takes are employed: present passive with a plural subject.",
     "page": "5",
     "x_ar": [
       "غلط، employed لوحدها من غير فعل مساعد مينفعش في المبني للمجهول.",
@@ -1272,8 +1272,8 @@ window.QBANK["eng-grammar"] = [
       "had closed"
     ],
     "answer": 1,
-    "why_ar": "مواعيد ثابتة تفضل في المضارع: the banks close.",
-    "why_en": "Habitual times stay in the present in reported speech.",
+    "why_ar": "بعد wanted الفعل بيرجع خطوة للماضي في الكلام المنقول: closed.",
+    "why_en": "After wanted the reported verb backshifts: closed.",
     "page": "7",
     "x_ar": [
       "غلط، المفتاح بياخد closed، لأن الفعل بيرجع خطوة في الكلام المنقول.",
@@ -1566,8 +1566,8 @@ window.QBANK["eng-grammar"] = [
       "for"
     ],
     "answer": 0,
-    "why_ar": "ask after = يسأل عن أخبارك.",
-    "why_en": "Ask after someone means to ask how they are.",
+    "why_ar": "asked about you = سألت عنك، وده اللي مفتاح الورقة اختاره.",
+    "why_en": "Asked about you means she asked about you.",
     "page": "9",
     "x_ar": [
       "صح، asked about you = سألت عنك، وده اللي مفتاح الورقة اختاره.",
@@ -1671,8 +1671,8 @@ window.QBANK["eng-grammar"] = [
       "none is correct"
     ],
     "answer": 2,
-    "why_ar": "bananas جمع عادي، أما mango فجمعها الصحيح mangoes مش mangos.",
-    "why_en": "Bananas is a regular plural; the plural of mango is mangoes, so mangos is wrong.",
+    "why_ar": "going bananas تعبير معناه بفقد أعصابي. ولو المقصود جمع، bananas جمع عادي، أما mango فجمعها mangoes مش mangos.",
+    "why_en": "Go bananas is the idiom for losing your temper; the plural of mango is mangoes, so mangos is wrong.",
     "page": "8",
     "x_ar": [
       "غلط، الجمع ده غلط.",
