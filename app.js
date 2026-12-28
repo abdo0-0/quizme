@@ -966,8 +966,17 @@
     var html;
 
     if (p[0] === 'cards') {
-      var prog = getProgress() || {};
-      var need = Object.keys(prog).filter(function (id) { return !bankLoaded(id); });
+      var ids = [];
+      if (route.query.src === 'all') {
+        subjects().forEach(function (sub) {
+          if (sub.done) return;
+          if (route.query.subject && sub.id !== route.query.subject) return;
+          (sub.lectures || []).forEach(function (l) { ids.push(l.id); });
+        });
+      } else {
+        ids = Object.keys(getProgress() || {});
+      }
+      var need = ids.filter(function (id) { return !bankLoaded(id); });
       if (need.length) {
         var here = location.hash;
         Promise.all(need.map(loadBank)).then(function () {
@@ -1417,23 +1426,51 @@
     return out;
   }
 
+  /* every question of a subject, as cards: the material itself, not just
+     what they got wrong. Banks repeat the lecture files, so ids are deduped. */
+  function allDeck(subjectId) {
+    var out = [], seen = {};
+    subjects().forEach(function (sub) {
+      if (sub.done) return;
+      if (subjectId && sub.id !== subjectId) return;
+      (sub.lectures || []).forEach(function (lec) {
+        var bank = (window.QBANK || {})[lec.id];
+        if (!Array.isArray(bank)) return;
+        bank.forEach(function (q) {
+          if (seen[q.id]) return;
+          seen[q.id] = 1;
+          out.push({ q: q, lec: lec });
+        });
+      });
+    });
+    return out;
+  }
+
   function viewCards(query) {
-    var deck = wrongDeck();
+    var all = query.src === 'all';
+    var subj = query.subject || '';
+    var deck = all ? allDeck(subj) : wrongDeck();
+    var title = all ? 'كروت المادة' : 'كروت غلطاتك';
     var html = '<div class="page">';
     html += backLink('#/subjects', 'Subjects');
     if (!deck.length) {
-      html += '<header class="page__head"><h1 class="page__title">كروت غلطاتك</h1></header>';
-      html += '<p class="empty">لسه مفيش أسئلة غلط. جاوب شوية الأول.</p></div>';
+      html += '<header class="page__head"><h1 class="page__title">' + title + '</h1></header>';
+      html += '<p class="empty">' + (all ? 'مفيش أسئلة في المادة دي.' : 'لسه مفيش أسئلة غلط. جاوب شوية الأول.') + '</p></div>';
       return html;
     }
     var i = query.i != null ? parseInt(query.i, 10) : 0;
     if (!(i >= 0 && i < deck.length)) i = 0;
     var item = deck[i], q = item.q;
+    var src = all ? '&src=all&subject=' + encodeURIComponent(subj) : '';
     html += '<header class="page__head">';
-    html += '<h1 class="page__title">كروت غلطاتك</h1>';
+    html += '<h1 class="page__title">' + title + '</h1>';
     html += '<p class="page__sub">' + (i + 1) + ' من ' + deck.length + ' · ' +
       esc(item.lec.name_en || item.lec.id) + '</p>';
     html += '</header>';
+    html += '<div class="cardswitch">' +
+      '<a class="chip' + (all ? '' : ' is-on') + '" href="#/cards">غلطاتك</a>' +
+      '<a class="chip' + (all ? ' is-on' : '') + '" href="#/cards?src=all&subject=' + esc(subj) + '">كل أسئلة المادة</a>' +
+      '</div>';
     html += '<article class="qcard qcard--quiz">';
     html += '<h2 class="qcard__question">' + rich(q.q) + '</h2>';
     html += '<div class="options">';
@@ -1446,10 +1483,10 @@
     html += '</article>';
     html += '<div class="qfoot qfoot--split">';
     html += i > 0
-      ? '<a class="btn btn--ghost" href="#/cards?i=' + (i - 1) + '">السابق</a>'
+      ? '<a class="btn btn--ghost" href="#/cards?i=' + (i - 1) + src + '">السابق</a>'
       : '<span class="btn btn--ghost is-off" aria-disabled="true">السابق</span>';
     html += i + 1 < deck.length
-      ? '<a class="btn btn--primary" href="#/cards?i=' + (i + 1) + '">التالي</a>'
+      ? '<a class="btn btn--primary" href="#/cards?i=' + (i + 1) + src + '">التالي</a>'
       : '<a class="btn btn--primary" href="#/subjects">خلصت</a>';
     html += '</div></div>';
     return html;
