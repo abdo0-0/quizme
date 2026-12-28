@@ -965,7 +965,19 @@
     }
     var html;
 
-    if (p[0] === 'subjects') {
+    if (p[0] === 'cards') {
+      var prog = getProgress() || {};
+      var need = Object.keys(prog).filter(function (id) { return !bankLoaded(id); });
+      if (need.length) {
+        var here = location.hash;
+        Promise.all(need.map(loadBank)).then(function () {
+          if (location.hash === here) render(true);
+        });
+        view().innerHTML = loadingScreen();
+        return;
+      }
+      html = viewCards(route.query);
+    } else if (p[0] === 'subjects') {
       html = viewSubjects();
     } else if (p[0] === 's' && p[1]) {
       html = viewSubject(p[1]);
@@ -1383,6 +1395,65 @@
     return html;
   }
 
+  /* ================= wrong-answer flashcards =================
+     one card per question they have answered wrong, in exam order. */
+
+  function wrongDeck() {
+    var out = [];
+    var prog = getProgress() || {};
+    subjects().forEach(function (sub) {
+      (sub.lectures || []).forEach(function (lec) {
+        var bank = (window.QBANK || {})[lec.id];
+        if (!Array.isArray(bank)) return;
+        var rec = prog[lec.id];
+        var ans = (rec && rec.answers) || {};
+        bank.forEach(function (q) {
+          var a = ans[q.id];
+          if (a && !a.correct) out.push({ q: q, lec: lec });
+        });
+      });
+    });
+    return out;
+  }
+
+  function viewCards(query) {
+    var deck = wrongDeck();
+    var html = '<div class="page">';
+    html += backLink('#/subjects', 'Subjects');
+    if (!deck.length) {
+      html += '<header class="page__head"><h1 class="page__title">كروت غلطاتك</h1></header>';
+      html += '<p class="empty">لسه مفيش أسئلة غلط. جاوب شوية الأول.</p></div>';
+      return html;
+    }
+    var i = query.i != null ? parseInt(query.i, 10) : 0;
+    if (!(i >= 0 && i < deck.length)) i = 0;
+    var item = deck[i], q = item.q;
+    html += '<header class="page__head">';
+    html += '<h1 class="page__title">كروت غلطاتك</h1>';
+    html += '<p class="page__sub">' + (i + 1) + ' من ' + deck.length + ' · ' +
+      esc(item.lec.name_en || item.lec.id) + '</p>';
+    html += '</header>';
+    html += '<article class="qcard qcard--quiz">';
+    html += '<h2 class="qcard__question">' + rich(q.q) + '</h2>';
+    html += '<div class="options">';
+    q.options.forEach(function (opt, k) {
+      html += '<div class="option"><span class="option__key">' + LETTERS[k] + '</span>' +
+        '<span class="option__text">' + rich(opt) + '</span></div>';
+    });
+    html += '</div>';
+    html += cardReveal(q);
+    html += '</article>';
+    html += '<div class="qfoot qfoot--split">';
+    html += i > 0
+      ? '<a class="btn btn--ghost" href="#/cards?i=' + (i - 1) + '">السابق</a>'
+      : '<span class="btn btn--ghost is-off" aria-disabled="true">السابق</span>';
+    html += i + 1 < deck.length
+      ? '<a class="btn btn--primary" href="#/cards?i=' + (i + 1) + '">التالي</a>'
+      : '<a class="btn btn--primary" href="#/subjects">خلصت</a>';
+    html += '</div></div>';
+    return html;
+  }
+
   /* ================= the student's own page =================
      Built entirely from the progress this device already holds and syncs to
      their own row: no server call, no admin function, nothing they cannot see. */
@@ -1390,6 +1461,7 @@
   function viewMe() {
     var html = pageHead('My progress', '', 'Everything you have answered, weakest first.',
       { href: '#/subjects', label: 'All subjects' });
+    html += '<a class="btn btn--ghost cardslink" href="#/cards">كروت غلطاتك</a>';
     html += '<div class="mepage" id="meBody"><p class="empty">Loading…</p></div></div>';
     return html;
   }
@@ -1829,12 +1901,7 @@
 
   /* the "اشرحلي" panel. locked until the question has been answered, then
      open with every option explained. */
-  function revealBlock(q, open) {
-    if (!open) {
-      return '<div class="reveal reveal--locked">' +
-        '<div class="reveal__sum">' + VITALS + '<span>اشرحلي</span>' +
-        '<span class="reveal__lock">' + LOCK + '</span></div></div>';
-    }
+  function explBody(q) {
     var lines = '';
     if (q.x_ar && q.x_ar.length) {
       lines = '<ul class="expl">';
@@ -1847,13 +1914,31 @@
       });
       lines += '</ul>';
     }
-    return '<details class="reveal" open>' +
-      '<summary class="reveal__sum">' + VITALS + '<span>اشرحلي</span></summary>' +
-      '<div class="reveal__body">' + lines +
+    return lines +
       '<p class="reveal__en">' + rich(q.why_en) + '</p>' +
       '<p class="reveal__ar" dir="rtl" lang="ar">' + rich(q.why_ar) + '</p>' +
-      '<p class="reveal__page">' + (typeof q.page === 'number' ? 'Book p. ' : '') + esc(q.page) + '</p>' +
-      '</div></details>';
+      '<p class="reveal__page">' + (typeof q.page === 'number' ? 'Book p. ' : '') + esc(q.page) + '</p>';
+  }
+
+  function revealBlock(q, open) {
+    if (!open) {
+      return '<div class="reveal reveal--locked">' +
+        '<div class="reveal__sum">' + VITALS + '<span>اشرحلي</span>' +
+        '<span class="reveal__lock">' + LOCK + '</span></div></div>';
+    }
+    return '<details class="reveal" open>' +
+      '<summary class="reveal__sum">' + VITALS + '<span>اشرحلي</span></summary>' +
+      '<div class="reveal__body">' + explBody(q) + '</div></details>';
+  }
+
+  /* a flashcard opens on demand: the question is on the front, the answer and
+     the reason are behind one tap. */
+  function cardReveal(q) {
+    return '<details class="reveal">' +
+      '<summary class="reveal__sum">' + VITALS + '<span>شوف الإجابة</span></summary>' +
+      '<div class="reveal__body">' +
+      '<p class="reveal__answer" dir="ltr">' + LETTERS[q.answer] + '. ' + rich(q.options[q.answer]) + '</p>' +
+      explBody(q) + '</div></details>';
   }
 
   function viewResult(lectureId, mode) {
