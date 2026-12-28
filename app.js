@@ -861,6 +861,7 @@
   var WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35Z"/><path d="M12.05 1.9A10.02 10.02 0 0 0 3.5 17.03L1.9 22.1l5.2-1.52A10.02 10.02 0 1 0 12.05 1.9Zm0 1.8a8.22 8.22 0 1 1-4.2 15.27l-.33-.19-3.03.88.9-2.94-.2-.33A8.22 8.22 0 0 1 12.05 3.7Z"/></svg>';
 
   var VITALS = '<svg class="vitals" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h4.4l1.7-4 2.6 8 1.9-6 1.5 2H23"/></svg>';
+  var LOCK = '<svg class="lockicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
 
   var TRACE = '<svg class="trace" viewBox="0 0 300 40" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 20h58l7-9 6 18 7-26 8 32 6-15h44l6-7 5 14 6-20 7 26 6-13h144"/></svg>';
 
@@ -1832,7 +1833,7 @@
     if (!open) {
       return '<div class="reveal reveal--locked">' +
         '<div class="reveal__sum">' + VITALS + '<span>اشرحلي</span>' +
-        '<span class="reveal__lock">جاوب الأول</span></div></div>';
+        '<span class="reveal__lock">' + LOCK + '</span></div></div>';
     }
     var lines = '';
     if (q.x_ar && q.x_ar.length) {

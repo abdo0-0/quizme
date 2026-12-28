@@ -3048,3 +3048,6 @@ body .topbar .id { display: none !important; }
   letter-spacing: .02em;
   text-transform: none;
 }
+
+.reveal__lock { margin-inline-start: auto; display: flex; color: var(--muted); }
+.lockicon { inline-size: 12px; block-size: 12px; }
