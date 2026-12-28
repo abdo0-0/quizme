@@ -2983,3 +2983,57 @@ body .topbar .id { display: none !important; }
   font-weight: 600;
   white-space: nowrap;
 }
+
+/* ── اشرحلي ────────────────────────────────────────────────────────────────
+   one panel under every question. closed while the question is unanswered,
+   opens itself once it has been answered. */
+.reveal__sum {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--accent-ink);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.reveal__sum::-webkit-details-marker { display: none; }
+.reveal__sum::after {
+  content: "+";
+  margin-inline-start: auto;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+}
+.reveal[open] > .reveal__sum::after { content: "–"; }
+.reveal__sum .vitals { inline-size: 20px; block-size: 10px; }
+.reveal__body { margin-block-start: 11px; }
+
+.expl { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+.expl__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+}
+.expl__row.is-right { border-color: var(--accent); background: var(--accent-soft); }
+.expl__key {
+  flex: 0 0 auto;
+  padding-block-start: 2px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+}
+.expl__row.is-right .expl__key { color: var(--accent-ink); }
+.expl__text {
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.85;
+  text-align: right;
+  direction: rtl;
+}

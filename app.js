@@ -1697,7 +1697,7 @@
         '<span class="option__text">' + rich(opt) + '</span>' + mark + '</li>';
     });
     html += '</ul>';
-    html += revealBlock(q);
+    html += revealBlock(q, true);
 
     var last = index + 1 >= set.length;
     html += '<div class="qfoot qfoot--split">';
@@ -1784,7 +1784,7 @@
     });
     html += '</div>';
 
-    if (given) html += revealBlock(q);
+    html += revealBlock(q, !!given);
 
     // move through the set: back to something already answered, forward again,
     // or jump anywhere from the grid. going back only reads - nothing is stored.
@@ -1826,13 +1826,28 @@
     return html;
   }
 
-  function revealBlock(q) {
-    return '<div class="reveal">' +
-      '<div class="reveal__head">' + VITALS + '<span>Explanation</span></div>' +
+  /* the "اشرحلي" panel. closed by default so it never spoils an unanswered
+     question; opens on its own once the question has been answered. */
+  function revealBlock(q, open) {
+    var lines = '';
+    if (q.x_ar && q.x_ar.length) {
+      lines = '<ul class="expl">';
+      q.x_ar.forEach(function (line, i) {
+        var right = i === q.answer;
+        lines += '<li class="expl__row' + (right ? ' is-right' : '') + '">' +
+          '<span class="expl__key">' + LETTERS[i] + '</span>' +
+          '<span class="expl__text">' + rich(line) + '</span>' +
+          '</li>';
+      });
+      lines += '</ul>';
+    }
+    return '<details class="reveal"' + (open ? ' open' : '') + '>' +
+      '<summary class="reveal__sum">' + VITALS + '<span>اشرحلي</span></summary>' +
+      '<div class="reveal__body">' + lines +
       '<p class="reveal__en">' + rich(q.why_en) + '</p>' +
       '<p class="reveal__ar" dir="rtl" lang="ar">' + rich(q.why_ar) + '</p>' +
       '<p class="reveal__page">' + (typeof q.page === 'number' ? 'Book p. ' : '') + esc(q.page) + '</p>' +
-      '</div>';
+      '</div></details>';
   }
 
   function viewResult(lectureId, mode) {
