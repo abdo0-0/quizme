@@ -1402,6 +1402,7 @@
     var out = [];
     var prog = getProgress() || {};
     subjects().forEach(function (sub) {
+      if (sub.done) return;
       (sub.lectures || []).forEach(function (lec) {
         var bank = (window.QBANK || {})[lec.id];
         if (!Array.isArray(bank)) return;
