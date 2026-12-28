@@ -3037,3 +3037,14 @@ body .topbar .id { display: none !important; }
   text-align: right;
   direction: rtl;
 }
+
+.reveal--locked { opacity: .72; }
+.reveal--locked .reveal__sum { cursor: default; }
+.reveal__lock {
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-transform: none;
+}

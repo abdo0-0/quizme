@@ -1826,9 +1826,14 @@
     return html;
   }
 
-  /* the "اشرحلي" panel. closed by default so it never spoils an unanswered
-     question; opens on its own once the question has been answered. */
+  /* the "اشرحلي" panel. locked until the question has been answered, then
+     open with every option explained. */
   function revealBlock(q, open) {
+    if (!open) {
+      return '<div class="reveal reveal--locked">' +
+        '<div class="reveal__sum">' + VITALS + '<span>اشرحلي</span>' +
+        '<span class="reveal__lock">جاوب الأول</span></div></div>';
+    }
     var lines = '';
     if (q.x_ar && q.x_ar.length) {
       lines = '<ul class="expl">';
@@ -1841,7 +1846,7 @@
       });
       lines += '</ul>';
     }
-    return '<details class="reveal"' + (open ? ' open' : '') + '>' +
+    return '<details class="reveal" open>' +
       '<summary class="reveal__sum">' + VITALS + '<span>اشرحلي</span></summary>' +
       '<div class="reveal__body">' + lines +
       '<p class="reveal__en">' + rich(q.why_en) + '</p>' +
