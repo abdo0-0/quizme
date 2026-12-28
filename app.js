@@ -1852,7 +1852,8 @@
       '<div class="reveal__body">' + lines +
       '<p class="reveal__en">' + rich(q.why_en) + '</p>' +
       '<p class="reveal__ar" dir="rtl" lang="ar">' + rich(q.why_ar) + '</p>' +
-      '<p class="reveal__page">' + (typeof q.page === 'number' ? 'Book p. ' : '') + esc(q.page) + '</p>' +
+      ((q.page === undefined || q.page === null || q.page === '') ? '' :
+        '<p class="reveal__page">' + (typeof q.page === 'number' ? 'Book p. ' : '') + esc(q.page) + '</p>') +
       '</div></details>';
   }
 
