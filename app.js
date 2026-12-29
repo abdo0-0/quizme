@@ -1269,14 +1269,14 @@
 
     var rows = '';
     (pack.lectures || []).forEach(function (x) {
-      rows += '<li><a class="sum" href="' + SUMMARIES_BASE + x.file + '" target="_blank" rel="noopener">' +
+      rows += '<li><a class="sum" href="' + SUMMARIES_BASE + x.file + '?v=' + (window.QBANK_V || '1') + '" target="_blank" rel="noopener">' +
         '<span class="sum__no">' + esc(x.n) + '</span>' +
         '<span class="sum__body"><span class="sum__name">' + esc(x.title) + '</span>' +
         '<span class="sum__meta">Book p. ' + esc(x.pages) + '</span></span>' +
         '<span class="sum__pdf">PDF</span></a></li>';
     });
     if (pack.subject) {
-      rows += '<li><a class="sum sum--all" href="' + SUMMARIES_BASE + pack.subject.file + '" target="_blank" rel="noopener">' +
+      rows += '<li><a class="sum sum--all" href="' + SUMMARIES_BASE + pack.subject.file + '?v=' + (window.QBANK_V || '1') + '" target="_blank" rel="noopener">' +
         '<span class="sum__no">\u2605</span>' +
         '<span class="sum__body"><span class="sum__name">' + esc(pack.subject.title) + '</span>' +
         '<span class="sum__meta">The whole subject in one file</span></span>' +
