@@ -74,15 +74,15 @@ window.QBANK["eng-grammar"] = [
       "went",
       "will go"
     ],
-    "answer": 3,
-    "why_ar": "قرار بيتاخد في نفس لحظة الكلام، فبنستخدم will go. ومفتاح الورقة اختار D.",
-    "why_en": "A decision made at the moment of speaking takes will.",
+    "answer": 0,
+    "why_ar": "الدكتورة قالت في الكلاس اختاروا am going: كلمة now معناها الحدث بيحصل دلوقتي، فبنستخدم المضارع المستمر.",
+    "why_en": "The doctor said in class to choose am going: now means the action is happening right now, so the present continuous is used.",
     "page": "1",
     "x_ar": [
-      "غلط، am going للحاجة المتفق عليها قبل كده، وهنا القرار اتاخد في نفس اللحظة.",
-      "غلط، go مضارع بسيط ومش بيعبّر عن قرار بيتاخد دلوقتي.",
+      "صح، am going مضارع مستمر مع now، وده اللي الدكتورة قالته في الكلاس.",
+      "غلط، go مضارع بسيط ومش بيعبّر عن حاجة بتحصل دلوقتي.",
       "غلط، went ماضي والكلام عن دلوقتي.",
-      "صح، القرار اتاخد وقت الكلام فبنستخدم will go، وده اللي مفتاح الورقة اختاره."
+      "غلط، مش الاختيار هنا، لأن الجملة فيها now يعني دلوقتي حالًا."
     ]
   },
   {
