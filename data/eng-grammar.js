@@ -743,8 +743,8 @@ window.QBANK["eng-grammar"] = [
     "options": [
       "employed",
       "are employed",
-      "was employed",
-      "were employed"
+      "were employed",
+      "have been employed"
     ],
     "answer": 1,
     "why_ar": "مفتاح الورقة بياخد are employed: مبني للمجهول في المضارع مع جمع.",
@@ -752,9 +752,9 @@ window.QBANK["eng-grammar"] = [
     "page": "5",
     "x_ar": [
       "غلط، employed لوحدها من غير فعل مساعد مينفعش في المبني للمجهول.",
-      "صح، المفتاح بياخد are employed: مبني للمجهول في المضارع.",
-      "غلط، was مع جمع (people) مش مظبوطة.",
-      "غلط، were employed صح نحوياً بس مفتاح الورقة مختار المضارع."
+      "صح، مبني للمجهول في المضارع مع فاعل جمع، ومفتاح الورقة بيختارها.",
+      "غلط، صح نحويًا بس مفتاح الورقة مختار المضارع.",
+      "غلط، المضارع التام مش الاختيار هنا."
     ]
   },
   {
