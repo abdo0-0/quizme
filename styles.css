@@ -2974,6 +2974,7 @@ body .topbar .id { display: none !important; }
   color: var(--ink-2);
   font-size: 14px;
   line-height: 1.65;
+  white-space: pre-line;
 }
 
 /* the exam a subject has already sat */

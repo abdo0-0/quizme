@@ -196,6 +196,42 @@ window.QBANK_INDEX = {
           "count": 5
         },
         {
+          "id": "eng-read-1",
+          "name_ar": "قطعة إضافية ١ · غسل الأيدي",
+          "name_en": "Extra passage 1: hand hygiene",
+          "count": 4
+        },
+        {
+          "id": "eng-read-2",
+          "name_ar": "قطعة إضافية ٢ · خطوات التمريض",
+          "name_en": "Extra passage 2: the nursing process",
+          "count": 4
+        },
+        {
+          "id": "eng-read-3",
+          "name_ar": "قطعة إضافية ٣ · العلامات الحيوية",
+          "name_en": "Extra passage 3: vital signs",
+          "count": 4
+        },
+        {
+          "id": "eng-read-4",
+          "name_ar": "قطعة إضافية ٤ · التغذية المتوازنة",
+          "name_en": "Extra passage 4: a balanced diet",
+          "count": 4
+        },
+        {
+          "id": "eng-read-5",
+          "name_ar": "قطعة إضافية ٥ · الإسعاف الأولي للحروق",
+          "name_en": "Extra passage 5: first aid for burns",
+          "count": 4
+        },
+        {
+          "id": "eng-read-6",
+          "name_ar": "قطعة إضافية ٦ · الكلام مع المريض",
+          "name_en": "Extra passage 6: talking to the patient",
+          "count": 4
+        },
+        {
           "id": "english-bank",
           "name_ar": "بنك شامل · الامتحان كله",
           "name_en": "Comprehensive bank",
