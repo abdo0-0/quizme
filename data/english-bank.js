@@ -220,15 +220,15 @@ window.QBANK["english-bank"] = [
       "was employed",
       "were employed"
     ],
-    "answer": 3,
-    "why_ar": "مبني للمجهول في الماضي مع جمع = were employed.",
-    "why_en": "Past passive with a plural subject: were employed.",
+    "answer": 1,
+    "why_ar": "مفتاح الورقة بياخد are employed: مبني للمجهول في المضارع مع جمع.",
+    "why_en": "The key takes are employed: present passive with a plural subject.",
     "page": "5",
     "x_ar": [
-      "غلط، دي جملة مبني للمجهول في الماضي والفاعل جمع محتاجة فعل مساعد.",
-      "غلط، ده مضارع والجملة سياقها عن حدث تم بالكامل في الماضي.",
-      "غلط، was بتيجي مع المفرد والفاعل هنا مائتين شخص يعني جمع.",
-      "صح، ماضي بسيط مبني للمجهول مع فاعل جمع."
+      "غلط، employed لوحدها من غير فعل مساعد مينفعش في المبني للمجهول.",
+      "صح، المفتاح بياخد are employed: مبني للمجهول في المضارع.",
+      "غلط، was مع جمع (people) مش مظبوطة.",
+      "غلط، were employed صح نحوياً بس مفتاح الورقة مختار المضارع."
     ]
   },
   {
@@ -535,15 +535,15 @@ window.QBANK["english-bank"] = [
       "after",
       "for"
     ],
-    "answer": 2,
-    "why_ar": "ask after = يسأل عن أخبارك.",
-    "why_en": "Ask after someone means to ask how they are.",
+    "answer": 0,
+    "why_ar": "asked about you = سألت عنك، وده اللي مفتاح الورقة اختاره.",
+    "why_en": "Asked about you means she asked about you.",
     "page": "9",
     "x_ar": [
-      "غلط، حرف جر غير مناسب.",
-      "غلط، حرف جر غير مناسب.",
-      "صح، ask after يعني يسأل عن أحوال حد.",
-      "غلط، حرف جر غير مناسب."
+      "صح، asked about you = سألت عنك، وده اللي مفتاح الورقة اختاره.",
+      "غلط، asked at مش تعبير صحيح.",
+      "غلط، asked after you معناها سألت عن أخبارك، والمفتاح مختار about.",
+      "غلط، asked for you معناها طلبتك انت شخصياً."
     ]
   },
   {
@@ -619,15 +619,15 @@ window.QBANK["english-bank"] = [
       "doesn't look",
       "hadn't looked"
     ],
-    "answer": 0,
-    "why_ar": "كانت مش بتبص في اللحظة دي = wasn't looking.",
-    "why_en": "Past continuous for an action in progress at that moment.",
+    "answer": 1,
+    "why_ar": "مفتاح الورقة بياخد didn't look: مخدتش بالها ومبصّتش.",
+    "why_en": "The key takes didn't look: she did not look.",
     "page": "4",
     "x_ar": [
-      "صح، كانت مش بتبص في اللحظة دي فده ماضي مستمر wasn't looking.",
-      "غلط، ده ماضي بسيط ومش بيعبر عن عدم الاستمرار في لحظة التلويح.",
-      "غلط، ده مضارع بسيط والجملة في الماضي waved.",
-      "غلط، ده ماضي تام ومش مناسب لحدث كان شغال في نفس الوقت."
+      "غلط، wasn't looking معناها كانت بتعمل حاجة تانية في الوقت ده.",
+      "صح، didn't look = مخدتش بالها ومبصّتش، وده اللي مفتاح الورقة اختاره.",
+      "غلط، doesn't look مضارع والكلام كله في الماضي.",
+      "غلط، hadn't looked ماضي تام ومحتاج حدث تاني قبله."
     ]
   },
   {
@@ -1732,15 +1732,15 @@ window.QBANK["english-bank"] = [
       "was closed",
       "had closed"
     ],
-    "answer": 0,
-    "why_ar": "مواعيد ثابتة تفضل في المضارع: the banks close.",
-    "why_en": "Habitual times stay in the present in reported speech.",
+    "answer": 1,
+    "why_ar": "بعد wanted الفعل بيرجع خطوة للماضي في الكلام المنقول: closed.",
+    "why_en": "After wanted the reported verb backshifts: closed.",
     "page": "7",
     "x_ar": [
-      "صح، المواعيد الثابتة بتفضل في المضارع حتى في الكلام المنقول.",
-      "غلط، مش محتاجين ماضي هنا.",
-      "غلط، صيغة المبني للمجهول مش مناسبة.",
-      "غلط، الماضي التام مش مناسب هنا."
+      "غلط، المفتاح بياخد closed، لأن الفعل بيرجع خطوة في الكلام المنقول.",
+      "صح، بعد wanted الفعل بيتحول للماضي في الكلام المنقول: closed.",
+      "غلط، was closed مفرد ومبني للمجهول، والبنوك جمع.",
+      "غلط، had closed ماضي تام ومش محتاجينه هنا."
     ]
   },
   {
@@ -3286,15 +3286,15 @@ window.QBANK["english-bank"] = [
       "went",
       "will go"
     ],
-    "answer": 0,
-    "why_ar": "now مع قرار دلوقتي = am going.",
-    "why_en": "Present continuous for a decision made now.",
+    "answer": 3,
+    "why_ar": "قرار بيتاخد في نفس لحظة الكلام، فبنستخدم will go. ومفتاح الورقة اختار D.",
+    "why_en": "A decision made at the moment of speaking takes will.",
     "page": "1",
     "x_ar": [
-      "صح، وجود now مع قرار بيتاخد دلوقتي بياخد am going مضارع مستمر.",
-      "غلط، ده مضارع بسيط ومش بيعبر عن القرار اللحظي دلوقتي.",
-      "غلط، ده ماضي بسيط والموقف بيحصل دلوقتي.",
-      "غلط، ده مستقبل بسيط مع إن القرار بيتاخد دلوقتي مع now."
+      "غلط، am going للحاجة المتفق عليها قبل كده، وهنا القرار اتاخد في نفس اللحظة.",
+      "غلط، go مضارع بسيط ومش بيعبّر عن قرار بيتاخد دلوقتي.",
+      "غلط، went ماضي والكلام عن دلوقتي.",
+      "صح، القرار اتاخد وقت الكلام فبنستخدم will go، وده اللي مفتاح الورقة اختاره."
     ]
   },
   {
