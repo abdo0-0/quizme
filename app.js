@@ -163,7 +163,7 @@
     if (bankLoads[id]) return bankLoads[id];
     bankLoads[id] = new Promise(function (resolve) {
       var el = document.createElement('script');
-      el.src = 'data/' + id + '.js';
+      el.src = 'data/' + id + '.js?v=' + (window.QBANK_V || '1');
       el.async = true;
       el.onload = function () { resolve(); };
       el.onerror = function () { resolve(); };
