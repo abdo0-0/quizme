@@ -145,6 +145,7 @@ window.QBANK_INDEX = {
       "name_ar": "الإنجليزي",
       "name_en": "English",
       "available": true,
+      "done": true,
       "lectures": [
         {
           "id": "eng-grammar",
