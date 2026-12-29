@@ -706,6 +706,22 @@
     return fallback || 'Could not load the students.';
   }
 
+  /* one row per student saying when the site was last open. it is the only
+     thing that moves "active" on the admin page, so a visit that answers
+     nothing still counts. ten minutes is enough: it is a heartbeat, not a log. */
+  var presenceAt = 0;
+  function touchPresence(force) {
+    var u = currentUser();
+    if (!u || !u.id) return;
+    var now = Date.now();
+    if (!force && now - presenceAt < 10 * 60 * 1000) return;
+    presenceAt = now;
+    sb.from('presence').upsert(
+      { user_id: u.id, last_seen: new Date(now).toISOString() },
+      { onConflict: 'user_id' }
+    ).then(function () {}).catch(function () {});
+  }
+
   function loadProgress() {
     var u = currentUser();
     if (!u) { cloud = {}; return Promise.resolve(); }
@@ -903,7 +919,7 @@
     if (fresh && !signedIn()) {
       session = fresh;
       cloud = readCachedProgress(fresh.user.id);
-      loadProgress().then(function () { return checkAdmin(); }).then(function () {
+      loadProgress().then(function () { touchPresence(true); return checkAdmin(); }).then(function () {
         render(true);
         adminEnter();
       });
@@ -2470,7 +2486,7 @@
       var sameUser = !!(session && session.user && fresh.user && session.user.id === fresh.user.id);
       session = fresh;
       if (!sameUser) cloud = readCachedProgress(fresh.user.id);
-      return loadProgress().then(function () { render(true); });
+      return loadProgress().then(function () { touchPresence(true); render(true); });
     }).catch(function () {
       // offline: keep whatever the device already had
     }).then(function () {
@@ -2497,7 +2513,7 @@
 
     // a tab that comes back after being hidden still has to send what it owes
     document.addEventListener('visibilitychange', function () {
-      if (!document.hidden && signedIn()) flushAll();
+      if (!document.hidden && signedIn()) { flushAll(); touchPresence(false); }
     });
     window.addEventListener('beforeunload', function () { flushAll(); });
   }
