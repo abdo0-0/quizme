@@ -337,27 +337,6 @@ window.QBANK["cog-critical-thinking"] = [
     ]
   },
   {
-    "id": "cog-192",
-    "difficulty": "medium",
-    "q": "The disposition described as \"systematic\" means:",
-    "options": [
-      "Valuing organization and a diligent approach to problems",
-      "Trusting one's own reasoning above all else",
-      "Being curious about how things work",
-      "Being courageous about asking difficult and awkward questions"
-    ],
-    "answer": 0,
-    "why_ar": "السمة المنهجية (Systematic) معناها تقدير التنظيم والنهج المركز والمجتهد مع المشكلات بكل درجات تعقيدها.",
-    "why_en": "Systematic means valuing organization and a focused, diligent approach to problems of all levels of complexity.",
-    "page": 119,
-    "x_ar": [
-      "صح، المنهجية معناها تقدير التنظيم والنهج المركز في حل المشكلات.",
-      "غلط، ده غرور مش منهجية.",
-      "غلط، ده الفضول.",
-      "غلط، ده البحث عن الحقيقة."
-    ]
-  },
-  {
     "id": "cog-193",
     "difficulty": "medium",
     "q": "The element \"all reasoning has a purpose\" implies that you should:",

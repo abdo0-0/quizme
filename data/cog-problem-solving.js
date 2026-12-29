@@ -169,27 +169,6 @@ window.QBANK["cog-problem-solving"] = [
     ]
   },
   {
-    "id": "cog-148",
-    "difficulty": "medium",
-    "q": "The Tower of Hanoi is used to assess:",
-    "options": [
-      "Planning and problem-solving",
-      "Selective visual attention",
-      "Verbal fluency and vocabulary",
-      "Sustained vigilance over time"
-    ],
-    "answer": 0,
-    "why_ar": "برج هانوي من أدوات قياس التخطيط والقدرة على حل المشكلات.",
-    "why_en": "The Tower of Hanoi assesses planning and problem-solving.",
-    "page": 107,
-    "x_ar": [
-      "صح، برج هانوي أداة معروفة لقياس مهارات التخطيط وحل المشكلات.",
-      "غلط، ده مش بيقيس الانتباه البصري.",
-      "غلط، ده مش اختبار للطلاقة اللفظية.",
-      "غلط، ده مش اختبار لليقظة المستمرة."
-    ]
-  },
-  {
     "id": "cog-149",
     "difficulty": "medium",
     "q": "Raven's Progressive Matrices evaluate:",
@@ -232,27 +211,6 @@ window.QBANK["cog-problem-solving"] = [
     ]
   },
   {
-    "id": "cog-151",
-    "difficulty": "medium",
-    "q": "Which is listed as a disadvantage of problem-solving approaches?",
-    "options": [
-      "They always reduce creative thinking",
-      "They remove the need for any decision making by the team",
-      "They cannot be used in clinical practice",
-      "Some methods such as trial and error may be inefficient"
-    ],
-    "answer": 3,
-    "why_ar": "من العيوب إنها ممكن تاخد وقت طويل، والمحاولة والخطأ ممكن تكون غير فعّالة، والتحيزات زي Groupthink ممكن تأثر على الجودة.",
-    "why_en": "Disadvantages include being time-consuming, inefficient methods such as trial and error, and biases such as confirmation bias and groupthink.",
-    "page": 107,
-    "x_ar": [
-      "غلط، مش دايماً بتقلل الإبداع.",
-      "غلط، هي بتساعد الفريق ياخد قرار مش بتلغي الحاجة ليه.",
-      "غلط، بتستخدم في الممارسة الإكلينيكية عادي.",
-      "صح، المحاولة والخطأ طريقة ممكن تكون غير فعالة وبتاخد وقت."
-    ]
-  },
-  {
     "id": "cog-152",
     "difficulty": "medium",
     "q": "Which of these is suggested for developing problem-solving skills?",
@@ -271,27 +229,6 @@ window.QBANK["cog-problem-solving"] = [
       "غلط، بالعكس، طلب التغذية الراجعة بيطور المهارات.",
       "غلط، التنوع في المشكلات بيطور المهارة أكتر.",
       "غلط، انتظار المشكلة تتحل لوحدها مش أسلوب لتطوير المهارات."
-    ]
-  },
-  {
-    "id": "cog-153",
-    "difficulty": "hard",
-    "q": "Groupthink is mentioned as a factor that may affect the quality of:",
-    "options": [
-      "Sensory memory duration in older adults and children",
-      "The capacity of the sensory register",
-      "The speed of neural transmission",
-      "Problem solving, along with confirmation bias"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب بيذكر إن التحيزات المعرفية زي تحيز التأكيد والتفكير الجماعي (Groupthink) ممكن تأثر على جودة حل المشكلات.",
-    "why_en": "Cognitive biases such as confirmation bias and groupthink may affect the quality of problem solving.",
-    "page": 107,
-    "x_ar": [
-      "غلط، ده ملوش علاقة بالذاكرة الحسية.",
-      "غلط، ده ملوش علاقة بالسجل الحسي.",
-      "غلط، ده ملوش علاقة بسرعة النقل العصبي.",
-      "صح، التفكير الجماعي وتحيز التأكيد من العوامل اللي بتأثر على جودة حل المشكلات."
     ]
   }
 ];

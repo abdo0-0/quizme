@@ -168,69 +168,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-009",
-    "difficulty": "medium",
-    "q": "Inductive reasoning is:",
-    "options": [
-      "Starting from a general rule and reaching a specific case",
-      "Comparing a new case with a previously solved similar case",
-      "Drawing a general conclusion from specific observations",
-      "Choosing the best explanation for incomplete information"
-    ],
-    "answer": 2,
-    "why_ar": "الاستدلال الاستقرائي (Inductive) بيمشي من الخاص للعام: من ملاحظات محددة نطلع قاعدة عامة.",
-    "why_en": "Inductive reasoning draws a general conclusion from specific observations.",
-    "page": 9,
-    "x_ar": [
-      "غلط، لأن البدء من قاعدة عامة للحالة الخاصة ده الاستدلال الاستنباطي (Deductive).",
-      "غلط، لأن مقارنة حالة جديدة بحالة سابقة ده الاستدلال بالتناظر (Analogical).",
-      "صح، لأن الاستدلال الاستقرائي بيطلع بنتيجة عامة من ملاحظات خاصة ومحددة.",
-      "غلط، لأن اختيار أفضل تفسير للمعلومات الناقصة ده الاستدلال الأفضل (Abductive)."
-    ]
-  },
-  {
-    "id": "cog-010",
-    "difficulty": "medium",
-    "q": "Perceptual speed is the ability to:",
-    "options": [
-      "Quickly and accurately compare visual information",
-      "Store facts in long-term memory for later recall",
-      "Hold several items in mind while solving a problem",
-      "Ignore irrelevant sounds in a noisy environment"
-    ],
-    "answer": 0,
-    "why_ar": "سرعة الإدراك الحسي (Perceptual speed) هي سرعة مقارنة المعلومات البصرية بدقة، وهي جزء من سرعة المعالجة.",
-    "why_en": "Perceptual speed is the ability to quickly and accurately compare visual information.",
-    "page": 9,
-    "x_ar": [
-      "صح، لأن سرعة الإدراك الحسي هي القدرة على مقارنة المعلومات البصرية بسرعة ودقة.",
-      "غلط، لأن تخزين الحقائق في الذاكرة طويلة المدى دي مهارة التخزين والذاكرة.",
-      "غلط، لأن الاحتفاظ بعناصر متعددة أثناء الحل ده شغل الذاكرة العاملة.",
-      "غلط، لأن تجاهل الأصوات في البيئة الضوضائية ده الانتباه الانتقائي."
-    ]
-  },
-  {
-    "id": "cog-011",
-    "difficulty": "medium",
-    "q": "Which of the following is listed as a higher-order cognitive skill?",
-    "options": [
-      "Abstract thinking",
-      "Sensory memory",
-      "Perception of sensory input",
-      "Processing speed"
-    ],
-    "answer": 0,
-    "why_ar": "التفكير المجرد من المهارات المعرفية العليا، أما الإدراك الحسي وسرعة المعالجة والذاكرة الحسية فمن المهارات الأساسية.",
-    "why_en": "Abstract thinking appears among the higher-order cognitive skills, while perception, processing speed and sensory memory are core skills.",
-    "page": 10,
-    "x_ar": [
-      "صح، لأن التفكير المجرد من المهارات المعرفية العليا (Higher-order).",
-      "غلط، لأن الذاكرة الحسية تعتبر من المهارات المعرفية الأساسية (Core).",
-      "غلط، لأن الإدراك الحسي من المهارات المعرفية الأساسية مش العليا.",
-      "غلط، لأن سرعة المعالجة تصنف ضمن المهارات المعرفية الأساسية."
-    ]
-  },
-  {
     "id": "cog-012",
     "difficulty": "medium",
     "q": "According to Piaget, children move through the stages of cognitive development:",
@@ -630,27 +567,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-031",
-    "difficulty": "medium",
-    "q": "Sleep is important for memory because it:",
-    "options": [
-      "Prevents priming from affecting later responses",
-      "Slows down the retrieval of unwanted memories",
-      "Increases the capacity of sensory memory",
-      "Consolidates information into long-term memory"
-    ],
-    "answer": 3,
-    "why_ar": "أثناء النوم المخ بيرتب المعلومات ويثبّتها في الذاكرة طويلة المدى (Consolidation).",
-    "why_en": "During sleep the brain organises and consolidates information into long-term memory.",
-    "page": 16,
-    "x_ar": [
-      "غلط، النوم ملوش علاقة بالتحضير.",
-      "غلط، النوم بيساعد في التثبيت مش الإبطاء.",
-      "غلط، النوم مش بيزود سعة الذاكرة الحسية.",
-      "صح، النوم بيثبت المعلومات في الذاكرة طويلة المدى."
-    ]
-  },
-  {
     "id": "cog-032",
     "difficulty": "medium",
     "q": "Active recall means:",
@@ -669,90 +585,6 @@ window.QBANK["cognitive-bank"] = [
       "غلط، ده مش استدعاء.",
       "صح، الاستدعاء النشط هو اختبار نفسك.",
       "غلط، ده مش استدعاء نشط."
-    ]
-  },
-  {
-    "id": "cog-033",
-    "difficulty": "hard",
-    "q": "People typically forget a significant amount of new information:",
-    "options": [
-      "Within 24 hours of learning it",
-      "Within one month of learning it",
-      "Only when they are tested immediately",
-      "Only after several weeks of no revision"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب بيقول إن الناس عادةً بتنسى كمية كبيرة من المعلومة الجديدة خلال 24 ساعة، عشان كده المراجعة تبدأ فورًا.",
-    "why_en": "The book states that people typically forget a significant amount of new information within 24 hours, so review should start right away.",
-    "page": 22,
-    "x_ar": [
-      "صح، النسيان بيحصل بسرعة في أول 24 ساعة.",
-      "غلط، النسيان بيبدأ قبل كده بكتير.",
-      "غلط، النسيان بيحصل حتى من غير اختبار.",
-      "غلط، النسيان بيبدأ فورًا."
-    ]
-  },
-  {
-    "id": "cog-034",
-    "difficulty": "medium",
-    "q": "Which of these is listed as a cognitive strategy for improving memory?",
-    "options": [
-      "Avoiding exercise during exams",
-      "Mnemonics and visualisation",
-      "Studying in a noisy environment",
-      "Reducing the hours of sleep"
-    ],
-    "answer": 1,
-    "why_ar": "من الاستراتيجيات المعرفية لتحسين الذاكرة: التقطيع والمذكرات والتخيل والتكرار والمراجعة المتباعدة.",
-    "why_en": "Cognitive strategies include chunking, mnemonics and visualisation, repetition and spaced learning.",
-    "page": 16,
-    "x_ar": [
-      "غلط، الرياضة مفيدة.",
-      "صح، المذكرات والتخيل من الاستراتيجيات المعرفية.",
-      "غلط، الضوضاء بتشتت.",
-      "غلط، النوم ضروري."
-    ]
-  },
-  {
-    "id": "cog-035",
-    "difficulty": "easy",
-    "q": "The information processing theory likens the human mind to:",
-    "options": [
-      "A camera that records events exactly as they happen",
-      "A library that stores books in a fixed order",
-      "A computer that takes in, processes and stores data",
-      "A muscle that grows with repeated heavy use"
-    ],
-    "answer": 2,
-    "why_ar": "نظرية معالجة المعلومات بتشبّه العقل بالكمبيوتر: بياخد المعلومة ويعالجها ويخزنها.",
-    "why_en": "Information processing likens the mind to a computer that takes in information, processes it and stores it in memory.",
-    "page": 19,
-    "x_ar": [
-      "غلط، العقل مش كاميرا.",
-      "غلط، العقل مش مكتبة ثابتة.",
-      "صح، نظرية معالجة المعلومات بتشبه العقل بالكمبيوتر.",
-      "غلط، العقل مش مجرد عضلة."
-    ]
-  },
-  {
-    "id": "cog-036",
-    "difficulty": "medium",
-    "q": "Spelling a word letter by letter is an example of:",
-    "options": [
-      "Parallel processing",
-      "Automatic processing",
-      "Divided attention",
-      "Serial processing"
-    ],
-    "answer": 3,
-    "why_ar": "المعالجة المتسلسلة (Serial) بتتعامل مع حاجة واحدة في المرة، زي تهجئة كلمة حرف حرف.",
-    "why_en": "Serial processing handles one piece of information at a time, such as spelling a word letter by letter.",
-    "page": 19,
-    "x_ar": [
-      "غلط، ده معالجة في نفس الوقت.",
-      "غلط، ده مش معالجة تلقائية.",
-      "غلط، ده تشتت.",
-      "صح، التهجئة حرف حرف هي معالجة متسلسلة."
     ]
   },
   {
@@ -816,69 +648,6 @@ window.QBANK["cognitive-bank"] = [
       "غلط، الذاكرة الحسية مش غير محدودة.",
       "صح، السجل الحسي بيحتفظ بالمعلومة لثواني قليلة.",
       "غلط، ده وقت طويل جداً."
-    ]
-  },
-  {
-    "id": "cog-040",
-    "difficulty": "medium",
-    "q": "Which of these is listed as a way to improve information processing?",
-    "options": [
-      "Avoiding new and unfamiliar learning tasks",
-      "Increasing the number of daily working hours each week",
-      "Cognitive flexibility training with task-switching",
-      "Studying without any breaks for long periods"
-    ],
-    "answer": 2,
-    "why_ar": "من طرق تحسين معالجة المعلومات: تدريب الانتباه واستراتيجيات الذاكرة وتمارين حل المشكلات وتدريب المرونة المعرفية.",
-    "why_en": "Improving information processing includes attention training, memory strategies, problem-solving exercises and cognitive flexibility training.",
-    "page": 22,
-    "x_ar": [
-      "غلط، تجنب المهام مش بيحسن المعالجة.",
-      "غلط، زيادة الساعات مش حل.",
-      "صح، تدريب المرونة المعرفية بيحسن معالجة المعلومات.",
-      "غلط، المذاكرة من غير راحة بتضر."
-    ]
-  },
-  {
-    "id": "cog-041",
-    "difficulty": "medium",
-    "q": "The book advises that new material should be reviewed:",
-    "options": [
-      "Only when the teacher asks for a revision of the notes",
-      "Once at the end of the whole semester",
-      "Only in the week before the examination",
-      "Immediately after class rather than days later"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب بينصح تبدأ مراجعة المادة الجديدة فورًا بعد المحاضرة لأن النسيان بيحصل بسرعة في أول 24 ساعة.",
-    "why_en": "The book advises starting to review new material right away, since a significant amount is forgotten within 24 hours.",
-    "page": 22,
-    "x_ar": [
-      "غلط، المراجعة لازم تكون ذاتية.",
-      "غلط، المراجعة لازم تكون مستمرة.",
-      "غلط، المراجعة لازم تبدأ بدري.",
-      "صح، المراجعة فوراً بعد المحاضرة بتقلل النسيان."
-    ]
-  },
-  {
-    "id": "cog-042",
-    "difficulty": "easy",
-    "q": "Attention is defined as the cognitive process of:",
-    "options": [
-      "Grouping objects and events into classes according to their shared characteristics",
-      "Storing information for later use in similar situations",
-      "Concentrating on specific aspects of the environment while ignoring others",
-      "Adapting behaviour when the situation changes suddenly"
-    ],
-    "answer": 2,
-    "why_ar": "الانتباه هو تركيز الوعي على جوانب معينة من البيئة واستبعاد الباقي.",
-    "why_en": "Attention is the selective focusing of conscious awareness on some aspects of the environment to the exclusion of others.",
-    "page": 28,
-    "x_ar": [
-      "غلط، ده تعريف التصنيف مش الانتباه.",
-      "غلط، ده تعريف الذاكرة مش الانتباه.",
-      "صح، الانتباه هو تركيز الوعي على حاجات معينة وتجاهل الباقي.",
-      "غلط، ده تعريف المرونة المعرفية مش الانتباه."
     ]
   },
   {
@@ -1155,27 +924,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-056",
-    "difficulty": "medium",
-    "q": "The d2 Test of Attention measures:",
-    "options": [
-      "The capacity of short-term memory for digits and letters",
-      "Selective visual attention and processing speed",
-      "Vigilance over long periods of monitoring",
-      "Cognitive flexibility when the rules change"
-    ],
-    "answer": 1,
-    "why_ar": "اختبار d2 من أدوات قياس الانتباه الانتقائي البصري وسرعة المعالجة.",
-    "why_en": "The d2 Test of Attention measures selective visual attention and processing speed.",
-    "page": 35,
-    "x_ar": [
-      "غلط، ده اختبار ذاكرة.",
-      "صح، اختبار d2 بيقيس الانتباه البصري وسرعة المعالجة.",
-      "غلط، ده اختبار يقظة.",
-      "غلط، ده اختبار مرونة معرفية."
-    ]
-  },
-  {
     "id": "cog-057",
     "difficulty": "medium",
     "q": "Which of these is a drawback of selective attention?",
@@ -1194,27 +942,6 @@ window.QBANK["cognitive-bank"] = [
       "غلط، الانتباه الانتقائي بيخليك تركز مش العكس.",
       "غلط، ده عيب في الذاكرة.",
       "غلط، ده عيب في الإدراك."
-    ]
-  },
-  {
-    "id": "cog-058",
-    "difficulty": "medium",
-    "q": "Selective attention supports safety in clinical practice by:",
-    "options": [
-      "Helping the nurse remember every patient's name",
-      "Helping the nurse avoid speaking to colleagues",
-      "Allowing the nurse to record data faster",
-      "Allowing the nurse to focus on critical alarms"
-    ],
-    "answer": 3,
-    "why_ar": "الانتباه الانتقائي بيساعد الممرضة تركز على الإنذارات الحرجة وسط الضوضاء والإنذارات غير العاجلة.",
-    "why_en": "Selective attention supports safety by letting the nurse focus on critical alarms while ignoring less urgent signals.",
-    "page": 35,
-    "x_ar": [
-      "غلط، دي مهارة اجتماعية.",
-      "غلط، ده مش هدف الانتباه.",
-      "غلط، ده مش وظيفة الانتباه.",
-      "صح، الانتباه الانتقائي بيخليك تركز على الإنذارات المهمة وسط الدوشة."
     ]
   },
   {
@@ -1575,27 +1302,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-076",
-    "difficulty": "medium",
-    "q": "Interference in divided attention increases when two tasks:",
-    "options": [
-      "Are performed one after the other with a long break",
-      "Use completely different senses and work in different brain areas",
-      "Require the same cognitive resources, such as both being visual",
-      "Are very simple and have been practised for years"
-    ],
-    "answer": 2,
-    "why_ar": "لما المهمتين بيحتاجوا نفس الموارد (مثلًا الاتنين بصريين) التداخل بيزيد والأداء بيقل.",
-    "why_en": "When tasks require the same cognitive resources, such as both being visual, interference increases.",
-    "page": 51,
-    "x_ar": [
-      "غلط، ده بيقلل التداخل.",
-      "غلط، ده بيقلل التداخل.",
-      "صح، لما المهام تحتاج نفس الموارد التداخل بيزيد.",
-      "غلط، المهام التلقائية تداخلها قليل."
-    ]
-  },
-  {
     "id": "cog-077",
     "difficulty": "hard",
     "q": "Switching costs in divided attention refer to:",
@@ -1656,27 +1362,6 @@ window.QBANK["cognitive-bank"] = [
       "غلط، مفيش فقدان كامل.",
       "غلط، ده مش صحيح.",
       "غلط، الحواس مش بتقل عددها."
-    ]
-  },
-  {
-    "id": "cog-080",
-    "difficulty": "medium",
-    "q": "Which is listed as a disadvantage of divided attention?",
-    "options": [
-      "Reduced memory and learning for the material",
-      "Loss of automaticity in practised skills",
-      "Permanent damage to the prefrontal cortex and other areas",
-      "Increased capacity of long-term memory"
-    ],
-    "answer": 0,
-    "why_ar": "لما الانتباه يتقسم أثناء التعلم، المخ بيلاقي صعوبة في ترميز المعلومة والاحتفاظ بها.",
-    "why_en": "When attention is divided during learning, the brain struggles to encode and retain new information, so memory and learning suffer.",
-    "page": 50,
-    "x_ar": [
-      "صح، تقسيم الانتباه بيصعب ترميز المعلومات الجديدة.",
-      "غلط، المهارات التلقائية مش بتضيع.",
-      "غلط، ده مش بيحصل.",
-      "غلط، سعة الذاكرة مش بتزيد."
     ]
   },
   {
@@ -2100,90 +1785,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-101",
-    "difficulty": "medium",
-    "q": "Theory-based categorization groups items according to:",
-    "options": [
-      "A fixed checklist of necessary features",
-      "Physical similarity between the items only",
-      "Causal knowledge about why they belong together",
-      "The number of features they share with a prototype"
-    ],
-    "answer": 2,
-    "why_ar": "التصنيف المبني على النظرية بيعتمد على المعرفة السببية: بنجمع الحاجات لأنها مرتبطة بسبب منطقي، حتى لو مش متشابهة شكليًا.",
-    "why_en": "Theory-based categorization is guided by causal knowledge, so items are grouped because they belong together for a reason, even without shared physical features.",
-    "page": 77,
-    "x_ar": [
-      "غلط، ده التصنيف الكلاسيكي.",
-      "غلط، ده بيعتمد على التشابه الشكلي مش السببي.",
-      "صح، بنجمع الحاجات لأن فيه سبب منطقي يربطهم ببعض.",
-      "غلط، ده وصف لنظرية النموذج الأولي."
-    ]
-  },
-  {
-    "id": "cog-102",
-    "difficulty": "hard",
-    "q": "A car, a car key and a garage being grouped together is an example of:",
-    "options": [
-      "Theory-based categorization",
-      "Exemplar theory",
-      "Prototype theory",
-      "Classical categorization by rules"
-    ],
-    "answer": 0,
-    "why_ar": "الثلاثة اتجمعوا لأنهم جزء من نظرية الوصول للشغل، وده مثال الكتاب على التصنيف المبني على النظرية.",
-    "why_en": "They share no physical features but belong to a getting-to-work theory, which is the book's example of theory-based categorization.",
-    "page": 77,
-    "x_ar": [
-      "صح، دول مرتبطين ببعض بسبب هدف الوصول للشغل مش بالشكل.",
-      "غلط، مش بنقارنهم بأمثلة سابقة.",
-      "غلط، مفيش نموذج أولي بيجمعهم.",
-      "غلط، مفيش قواعد صارمة بتجمعهم."
-    ]
-  },
-  {
-    "id": "cog-103",
-    "difficulty": "medium",
-    "q": "Hierarchical categorization includes the levels:",
-    "options": [
-      "Sensory, short-term and long-term",
-      "Superordinate, basic and subordinate",
-      "Explicit, implicit and procedural memory",
-      "Serial, parallel and automatic"
-    ],
-    "answer": 1,
-    "why_ar": "التصنيف الهرمي بيتدرج من الفئة العليا (Superordinate) للفئة الأساسية (Basic) للفئة الفرعية (Subordinate).",
-    "why_en": "Hierarchical categorization runs through superordinate, basic and subordinate levels.",
-    "page": 77,
-    "x_ar": [
-      "غلط، دي أنواع الذاكرة.",
-      "صح، التصنيف الهرمي بيتدرج من العام للخاص.",
-      "غلط، دي أنواع الذاكرة.",
-      "غلط، دي أنواع المعالجة."
-    ]
-  },
-  {
-    "id": "cog-104",
-    "difficulty": "medium",
-    "q": "Classifying people into groups by gender, ethnicity or role is called:",
-    "options": [
-      "Prototype categorization",
-      "Social categorization",
-      "Hierarchical categorization",
-      "Theory-based categorization"
-    ],
-    "answer": 1,
-    "why_ar": "التصنيف الاجتماعي (Social categorization) هو تصنيف الناس لمجموعات، وده مرتبط بأعمال تاجفل (Tajfel).",
-    "why_en": "Social categorization is the classification of people into groups such as gender, ethnicity or roles, linked to Tajfel.",
-    "page": 77,
-    "x_ar": [
-      "غلط، ده تصنيف للأشياء مش للأشخاص.",
-      "صح، تصنيف الناس لمجموعات هو التصنيف الاجتماعي.",
-      "غلط، ده تصنيف عام للمفاهيم.",
-      "غلط، ده تصنيف مبني على أسباب."
-    ]
-  },
-  {
     "id": "cog-105",
     "difficulty": "medium",
     "q": "Cognitive economy as a benefit of categorization means:",
@@ -2352,27 +1953,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-113",
-    "difficulty": "medium",
-    "q": "Cognitive rigidity is described as:",
-    "options": [
-      "The ability to switch easily between different tasks and rules",
-      "A strong preference for new and unfamiliar situations",
-      "The inability to change thought patterns even when they fail",
-      "The tendency to seek many alternative solutions"
-    ],
-    "answer": 2,
-    "why_ar": "الجمود المعرفي هو عكس المرونة: عدم القدرة على تغيير أنماط التفكير أو السلوك حتى لو مش نافعة.",
-    "why_en": "Cognitive rigidity is the opposite of flexibility: the inability to change thought patterns or behaviours even when they are not working.",
-    "page": 88,
-    "x_ar": [
-      "غلط، ده تعريف المرونة المعرفية.",
-      "غلط، ده عكس الجمود المعرفي تماماً.",
-      "صح، الجمود هو إنك تفضل متمسك بطريقتك حتى لو مش جايبة نتيجة.",
-      "غلط، ده سلوك مرن."
-    ]
-  },
-  {
     "id": "cog-114",
     "difficulty": "medium",
     "q": "The Wisconsin Card Sorting Test assesses flexibility by:",
@@ -2433,48 +2013,6 @@ window.QBANK["cognitive-bank"] = [
       "غلط، هو مش مقتصر على المرضى العصبيين.",
       "غلط، ده اختبار طبيعي مش نفسي.",
       "غلط، ده اختبار كمبيوتر مش استبيان."
-    ]
-  },
-  {
-    "id": "cog-117",
-    "difficulty": "medium",
-    "q": "Which is listed as a disadvantage of too much flexibility?",
-    "options": [
-      "Lack of consistency and indecision",
-      "Inability to learn any new skill",
-      "Complete loss of working memory",
-      "Permanent increase in stress levels"
-    ],
-    "answer": 0,
-    "why_ar": "المرونة الزيادة ممكن تعمل عدم ثبات وتردد، وإذا كانت في منظمة ممكن تفقدها هويتها الأساسية أو كفاءتها.",
-    "why_en": "Too much flexibility may cause lack of consistency or indecision, and organizationally a loss of core identity or efficiency.",
-    "page": 88,
-    "x_ar": [
-      "صح، المرونة الزيادة ممكن تخليك مش ثابت على رأي ومتردد.",
-      "غلط، المرونة بتساعد في التعلم مش بتمنعه.",
-      "غلط، المرونة مش بتمسح الذاكرة.",
-      "غلط، المرونة غالباً بتقلل التوتر مش بتزوده."
-    ]
-  },
-  {
-    "id": "cog-118",
-    "difficulty": "medium",
-    "q": "Fear of the unknown makes flexibility difficult because people:",
-    "options": [
-      "Cannot remember any of their previous routines",
-      "Prefer to change their plans several times a day without warning",
-      "Cling to familiar routines that feel safe and predictable",
-      "Refuse to learn anything from their own mistakes"
-    ],
-    "answer": 2,
-    "why_ar": "الخوف من المجهول بيخلي الناس تتمسك بالروتين المألوف لأنه مريح ومتوقع، حتى لو مش الأفضل.",
-    "why_en": "Flexibility requires stepping outside the comfort zone, so people may cling to familiar routines because they feel safe and predictable.",
-    "page": 88,
-    "x_ar": [
-      "غلط، الخوف مش بيمسح الذاكرة.",
-      "غلط، ده عكس الخوف من المجهول.",
-      "صح، الناس بتخاف من التغيير فبتفضل متمسكة بالروتين عشان تحس بالأمان.",
-      "غلط، الخوف مش معناه رفض التعلم."
     ]
   },
   {
@@ -3087,27 +2625,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-148",
-    "difficulty": "medium",
-    "q": "The Tower of Hanoi is used to assess:",
-    "options": [
-      "Planning and problem-solving",
-      "Selective visual attention",
-      "Verbal fluency and vocabulary",
-      "Sustained vigilance over time"
-    ],
-    "answer": 0,
-    "why_ar": "برج هانوي من أدوات قياس التخطيط والقدرة على حل المشكلات.",
-    "why_en": "The Tower of Hanoi assesses planning and problem-solving.",
-    "page": 107,
-    "x_ar": [
-      "صح، برج هانوي أداة معروفة لقياس مهارات التخطيط وحل المشكلات.",
-      "غلط، ده مش بيقيس الانتباه البصري.",
-      "غلط، ده مش اختبار للطلاقة اللفظية.",
-      "غلط، ده مش اختبار لليقظة المستمرة."
-    ]
-  },
-  {
     "id": "cog-149",
     "difficulty": "medium",
     "q": "Raven's Progressive Matrices evaluate:",
@@ -3150,27 +2667,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-151",
-    "difficulty": "medium",
-    "q": "Which is listed as a disadvantage of problem-solving approaches?",
-    "options": [
-      "They always reduce creative thinking",
-      "They remove the need for any decision making by the team",
-      "They cannot be used in clinical practice",
-      "Some methods such as trial and error may be inefficient"
-    ],
-    "answer": 3,
-    "why_ar": "من العيوب إنها ممكن تاخد وقت طويل، والمحاولة والخطأ ممكن تكون غير فعّالة، والتحيزات زي Groupthink ممكن تأثر على الجودة.",
-    "why_en": "Disadvantages include being time-consuming, inefficient methods such as trial and error, and biases such as confirmation bias and groupthink.",
-    "page": 107,
-    "x_ar": [
-      "غلط، مش دايماً بتقلل الإبداع.",
-      "غلط، هي بتساعد الفريق ياخد قرار مش بتلغي الحاجة ليه.",
-      "غلط، بتستخدم في الممارسة الإكلينيكية عادي.",
-      "صح، المحاولة والخطأ طريقة ممكن تكون غير فعالة وبتاخد وقت."
-    ]
-  },
-  {
     "id": "cog-152",
     "difficulty": "medium",
     "q": "Which of these is suggested for developing problem-solving skills?",
@@ -3189,27 +2685,6 @@ window.QBANK["cognitive-bank"] = [
       "غلط، بالعكس، طلب التغذية الراجعة بيطور المهارات.",
       "غلط، التنوع في المشكلات بيطور المهارة أكتر.",
       "غلط، انتظار المشكلة تتحل لوحدها مش أسلوب لتطوير المهارات."
-    ]
-  },
-  {
-    "id": "cog-153",
-    "difficulty": "hard",
-    "q": "Groupthink is mentioned as a factor that may affect the quality of:",
-    "options": [
-      "Sensory memory duration in older adults and children",
-      "The capacity of the sensory register",
-      "The speed of neural transmission",
-      "Problem solving, along with confirmation bias"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب بيذكر إن التحيزات المعرفية زي تحيز التأكيد والتفكير الجماعي (Groupthink) ممكن تأثر على جودة حل المشكلات.",
-    "why_en": "Cognitive biases such as confirmation bias and groupthink may affect the quality of problem solving.",
-    "page": 107,
-    "x_ar": [
-      "غلط، ده ملوش علاقة بالذاكرة الحسية.",
-      "غلط، ده ملوش علاقة بالسجل الحسي.",
-      "غلط، ده ملوش علاقة بسرعة النقل العصبي.",
-      "صح، التفكير الجماعي وتحيز التأكيد من العوامل اللي بتأثر على جودة حل المشكلات."
     ]
   },
   {
@@ -3612,111 +3087,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-173",
-    "difficulty": "hard",
-    "q": "Analysis paralysis in abstract thinking means:",
-    "options": [
-      "Failing to generalize from specific examples",
-      "Over-analysis makes it hard to decide and act",
-      "The inability to think about more than one scenario",
-      "Refusing to use any symbols in reasoning"
-    ],
-    "answer": 1,
-    "why_ar": "الشلل التحليلي إن القدرة على التفكير في كل الاحتمالات والعلاقات تؤدي للإفراط في التحليل وصعوبة اتخاذ قرار والتحرك.",
-    "why_en": "Analysis paralysis is when thinking about all possible scenarios and relationships leads to over-analysis, making it hard to decide and act.",
-    "page": 126,
-    "x_ar": [
-      "غلط، الشلل التحليلي مش عجز عن التعميم من الأمثلة.",
-      "صح، الشلل التحليلي بيحصل لما الإفراط في التحليل يخلي اتخاذ القرار والصرف صعب.",
-      "غلط، الشلل التحليلي بيحصل بسبب كثرة التفكير في السيناريوهات مش التفكير في سيناريو واحد.",
-      "غلط، الشلل التحليلي ملوش علاقة برفض استخدام الرموز."
-    ]
-  },
-  {
-    "id": "cog-174",
-    "difficulty": "medium",
-    "q": "Convergent thinking is also called:",
-    "options": [
-      "Linear thinking",
-      "Divergent thinking",
-      "Abstract thinking",
-      "Lateral thinking"
-    ],
-    "answer": 0,
-    "why_ar": "التفكير التقاربي (Convergent) بيتسمى كمان تفكير خطي، وبيتبع خطوات منطقية لاختيار أفضل حل من أفكار موجودة بالفعل.",
-    "why_en": "Convergent thinking is often called linear thinking: following a logical set of steps to select the best solution from already-formulated ideas.",
-    "page": 127,
-    "x_ar": [
-      "صح، التفكير التقاربي بيتسمى كمان التفكير الخطي لأنه بيتبع خطوات منطقية متسلسلة.",
-      "غلط، التفكير التباعدي عكس التقاربي وبيبحث عن حلول متعددة.",
-      "غلط، التفكير المجرد مفهوم أوسع ومش هو الاسم التاني للتقاربي.",
-      "غلط، التفكير الجانبي هو اسم التفكير التباعدي مش التقاربي."
-    ]
-  },
-  {
-    "id": "cog-175",
-    "difficulty": "medium",
-    "q": "Divergent thinking is also known as:",
-    "options": [
-      "Linear thinking",
-      "Lateral thinking",
-      "Convergent thinking",
-      "Concrete thinking"
-    ],
-    "answer": 1,
-    "why_ar": "التفكير التباعدي (Divergent) بيتسمى تفكير جانبي (Lateral)، وبيستخدم أفكار جديدة خارج المألوف لحل المشكلات.",
-    "why_en": "Divergent thinking is often called lateral thinking and uses new ideas outside the norm to solve problems.",
-    "page": 127,
-    "x_ar": [
-      "غلط، التفكير الخطي هو التفكير التقاربي مش التباعدي.",
-      "صح، التفكير التباعدي بيتسمى التفكير الجانبي وبيولّد أفكار جديدة خارج المألوف.",
-      "غلط، التفكير التقاربي هو عكس التباعدي تماماً.",
-      "غلط، التفكير الملموس بيعتمد على الواقع المادي المباشر مش ابتكار أفكار جانبي."
-    ]
-  },
-  {
-    "id": "cog-176",
-    "difficulty": "medium",
-    "q": "According to Piaget, abstract thinking emerges in the:",
-    "options": [
-      "Concrete operational stage",
-      "Sensorimotor stage",
-      "Preoperational stage",
-      "Formal operational stage"
-    ],
-    "answer": 3,
-    "why_ar": "في المرحلة العملياتية الصورية (Formal operational) بيظهر التفكير المجرد، أما الأطفال الأصغر فتفكيرهم ملموس.",
-    "why_en": "Abstract thinking skills emerge in the formal operational stage, the fourth of Piaget's stages.",
-    "page": 127,
-    "x_ar": [
-      "غلط، مرحلة العمليات المادية بيكون التفكير فيها ملموس مش مجرد.",
-      "غلط، مرحلة الحس حركي بتعتمد على الحواس والحركة فقط.",
-      "غلط، مرحلة ما قبل العمليات بيتطور فيها التفكير الرمزي مش المجرد الكامل.",
-      "صح، التفكير المجرد بيظهر في المرحلة العملياتية الصورية حسب بياجيه."
-    ]
-  },
-  {
-    "id": "cog-177",
-    "difficulty": "hard",
-    "q": "In Piaget's preoperational stage, children develop the ability to:",
-    "options": [
-      "Apply formal logical operations",
-      "Reason about abstract principles",
-      "Derive knowledge mainly from the senses",
-      "Think symbolically"
-    ],
-    "answer": 3,
-    "why_ar": "المرحلة قبل العملياتية (Preoperational) هي اللي فيها الطفل بيطور التفكير الرمزي، أما الاعتماد على الحواس فمرحلة حسية حركية.",
-    "why_en": "In the preoperational stage children develop the ability to think symbolically; knowledge from the senses belongs to the sensorimotor stage.",
-    "page": 127,
-    "x_ar": [
-      "غلط، تطبيق العمليات المنطقية الصورية بيحصل في المرحلة العملياتية الصورية.",
-      "غلط، التفكير في المبادئ المجردة بيظهر في مرحلة العمليات الصورية.",
-      "غلط، استقبال المعرفة من الحواس ده بيحصل في المرحلة الحسية الحركية.",
-      "صح، الأطفال في المرحلة قبل العملياتية بيطوروا القدرة على التفكير الرمزي."
-    ]
-  },
-  {
     "id": "cog-178",
     "difficulty": "medium",
     "q": "The key difference between abstract and concrete thinking in problem-solving is that abstract thinking asks:",
@@ -4011,27 +3381,6 @@ window.QBANK["cognitive-bank"] = [
     ]
   },
   {
-    "id": "cog-192",
-    "difficulty": "medium",
-    "q": "The disposition described as \"systematic\" means:",
-    "options": [
-      "Valuing organization and a diligent approach to problems",
-      "Trusting one's own reasoning above all else",
-      "Being curious about how things work",
-      "Being courageous about asking difficult and awkward questions"
-    ],
-    "answer": 0,
-    "why_ar": "السمة المنهجية (Systematic) معناها تقدير التنظيم والنهج المركز والمجتهد مع المشكلات بكل درجات تعقيدها.",
-    "why_en": "Systematic means valuing organization and a focused, diligent approach to problems of all levels of complexity.",
-    "page": 119,
-    "x_ar": [
-      "صح، المنهجية معناها تقدير التنظيم والنهج المركز في حل المشكلات.",
-      "غلط، ده غرور مش منهجية.",
-      "غلط، ده الفضول.",
-      "غلط، ده البحث عن الحقيقة."
-    ]
-  },
-  {
     "id": "cog-193",
     "difficulty": "medium",
     "q": "The element \"all reasoning has a purpose\" implies that you should:",
@@ -4113,27 +3462,6 @@ window.QBANK["cognitive-bank"] = [
       "غلط، لأن التوزيعة في المادة مش من 150 درجة.",
       "صح، لأن مجموع درجات المقرر 100 (20 لأعمال السنة و80 للنظري).",
       "غلط، لأن درجات أعمال السنة 20 مش 50."
-    ]
-  },
-  {
-    "id": "cog-197",
-    "difficulty": "medium",
-    "q": "The function of attention is to:",
-    "options": [
-      "Group stimuli into categories according to their shared features",
-      "Store information in long-term memory so it can be retrieved later on",
-      "Allocate limited cognitive resources to information relevant to goals",
-      "Strengthen neural connections through repeated practice of a skill"
-    ],
-    "answer": 2,
-    "why_ar": "وظيفة الانتباه إنه يوزع الموارد المعرفية المحدودة على المعلومات المهمة للأهداف الحالية زي التعلم وتكوين الذكريات وأداء المهام.",
-    "why_en": "Attention allows the allocation of limited cognitive resources to process information relevant to current goals, such as learning, forming memories or performing tasks.",
-    "page": 28,
-    "x_ar": [
-      "غلط، ده تصنيف.",
-      "غلط، ده ذاكرة.",
-      "صح، وظيفة الانتباه توزيع الموارد المحدودة على المعلومات المهمة.",
-      "غلط، ده تعلم."
     ]
   },
   {

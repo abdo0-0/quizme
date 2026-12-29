@@ -106,27 +106,6 @@ window.QBANK["cog-flexibility"] = [
     ]
   },
   {
-    "id": "cog-113",
-    "difficulty": "medium",
-    "q": "Cognitive rigidity is described as:",
-    "options": [
-      "The ability to switch easily between different tasks and rules",
-      "A strong preference for new and unfamiliar situations",
-      "The inability to change thought patterns even when they fail",
-      "The tendency to seek many alternative solutions"
-    ],
-    "answer": 2,
-    "why_ar": "الجمود المعرفي هو عكس المرونة: عدم القدرة على تغيير أنماط التفكير أو السلوك حتى لو مش نافعة.",
-    "why_en": "Cognitive rigidity is the opposite of flexibility: the inability to change thought patterns or behaviours even when they are not working.",
-    "page": 88,
-    "x_ar": [
-      "غلط، ده تعريف المرونة المعرفية.",
-      "غلط، ده عكس الجمود المعرفي تماماً.",
-      "صح، الجمود هو إنك تفضل متمسك بطريقتك حتى لو مش جايبة نتيجة.",
-      "غلط، ده سلوك مرن."
-    ]
-  },
-  {
     "id": "cog-114",
     "difficulty": "medium",
     "q": "The Wisconsin Card Sorting Test assesses flexibility by:",
@@ -187,48 +166,6 @@ window.QBANK["cog-flexibility"] = [
       "غلط، هو مش مقتصر على المرضى العصبيين.",
       "غلط، ده اختبار طبيعي مش نفسي.",
       "غلط، ده اختبار كمبيوتر مش استبيان."
-    ]
-  },
-  {
-    "id": "cog-117",
-    "difficulty": "medium",
-    "q": "Which is listed as a disadvantage of too much flexibility?",
-    "options": [
-      "Lack of consistency and indecision",
-      "Inability to learn any new skill",
-      "Complete loss of working memory",
-      "Permanent increase in stress levels"
-    ],
-    "answer": 0,
-    "why_ar": "المرونة الزيادة ممكن تعمل عدم ثبات وتردد، وإذا كانت في منظمة ممكن تفقدها هويتها الأساسية أو كفاءتها.",
-    "why_en": "Too much flexibility may cause lack of consistency or indecision, and organizationally a loss of core identity or efficiency.",
-    "page": 88,
-    "x_ar": [
-      "صح، المرونة الزيادة ممكن تخليك مش ثابت على رأي ومتردد.",
-      "غلط، المرونة بتساعد في التعلم مش بتمنعه.",
-      "غلط، المرونة مش بتمسح الذاكرة.",
-      "غلط، المرونة غالباً بتقلل التوتر مش بتزوده."
-    ]
-  },
-  {
-    "id": "cog-118",
-    "difficulty": "medium",
-    "q": "Fear of the unknown makes flexibility difficult because people:",
-    "options": [
-      "Cannot remember any of their previous routines",
-      "Prefer to change their plans several times a day without warning",
-      "Cling to familiar routines that feel safe and predictable",
-      "Refuse to learn anything from their own mistakes"
-    ],
-    "answer": 2,
-    "why_ar": "الخوف من المجهول بيخلي الناس تتمسك بالروتين المألوف لأنه مريح ومتوقع، حتى لو مش الأفضل.",
-    "why_en": "Flexibility requires stepping outside the comfort zone, so people may cling to familiar routines because they feel safe and predictable.",
-    "page": 88,
-    "x_ar": [
-      "غلط، الخوف مش بيمسح الذاكرة.",
-      "غلط، ده عكس الخوف من المجهول.",
-      "صح، الناس بتخاف من التغيير فبتفضل متمسكة بالروتين عشان تحس بالأمان.",
-      "غلط، الخوف مش معناه رفض التعلم."
     ]
   }
 ];

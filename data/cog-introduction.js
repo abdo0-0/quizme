@@ -169,69 +169,6 @@ window.QBANK["cog-introduction"] = [
     ]
   },
   {
-    "id": "cog-009",
-    "difficulty": "medium",
-    "q": "Inductive reasoning is:",
-    "options": [
-      "Starting from a general rule and reaching a specific case",
-      "Comparing a new case with a previously solved similar case",
-      "Drawing a general conclusion from specific observations",
-      "Choosing the best explanation for incomplete information"
-    ],
-    "answer": 2,
-    "why_ar": "الاستدلال الاستقرائي (Inductive) بيمشي من الخاص للعام: من ملاحظات محددة نطلع قاعدة عامة.",
-    "why_en": "Inductive reasoning draws a general conclusion from specific observations.",
-    "page": 9,
-    "x_ar": [
-      "غلط، لأن البدء من قاعدة عامة للحالة الخاصة ده الاستدلال الاستنباطي (Deductive).",
-      "غلط، لأن مقارنة حالة جديدة بحالة سابقة ده الاستدلال بالتناظر (Analogical).",
-      "صح، لأن الاستدلال الاستقرائي بيطلع بنتيجة عامة من ملاحظات خاصة ومحددة.",
-      "غلط، لأن اختيار أفضل تفسير للمعلومات الناقصة ده الاستدلال الأفضل (Abductive)."
-    ]
-  },
-  {
-    "id": "cog-010",
-    "difficulty": "medium",
-    "q": "Perceptual speed is the ability to:",
-    "options": [
-      "Quickly and accurately compare visual information",
-      "Store facts in long-term memory for later recall",
-      "Hold several items in mind while solving a problem",
-      "Ignore irrelevant sounds in a noisy environment"
-    ],
-    "answer": 0,
-    "why_ar": "سرعة الإدراك الحسي (Perceptual speed) هي سرعة مقارنة المعلومات البصرية بدقة، وهي جزء من سرعة المعالجة.",
-    "why_en": "Perceptual speed is the ability to quickly and accurately compare visual information.",
-    "page": 9,
-    "x_ar": [
-      "صح، لأن سرعة الإدراك الحسي هي القدرة على مقارنة المعلومات البصرية بسرعة ودقة.",
-      "غلط، لأن تخزين الحقائق في الذاكرة طويلة المدى دي مهارة التخزين والذاكرة.",
-      "غلط، لأن الاحتفاظ بعناصر متعددة أثناء الحل ده شغل الذاكرة العاملة.",
-      "غلط، لأن تجاهل الأصوات في البيئة الضوضائية ده الانتباه الانتقائي."
-    ]
-  },
-  {
-    "id": "cog-011",
-    "difficulty": "medium",
-    "q": "Which of the following is listed as a higher-order cognitive skill?",
-    "options": [
-      "Abstract thinking",
-      "Sensory memory",
-      "Perception of sensory input",
-      "Processing speed"
-    ],
-    "answer": 0,
-    "why_ar": "التفكير المجرد من المهارات المعرفية العليا، أما الإدراك الحسي وسرعة المعالجة والذاكرة الحسية فمن المهارات الأساسية.",
-    "why_en": "Abstract thinking appears among the higher-order cognitive skills, while perception, processing speed and sensory memory are core skills.",
-    "page": 10,
-    "x_ar": [
-      "صح، لأن التفكير المجرد من المهارات المعرفية العليا (Higher-order).",
-      "غلط، لأن الذاكرة الحسية تعتبر من المهارات المعرفية الأساسية (Core).",
-      "غلط، لأن الإدراك الحسي من المهارات المعرفية الأساسية مش العليا.",
-      "غلط، لأن سرعة المعالجة تصنف ضمن المهارات المعرفية الأساسية."
-    ]
-  },
-  {
     "id": "cog-012",
     "difficulty": "medium",
     "q": "According to Piaget, children move through the stages of cognitive development:",

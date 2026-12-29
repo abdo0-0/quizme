@@ -358,27 +358,6 @@ window.QBANK["cog-memory"] = [
     ]
   },
   {
-    "id": "cog-031",
-    "difficulty": "medium",
-    "q": "Sleep is important for memory because it:",
-    "options": [
-      "Prevents priming from affecting later responses",
-      "Slows down the retrieval of unwanted memories",
-      "Increases the capacity of sensory memory",
-      "Consolidates information into long-term memory"
-    ],
-    "answer": 3,
-    "why_ar": "أثناء النوم المخ بيرتب المعلومات ويثبّتها في الذاكرة طويلة المدى (Consolidation).",
-    "why_en": "During sleep the brain organises and consolidates information into long-term memory.",
-    "page": 16,
-    "x_ar": [
-      "غلط، النوم ملوش علاقة بالتحضير.",
-      "غلط، النوم بيساعد في التثبيت مش الإبطاء.",
-      "غلط، النوم مش بيزود سعة الذاكرة الحسية.",
-      "صح، النوم بيثبت المعلومات في الذاكرة طويلة المدى."
-    ]
-  },
-  {
     "id": "cog-032",
     "difficulty": "medium",
     "q": "Active recall means:",
@@ -397,90 +376,6 @@ window.QBANK["cog-memory"] = [
       "غلط، ده مش استدعاء.",
       "صح، الاستدعاء النشط هو اختبار نفسك.",
       "غلط، ده مش استدعاء نشط."
-    ]
-  },
-  {
-    "id": "cog-033",
-    "difficulty": "hard",
-    "q": "People typically forget a significant amount of new information:",
-    "options": [
-      "Within 24 hours of learning it",
-      "Within one month of learning it",
-      "Only when they are tested immediately",
-      "Only after several weeks of no revision"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب بيقول إن الناس عادةً بتنسى كمية كبيرة من المعلومة الجديدة خلال 24 ساعة، عشان كده المراجعة تبدأ فورًا.",
-    "why_en": "The book states that people typically forget a significant amount of new information within 24 hours, so review should start right away.",
-    "page": 22,
-    "x_ar": [
-      "صح، النسيان بيحصل بسرعة في أول 24 ساعة.",
-      "غلط، النسيان بيبدأ قبل كده بكتير.",
-      "غلط، النسيان بيحصل حتى من غير اختبار.",
-      "غلط، النسيان بيبدأ فورًا."
-    ]
-  },
-  {
-    "id": "cog-034",
-    "difficulty": "medium",
-    "q": "Which of these is listed as a cognitive strategy for improving memory?",
-    "options": [
-      "Avoiding exercise during exams",
-      "Mnemonics and visualisation",
-      "Studying in a noisy environment",
-      "Reducing the hours of sleep"
-    ],
-    "answer": 1,
-    "why_ar": "من الاستراتيجيات المعرفية لتحسين الذاكرة: التقطيع والمذكرات والتخيل والتكرار والمراجعة المتباعدة.",
-    "why_en": "Cognitive strategies include chunking, mnemonics and visualisation, repetition and spaced learning.",
-    "page": 16,
-    "x_ar": [
-      "غلط، الرياضة مفيدة.",
-      "صح، المذكرات والتخيل من الاستراتيجيات المعرفية.",
-      "غلط، الضوضاء بتشتت.",
-      "غلط، النوم ضروري."
-    ]
-  },
-  {
-    "id": "cog-035",
-    "difficulty": "easy",
-    "q": "The information processing theory likens the human mind to:",
-    "options": [
-      "A camera that records events exactly as they happen",
-      "A library that stores books in a fixed order",
-      "A computer that takes in, processes and stores data",
-      "A muscle that grows with repeated heavy use"
-    ],
-    "answer": 2,
-    "why_ar": "نظرية معالجة المعلومات بتشبّه العقل بالكمبيوتر: بياخد المعلومة ويعالجها ويخزنها.",
-    "why_en": "Information processing likens the mind to a computer that takes in information, processes it and stores it in memory.",
-    "page": 19,
-    "x_ar": [
-      "غلط، العقل مش كاميرا.",
-      "غلط، العقل مش مكتبة ثابتة.",
-      "صح، نظرية معالجة المعلومات بتشبه العقل بالكمبيوتر.",
-      "غلط، العقل مش مجرد عضلة."
-    ]
-  },
-  {
-    "id": "cog-036",
-    "difficulty": "medium",
-    "q": "Spelling a word letter by letter is an example of:",
-    "options": [
-      "Parallel processing",
-      "Automatic processing",
-      "Divided attention",
-      "Serial processing"
-    ],
-    "answer": 3,
-    "why_ar": "المعالجة المتسلسلة (Serial) بتتعامل مع حاجة واحدة في المرة، زي تهجئة كلمة حرف حرف.",
-    "why_en": "Serial processing handles one piece of information at a time, such as spelling a word letter by letter.",
-    "page": 19,
-    "x_ar": [
-      "غلط، ده معالجة في نفس الوقت.",
-      "غلط، ده مش معالجة تلقائية.",
-      "غلط، ده تشتت.",
-      "صح، التهجئة حرف حرف هي معالجة متسلسلة."
     ]
   },
   {
@@ -544,48 +439,6 @@ window.QBANK["cog-memory"] = [
       "غلط، الذاكرة الحسية مش غير محدودة.",
       "صح، السجل الحسي بيحتفظ بالمعلومة لثواني قليلة.",
       "غلط، ده وقت طويل جداً."
-    ]
-  },
-  {
-    "id": "cog-040",
-    "difficulty": "medium",
-    "q": "Which of these is listed as a way to improve information processing?",
-    "options": [
-      "Avoiding new and unfamiliar learning tasks",
-      "Increasing the number of daily working hours each week",
-      "Cognitive flexibility training with task-switching",
-      "Studying without any breaks for long periods"
-    ],
-    "answer": 2,
-    "why_ar": "من طرق تحسين معالجة المعلومات: تدريب الانتباه واستراتيجيات الذاكرة وتمارين حل المشكلات وتدريب المرونة المعرفية.",
-    "why_en": "Improving information processing includes attention training, memory strategies, problem-solving exercises and cognitive flexibility training.",
-    "page": 22,
-    "x_ar": [
-      "غلط، تجنب المهام مش بيحسن المعالجة.",
-      "غلط، زيادة الساعات مش حل.",
-      "صح، تدريب المرونة المعرفية بيحسن معالجة المعلومات.",
-      "غلط، المذاكرة من غير راحة بتضر."
-    ]
-  },
-  {
-    "id": "cog-041",
-    "difficulty": "medium",
-    "q": "The book advises that new material should be reviewed:",
-    "options": [
-      "Only when the teacher asks for a revision of the notes",
-      "Once at the end of the whole semester",
-      "Only in the week before the examination",
-      "Immediately after class rather than days later"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب بينصح تبدأ مراجعة المادة الجديدة فورًا بعد المحاضرة لأن النسيان بيحصل بسرعة في أول 24 ساعة.",
-    "why_en": "The book advises starting to review new material right away, since a significant amount is forgotten within 24 hours.",
-    "page": 22,
-    "x_ar": [
-      "غلط، المراجعة لازم تكون ذاتية.",
-      "غلط، المراجعة لازم تكون مستمرة.",
-      "غلط، المراجعة لازم تبدأ بدري.",
-      "صح، المراجعة فوراً بعد المحاضرة بتقلل النسيان."
     ]
   }
 ];

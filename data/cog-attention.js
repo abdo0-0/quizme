@@ -1,27 +1,6 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["cog-attention"] = [
   {
-    "id": "cog-042",
-    "difficulty": "easy",
-    "q": "Attention is defined as the cognitive process of:",
-    "options": [
-      "Grouping objects and events into classes according to their shared characteristics",
-      "Storing information for later use in similar situations",
-      "Concentrating on specific aspects of the environment while ignoring others",
-      "Adapting behaviour when the situation changes suddenly"
-    ],
-    "answer": 2,
-    "why_ar": "الانتباه هو تركيز الوعي على جوانب معينة من البيئة واستبعاد الباقي.",
-    "why_en": "Attention is the selective focusing of conscious awareness on some aspects of the environment to the exclusion of others.",
-    "page": 28,
-    "x_ar": [
-      "غلط، ده تعريف التصنيف مش الانتباه.",
-      "غلط، ده تعريف الذاكرة مش الانتباه.",
-      "صح، الانتباه هو تركيز الوعي على حاجات معينة وتجاهل الباقي.",
-      "غلط، ده تعريف المرونة المعرفية مش الانتباه."
-    ]
-  },
-  {
     "id": "cog-043",
     "difficulty": "medium",
     "q": "Inattentional blindness is:",
@@ -295,27 +274,6 @@ window.QBANK["cog-attention"] = [
     ]
   },
   {
-    "id": "cog-056",
-    "difficulty": "medium",
-    "q": "The d2 Test of Attention measures:",
-    "options": [
-      "The capacity of short-term memory for digits and letters",
-      "Selective visual attention and processing speed",
-      "Vigilance over long periods of monitoring",
-      "Cognitive flexibility when the rules change"
-    ],
-    "answer": 1,
-    "why_ar": "اختبار d2 من أدوات قياس الانتباه الانتقائي البصري وسرعة المعالجة.",
-    "why_en": "The d2 Test of Attention measures selective visual attention and processing speed.",
-    "page": 35,
-    "x_ar": [
-      "غلط، ده اختبار ذاكرة.",
-      "صح، اختبار d2 بيقيس الانتباه البصري وسرعة المعالجة.",
-      "غلط، ده اختبار يقظة.",
-      "غلط، ده اختبار مرونة معرفية."
-    ]
-  },
-  {
     "id": "cog-057",
     "difficulty": "medium",
     "q": "Which of these is a drawback of selective attention?",
@@ -334,27 +292,6 @@ window.QBANK["cog-attention"] = [
       "غلط، الانتباه الانتقائي بيخليك تركز مش العكس.",
       "غلط، ده عيب في الذاكرة.",
       "غلط، ده عيب في الإدراك."
-    ]
-  },
-  {
-    "id": "cog-058",
-    "difficulty": "medium",
-    "q": "Selective attention supports safety in clinical practice by:",
-    "options": [
-      "Helping the nurse remember every patient's name",
-      "Helping the nurse avoid speaking to colleagues",
-      "Allowing the nurse to record data faster",
-      "Allowing the nurse to focus on critical alarms"
-    ],
-    "answer": 3,
-    "why_ar": "الانتباه الانتقائي بيساعد الممرضة تركز على الإنذارات الحرجة وسط الضوضاء والإنذارات غير العاجلة.",
-    "why_en": "Selective attention supports safety by letting the nurse focus on critical alarms while ignoring less urgent signals.",
-    "page": 35,
-    "x_ar": [
-      "غلط، دي مهارة اجتماعية.",
-      "غلط، ده مش هدف الانتباه.",
-      "غلط، ده مش وظيفة الانتباه.",
-      "صح، الانتباه الانتقائي بيخليك تركز على الإنذارات المهمة وسط الدوشة."
     ]
   },
   {
@@ -715,27 +652,6 @@ window.QBANK["cog-attention"] = [
     ]
   },
   {
-    "id": "cog-076",
-    "difficulty": "medium",
-    "q": "Interference in divided attention increases when two tasks:",
-    "options": [
-      "Are performed one after the other with a long break",
-      "Use completely different senses and work in different brain areas",
-      "Require the same cognitive resources, such as both being visual",
-      "Are very simple and have been practised for years"
-    ],
-    "answer": 2,
-    "why_ar": "لما المهمتين بيحتاجوا نفس الموارد (مثلًا الاتنين بصريين) التداخل بيزيد والأداء بيقل.",
-    "why_en": "When tasks require the same cognitive resources, such as both being visual, interference increases.",
-    "page": 51,
-    "x_ar": [
-      "غلط، ده بيقلل التداخل.",
-      "غلط، ده بيقلل التداخل.",
-      "صح، لما المهام تحتاج نفس الموارد التداخل بيزيد.",
-      "غلط، المهام التلقائية تداخلها قليل."
-    ]
-  },
-  {
     "id": "cog-077",
     "difficulty": "hard",
     "q": "Switching costs in divided attention refer to:",
@@ -796,27 +712,6 @@ window.QBANK["cog-attention"] = [
       "غلط، مفيش فقدان كامل.",
       "غلط، ده مش صحيح.",
       "غلط، الحواس مش بتقل عددها."
-    ]
-  },
-  {
-    "id": "cog-080",
-    "difficulty": "medium",
-    "q": "Which is listed as a disadvantage of divided attention?",
-    "options": [
-      "Reduced memory and learning for the material",
-      "Loss of automaticity in practised skills",
-      "Permanent damage to the prefrontal cortex and other areas",
-      "Increased capacity of long-term memory"
-    ],
-    "answer": 0,
-    "why_ar": "لما الانتباه يتقسم أثناء التعلم، المخ بيلاقي صعوبة في ترميز المعلومة والاحتفاظ بها.",
-    "why_en": "When attention is divided during learning, the brain struggles to encode and retain new information, so memory and learning suffer.",
-    "page": 50,
-    "x_ar": [
-      "صح، تقسيم الانتباه بيصعب ترميز المعلومات الجديدة.",
-      "غلط، المهارات التلقائية مش بتضيع.",
-      "غلط، ده مش بيحصل.",
-      "غلط، سعة الذاكرة مش بتزيد."
     ]
   },
   {
@@ -1174,27 +1069,6 @@ window.QBANK["cog-attention"] = [
       "غلط، ده مش ميزة مباشرة.",
       "غلط، ده مش ميزة.",
       "صح، الانتباه التنفيذي القوي بيحسن التنظيم العاطفي والمرونة الذهنية."
-    ]
-  },
-  {
-    "id": "cog-197",
-    "difficulty": "medium",
-    "q": "The function of attention is to:",
-    "options": [
-      "Group stimuli into categories according to their shared features",
-      "Store information in long-term memory so it can be retrieved later on",
-      "Allocate limited cognitive resources to information relevant to goals",
-      "Strengthen neural connections through repeated practice of a skill"
-    ],
-    "answer": 2,
-    "why_ar": "وظيفة الانتباه إنه يوزع الموارد المعرفية المحدودة على المعلومات المهمة للأهداف الحالية زي التعلم وتكوين الذكريات وأداء المهام.",
-    "why_en": "Attention allows the allocation of limited cognitive resources to process information relevant to current goals, such as learning, forming memories or performing tasks.",
-    "page": 28,
-    "x_ar": [
-      "غلط، ده تصنيف.",
-      "غلط، ده ذاكرة.",
-      "صح، وظيفة الانتباه توزيع الموارد المحدودة على المعلومات المهمة.",
-      "غلط، ده تعلم."
     ]
   },
   {

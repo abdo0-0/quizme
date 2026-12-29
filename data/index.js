@@ -259,35 +259,35 @@ window.QBANK_INDEX = {
           "name_ar": "مقدمة المهارات المعرفية",
           "name_en": "Introduction",
           "pages": "4-10",
-          "count": 14
+          "count": 11
         },
         {
           "id": "cog-memory",
           "name_ar": "الذاكرة",
           "name_en": "Memory & information processing",
           "pages": "11-26",
-          "count": 28
+          "count": 21
         },
         {
           "id": "cog-attention",
           "name_ar": "الانتباه",
           "name_en": "Attention",
           "pages": "27-73",
-          "count": 59
+          "count": 53
         },
         {
           "id": "cog-categorization",
           "name_ar": "التصنيف",
           "name_en": "Categorization",
           "pages": "74-83",
-          "count": 15
+          "count": 11
         },
         {
           "id": "cog-flexibility",
           "name_ar": "المرونة",
           "name_en": "Flexibility",
           "pages": "84-90",
-          "count": 11
+          "count": 8
         },
         {
           "id": "cog-reasoning",
@@ -301,28 +301,28 @@ window.QBANK_INDEX = {
           "name_ar": "حل المشكلات",
           "name_en": "Problem solving",
           "pages": "101-108",
-          "count": 14
+          "count": 11
         },
         {
           "id": "cog-critical-thinking",
           "name_ar": "التفكير الناقد",
           "name_en": "Critical thinking",
           "pages": "109-120",
-          "count": 20
+          "count": 19
         },
         {
           "id": "cog-abstract-thinking",
           "name_ar": "التفكير المجرد",
           "name_en": "Abstract thinking",
           "pages": "121-132",
-          "count": 14
+          "count": 9
         },
         {
           "id": "cognitive-bank",
           "name_ar": "بنك شامل · المنهج كله",
           "name_en": "Comprehensive bank · whole book",
           "pages": "1-132",
-          "count": 200
+          "count": 168
         }
       ]
     },
