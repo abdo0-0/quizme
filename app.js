@@ -1911,15 +1911,12 @@
       .replace(/\n/g, '<br>');
   }
 
-  // opening اشرحلي before answering reveals the answer and the explanation
-  // without recording anything
+  // اشرحلي stays locked until the question is answered: clicking the locked
+  // bar does nothing, so the answer cannot be read before it is attempted
   document.addEventListener('click', function (e) {
     var row = e.target.closest ? e.target.closest('[data-reveal]') : null;
-    if (!row) return;
-    var card0 = row.closest('[data-q]');
-    var q0 = card0 && questionById(card0.getAttribute('data-q'));
-    if (!q0) return;
-    row.outerHTML = revealBlock(q0, true);
+    if (!row || !row.classList.contains('reveal--locked')) return;
+    e.preventDefault();
   });
 
   document.addEventListener('click', function (e) {
