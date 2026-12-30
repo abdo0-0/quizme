@@ -273,7 +273,7 @@ window.QBANK_INDEX = {
           "name_ar": "الانتباه",
           "name_en": "Attention",
           "pages": "27-73",
-          "count": 50
+          "count": 210
         },
         {
           "id": "cog-categorization",

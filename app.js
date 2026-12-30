@@ -34,6 +34,28 @@
   /* one set per lecture: every question, in book order. The difficulty field
      stays in the data files but nothing in the app reads it. */
   var MODES = { all: { label: 'All questions', target: 1000 } };
+
+  // a lecture whose questions carry a tag can be practised one type at a time:
+  // the mode becomes tag:<tag>, and the lecture page shows a chip per type
+  function tagsOf(lectureId) {
+    var seen = [], counts = {};
+    questions(lectureId).forEach(function (q) {
+      if (!q || !q.tag) return;
+      if (!counts[q.tag]) { counts[q.tag] = 0; seen.push(q.tag); }
+      counts[q.tag]++;
+    });
+    return seen.map(function (t) { return { tag: t, count: counts[t] }; });
+  }
+
+  function modeInfo(lectureId, mode) {
+    if (MODES[mode]) return MODES[mode];
+    if (mode && mode.indexOf('tag:') === 0) {
+      var t = mode.slice(4);
+      var hit = tagsOf(lectureId).filter(function (x) { return x.tag === t; })[0];
+      return hit ? { label: hit.tag, target: 1000 } : null;
+    }
+    return null;
+  }
   var LETTERS = ['A', 'B', 'C', 'D'];
 
   /* ================= bidi ================= */
@@ -801,8 +823,13 @@
 
   function buildSet(lectureId, mode) {
     var all = questions(lectureId);
-    var list = mode === 'all' ? all.slice() : all.filter(function (q) { return q.difficulty === mode; });
-    var cap = (MODES[mode] || MODES.all).target;
+    var list;
+    if (mode === 'all') list = all.slice();
+    else if (mode.indexOf('tag:') === 0) {
+      var t = mode.slice(4);
+      list = all.filter(function (q) { return q.tag === t; });
+    } else list = all.filter(function (q) { return q.difficulty === mode; });
+    var cap = (modeInfo(lectureId, mode) || MODES.all).target;
     return list.slice(0, cap);
   }
 
@@ -1395,6 +1422,23 @@
     }
     html += '</div>';
 
+    // one row per type, so a lecture that covers several types can be practised
+    // one type at a time instead of only as one block
+    var tags = tagsOf(lectureId);
+    if (tags.length > 1) {
+      html += '<section class="types"><h2 class="types__head">Practise one type</h2>';
+      tags.forEach(function (t) {
+        var done = questions(lectureId).filter(function (q) {
+          return q.tag === t.tag && st.answers[q.id];
+        }).length;
+        html += '<a class="types__row" href="#/q/' + esc(lectureId) + '/tag:' + encodeURIComponent(t.tag) + '">' +
+          '<span class="types__name">' + esc(t.tag) + '</span>' +
+          '<span class="types__meta">' + t.count + ' questions' + (done ? ' · ' + done + ' answered' : '') + '</span>' +
+          chevron() + '</a>';
+      });
+      html += '</section>';
+    }
+
     html += '</div>';
     return html;
   }
@@ -1732,7 +1776,7 @@
 
   function viewQuiz(lectureId, mode, query) {
     var found = findLecture(lectureId);
-    if (!found || !MODES[mode]) return notFound();
+    if (!found || !modeInfo(lectureId, mode)) return notFound();
 
     var set = buildSet(lectureId, mode);
     var lecture = found.lecture;
@@ -1975,7 +2019,7 @@
 
   function viewResult(lectureId, mode) {
     var found = findLecture(lectureId);
-    if (!found || !MODES[mode]) return notFound();
+    if (!found || !modeInfo(lectureId, mode)) return notFound();
 
     var lecture = found.lecture;
     var set = buildSet(lectureId, mode);

@@ -1127,6 +1127,35 @@ main { flex: 1 0 auto; }
 .wronglink__meta { margin-inline-start: auto; color: var(--muted); font-weight: 500; font-size: 12.5px; }
 .wronglink .row__chev { inline-size: 16px; block-size: 16px; }
 
+/* the type rows: one way into each attention type on its own */
+.types { margin-block-start: 22px; }
+.types__head {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.types__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  margin-block-end: 8px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.types__row:hover { background: var(--surface-2); }
+.types__meta { margin-inline-start: auto; color: var(--muted); font-weight: 500; font-size: 12.5px; }
+.types__row .row__chev { inline-size: 16px; block-size: 16px; }
+
 /* ---------- admin: the student list and one student ---------- */
 
 .adm { display: block; }
