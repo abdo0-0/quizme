@@ -2,1052 +2,1052 @@ window.QBANK = window.QBANK || {};
 window.QBANK["nut-micronutrients"] = [
   {
     "id": "nut-micro-new-01",
-    "difficulty": "medium",
-    "q": "Vitamins are complex chemical substances required by the body in very small amounts and ...",
+    "difficulty": "easy",
+    "q": "Vitamins are complex chemical substances required by the body in",
     "options": [
-      "cannot be manufactured in the body, so they must be supplied in the diet",
-      "are manufactured in the body in sufficient amounts",
-      "provide most of the body's energy",
-      "are the same as minerals"
+      "very small amounts",
+      "large amounts",
+      "grams per day",
+      "kilograms per day"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيعرّف الفيتامينات إنها مواد كيميائية معقدة الجسم محتاجها بكميات صغيرة جداً ومايقدرش يصنعها، فلازم تتوفر في الأكل.",
-    "why_en": "Vitamins are needed in very small amounts and cannot be made in the body, so the diet must supply them.",
+    "why_ar": "الفيتامينات مطلوبة بكميات صغيرة جداً. | الكتاب: Vitamins are complex chemical substances required by the body in very small amounts.",
+    "why_en": "Vitamins are complex chemical substances required by the body in very small amounts.",
     "page": 18,
     "x_ar": [
-      "صح: نص تعريف الفيتامينات ص18.",
-      "غلط: الكتاب بيقول إن الجسم مايصنعهاش.",
-      "غلط: الفيتامينات مش مصدر رئيسي للطاقة.",
-      "غلط: المعادن عناصر مفردة غير عضوية، والفيتامينات مواد معقدة."
+      "صح: ص18.",
+      "غلط: كميات كبيرة مش صح.",
+      "غلط: جرامات كتير.",
+      "غلط: كيلوجرامات خطأ."
     ]
   },
   {
     "id": "nut-micro-new-02",
-    "difficulty": "medium",
-    "q": "Which of the following is a fat-soluble vitamin according to the book?",
+    "difficulty": "easy",
+    "q": "Vitamins cannot be manufactured in the body so they have to be supplied in",
     "options": [
-      "thiamine",
-      "vitamin A",
-      "ascorbic acid",
-      "folic acid"
+      "water",
+      "diet",
+      "air",
+      "medicine"
     ],
     "answer": 1,
-    "why_ar": "الفيتامينات الذائبة في الدهون في الكتاب هي ADEK: A وD وE وK. الثيامين والاسكوربيك والفلوريك كلهم ذائبين في المية.",
-    "why_en": "Vitamins A, D, E and K are the fat-soluble vitamins.",
+    "why_ar": "لازم تتوفر في الأكل. | الكتاب: Vitamins cannot be manufactured in body so they have to be supplied in diet.",
+    "why_en": "Vitamins cannot be manufactured in body so they have to be supplied in diet.",
     "page": 18,
     "x_ar": [
-      "غلط: الثيامين B1 ذائب في المية.",
-      "صح: A من عائلة ADEK ص18.",
-      "غلط: الاسكوربيك هو فيتامين C الذائب في المية.",
-      "غلط: الفلوريك B9 ذائب في المية."
+      "غلط: المية مش مصدرها.",
+      "صح: ص18.",
+      "غلط: الهوا مش مصدر.",
+      "غلط: الدوا مش الأساس."
     ]
   },
   {
     "id": "nut-micro-new-03",
     "difficulty": "easy",
-    "q": "Which of the following is a water-soluble vitamin according to the book?",
+    "q": "Fat soluble vitamins include",
     "options": [
-      "vitamin K",
-      "vitamin D",
-      "vitamin C",
-      "vitamin E"
+      "C only",
+      "B complex and C",
+      "A, D, E and K",
+      "B12 only"
     ],
     "answer": 2,
-    "why_ar": "الذائبة في المية هي مجموعة B المركبة وفيتامين C. أما A وD وE وK فذائبة في الدهون.",
-    "why_en": "Vitamin C is water-soluble; A, D, E and K are fat-soluble.",
+    "why_ar": "الذائبة في الدهون ADEK. | الكتاب: Fat soluble vitamins: ADEK (vit A, D, E, and K).",
+    "why_en": "Fat soluble vitamins: ADEK (vit A, D, E, and K).",
     "page": 18,
     "x_ar": [
-      "غلط: K ذائب في الدهون.",
-      "غلط: D ذائب في الدهون.",
-      "صح: فيتامين C من الذائبة في المية ص18.",
-      "غلط: E ذائب في الدهون."
+      "غلط: C في المية.",
+      "غلط: دي ذائبة في المية.",
+      "صح: ص18.",
+      "غلط: B12 في المية."
     ]
   },
   {
     "id": "nut-micro-new-04",
-    "difficulty": "hard",
-    "q": "The book explains that vitamin deficiency is more common with water-soluble vitamins because fat-soluble vitamins are not excreted in urine, so any extra amount is ... and can cause toxicity.",
+    "difficulty": "easy",
+    "q": "Water soluble vitamins include",
     "options": [
-      "converted to energy",
-      "excreted in sweat",
-      "destroyed in the liver immediately",
-      "stored in the body"
+      "vitamin K only",
+      "vitamins A and D",
+      "vitamins E and K",
+      "vitamin B complex and vitamin C"
     ],
     "answer": 3,
-    "why_ar": "السبب اللي الكتاب بيقوله: الذائبة في الدهون مش بتتطرد في البول، فالزيادة بتتخزن في الجسم وبتعمل تسمم، وده اللي بيخلي نقص الذائبة في المية أشيع.",
-    "why_en": "Fat-soluble vitamins are not excreted in urine, so excess is stored and can cause toxicity.",
+    "why_ar": "الذائبة في المية: مجموعة B وC. | الكتاب: Water soluble vitamins: Vitamin B complex and Vitamin C (ascorbic acid).",
+    "why_en": "Water soluble vitamins: Vitamin B complex and Vitamin C (ascorbic acid).",
     "page": 18,
     "x_ar": [
-      "غلط: الفيتامينات مش بتتحول لطاقة في الشرح ده.",
-      "غلط: الطرد في العرق مش التفسير المذكور.",
-      "غلط: الكتاب بيقول إنها بتتخزن مش بتتدمر فوراً.",
-      "صح: نص الكتاب ص18."
+      "غلط: K في الدهون.",
+      "غلط: A وD في الدهون.",
+      "غلط: E وK في الدهون.",
+      "صح: ص18."
     ]
   },
   {
     "id": "nut-micro-new-05",
-    "difficulty": "hard",
-    "q": "Vitamin A is found only in fatty fish or animal foods, but the body can form it from certain red, orange or yellow fat-soluble plant pigments known as ...",
+    "difficulty": "medium",
+    "q": "Vitamin A can be formed in the body from certain red, orange or yellow fat soluble plant pigments known as",
     "options": [
       "carotenoids",
       "phytosterols",
-      "phospholipids",
-      "tannins"
+      "tannins",
+      "phospholipids"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن فيتامين A بيتكوّن في الجسم من صبغات نباتية ذائبة في الدهون لونها أحمر أو برتقالي أو أصفر اسمها كاروتينويدز، وكل البروفيتامينات دي نفس تركيب فيتامين A.",
-    "why_en": "Vitamin A can be formed in the body from carotenoids, the red, orange or yellow plant pigments.",
+    "why_ar": "الكاروتينويدات بتتحول لفيتامين A. | الكتاب: Vitamin A can be formed in the body from certain red, orange or yellow fat soluble plant pigments generally known as cartotenoids.",
+    "why_en": "Vitamin A can be formed in the body from certain red, orange or yellow fat soluble plant pigments generally known as cartotenoids.",
     "page": 19,
     "x_ar": [
-      "صح: نص الكتاب ص19.",
-      "غلط: الفيتوستيرولات مركبات نباتية لكن مش سلف فيتامين A.",
-      "غلط: الفوسفوليبيدات دهون في الأغشية.",
-      "غلط: التانين في الشاي وبيقلل امتصاص الحديد."
+      "صح: ص19.",
+      "غلط: الفيتوستيرول مش سلف.",
+      "غلط: التانين في الشاي.",
+      "غلط: الفوسفوليبيد دهون."
     ]
   },
   {
     "id": "nut-micro-new-06",
     "difficulty": "medium",
-    "q": "Which term does the book use for the pigment in the retina that is responsible for dim light and needs vitamin A for its synthesis?",
+    "q": "Functions of vitamin A include",
     "options": [
-      "keratin",
-      "visual purple",
-      "osteocalcin",
-      "carotene"
+      "blood clotting",
+      "vision",
+      "calcium absorption",
+      "energy production"
     ],
     "answer": 1,
-    "why_ar": "وظيفة فيتامين A الأولى في الكتاب هي الإبصار: لازم لتصنيع الـ visual purple في الشبكية المسؤول عن الضوء الخافت.",
-    "why_en": "Vitamin A is needed for the synthesis of visual purple in the retina, which is responsible for dim light.",
+    "why_ar": "الإبصار أول وظيفة لفيتامين A. | الكتاب: Functions of vitamin A: 1. Vision: It is necessary for synthesis of visual purple in retina responsible for dim light.",
+    "why_en": "Functions of vitamin A: 1. Vision: It is necessary for synthesis of visual purple in retina responsible for dim light.",
     "page": 19,
     "x_ar": [
-      "غلط: الكيراتين ناتج عن فرط التقرن في نقص فيتامين A.",
-      "صح: نص الكتاب ص19.",
-      "غلط: الأوستيوكالسين بروتين عظمي مرتبط بفيتامين K.",
-      "غلط: الكاروتين سلف فيتامين A في النبات مش صبغة الشبكية."
+      "غلط: التجلط K.",
+      "صح: ص19.",
+      "غلط: الكالسيوم D.",
+      "غلط: الطاقة مش وظيفته."
     ]
   },
   {
     "id": "nut-micro-new-07",
     "difficulty": "medium",
-    "q": "Vitamin A is described as the anti-infection vitamin because it maintains epithelial integrity and immunity competence by enhancing ...",
+    "q": "Which of the following means the first clinical symptom of vitamin A deficiency?",
     "options": [
-      "blood clotting",
-      "muscle contraction",
-      "cell mediated and humoral immune response",
-      "iron absorption"
+      "keratomalacia",
+      "xerophthalmia",
+      "night blindness",
+      "Bitot spot"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن فيتامين A بيقوّي الاستجابة المناعية الخلوية والخلطية، وده اللي بيديله دور مضاد للعدوى.",
-    "why_en": "Vitamin A enhances cell-mediated and humoral immune responses.",
-    "page": 19,
+    "why_ar": "العمى الليلي أول عرض. | الكتاب: Night blindness: is the 'First clinical symptom' of Vitamin-A deficiency.",
+    "why_en": "Night blindness: is the 'First clinical symptom' of Vitamin-A deficiency.",
+    "page": 21,
     "x_ar": [
-      "غلط: تجلط الدم وظيفة فيتامين K.",
-      "غلط: انقباض العضلات وظيفة الكالسيوم.",
-      "صح: نص الكتاب ص19.",
-      "غلط: امتصاص الحديد بيتحسن بفيتامين C."
+      "غلط: مرحلة متأخرة.",
+      "غلط: اسم عام للجفاف.",
+      "صح: ص21.",
+      "غلط: بقع على الملتحمة."
     ]
   },
   {
     "id": "nut-micro-new-08",
     "difficulty": "hard",
-    "q": "Which of the following is a plant source of vitamin A listed in the book?",
+    "q": "Which of the following means the first clinical sign of vitamin A deficiency?",
     "options": [
-      "cod liver oil",
-      "butter",
-      "eggs",
-      "carrots"
+      "corneal xerosis",
+      "night blindness",
+      "keratomalacia",
+      "conjunctival xerosis"
     ],
     "answer": 3,
-    "why_ar": "المصادر النباتية في الكتاب: الخضروات الورقية الغامقة والفواكه والجزر. أما زيت كبد السمك والبيض والزبد فمصادر حيوانية.",
-    "why_en": "Carrots are listed as a plant source of vitamin A, along with dark green leafy vegetables and fruits.",
-    "page": 20,
+    "why_ar": "جفاف الملتحمة أول علامة. | الكتاب: Conjunctival xerosis: is the 'First clinical sign' of Vitamin-A deficiency.",
+    "why_en": "Conjunctival xerosis: is the 'First clinical sign' of Vitamin-A deficiency.",
+    "page": 21,
     "x_ar": [
-      "غلط: زيت كبد السمك مصدر حيواني.",
-      "غلط: الزبد مصدر حيواني.",
-      "غلط: البيض مصدر حيواني.",
-      "صح: الجزر مصدر نباتي ص20."
+      "غلط: جفاف القرنية أبعد.",
+      "غلط: العمى الليلي عرض.",
+      "غلط: حالة طارئة متأخرة.",
+      "صح: ص21."
     ]
   },
   {
     "id": "nut-micro-new-09",
-    "difficulty": "medium",
-    "q": "The book says vitamin A deficiency is the third most frequent nutritional problem after ...",
+    "difficulty": "hard",
+    "q": "Which of the following means triangular, pearly-white or yellowish foamy spots on the bulbar conjunctiva on either side of the cornea?",
     "options": [
-      "protein energy malnutrition and iron deficiency",
-      "obesity and diabetes",
-      "iodine deficiency and anemia",
-      "vitamin D deficiency and rickets"
+      "Bitot spot",
+      "Casal's necklace",
+      "rickety rosary",
+      "frontal bossing"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن نقص فيتامين A تالت أكثر مشكلة تغذوية شيوعاً بعد سوء التغذية بالطاقة والبروتين ونقص الحديد.",
-    "why_en": "Vitamin A deficiency ranks third after protein energy malnutrition and iron deficiency.",
-    "page": 20,
+    "why_ar": "ده وصف بقع بيتو. | الكتاب: Bitot spot: are triangular, pearly-white or yellowish, foamy spots on bulbar conjunctiva, on either side of cornea.",
+    "why_en": "Bitot spot: are triangular, pearly-white or yellowish, foamy spots on bulbar conjunctiva, on either side of cornea.",
+    "page": 21,
     "x_ar": [
-      "صح: نص الكتاب ص20.",
-      "غلط: السمنة والسكري مش الترتيب المذكور.",
-      "غلط: نقص اليود جه في مكان تاني، والترتيب المذكور مختلف.",
-      "غلط: الكساح نتيجة مشكلة فيتامين د مش الترتيب ده."
+      "صح: ص21.",
+      "غلط: في البلاجرا.",
+      "غلط: في الكساح.",
+      "غلط: في الكساح."
     ]
   },
   {
     "id": "nut-micro-new-10",
-    "difficulty": "medium",
-    "q": "Which term does the book use for the first clinical symptom of vitamin A deficiency, in which vision fails in dim light?",
+    "difficulty": "hard",
+    "q": "Which of the following means liquefaction of the cornea in vitamin A deficiency?",
     "options": [
       "xerophthalmia",
-      "night blindness",
       "keratomalacia",
-      "Bitot spot"
+      "Bitot spot",
+      "night blindness"
     ],
     "answer": 1,
-    "why_ar": "العمى الليلي Night blindness هو أول عرض إكلينيوي في نقص فيتامين A، والنقص الفسيولوجي بيظهر قبل التغيرات التشريحية.",
-    "why_en": "Night blindness is the first clinical symptom of vitamin A deficiency.",
+    "why_ar": "الكيراتومالاسيا إذابة القرنية. | الكتاب: Keratomalacia (liquefaction of cornea) is a 'grave medical emergency'.",
+    "why_en": "Keratomalacia (liquefaction of cornea) is a 'grave medical emergency'.",
     "page": 21,
     "x_ar": [
-      "غلط: الزيروفثالميا اسم عام لجفاف العين.",
-      "صح: نص الكتاب ص21.",
-      "غلط: الكيراتومالاسيا إذابة القرنية وهي مرحلة متأخرة خطيرة.",
-      "غلط: بقع بيتو علامة على الملتحمة مش أول عرض."
+      "غلط: جفاف العين.",
+      "صح: ص21.",
+      "غلط: بقع.",
+      "غلط: عرض بصري."
     ]
   },
   {
     "id": "nut-micro-new-11",
     "difficulty": "hard",
-    "q": "Which term does the book use for the first clinical sign of vitamin A deficiency, a dryness of the conjunctiva?",
+    "q": "Vitamin A deficiency is the third most frequent nutritional problem after",
     "options": [
-      "keratomalacia",
-      "corneal xerosis",
-      "conjunctival xerosis",
-      "follicular hyperkeratosis"
+      "iodine deficiency and rickets",
+      "obesity and diabetes",
+      "PEM and iron deficiency",
+      "scurvy and beri-beri"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيفرّق: جفاف الملتحمة Conjunctival xerosis هو أول علامة إكلينيكية، وبعدها بقع بيتو وجفاف القرنية ثم الكيراتومالاسيا.",
-    "why_en": "Conjunctival xerosis is the first clinical sign of vitamin A deficiency.",
-    "page": 21,
+    "why_ar": "بعد سوء التغذية بالطاقة والبروتين ونقص الحديد. | الكتاب: It is the third most frequent nutritional problem after PEM and iron deficiency.",
+    "why_en": "It is the third most frequent nutritional problem after PEM and iron deficiency.",
+    "page": 20,
     "x_ar": [
-      "غلط: الكيراتومالاسيا حالة طارئة متأخرة.",
-      "غلط: جفاف القرنية مرحلة أخطر وأبعد.",
-      "صح: نص الكتاب ص21.",
-      "غلط: فرط التقرن الجريبي علامة جلدية خارج العين."
+      "غلط: مش الترتيب.",
+      "غلط: مش الترتيب.",
+      "صح: ص20.",
+      "غلط: مش الترتيب."
     ]
   },
   {
     "id": "nut-micro-new-12",
-    "difficulty": "hard",
-    "q": "Which term does the book use for the triangular, pearly-white or yellowish foamy spots on the bulbar conjunctiva on either side of the cornea?",
+    "difficulty": "medium",
+    "q": "Vitamin D3 (cholecalciferol) is found in human skin by",
     "options": [
-      "frontal bossing",
-      "Casal's necklace",
-      "rickety rosary",
-      "Bitot spot"
+      "taking supplements",
+      "eating fatty fish",
+      "drinking milk",
+      "exposure to sunlight"
     ],
     "answer": 3,
-    "why_ar": "بقع بيتو Bitot spot موصوفة في الكتاب إنها مثلثة، لونها أبيض لؤلؤي أو مصفر ورغوي، على الملتحمة على جنبي القرنية.",
-    "why_en": "Bitot spots are triangular, pearly-white or yellowish foamy spots on the bulbar conjunctiva.",
-    "page": 21,
+    "why_ar": "D3 بيتصنع في الجلد بالشمس. | الكتاب: Vit D3 (cholecalciferol) which found in human skin by exposure to sunlight.",
+    "why_en": "Vit D3 (cholecalciferol) which found in human skin by exposure to sunlight.",
+    "page": 22,
     "x_ar": [
-      "غلط: جبهة بارزة علامة في الكساح كمان.",
-      "غلط: عقد كازال علامة في البلاجرا.",
-      "غلط: السبحة الكساحية علامة في الكساح.",
-      "صح: نص الكتاب ص21."
+      "غلط: المكملات مش تكوين جلدي.",
+      "غلط: السمك مصدر غذائي.",
+      "غلط: اللبن مصدر غذائي.",
+      "صح: ص22."
     ]
   },
   {
     "id": "nut-micro-new-13",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT an extraocular manifestation of vitamin A deficiency given in the book?",
+    "difficulty": "hard",
+    "q": "In the blood, vitamin D appears as 25-hydroxyvitamin D which is used as",
     "options": [
-      "night blindness",
-      "growth retardation",
-      "susceptibility to infectious diseases",
-      "follicular hyperkeratosis of the skin"
+      "the indicator of vitamin D status",
+      "the active form",
+      "a calcium intake marker",
+      "a liver disease marker"
     ],
     "answer": 0,
-    "why_ar": "العمى الليلي من مظاهر العين (Ocular)، أما الجلد المتقرن وتأخر النمو وسهولة العدوى والأنيميا وحصوات المثانة فمظاهر خارج العين.",
-    "why_en": "Night blindness is an ocular manifestation; skin keratinization, growth retardation and infections are extraocular.",
-    "page": 21,
+    "why_ar": "25-هيدروكسي مؤشر حالة فيتامين D. | الكتاب: In the blood, vitamin D appears as 25-hydroxyvitamin D, which is used as the indicator of vitamin D status.",
+    "why_en": "In the blood, vitamin D appears as 25-hydroxyvitamin D, which is used as the indicator of vitamin D status.",
+    "page": 22,
     "x_ar": [
-      "صح: العمى الليلي مظهر عيني مش خارج العين ص21.",
-      "غلط: تأخر النمو مذكور خارج العين.",
-      "غلط: سهولة العدوى مذكورة خارج العين.",
-      "غلط: فرط التقرن الجريبي مظهر جلدي خارج العين."
+      "صح: ص22.",
+      "غلط: النشط 1,25.",
+      "غلط: مش مقياس كالسيوم.",
+      "غلط: مش علامة كبد."
     ]
   },
   {
     "id": "nut-micro-new-14",
-    "difficulty": "easy",
-    "q": "The book describes vitamin D as a fat-soluble vitamin that ...",
+    "difficulty": "medium",
+    "q": "Which of the following means the biologically active form of vitamin D produced by the kidneys?",
     "options": [
-      "acts as an enzyme",
-      "acts as a hormone",
-      "is a mineral",
-      "cannot be stored"
+      "25-hydroxyvitamin D",
+      "1,25-dihydroxyvitamin D (calcitriol)",
+      "ergocalciferol",
+      "cholecalciferol"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن فيتامين D فيتامين ذائب في الدهون وبيعمل كهرمون، وبيحافظ على توازن الكالسيوم والفوسفات ويحسّن صحة العظم والعضلة.",
-    "why_en": "Vitamin D is a fat-soluble vitamin that acts as a hormone.",
+    "why_ar": "الشكل النشط كالسيتريول. | الكتاب: This is converted by the kidneys and other organs into 1,25-dihydroxyvitamin D (or calcitrol), its biologically active form.",
+    "why_en": "This is converted by the kidneys and other organs into 1,25-dihydroxyvitamin D (or calcitrol), its biologically active form.",
     "page": 22,
     "x_ar": [
-      "غلط: الكتاب بيقول هرمون مش إنزيم.",
-      "صح: نص الكتاب ص22.",
-      "غلط: فيتامين D فيتامين مش معدن.",
-      "غلط: هو ذائب في الدهون وبيتخزن."
+      "غلط: مؤشر الحالة.",
+      "صح: ص22.",
+      "غلط: D2.",
+      "غلط: D3."
     ]
   },
   {
     "id": "nut-micro-new-15",
-    "difficulty": "medium",
-    "q": "In the blood, vitamin D appears as 25-hydroxyvitamin D, which is used as the indicator of vitamin D status, and the kidneys convert it into ...",
+    "difficulty": "easy",
+    "q": "In children vitamin D deficiency leads to",
     "options": [
-      "cholecalciferol",
-      "ergocalciferol",
-      "1,25-dihydroxyvitamin D, its biologically active form",
-      "menadione"
+      "pellagra",
+      "scurvy",
+      "rickets",
+      "beri-beri"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن الـ25-هيدروكسي هو مؤشر حالة فيتامين D، والكلى بتحوله للشكل النشط 1,25-داي هيدروكسي (كالسيتريول).",
-    "why_en": "The kidneys convert 25-hydroxyvitamin D into 1,25-dihydroxyvitamin D, the active form.",
-    "page": 22,
+    "why_ar": "نقص D عند الأطفال كساح. | الكتاب: In children vitamin D deficiency leads to Rickets.",
+    "why_en": "In children vitamin D deficiency leads to Rickets.",
+    "page": 23,
     "x_ar": [
-      "غلط: الكوليكالسيفيرول هو D3 اللي بيتصنع في الجلد.",
-      "غلط: الإرجوكالسيفيرول هو D2 الموجود في الخميرة.",
-      "صح: نص الكتاب ص22.",
-      "غلط: الميناديون هو K3 الصناعي."
+      "غلط: نياسين.",
+      "غلط: C.",
+      "صح: ص23.",
+      "غلط: B1."
     ]
   },
   {
     "id": "nut-micro-new-16",
     "difficulty": "medium",
-    "q": "Which term does the book use for the biologically active form of vitamin D produced by the kidneys?",
+    "q": "To prevent rickets in the third month of life ... of vitamin D routinely given to the infant",
     "options": [
-      "phylloquinone",
-      "cholecalciferol",
-      "ergocalciferol",
-      "calcitriol"
+      "100 I.U",
+      "400 I.U",
+      "2500 I.U",
+      "150,000 I.U"
     ],
     "answer": 3,
-    "why_ar": "الشكل النشط بيولوجياً هو 1,25-dihydroxyvitamin D، والكتاب بيسميه calcitriol.",
-    "why_en": "Calcitriol is the biologically active form of vitamin D.",
-    "page": 22,
+    "why_ar": "150,000 وحدة في الشهر التالت. | الكتاب: To prevent rickets in the third month of life 150,000 I.U of vitamin D routinely given to the infant.",
+    "why_en": "To prevent rickets in the third month of life 150,000 I.U of vitamin D routinely given to the infant.",
+    "page": 23,
     "x_ar": [
-      "غلط: الفيلوكينون هو فيتامين K1.",
-      "غلط: الكوليكالسيفيرول هو D3.",
-      "غلط: الإرجوكالسيفيرول هو D2.",
-      "صح: الكتاب بيسميه calcitriol ص22."
+      "غلط: 100 احتياج البالغ.",
+      "غلط: 400 احتياج الرضيع.",
+      "غلط: 2500 فيتامين A.",
+      "صح: ص23."
     ]
   },
   {
     "id": "nut-micro-new-17",
-    "difficulty": "easy",
-    "q": "In children, vitamin D deficiency leads to ...",
+    "difficulty": "medium",
+    "q": "According to the book, fats, oils and added sugars should make up no more than ... of daily caloric intake",
     "options": [
-      "rickets",
-      "scurvy",
-      "pellagra",
-      "beriberi"
+      "15 %",
+      "50 %",
+      "85 %",
+      "30 %"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن نقص فيتامين D عند الأطفال بيسبب الكساح Rickets، وعند الكبار بيسبب زيادة تكسير العظم وهشاشة ولين العظام.",
-    "why_en": "Vitamin D deficiency causes rickets in children.",
-    "page": 22,
+    "why_ar": "الدهون والزيوت والسكريات المضافة متعديش 15% من السعرات. | الكتاب: Fats, oils, and added sugars are not included, but should make up no more than 15% of daily caloric intake.",
+    "why_en": "Fats, oils, and added sugars are not included, but should make up no more than 15% of daily caloric intake.",
+    "page": 36,
     "x_ar": [
-      "صح: نص الكتاب ص22.",
-      "غلط: الاسقربوط نقص فيتامين C.",
-      "غلط: البلاجرا نقص النياسين.",
-      "غلط: البري بري نقص الثيامين."
+      "صح: ص36.",
+      "غلط: 50% أعلى.",
+      "غلط: 85% نسبة مجموعات الطبق.",
+      "غلط: 30% حد الدهون في محاضرة تانية."
     ]
   },
   {
     "id": "nut-micro-new-18",
-    "difficulty": "medium",
-    "q": "In adults, vitamin D deficiency leads to increased bone turnover, osteoporosis and ...",
+    "difficulty": "hard",
+    "q": "Vitamin K2 (menaquinone) is formed from",
     "options": [
-      "rickets",
-      "osteomalacia",
-      "tetany",
-      "fluorosis"
+      "sunlight on the skin",
+      "intestinal bacterial flora",
+      "plant oils",
+      "animal liver"
     ],
     "answer": 1,
-    "why_ar": "عند الكبار نقص فيتامين D بيسبب زيادة دوران العظم وهشاشة ولين عظام Osteomalacia، اللي بيجي معاه ألم عظم وعضلات وضعف.",
-    "why_en": "In adults, vitamin D deficiency causes increased bone turnover, osteoporosis and osteomalacia.",
-    "page": 22,
+    "why_ar": "K2 من بكتيريا الأمعاء. | الكتاب: K2 (Menaquinone) -> formed from intestinal bacterial flora -> into blood.",
+    "why_en": "K2 (Menaquinone) -> formed from intestinal bacterial flora -> into blood.",
+    "page": 24,
     "x_ar": [
-      "غلط: الكساح خاص بالأطفال.",
-      "صح: نص الكتاب ص22.",
-      "غلط: التيتاني من نقص الكالسيوم الحاد.",
-      "غلط: الفلوروزيس من زيادة الفلورايد."
+      "غلط: الشمس لـ D.",
+      "صح: ص24.",
+      "غلط: الزيوت K1.",
+      "غلط: الكبد مش تكوين."
     ]
   },
   {
     "id": "nut-micro-new-19",
     "difficulty": "hard",
-    "q": "Which of the following is NOT a maternal cause of rickets given in the book?",
+    "q": "Vitamin K is important for the coagulation factors",
     "options": [
-      "maternal malnutrition",
-      "repeated un-spaced pregnancies",
-      "excessive exposure to sunlight",
-      "lack of supplements"
+      "I and XIII",
+      "VIII and XI",
+      "II, VII, IX and X",
+      "V and VIII"
     ],
     "answer": 2,
-    "why_ar": "أسباب الكساح من ناحية الأم في الكتاب: سوء تغذية الأم، الحمل المتكرر بدون تباعد، ونقص المكملات. التعرض الزائد للشمس مش سبب، بل قلته سبب من ناحية الطفل.",
-    "why_en": "Maternal causes are maternal malnutrition, repeated un-spaced pregnancies and lack of supplements.",
-    "page": 22,
+    "why_ar": "II وVII وIX وX وبروتين C وS. | الكتاب: Important for the coagulation factors (II, VII, IX, X, protein C, S).",
+    "why_en": "Important for the coagulation factors (II, VII, IX, X, protein C, S).",
+    "page": 24,
     "x_ar": [
-      "غلط: سوء تغذية الأم مذكور.",
-      "غلط: الحمل المتكرر بدون تباعد مذكور.",
-      "صح: التعرض الزائد للشمس مش سبب للكساح ص22.",
-      "غلط: نقص المكملات مذكور."
+      "غلط: مش في القايمة.",
+      "غلط: مش في القايمة.",
+      "صح: ص24.",
+      "غلط: مش في القايمة."
     ]
   },
   {
     "id": "nut-micro-new-20",
-    "difficulty": "medium",
-    "q": "Which of the following is a skeletal manifestation of rickets listed in the book?",
+    "difficulty": "hard",
+    "q": "Vitamin K deficiency in the newborn occurs because the intestine is",
     "options": [
-      "increased alkaline phosphatase",
-      "hypotonia",
-      "delayed sitting and walking",
-      "frontal bossing"
+      "producing excess bile",
+      "full of bacteria",
+      "unable to absorb fat",
+      "sterile and bacteria flora free"
     ],
     "answer": 3,
-    "why_ar": "المظاهر الهيكلية في الكتاب: جبهة بارزة، تأخر إغلاق اليافوخ الأمامي، اتساع نهايات العظام، سبحة كساحية وصدر حمامي وتشوهات حوض. الهيبوتونيا والتأخر الحركي عصبي، والأنزيمات القلوية كيميائي حيوي.",
-    "why_en": "Frontal bossing is a skeletal manifestation of rickets.",
-    "page": 22,
+    "why_ar": "أمعاء المولود معقمة. | الكتاب: New born infant (sterile intestine, bacteria flora free).",
+    "why_en": "New born infant (sterile intestine, bacteria flora free).",
+    "page": 24,
     "x_ar": [
-      "غلط: ارتفاع الفوسفاتاز القلوي مظهر كيميائي حيوي.",
-      "غلط: الهيبوتونيا مظهر عصبي.",
-      "غلط: تأخر الجلوس والمشي مظهر عصبي.",
-      "صح: من المظاهر الهيكلية ص22."
+      "غلط: الصفراء مش السبب.",
+      "غلط: معقمة مش مليانة.",
+      "غلط: الامتصاص مش السبب.",
+      "صح: ص24."
     ]
   },
   {
     "id": "nut-micro-new-21",
     "difficulty": "medium",
-    "q": "To prevent rickets, the book says 150,000 IU of vitamin D is routinely given to the infant ...",
+    "q": "Vitamin E is the collective term given to a group of fat soluble compounds which have",
     "options": [
-      "in the third month of life",
-      "at birth",
-      "at one year",
-      "every month for two years"
+      "distinct antioxidant activities essential for health",
+      "a role in blood clotting",
+      "a role in calcium absorption",
+      "a role in vision"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إنه لوقاية الطفل من الكساح بيتاخد 150,000 وحدة دولية من فيتامين D بشكل روتيني في الشهر التالت من العمر.",
-    "why_en": "150,000 IU of vitamin D is given routinely in the third month of life to prevent rickets.",
-    "page": 22,
+    "why_ar": "فيتامين E مضادات أكسدة مميزة. | الكتاب: Vitamin E is the collective term given to a group of fat-soluble compounds which have distinct antioxidant activities essential for health.",
+    "why_en": "Vitamin E is the collective term given to a group of fat-soluble compounds which have distinct antioxidant activities essential for health.",
+    "page": 25,
     "x_ar": [
-      "صح: نص الكتاب ص22.",
-      "غلط: الكتاب بيحدد الشهر التالت.",
-      "غلط: الجرعة مرتبطة بالشهر التالت مش بالسنة.",
-      "غلط: الكتاب بيقول جرعة واحدة روتينية مش شهرية لسنتين."
+      "صح: ص25.",
+      "غلط: K.",
+      "غلط: D.",
+      "غلط: A."
     ]
   },
   {
     "id": "nut-micro-new-22",
-    "difficulty": "hard",
-    "q": "According to the book, hypervitaminosis D follows a daily dose of about ...",
+    "difficulty": "medium",
+    "q": "Thiamine is essential for normal metabolism of",
     "options": [
-      "100,000 IU for a week",
-      "400,000 IU for 1 to 4 months",
-      "2500 IU for a year",
-      "150,000 IU once"
+      "fats only",
+      "carbohydrates",
+      "proteins only",
+      "water"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن 400,000 وحدة دولية يومياً لمدة 1-4 شهور بتوصل للتسمم، وأعراضه فقدان شهية وغثيان وقيء وكثرة بول وعطش وضعف واختلال وظائف الكلى وتكلس نقيلي.",
-    "why_en": "Vitamin D toxicity follows 400,000 IU per day for 1 to 4 months.",
-    "page": 23,
+    "why_ar": "الثيامين أساسي لأيض الكربوهيدرات. | الكتاب: Function: Essential for normal metabolism of Carbohydrates.",
+    "why_en": "Function: Essential for normal metabolism of Carbohydrates.",
+    "page": 24,
     "x_ar": [
-      "غلط: 100,000 وحدة لمدة أسبوع مش الجرعة المذكورة.",
-      "صح: نص الكتاب ص23.",
-      "غلط: 2500 وحدة هي احتياج فيتامين A مش جرعة تسمم دال.",
-      "غلط: 150,000 وحدة مرة واحدة جرعة وقاية من الكساح."
+      "غلط: الدهون مش الأساس.",
+      "صح: ص24.",
+      "غلط: البروتين مش الأساس.",
+      "غلط: المية مش أيض."
     ]
   },
   {
     "id": "nut-micro-new-23",
-    "difficulty": "medium",
-    "q": "Which form of vitamin K does the book describe as synthetic, a drug form used in hospitals?",
+    "difficulty": "hard",
+    "q": "Thiamine pyrophosphate is the coenzyme of carboxylase which is concerned with",
     "options": [
-      "menaquinone (K2)",
-      "phylloquinone (K1)",
-      "menadione (K3)",
-      "calcitriol"
+      "absorption of calcium",
+      "synthesis of visual purple",
+      "oxidation of pyruvic acid",
+      "conversion of cholesterol"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول K3 = Menadione وهو الشكل الصناعي الدوائي اللي بيستخدم في المستشفيات. K1 من الخضروات الورقية وK2 من بكتيريا الأمعاء.",
-    "why_en": "Menadione (K3) is the synthetic drug form of vitamin K used in hospitals.",
-    "page": 23,
+    "why_ar": "TPP مساعد إنزيم في أكسدة البيروفيك. | الكتاب: Thiamine pyrophosphate (TPP) is the coenzyme of Carboxylase, the enzyme concerned with oxidation of pyruvic acid lead to lactic acid.",
+    "why_en": "Thiamine pyrophosphate (TPP) is the coenzyme of Carboxylase, the enzyme concerned with oxidation of pyruvic acid lead to lactic acid.",
+    "page": 24,
     "x_ar": [
-      "غلط: K2 بتتكون من بكتيريا الأمعاء.",
-      "غلط: K1 من الخضروات الورقية وزيت الزيتون وفول الصويا.",
-      "صح: نص الكتاب ص23.",
-      "غلط: الكالسيتريول شكل فيتامين D النشط."
+      "غلط: فيتامين D.",
+      "غلط: فيتامين A.",
+      "صح: ص24.",
+      "غلط: الكوليسترول."
     ]
   },
   {
     "id": "nut-micro-new-24",
-    "difficulty": "hard",
-    "q": "Which bone-forming protein does the book say vitamin K is important for?",
+    "difficulty": "medium",
+    "q": "Forms of beri-beri include",
     "options": [
-      "opsin",
-      "collagen",
-      "fibrin",
-      "osteocalcin"
+      "wet only",
+      "acute and chronic only",
+      "mild and severe only",
+      "dry, wet and infantile"
     ],
     "answer": 3,
-    "why_ar": "وظايف فيتامين K في الكتاب: عوامل التجلط (II وVII وIX وX وبروتين C وS)، وأوستيوكالسين اللي هو بروتين مكوّن للعظم.",
-    "why_en": "Vitamin K is important for osteocalcin, a bone-forming protein.",
-    "page": 23,
+    "why_ar": "ثلاثة أشكال: جاف ورطب ورضّع. | الكتاب: There were 3 forms of Beri-beri: Dry Beri-Beri, Infantile beri-beri, Wet beri-beri.",
+    "why_en": "There were 3 forms of Beri-beri: Dry Beri-Beri, Infantile beri-beri, Wet beri-beri.",
+    "page": 25,
     "x_ar": [
-      "غلط: الأوبسين له دور في الإبصار.",
-      "غلط: الكولاجين بروتين نسيجي مذكور في وظايف البروتين.",
-      "غلط: الفيبرين بيعمل جلطات دموية ووظيفة بروتينية تانية.",
-      "صح: نص الكتاب ص23."
+      "غلط: الرطب واحد منهم.",
+      "غلط: مش تصنيف الكتاب.",
+      "غلط: مش تصنيف الكتاب.",
+      "صح: ص25."
     ]
   },
   {
     "id": "nut-micro-new-25",
     "difficulty": "medium",
-    "q": "Vitamin K is important for several clotting factors. Which of the following is NOT one of the factors listed in the book?",
+    "q": "Riboflavin acts as",
     "options": [
-      "factor VIII",
-      "factor VII",
-      "factor IX",
-      "factor II"
+      "a coenzyme in oxidation",
+      "an antioxidant in membranes",
+      "a clotting factor",
+      "a calcium carrier"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيعدد العوامل II وVII وIX وX وبروتين C وS. العامل الثامن مش منهم.",
-    "why_en": "The book lists factors II, VII, IX, X, protein C and S; factor VIII is not among them.",
-    "page": 23,
+    "why_ar": "B2 مساعد إنزيم في الأكسدة. | الكتاب: Function: Act as a coenzyme (in oxidation).",
+    "why_en": "Function: Act as a coenzyme (in oxidation).",
+    "page": 25,
     "x_ar": [
-      "صح: العامل الثامن مش في القايمة ص23.",
-      "غلط: العامل السابع مذكور.",
-      "غلط: العامل التاسع مذكور.",
-      "غلط: العامل الثاني مذكور."
+      "صح: ص25.",
+      "غلط: ده E.",
+      "غلط: ده K.",
+      "غلط: ده D."
     ]
   },
   {
     "id": "nut-micro-new-26",
     "difficulty": "medium",
-    "q": "The newborn infant is especially at risk of vitamin K deficiency because his intestine is ...",
+    "q": "Signs of riboflavin deficiency include",
     "options": [
-      "overgrown with bacteria",
-      "sterile and free of bacterial flora",
-      "unable to absorb fat",
-      "producing too much bile"
+      "night blindness",
+      "angular stomatitis",
+      "koilonychia",
+      "frontal bossing"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن المولود معرض لنقص فيتامين K لأن أمعاءه معقمة وخالية من البكتيريا اللي بتصنع K2، فبيحصل مرض النزف عند الوليد.",
-    "why_en": "The newborn's intestine is sterile and free of bacterial flora, so vitamin K deficiency is a risk.",
-    "page": 23,
+    "why_ar": "التهاب الشفة الزاوي من نقص B2. | الكتاب: Deficiency: 1. Angular stomatitis. 2. Cheilosis of the lips. 3. Soreness of the tongue.",
+    "why_en": "Deficiency: 1. Angular stomatitis. 2. Cheilosis of the lips. 3. Soreness of the tongue.",
+    "page": 25,
     "x_ar": [
-      "غلط: الكتاب بيقول معقمة مش مليانة بكتيريا.",
-      "صح: نص الكتاب ص23.",
-      "غلط: الكتاب بيربطها بالبكتيريا مش بقدرة الامتصاص.",
-      "غلط: إنتاج الصفراء مش السبب المذكور."
+      "غلط: نقص A.",
+      "صح: ص25.",
+      "غلط: نقص حديد.",
+      "غلط: الكساح."
     ]
   },
   {
     "id": "nut-micro-new-27",
     "difficulty": "medium",
-    "q": "The book describes vitamin E as the collective term for a group of fat-soluble compounds that have ...",
+    "q": "Niacin is also known as",
     "options": [
-      "a role in vision in dim light",
-      "a role in blood clotting",
-      "distinct antioxidant activities essential for health",
-      "a role in calcium absorption"
+      "anti-scurvy factor",
+      "anti-rachitic factor",
+      "P.P.F. (pellagra prevention factor)",
+      "anti-beri-beri factor"
     ],
     "answer": 2,
-    "why_ar": "فيتامين E في الكتاب اسم جماعي لمجموعة مركبات ذائبة في الدهون ليها نشاط مضاد للأكسدة مميز وضروري للصحة، وبيتخزن في الأنسجة الدهنية فمش لازم يتاخد كل يوم.",
-    "why_en": "Vitamin E is a group of fat-soluble compounds with distinct antioxidant activities essential for health.",
-    "page": 24,
+    "why_ar": "النياسين P.P.F. عامل منع البلاجرا. | الكتاب: Vitamin B3 NIACIN (Nicotinic acid) or P.P.F. P.P.F. = Pellagra prevention factor.",
+    "why_en": "Vitamin B3 NIACIN (Nicotinic acid) or P.P.F. P.P.F. = Pellagra prevention factor.",
+    "page": 25,
     "x_ar": [
-      "غلط: الإبصار في الضوء الخافت وظيفة فيتامين A.",
-      "غلط: تجلط الدم وظيفة فيتامين K.",
-      "صح: نص الكتاب ص24.",
-      "غلط: امتصاص الكالسيوم وظيفة فيتامين D."
+      "غلط: ده C.",
+      "غلط: ده D.",
+      "صح: ص25.",
+      "غلط: ده B1."
     ]
   },
   {
     "id": "nut-micro-new-28",
-    "difficulty": "medium",
-    "q": "Which of the following is described as the richest dietary source of vitamin E?",
+    "difficulty": "hard",
+    "q": "Pellagra is characterized by the 4 Ds which are",
     "options": [
-      "milk",
-      "citrus fruits",
-      "liver",
-      "edible vegetable oils"
+      "dermatitis, dysphagia, dementia and death",
+      "dryness, dermatitis, dementia and deafness",
+      "diarrhoea, dehydration, dementia and death",
+      "diarrhoea, dementia, death and dermatitis"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن أغنى المصادر الغذائية لفيتامين E هي الزيوت النباتية الصالحة للأكل، وبيذكر كمان جنين القمح والزيت والبيض والكبد.",
-    "why_en": "Edible vegetable oils are the richest dietary sources of vitamin E.",
-    "page": 24,
+    "why_ar": "الأربعة: إسهال وخرف وموت والتهاب جلد. | الكتاب: Deficiency -> Pellagra (rough skin) 4 'D's: Diarrhoea, Dementia, Death, Dermatitis.",
+    "why_en": "Deficiency -> Pellagra (rough skin) 4 'D's: Diarrhoea, Dementia, Death, Dermatitis.",
+    "page": 26,
     "x_ar": [
-      "غلط: اللبن مصدر كالسيوم وفيتامين B2.",
-      "غلط: الحمضيات مصدر فيتامين C.",
-      "غلط: الكبد مصدر فيتامين A وB12.",
-      "صح: نص الكتاب ص24."
+      "غلط: عسر البلع مش منها.",
+      "غلط: الجفاف والصمم مش منها.",
+      "غلط: الجفاف مش منها.",
+      "صح: ص26."
     ]
   },
   {
     "id": "nut-micro-new-29",
     "difficulty": "medium",
-    "q": "Thiamine pyrophosphate (TPP) is the coenzyme of carboxylase, the enzyme concerned with ...",
+    "q": "The function of fluorine is",
     "options": [
-      "oxidation of pyruvic acid",
-      "synthesis of visual purple",
-      "conversion of cholesterol to bile acids",
+      "mineralization of bone and formation of dental enamel",
+      "formation of haemoglobin",
+      "synthesis of thyroid hormones",
       "absorption of calcium"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن TPP هو مساعد إنزيم الكربوكسيلاز المسؤول عن أكسدة حمض البيروفيك، وده اللي بيربط الثيامين بأيض الكربوهيدرات.",
-    "why_en": "TPP is the coenzyme of carboxylase, which oxidizes pyruvic acid.",
-    "page": 24,
+    "why_ar": "الفلورايد بيعمل تمعدن العظم وتكوين مينا الأسنان. | الكتاب: Function: Mineralization of bone, formation of dental enamel.",
+    "why_en": "Function: Mineralization of bone, formation of dental enamel.",
+    "page": 34,
     "x_ar": [
-      "صح: نص الكتاب ص24.",
-      "غلط: تصنيع الصبغة البصرية يخص فيتامين A.",
-      "غلط: تحويل الكوليسترول لأحماض صفراوية وظيفة الكوليسترول نفسه.",
-      "غلط: امتصاص الكالسيوم يخص فيتامين D."
+      "صح: ص34.",
+      "غلط: الحديد.",
+      "غلط: اليود.",
+      "غلط: فيتامين D."
     ]
   },
   {
     "id": "nut-micro-new-30",
     "difficulty": "hard",
-    "q": "Which of the following is free from vitamin B1 according to the book?",
+    "q": "The phosphorus content of an adult male is approximately 700 g, of which about ... is found as bone minerals",
     "options": [
-      "yeast",
-      "polished white rice",
-      "pulses",
-      "germ of cereals"
+      "50 %",
+      "85 %",
+      "99 %",
+      "30 %"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول بصراحة إن الدقيق المنخول والأرز الأبيض المقشور خاليين من فيتامين B1، وعشان كده البري بري كان شائع في مناطق بتعتمد على الأرز الأبيض.",
-    "why_en": "Refined flour and polished white rice are free from vitamin B1.",
-    "page": 24,
+    "why_ar": "85% من الفوسفور في العظام. | الكتاب: The phosphorus content of an adult male is approximately 700 g, of which about 85% is found as bone minerals, calcium phosphate.",
+    "why_en": "The phosphorus content of an adult male is approximately 700 g, of which about 85% is found as bone minerals, calcium phosphate.",
+    "page": 35,
     "x_ar": [
-      "غلط: الخميرة من مصادر B1.",
-      "صح: الأرز الأبيض المقشور خالي من B1 ص24.",
-      "غلط: البقوليات من مصادر B1.",
-      "غلط: جنين الحبوب من مصادر B1."
+      "غلط: 50% مش في الكتاب.",
+      "صح: ص35.",
+      "غلط: 99% نسبة كالسيوم العظام.",
+      "غلط: 30% نسبة يود الغدة."
     ]
   },
   {
     "id": "nut-micro-new-31",
-    "difficulty": "medium",
-    "q": "Which term does the book use for the deficiency disease of vitamin B1?",
+    "difficulty": "hard",
+    "q": "Minerals are single inorganic elements that are",
     "options": [
-      "scurvy",
-      "pellagra",
-      "beri-beri",
-      "rickets"
+      "organic compounds",
+      "made only by the body",
+      "widely distributed in nature",
+      "vitamins"
     ],
     "answer": 2,
-    "why_ar": "نقص الثيامين B1 اسمه البري بري، وبيظهر في الشرق الأقصى عند اللي بيعتمدوا على الأرز الأبيض المقشور.",
-    "why_en": "Beri-beri is the deficiency disease of vitamin B1.",
-    "page": 24,
+    "why_ar": "المعادن عناصر غير عضوية مفردة منتشرة في الطبيعة. | الكتاب: Minerals are single inorganic elements that are widely distributed in nature.",
+    "why_en": "Minerals are single inorganic elements that are widely distributed in nature.",
+    "page": 30,
     "x_ar": [
-      "غلط: الاسقربوط نقص فيتامين C.",
-      "غلط: البلاجرا نقص النياسين B3.",
-      "صح: نص الكتاب ص24.",
-      "غلط: الكساح نقص فيتامين D."
+      "غلط: غير عضوية.",
+      "غلط: الجسم مايصنعهاش.",
+      "صح: ص30.",
+      "غلط: مش فيتامينات."
     ]
   },
   {
     "id": "nut-micro-new-32",
-    "difficulty": "hard",
-    "q": "Which form of beri-beri does the book describe as edema of the legs and face with congestive heart failure?",
+    "difficulty": "medium",
+    "q": "Of the 54 known earth elements, ... have been shown to be essential to human life",
     "options": [
-      "maternal beri-beri",
-      "dry beri-beri",
-      "infantile beri-beri",
-      "wet beri-beri"
+      "54",
+      "7",
+      "18",
+      "25"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيعدد تلات أشكال: الجاف بتغيرات عصبية طرفية متناظرة، والرضّع بفشل قلبي وبحة في الصوت، والرطب بتورم الساقين والوجه وفشل القلب الاحتقاني.",
-    "why_en": "Wet beri-beri is marked by edema of the legs and face with congestive heart failure.",
-    "page": 25,
+    "why_ar": "25 عنصر أساسي من 54. | الكتاب: Of the 54 known earth elements, 25 have been shown to be essential to human life.",
+    "why_en": "Of the 54 known earth elements, 25 have been shown to be essential to human life.",
+    "page": 30,
     "x_ar": [
-      "غلط: الشكل ده مش موجود في تصنيف الكتاب.",
-      "غلط: الجاف عصبي بحت.",
-      "غلط: الرضّع شكل منفصل بفشل قلبي وبحة صوت.",
-      "صح: نص الكتاب ص25."
+      "غلط: 54 العدد الكلي.",
+      "غلط: 7 معادن كبرى.",
+      "غلط: 18 عناصر نادرة.",
+      "صح: ص30."
     ]
   },
   {
     "id": "nut-micro-new-33",
-    "difficulty": "easy",
-    "q": "The function of vitamin B2 (riboflavin) in the book is that it ...",
+    "difficulty": "medium",
+    "q": "Major minerals include",
     "options": [
-      "acts as a coenzyme in oxidation",
-      "acts as an antioxidant in cell membranes",
-      "is needed for blood clotting",
-      "is converted to coenzyme A"
+      "Ca, Ph, Na, K, Mg, Cl and S",
+      "iodine and zinc",
+      "iron and copper",
+      "selenium and chromium"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن الريبوفلافين B2 بيعمل كمساعد إنزيم في الأكسدة. مضاد الأكسدة في الأغشية ده فيتامين E، والتجلط فيتامين K، والكوانزيم A من حمض البانتوثينيك.",
-    "why_en": "Riboflavin acts as a coenzyme in oxidation.",
-    "page": 25,
+    "why_ar": "المعادن الكبرى السبعة. | الكتاب: 7 major minerals: Ca, Ph, Na, K, Mg, Cl and S.",
+    "why_en": "7 major minerals: Ca, Ph, Na, K, Mg, Cl and S.",
+    "page": 30,
     "x_ar": [
-      "صح: نص الكتاب ص25.",
-      "غلط: ده دور فيتامين E.",
-      "غلط: تجلط الدم دور فيتامين K.",
-      "غلط: الكوانزيم A من B5."
+      "صح: ص30.",
+      "غلط: دي عناصر نادرة.",
+      "غلط: دي عناصر نادرة.",
+      "غلط: دي عناصر نادرة."
     ]
   },
   {
     "id": "nut-micro-new-34",
     "difficulty": "medium",
-    "q": "Which of the following is NOT a sign of riboflavin deficiency given in the book?",
+    "q": "Trace elements with a recognized role in human nutrition include",
     "options": [
-      "angular stomatitis",
-      "night blindness",
-      "soreness of the tongue",
-      "cheilosis of the lips"
+      "calcium and phosphorus",
+      "iodine, zinc, copper and iron",
+      "sodium and potassium",
+      "chloride and sulphur"
     ],
     "answer": 1,
-    "why_ar": "علامات نقص B2 في الكتاب: التهاب الشفة الزاوي، تشقق الشفايف، التهاب اللسان، احتقان وتوهج العين، التهاب جلدي حول الأنف، والتهاب جلدي صفني أو فرجي. العمى الليلي نقص فيتامين A.",
-    "why_en": "Riboflavin deficiency causes angular stomatitis, cheilosis, sore tongue and eye and skin changes, not night blindness.",
-    "page": 25,
+    "why_ar": "من العناصر النادرة: يود وزنك ونحاس وحديد. | الكتاب: Ten of them have a recognized role in human nutrition: Iodine, Zinc, Copper, Iron, Mn, Chromium, Cobalt, Selenium, Molybdenum, and Fluoride.",
+    "why_en": "Ten of them have a recognized role in human nutrition: Iodine, Zinc, Copper, Iron, Mn, Chromium, Cobalt, Selenium, Molybdenum, and Fluoride.",
+    "page": 30,
     "x_ar": [
-      "غلط: التهاب الشفة الزاوي من علامات B2.",
-      "صح: العمى الليلي نقص فيتامين A ص25.",
-      "غلط: التهاب اللسان من علامات B2.",
-      "غلط: تشقق الشفايف من علامات B2."
+      "غلط: دي معادن كبرى.",
+      "صح: ص30.",
+      "غلط: دي معادن كبرى.",
+      "غلط: دي معادن كبرى."
     ]
   },
   {
     "id": "nut-micro-new-35",
     "difficulty": "medium",
-    "q": "In the book, the abbreviation P.P.F. used for niacin stands for ...",
+    "q": "Which of the following means the property that minerals in foods must have to be absorbed and used by the body?",
     "options": [
-      "pyruvate production factor",
-      "protein phosphorylation factor",
-      "pellagra prevention factor",
-      "phosphate precipitation factor"
+      "oxidation state",
+      "solubility",
+      "bioavailability",
+      "chemical form"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيكتب P.P.F. = Pellagra prevention factor، يعني عامل منع البلاجرا، وده اسم النياسين B3.",
-    "why_en": "P.P.F. stands for pellagra prevention factor, another name for niacin.",
-    "page": 25,
+    "why_ar": "الإتاحة الحيوية: هل الجسم قادر يمتص العنصر. | الكتاب: While minerals may be present in foods, they are not bio available unless the body can absorb them.",
+    "why_en": "While minerals may be present in foods, they are not bio available unless the body can absorb them.",
+    "page": 31,
     "x_ar": [
-      "غلط: مش اللي الكتاب بيقوله.",
-      "غلط: الاختصار ده مش موجود في الكتاب.",
-      "صح: نص الكتاب ص25.",
-      "غلط: مش اللي الكتاب بيقوله."
+      "غلط: حالة الأكسدة عامل.",
+      "غلط: الذوبان عامل.",
+      "صح: ص31.",
+      "غلط: الشكل الكيميائي عامل."
     ]
   },
   {
     "id": "nut-micro-new-36",
-    "difficulty": "medium",
-    "q": "Which of the following is a major mineral according to the book's classification?",
+    "difficulty": "hard",
+    "q": "Minerals are absorbed and used in the body in the",
     "options": [
-      "iron",
-      "iodine",
-      "zinc",
-      "magnesium"
+      "crystalline form",
+      "protein bound form",
+      "fat soluble form",
+      "activated ionic form"
     ],
     "answer": 3,
-    "why_ar": "المعادن الكبرى السبعة: كالسيوم وفوسفور وصوديوم وبوتاسيوم ومغنسيوم وكلور و كبريت. الحديد واليود والزنك من العناصر النادرة.",
-    "why_en": "Magnesium is one of the seven major minerals; iron, iodine and zinc are trace elements.",
-    "page": 30,
+    "why_ar": "المعادن بتتمتص في الصورة الأيونية النشطة. | الكتاب: Minerals are absorbed and used in the body in the activated ionic form.",
+    "why_en": "Minerals are absorbed and used in the body in the activated ionic form.",
+    "page": 31,
     "x_ar": [
-      "غلط: الحديد من العناصر النادرة.",
-      "غلط: اليود من العناصر النادرة.",
-      "غلط: الزنك من العناصر النادرة.",
-      "صح: المغنسيوم من المعادن الكبرى ص30."
+      "غلط: الصورة البلورية مش المذكورة.",
+      "غلط: الصورة البروتينية مش المذكورة.",
+      "غلط: مش ذائبة في الدهون.",
+      "صح: ص31."
     ]
   },
   {
     "id": "nut-micro-new-37",
-    "difficulty": "hard",
-    "q": "Which term does the book use for the property that a mineral must have to be absorbed and used by the body, which many minerals in food lack?",
+    "difficulty": "medium",
+    "q": "Spinach contains plenty of calcium but only about 5% of it can be absorbed because of the vegetable's high concentration of",
     "options": [
-      "bioavailability",
-      "solubility",
-      "oxidation state",
-      "competitive inhibition"
+      "oxalic acid",
+      "phytic acid",
+      "tannin",
+      "vitamin C"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن المعادن ممكن تكون موجودة في الأكل بس مش bioavailable إلا لو الجسم قادر يمتصها، والامتصاص بيحصل في الصورة الأيونية النشطة.",
-    "why_en": "Bioavailability is whether the body can absorb and use a mineral present in food.",
+    "why_ar": "حمض الأوكساليك بيربط الكالسيوم في السبانخ. | الكتاب: Spinach contains plenty of calcium, but only about 5% of it can be absorbed because of the vegetable's high concentration of oxalic acid, a calcium-binder.",
+    "why_en": "Spinach contains plenty of calcium, but only about 5% of it can be absorbed because of the vegetable's high concentration of oxalic acid, a calcium-binder.",
     "page": 31,
     "x_ar": [
-      "صح: نص الكتاب ص31.",
-      "غلط: الذوبان عامل من عوامل الامتصاص مش المصطلح.",
-      "غلط: حالة الأكسدة عامل مؤثر.",
-      "غلط: التنافس بين المعادن عامل مؤثر كمان."
+      "صح: ص31.",
+      "غلط: الفيتيك في الحبوب.",
+      "غلط: التانين في الشاي.",
+      "غلط: فيتامين C بيزود الامتصاص."
     ]
   },
   {
     "id": "nut-micro-new-38",
     "difficulty": "medium",
-    "q": "Which of the following decreases iron absorption according to the book?",
+    "q": "Usually about 20-40% of calcium is absorbed from foods by adults, with the higher figures coming from",
     "options": [
-      "vitamin C",
-      "phytic acid in cereals",
-      "meat",
-      "increased body demand"
+      "spinach",
+      "dairy products",
+      "cereals",
+      "tea"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن حمض الفيتيك في الحبوب بيقلل امتصاص الحديد، وكمان الألياف والتانين في الشاي والكالسيوم الزائد ونقص حمض المعدة. أما فيتامين C واللحمة فبيزودوا الامتصاص.",
-    "why_en": "Phytic acid in cereals reduces iron absorption, while vitamin C and meat increase it.",
-    "page": 34,
+    "why_ar": "أعلى امتصاص للكالسيوم من منتجات الألبان. | الكتاب: Usually about 20-40% of calcium is absorbed form foods by adults, with the higher figures coming from dairy products.",
+    "why_en": "Usually about 20-40% of calcium is absorbed form foods by adults, with the higher figures coming from dairy products.",
+    "page": 31,
     "x_ar": [
-      "غلط: فيتامين C بيزود الامتصاص.",
-      "صح: حمض الفيتيك بيقلل الامتصاص ص34.",
-      "غلط: اللحمة بتزود الامتصاص.",
-      "غلط: زيادة الاحتياج بتزود الامتصاص."
+      "غلط: السبانخ أوكساليك.",
+      "صح: ص31.",
+      "غلط: الحبوب فيها فيتات.",
+      "غلط: الشاي فيه تانين."
     ]
   },
   {
     "id": "nut-micro-new-39",
     "difficulty": "medium",
-    "q": "Which mineral does the book describe as making up 1200 gm in the adult body, with 99% of it in the bones and a dynamic equilibrium with blood controlled by the parathyroid gland?",
+    "q": "A high fiber diet (e.g. phytate) can decrease the absorption of",
     "options": [
-      "phosphorus",
-      "magnesium",
-      "calcium",
-      "iron"
+      "vitamin C",
+      "calcium only",
+      "iron, zinc and magnesium",
+      "protein"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن جسم البالغ فيه 1200 جرام كالسيوم، 99% منه في العظام، وفيه توازن ديناميكي بين الكالسيوم في الدم والعظم بتتحكم فيه الغدة الجار درقية.",
-    "why_en": "The adult body contains 1200 g of calcium, 99 percent in bone, controlled by the parathyroid gland.",
-    "page": 32,
+    "why_ar": "الفيتات بتقلل امتصاص الحديد والزنك والمغنسيوم. | الكتاب: Fiber-mineral interaction: High fiber diet (e.g. phytate) can decrease the absorption of iron, zinc and magnesium and probably other minerals.",
+    "why_en": "Fiber-mineral interaction: High fiber diet (e.g. phytate) can decrease the absorption of iron, zinc and magnesium and probably other minerals.",
+    "page": 31,
     "x_ar": [
-      "غلط: الفوسفور في الجسم حوالي 700 جرام.",
-      "غلط: المغنسيوم مش الرقم ده.",
-      "صح: نص الكتاب عن الكالسيوم ص32.",
-      "غلط: الحديد 3-4 جرام في الجسم."
+      "غلط: فيتامين مش معدن.",
+      "غلط: الكالسيوم ليه عوامل تانية.",
+      "صح: ص31.",
+      "غلط: البروتين مش في الجملة."
     ]
   },
   {
     "id": "nut-micro-new-40",
     "difficulty": "medium",
-    "q": "Which term does the book use for the iodine deficiency disorder in children that may be acquired or congenital?",
+    "q": "The presence of large amount of zinc in the diet decreases",
     "options": [
-      "tetany",
-      "goiter",
-      "fluorosis",
-      "cretinism"
+      "water absorption",
+      "iron absorption only",
+      "calcium absorption only",
+      "copper absorption"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن نقص اليود بيعمل مجموعة مشاكل اسمها IDD، منها الدراق البسيط أو المتوطن عند الكبار، والكريتينيزم عند الأطفال (مكتسب أو خلقي).",
-    "why_en": "Cretinism is the iodine deficiency disorder in children, acquired or congenital.",
-    "page": 33,
+    "why_ar": "الزنك الزائد بيقلل امتصاص النحاس. | الكتاب: The presence of large amount of zinc in the diet decreases copper absorption.",
+    "why_en": "The presence of large amount of zinc in the diet decreases copper absorption.",
+    "page": 31,
     "x_ar": [
-      "غلط: التيتاني من نقص الكالسيوم.",
-      "غلط: الدراق تضخم الغدة وبيحصل عند الكبار في الغالب.",
-      "غلط: الفلوروزيس من زيادة الفلورايد.",
-      "صح: نص الكتاب ص33."
+      "غلط: المية مش في الجملة.",
+      "غلط: الجملة عن النحاس.",
+      "غلط: الكالسيوم له مثال تاني.",
+      "صح: ص31."
     ]
   },
   {
     "id": "nut-micro-new-41",
     "difficulty": "medium",
-    "q": "Which part of the digestive tract does the book say absorbs only about 10% of the iron taken in?",
+    "q": "Vitamin C improves ... when the two are consumed together",
     "options": [
-      "the duodenum",
-      "the stomach",
-      "the ileum",
-      "the colon"
+      "iron absorption",
+      "calcium absorption",
+      "zinc absorption",
+      "copper absorption"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن 10% بس من الحديد بيتمتص، وبيتمتص من الاثني عشر (duodenum).",
-    "why_en": "Only about 10 percent of iron is absorbed, from the duodenum.",
-    "page": 34,
+    "why_ar": "فيتامين C بيحسن امتصاص الحديد. | الكتاب: Vitamin -mineral interaction: vitamin c improves iron absorption when the two are consumed together.",
+    "why_en": "Vitamin -mineral interaction: vitamin c improves iron absorption when the two are consumed together.",
+    "page": 31,
     "x_ar": [
-      "صح: نص الكتاب ص34.",
-      "غلط: المعدة مش المكان المذكور.",
-      "غلط: اللفائفي مش مذكور للحديد.",
-      "غلط: القولون بيمتص مية وأملاح مش حديد."
+      "صح: ص31.",
+      "غلط: الكالسيوم بفيتامين D.",
+      "غلط: الزنك مش هنا.",
+      "غلط: النحاس مش هنا."
     ]
   },
   {
     "id": "nut-micro-new-42",
     "difficulty": "medium",
-    "q": "The Choose MyPlate guide divides a healthy plate into food groups. Which of the following is NOT one of the groups included in the plate?",
+    "q": "Mineral deposition in bone reaches a peak by",
     "options": [
-      "grains",
-      "fats, oils and added sugars",
-      "protein",
-      "fruits"
+      "6 months of age",
+      "25 years of age",
+      "50 years of age",
+      "10 years of age"
     ],
     "answer": 1,
-    "why_ar": "الطبق في الكتاب فيه حبوب وخضار وفواكه وبروتين ومنتجات ألبان. الدهون والزيوت والسكريات المضافة مش داخلة في الطبق، بس المفروض متعديش 15% من السعرات.",
-    "why_en": "Fats, oils and added sugars are not part of the MyPlate groups, though they should be limited to 15 percent of calories.",
-    "page": 36,
+    "why_ar": "ذروة ترسيب المعادن في العظم عند 25 سنة. | الكتاب: Mineral deposition in bone reaches a peak by 25 years of age.",
+    "why_en": "Mineral deposition in bone reaches a peak by 25 years of age.",
+    "page": 32,
     "x_ar": [
-      "غلط: الحبوب جزء من الطبق.",
-      "صح: الدهون والزيوت والسكريات المضافة خارج مجموعات الطبق ص36.",
-      "غلط: البروتين جزء من الطبق.",
-      "غلط: الفواكه جزء من الطبق."
+      "غلط: 6 شهور تساوي محيط الرأس والصدر.",
+      "صح: ص32.",
+      "غلط: 50 بعد انقطاع الطمث.",
+      "غلط: 10 سنين صغير."
     ]
   },
   {
     "id": "nut-micro-new-43",
     "difficulty": "medium",
-    "q": "Vitamin B6 acts as a coenzyme in the breakdown and utilization of carbohydrates, fats and proteins, and the book says it also helps in the production of ...",
+    "q": "The adult body contains 1200 gm of calcium and ... of it is in bones",
     "options": [
-      "bile acids",
-      "red blood cells",
-      "neurotransmitters",
-      "visual purple"
+      "50 %",
+      "75 %",
+      "99 %",
+      "30 %"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن B6 مساعد إنزيم في تكسير واستخدام الكربوهيدرات والدهون والبروتين، وبيساعد في إنتاج النواقل العصبية، ومهم لوظيفة المناعة في كبار السن.",
-    "why_en": "Vitamin B6 helps produce neurotransmitters and acts as a coenzyme in macronutrient metabolism.",
-    "page": 26,
+    "why_ar": "99% من الكالسيوم في العظام. | الكتاب: The adult body contains 1200 gm, 99% of it in bones.",
+    "why_en": "The adult body contains 1200 gm, 99% of it in bones.",
+    "page": 32,
     "x_ar": [
-      "غلط: الأحماض الصفراوية من الكوليسترول.",
-      "غلط: كرات الدم الحمراء وظيفة الفولات وB12.",
-      "صح: نص الكتاب ص26.",
-      "غلط: الصبغة البصرية تحتاج فيتامين A."
+      "غلط: 50% مش في الكتاب.",
+      "غلط: 75% نسبة حديد الدم.",
+      "صح: ص32.",
+      "غلط: 30% نسبة يود الغدة."
     ]
   },
   {
     "id": "nut-micro-new-44",
     "difficulty": "medium",
-    "q": "The book says vitamin C is necessary for the formation of the ... of the walls of capillaries, which explains the bleeding of scurvy.",
+    "q": "Functions of calcium include",
     "options": [
-      "calcium deposits",
-      "myelin sheath",
-      "collagen cross-links",
-      "cement substance"
+      "absorption of iron",
+      "formation of visual purple",
+      "synthesis of thyroid hormones",
+      "essential for blood clotting"
     ],
     "answer": 3,
-    "why_ar": "أول وظيفة لفيتامين C في الكتاب: لازم لتكوين المادة الأسمنتية Cement substance في جدران الشعيرات الدموية، وعشان كده نقصه بيعمل نزيف في الاسقربوط.",
-    "why_en": "Vitamin C is needed to form the cement substance of capillary walls.",
-    "page": 29,
+    "why_ar": "الكالسيوم أساسي لتجلط الدم. | الكتاب: Functions: Formation, maintenance of bones (teeth), Essential for blood clotting, Essential for muscle contractions, Regulation of neuromuscular transmission, Important component of enzymes.",
+    "why_en": "Functions: Formation, maintenance of bones (teeth), Essential for blood clotting, Essential for muscle contractions, Regulation of neuromuscular transmission, Important component of enzymes.",
+    "page": 32,
     "x_ar": [
-      "غلط: ترسبات الكالسيوم مش علاقة بالوظيفة دي.",
-      "غلط: الميالين يخص فيتامين B12 والكوليسترول في الرضع.",
-      "غلط: مصطلح الكولاجين مش اللي الكتاب بيستخدمه هنا.",
-      "صح: نص الكتاب ص29."
+      "غلط: الحديد بفيتامين C.",
+      "غلط: ده فيتامين A.",
+      "غلط: ده اليود.",
+      "صح: ص32."
     ]
   },
   {
     "id": "nut-micro-new-45",
     "difficulty": "hard",
-    "q": "Among the functions of vitamin B12, the book lists the synthesis of nucleoproteins, formation of red blood cells in bone marrow, metabolism of the nervous system and ...",
+    "q": "Calcium requirements for adults are",
     "options": [
-      "involvement in some enzymatic systems",
-      "absorption of calcium",
-      "formation of visual purple",
-      "conversion to coenzyme A"
+      "500 mg/day",
+      "1000 mg/day",
+      "100 mg/day",
+      "2500 mg/day"
     ],
     "answer": 0,
-    "why_ar": "وظايف B12 في الكتاب: تصنيع النيوكليوبروتينات، تكوين كرات الدم الحمراء في نخاع العظم، أيض الجهاز العصبي، والمشاركة في بعض الأنظمة الإنزيمية.",
-    "why_en": "Vitamin B12 functions include nucleoprotein synthesis, red cell formation, nervous system metabolism and some enzyme systems.",
-    "page": 28,
+    "why_ar": "البالغ 500 مجم، والحامل والمرضع 1000. | الكتاب: Requirements: Adults: 500 mg/day. Pregnant and lactating females: 1000 mg/day.",
+    "why_en": "Requirements: Adults: 500 mg/day. Pregnant and lactating females: 1000 mg/day.",
+    "page": 32,
     "x_ar": [
-      "صح: نص الكتاب ص28.",
-      "غلط: امتصاص الكالسيوم وظيفة فيتامين D.",
-      "غلط: الصبغة البصرية وظيفة فيتامين A.",
-      "غلط: الكوانزيم A من حمض البانتوثينيك B5."
+      "صح: ص32.",
+      "غلط: 1000 للحامل والمرضع.",
+      "غلط: 100 قليل.",
+      "غلط: 2500 مش في الكتاب."
     ]
   },
   {
     "id": "nut-micro-new-46",
     "difficulty": "medium",
-    "q": "Which term does the book use for the synthetic form of folate?",
+    "q": "Iodine is an essential component of the thyroid hormones",
     "options": [
-      "tetrahydrofolate",
-      "folic acid",
-      "ascorbic acid",
-      "menadione"
+      "insulin and glucagon",
+      "thyroxine (T4) and tri-iodothyronine (T3)",
+      "oestrogen and testosterone",
+      "cortisol and aldosterone"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيفرّق: Folate هي الصورة الطبيعية في الجسم، وFolic acid هي الصورة الصناعية.",
-    "why_en": "Folic acid is the synthetic form of folate.",
-    "page": 27,
+    "why_ar": "اليود مكون أساسي لهرموني الغدة الدرقية T4 وT3. | الكتاب: Iodine is an essential component of the thyroid hormones thyroxine (T4) and tri-iodothyronine (T3).",
+    "why_en": "Iodine is an essential component of the thyroid hormones thyroxine (T4) and tri-iodothyronine (T3).",
+    "page": 33,
     "x_ar": [
-      "غلط: رباعي هيدروفلورات هو المساعد الإنزيمي في الجسم.",
-      "صح: نص الكتاب ص27.",
-      "غلط: الاسكوربيك هو فيتامين C.",
-      "غلط: الميناديون هو فيتامين K3 الصناعي."
+      "غلط: دي بنكرياسية.",
+      "صح: ص33.",
+      "غلط: دي جنسية.",
+      "غلط: دي كظرية."
     ]
   },
   {
     "id": "nut-micro-new-47",
     "difficulty": "hard",
-    "q": "Which name does the book give for vitamin B6?",
+    "q": "Which of the following means the iodine deficiency disorder in children that may be acquired or congenital?",
     "options": [
-      "thiamine",
-      "riboflavin",
-      "pyridoxine",
-      "cyanocobalamine"
+      "fluorosis",
+      "goiter",
+      "cretinism",
+      "tetany"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيسمي B6 بـ Pyridoxine، وB2 ريبوفلافين، وB1 ثيامين، وB12 سيانوكوبالامين.",
-    "why_en": "Vitamin B6 is pyridoxine.",
-    "page": 26,
+    "why_ar": "الكريتينيزم عند الأطفال من نقص اليود. | الكتاب: Cretinism in children: either acquired or congenital.",
+    "why_en": "Cretinism in children: either acquired or congenital.",
+    "page": 33,
     "x_ar": [
-      "غلط: الثيامين هو B1.",
-      "غلط: الريبوفلافين هو B2.",
-      "صح: نص الكتاب ص26.",
-      "غلط: السيانوكوبالامين هو B12."
+      "غلط: زيادة فلورايد.",
+      "غلط: الدراق عند الكبار.",
+      "صح: ص33.",
+      "غلط: نقص كالسيوم."
     ]
   },
   {
     "id": "nut-micro-new-48",
-    "difficulty": "hard",
-    "q": "Which term does the book use for the anemia caused by vitamin B12 deficiency?",
+    "difficulty": "medium",
+    "q": "Goitrogenic substances in food include",
     "options": [
-      "iron deficiency anemia",
-      "megaloblastic anemia",
-      "hypochromic microcytic anemia",
-      "pernicious anemia"
+      "rice and bread",
+      "milk and cheese",
+      "fish and meat",
+      "onion, cabbage, cauliflower and soya beans"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن نقص B12 بيسبب Pernicious anemia (أديسونيان) وتلف عصبي مزيل للميالين وعقم.",
-    "why_en": "Vitamin B12 deficiency causes pernicious (addisonian) anemia.",
-    "page": 28,
+    "why_ar": "المواد الدرقية: بصل وكرنب وقرنبيط وفول صويا. | الكتاب: Goitrogenic substances in food (the intake should be increased to 200-300ug/day) are: Onion, Cabbage, Cauliflower, Soya beans.",
+    "why_en": "Goitrogenic substances in food (the intake should be increased to 200-300ug/day) are: Onion, Cabbage, Cauliflower, Soya beans.",
+    "page": 33,
     "x_ar": [
-      "غلط: دي نفسها أنيميا نقص الحديد بالاسم.",
-      "غلط: الميجالوبلاستيك هي الاسم اللي الكتاب بيربطه بنقص الفولات.",
-      "غلط: دي أنيميا نقص الحديد.",
-      "صح: نص الكتاب ص28."
+      "غلط: مش من القايمة.",
+      "غلط: مش من القايمة.",
+      "غلط: مش من القايمة.",
+      "صح: ص33."
     ]
   },
   {
     "id": "nut-micro-new-49",
-    "difficulty": "hard",
-    "q": "Pellagra is described in the book by four Ds. Which of the following is NOT one of them?",
+    "difficulty": "medium",
+    "q": "Only ... of iron are absorbed from the duodenum",
     "options": [
-      "dehydration",
-      "dementia",
-      "dermatitis",
-      "diarrhoea"
+      "10 %",
+      "50 %",
+      "90 %",
+      "5 %"
     ],
     "answer": 0,
-    "why_ar": "الأربعة في الكتاب: Diarrhoea وDementia وDeath وDermatitis. الجفاف مش منهم.",
-    "why_en": "The four Ds of pellagra are diarrhoea, dementia, death and dermatitis.",
-    "page": 25,
+    "why_ar": "10% بس من الحديد بيتمتص من الاثني عشر. | الكتاب: Absorption of iron: Only 10% are absorbed from duodenum.",
+    "why_en": "Absorption of iron: Only 10% are absorbed from duodenum.",
+    "page": 34,
     "x_ar": [
-      "صح: الجفاف مش من الأربعة ص25.",
-      "غلط: الخرف من الأربعة.",
-      "غلط: التهاب الجلد من الأربعة.",
-      "غلط: الإسهال أول الـ4."
+      "صح: ص34.",
+      "غلط: 50% أعلى.",
+      "غلط: 90% أعلى.",
+      "غلط: 5% نسبة كالسيوم السبانخ."
     ]
   },
   {
     "id": "nut-micro-new-50",
-    "difficulty": "easy",
-    "q": "Which of the following is a rich source of vitamin C listed in the book?",
+    "difficulty": "medium",
+    "q": "Zinc deficiency can result in",
     "options": [
-      "milk",
-      "citrus fruits",
-      "butter",
-      "cod liver oil"
+      "night blindness",
+      "impaired immune responses",
+      "rickets",
+      "goiter"
     ],
     "answer": 1,
-    "why_ar": "مصادر فيتامين C في الكتاب: الخضروات الورقية الطازجة والحمضيات وعصيرها (جوافة وفلفل أخضر وقرنبيط وكرنب وطماطم)، واللبن فقير فيه.",
-    "why_en": "Citrus fruits and fresh leafy vegetables are rich in vitamin C; milk is poor in it.",
-    "page": 29,
+    "why_ar": "نقص الزنك بيضعف الاستجابة المناعية. | الكتاب: Zinc deficiency can result in impaired immune responses.",
+    "why_en": "Zinc deficiency can result in impaired immune responses.",
+    "page": 35,
     "x_ar": [
-      "غلط: الكتاب بيقول اللبن فقير في فيتامين C.",
-      "صح: الحمضيات من أغنى المصادر ص29.",
-      "غلط: الزبد دهون مش مصدر C.",
-      "غلط: زيت كبد السمك مصدر فيتامين A وD."
+      "غلط: نقص A.",
+      "صح: ص35.",
+      "غلط: نقص D.",
+      "غلط: نقص يود."
     ]
   }
 ];
