@@ -1870,8 +1870,79 @@
       '<p class="reveal__ar" dir="rtl" lang="ar">' + rich(q.why_ar) + '</p>' +
       ((q.page === undefined || q.page === null || q.page === '') ? '' :
         '<p class="reveal__page">' + (typeof q.page === 'number' ? 'Book p. ' : '') + esc(q.page) + '</p>') +
-      '</div></details>';
+      '</div></details>' +
+      '<div class="askai">' +
+      '<button class="askai__btn" type="button" data-askai>اشرح بطريقة تانية</button>' +
+      '<div class="askai__out" dir="rtl" lang="ar" hidden></div>' +
+      '</div>';
   }
+
+  /* the "اشرح بطريقة تانية" button: the written explanation above is the
+     curated one; this asks Gemini for a second, simpler pass at the same
+     question. The key lives in the edge function, never in this file. */
+  var askCache = {};
+  var askBank = null;
+
+  function questionById(id) {
+    if (!askBank) {
+      askBank = {};
+      var bank = window.QBANK || {};
+      for (var k in bank) {
+        var list = bank[k];
+        if (!list || !list.length) continue;
+        for (var i = 0; i < list.length; i++) {
+          if (list[i] && list[i].id && !askBank[list[i].id]) askBank[list[i].id] = list[i];
+        }
+      }
+    }
+    return askBank[id] || null;
+  }
+
+  function plainAi(text) {
+    return esc(String(text || ''))
+      .replace(/\*\*/g, '')
+      .replace(/\n{2,}/g, '<br><br>')
+      .replace(/\n/g, '<br>');
+  }
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('[data-askai]') : null;
+    if (!btn || btn.disabled) return;
+    var card = btn.closest('[data-q]');
+    var out = card ? card.querySelector('.askai__out') : null;
+    if (!card || !out) return;
+    var q = questionById(card.getAttribute('data-q'));
+    if (!q) return;
+    if (askCache[q.id]) { out.innerHTML = askCache[q.id]; out.hidden = false; return; }
+    btn.disabled = true;
+    out.hidden = false;
+    out.innerHTML = '<span class="askai__wait">بيفكر…</span>';
+    sb.auth.getSession().then(function (res) {
+      var s = res && res.data && res.data.session;
+      if (!s) throw new Error('signed out');
+      return fetch(SUPABASE_URL + '/functions/v1/explain', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'apikey': SUPABASE_KEY,
+          'Authorization': 'Bearer ' + s.access_token
+        },
+        body: JSON.stringify({ question: q.q, options: q.options, correct: q.answer, page: q.page })
+      });
+    }).then(function (r) {
+      if (!r.ok) throw new Error('http');
+      return r.json();
+    }).then(function (data) {
+      var text = (data && data.explanation) || '';
+      if (!text) throw new Error('empty');
+      askCache[q.id] = '<p>' + plainAi(text) + '</p>';
+      out.innerHTML = askCache[q.id];
+      btn.disabled = false;
+    }).catch(function () {
+      out.innerHTML = '<span class="askai__wait">مش عارف أوصل دلوقتي، جرّب تاني بعد شوية.</span>';
+      btn.disabled = false;
+    });
+  });
 
   function viewResult(lectureId, mode) {
     var found = findLecture(lectureId);

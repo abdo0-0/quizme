@@ -3052,3 +3052,37 @@ body .topbar .id { display: none !important; }
 
 .reveal__lock { margin-inline-start: auto; display: flex; color: var(--muted); }
 .lockicon { inline-size: 12px; block-size: 12px; }
+
+/* ---- اشرح بطريقة تانية (Gemini, behind the explain edge function) ---- */
+.askai { margin-block-start: 10px; }
+
+.askai__btn {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--accent-ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease;
+}
+
+.askai__btn:hover { background: var(--accent-soft); border-color: var(--accent-ring); }
+.askai__btn:disabled { opacity: .55; cursor: default; }
+
+.askai__out {
+  margin-block-start: 8px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.95;
+}
+
+.askai__out p { margin: 0; }
+.askai__wait { color: var(--muted); font-size: 12.5px; }
