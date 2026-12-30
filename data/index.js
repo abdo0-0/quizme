@@ -393,7 +393,7 @@ window.QBANK_INDEX = {
           "name_ar": "التغذية الوريدية والأنبوبية",
           "name_en": "Enteral & parenteral nutrition",
           "pages": "65-67",
-          "count": 8
+          "count": 50
         },
         {
           "id": "nut-dietetics",
