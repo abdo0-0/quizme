@@ -507,7 +507,7 @@ window.QBANK_INDEX = {
           "name_ar": "الروماتيزم: الروماتويد والنقرس والذئبة",
           "name_en": "Rheumatology",
           "pages": "61-65",
-          "count": 30
+          "count": 50
         },
         {
           "id": "med-cns-infections",
