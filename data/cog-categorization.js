@@ -3,217 +3,175 @@ window.QBANK["cog-categorization"] = [
   {
     "id": "cog-categorization-new-01",
     "difficulty": "easy",
-    "q": "Which term names the cognitive process of grouping objects, events or ideas into classes based on shared properties or similarities?",
+    "q": "Which of the following means grouping objects, events, or ideas into classes based on shared properties or similarities?",
     "options": [
-      "Rehearsal",
-      "Priming",
       "Categorization",
-      "Selective attention"
+      "Attention",
+      "Rehearsal",
+      "Priming"
     ],
-    "answer": 2,
-    "why_ar": "ده تعريف الـ Categorization في ص75: grouping objects, events, or ideas into classes or categories based on shared properties or similarities.",
-    "why_en": "Categorization groups items into classes based on shared properties.",
+    "answer": 0,
+    "why_ar": "الكتاب ص75 بيقول: \"Categorization is the cognitive process of grouping objects, events, or ideas into classes or categories based on shared properties or similarities\" — فالتعريف ده للتصنيف.",
+    "why_en": "Categorization groups items into classes by shared properties.",
     "page": 75,
     "x_ar": [
-      "غلط: الـ Rehearsal تكرار واعي للمعلومة في محاضرة الذاكرة.",
-      "غلط: الـ Priming نوع ذاكرة لا شعوري.",
-      "صح: التعريف ده بالحرف في ص75.",
-      "غلط: الـ Selective attention عن تركيز الانتباه، مش تجميع المعلومات."
+      "صح: Categorization (ص75).",
+      "غلط: Attention تركيز الانتباه.",
+      "غلط: Rehearsal تكرار المعلومة.",
+      "غلط: Priming نوع ذاكرة لا شعوري."
     ]
   },
   {
     "id": "cog-categorization-new-02",
     "difficulty": "easy",
-    "q": "Which theory says categories are organized around the most typical or ideal member, and new items are classified by comparing them to it?",
+    "q": "Which theory organizes categories around the most typical or ideal member of a category?",
     "options": [
-      "Exemplar theory",
       "Theory-based categorization",
-      "Classical theory",
-      "Prototype theory"
+      "Prototype theory",
+      "Exemplar theory",
+      "Classical categorization"
     ],
-    "answer": 3,
-    "why_ar": "ص76: Prototype Theory بتربط الفئات بـ prototype، وهو العضو الأكثر تمثيلًا أو الأمثل، وبنقارن العنصر الجديد بيه، وكل ما يشترك في صفات أكتر معاه كل ما يبقى احتمال انتمائه أكبر.",
-    "why_en": "Prototype theory organizes categories around a most typical member.",
+    "answer": 1,
+    "why_ar": "الكتاب ص76 بيقول: \"Prototype Theory: Proposed by Eleanor Rosch, this theory argues that categories are organized around a prototype, which is the most typical or ideal member of a category\" — فالنظرية دي هي الـ prototype.",
+    "why_en": "Prototype theory organizes categories around the most typical member.",
     "page": 76,
     "x_ar": [
-      "غلط: الـ Exemplar بيفترض إننا بنخزن أمثلة متعددة مش عضو نموذجي واحد.",
-      "غلط: الـ Theory-based بيعتمد على المعرفة السببية.",
-      "غلط: الـ Classical بيعتمد على شروط ضرورية وكافية.",
-      "صح: Prototype Theory (ص76)."
+      "غلط: Theory-based معرفة سببية.",
+      "صح: Prototype Theory (ص76).",
+      "غلط: Exemplar مقارنة بأمثلة مخزنة.",
+      "غلط: Classical شروط وقواعد."
     ]
   },
   {
     "id": "cog-categorization-new-03",
     "difficulty": "easy",
-    "q": "Which theory proposes that we do not store a single prototype, but categorize new items by comparing them to a collection of all previously encountered members?",
+    "q": "Which theory categorizes new items by comparing them to a collection of all previously encountered members of that category?",
     "options": [
-      "Exemplar theory",
-      "Hierarchical categorization",
       "Prototype theory",
-      "Classical theory"
+      "Classical categorization",
+      "Social categorization",
+      "Exemplar theory"
     ],
-    "answer": 0,
-    "why_ar": "ص76: Exemplar Theory بتقول إننا مش بنخزن prototype واحد، لكن بنقارن العنصر الجديد بمجموعة كل الأعضاء اللي قابلناها قبل كده (exemplars).",
-    "why_en": "Exemplar theory compares new items with stored examples of the category.",
+    "answer": 3,
+    "why_ar": "الكتاب ص76 بيقول: \"we categorize new items by comparing them to a collection of all previously encountered members, or exemplars, of that category\" — فالنظرية دي هي الـ exemplar.",
+    "why_en": "Exemplar theory compares new items with all previously encountered members.",
     "page": 76,
     "x_ar": [
-      "صح: Exemplar Theory (ص76).",
-      "غلط: الـ Hierarchical تصنيف بمستويات، مش نظرية تمثيل.",
-      "غلط: الـ Prototype بيفترض عضو نموذجي واحد.",
-      "غلط: الـ Classical بيعتمد على قواعد وشروط."
+      "غلط: Prototype عضو نموذجي واحد.",
+      "غلط: Classical قواعد وشروط.",
+      "غلط: Social تصنيف الناس.",
+      "صح: Exemplar Theory (ص76)."
     ]
   },
   {
     "id": "cog-categorization-new-04",
     "difficulty": "easy",
-    "q": "Classical categorization defines categories by a set of necessary and ... conditions, so an object must have all the defining features to belong.",
+    "q": "Classical categorization defines categories by a set of necessary and ... conditions or rules.",
     "options": [
-      "causal",
       "sufficient",
       "optional",
-      "typical"
+      "typical",
+      "causal"
     ],
-    "answer": 1,
-    "why_ar": "ص75: Classical Categorization → categories are defined by a set of necessary and sufficient conditions or rules، ولازم العنصر يكون فيه كل الصفات المحددة.",
+    "answer": 0,
+    "why_ar": "الكتاب ص75 بيقول: \"categories are defined by a set of necessary and sufficient conditions or rules\" — فالشروط ضرورية وكافية.",
     "why_en": "Classical categorization uses necessary and sufficient conditions.",
     "page": 75,
     "x_ar": [
-      "غلط: السببية مرتبطة بالـ theory-based categorization.",
-      "صح: necessary and sufficient conditions (ص75).",
-      "غلط: الشروط في النموذج الكلاسيكي إلزامية مش اختيارية.",
-      "غلط: الـ Typical مرتبط بنظرية الـ prototype."
+      "صح: sufficient (ص75).",
+      "غلط: الشروط إلزامية مش اختيارية.",
+      "غلط: الـ typical للـ prototype.",
+      "غلط: الـ causal للـ theory-based."
     ]
   },
   {
     "id": "cog-categorization-new-05",
     "difficulty": "easy",
-    "q": "Which categorization model is described as the oldest and simplest view, where membership depends on rules?",
+    "q": "Which of the following means classification of people into groups such as gender, ethnicity, and roles?",
     "options": [
       "Classical categorization",
-      "Exemplar-based categorization",
-      "Theory-based categorization",
-      "Prototype-based categorization"
+      "Exemplar theory",
+      "Social categorization",
+      "Hierarchical categorization"
     ],
-    "answer": 0,
-    "why_ar": "ص75: Classical Categorization → This is the oldest and simplest view، وبيعتمد على قواعد وشروط.",
-    "why_en": "Classical categorization is the oldest and simplest rule-based view.",
-    "page": 75,
+    "answer": 2,
+    "why_ar": "الكتاب ص77 بيقول: \"Social categorization — classification of people into groups (e.g., gender, ethnicity, roles)\" — فالتعريف ده للتصنيف الاجتماعي.",
+    "why_en": "Social categorization classifies people into groups.",
+    "page": 77,
     "x_ar": [
-      "صح: oldest and simplest view (ص75).",
-      "غلط: الـ Exemplar بيعتمد على أمثلة مخزنة.",
-      "غلط: الـ Theory-based بيعتمد على المعرفة السببية.",
-      "غلط: الـ Prototype أحدث وبيعتمد على عضو نموذجي."
+      "غلط: Classical شروط وقواعد.",
+      "غلط: Exemplar نظرية تمثيل.",
+      "صح: Social categorization (ص77).",
+      "غلط: Hierarchical مستويات تصنيف."
     ]
   },
   {
     "id": "cog-categorization-new-06",
     "difficulty": "medium",
-    "q": "Categorization lets humans reduce complexity, make inferences and process information efficiently by assigning new stimuli to ...",
+    "q": "Classical categorization is the ... and simplest view of categories.",
     "options": [
-      "emotional states",
-      "existing mental structures",
-      "new sensory buffers",
-      "working memory slots"
+      "most complex",
+      "rarest",
+      "oldest",
+      "newest"
     ],
-    "answer": 1,
-    "why_ar": "ص75: It enables humans to reduce complexity, make inferences, and efficiently process information by assigning new stimuli to existing mental structures.",
-    "why_en": "New stimuli are assigned to existing mental structures.",
+    "answer": 2,
+    "why_ar": "الكتاب ص75 بيقول: \"This is the oldest and simplest view, suggesting that categories are defined by a set of necessary and sufficient conditions or rules\" — فالتصنيف الكلاسيكي أقدم وأبسط رأي.",
+    "why_en": "Classical categorization is the oldest and simplest view.",
     "page": 75,
     "x_ar": [
-      "غلط: الحالة العاطفية مش جزء من التعريف.",
-      "صح: existing mental structures (ص75).",
-      "غلط: الـ Sensory buffer مصطلح في محاضرة الانتباه.",
-      "غلط: مش ده اللي مكتوب."
+      "غلط: الكتاب بيقول simplest.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: oldest (ص75).",
+      "غلط: عكس الوصف."
     ]
   },
   {
     "id": "cog-categorization-new-07",
     "difficulty": "medium",
-    "q": "The book says the drawback of the classical view is that it does not account for categories with ... boundaries, like game or chair.",
+    "q": "Prototype theory was proposed by ...",
     "options": [
-      "biological",
-      "less rigid",
-      "sharper",
-      "hidden"
+      "Jean Piaget",
+      "Colin Cherry",
+      "William James",
+      "Eleanor Rosch"
     ],
-    "answer": 1,
-    "why_ar": "ص75-76: The drawback of this view is that it doesn't account for categories with less rigid boundaries, like \"game\" or \"chair.\"",
-    "why_en": "The classical view fails on categories with less rigid boundaries.",
+    "answer": 3,
+    "why_ar": "الكتاب ص76 بيقول: \"Prototype Theory: Proposed by Eleanor Rosch\" — فصاحبة النظرية هي Eleanor Rosch.",
+    "why_en": "Prototype theory was proposed by Eleanor Rosch.",
     "page": 76,
     "x_ar": [
-      "غلط: مش عن الحدود البيولوجية.",
-      "صح: less rigid boundaries (ص76).",
-      "غلط: المشكلة إن الحدود مش صارمة، عكس كده.",
-      "غلط: مش ده اللي مكتوب."
+      "غلط: Piaget نظرية النمو المعرفي.",
+      "غلط: Cherry تجارب الانتباه السمعي.",
+      "غلط: James نموذج الـ spotlight.",
+      "صح: Eleanor Rosch (ص76)."
     ]
   },
   {
     "id": "cog-categorization-new-08",
     "difficulty": "medium",
-    "q": "In prototype theory, the more features an item shares with the prototype, the more likely it is to be ...",
+    "q": "A penguin or an ostrich would be considered ... typical members of the bird category.",
     "options": [
-      "an exemplar of another category",
-      "forgotten over time",
-      "classified as atypical",
-      "a member of that category"
+      "less",
+      "more",
+      "equally",
+      "the most"
     ],
-    "answer": 3,
-    "why_ar": "ص76: The more features an item shares with the prototype, the more likely it is to be a member of that category.",
-    "why_en": "Shared features with the prototype raise the chance of membership.",
+    "answer": 0,
+    "why_ar": "الكتاب ص76 بيقول: \"A penguin or an ostrich would be considered less typical members because they deviate from the prototype, even though they are still birds\" — فهم أعضاء أقل تمثيلًا.",
+    "why_en": "Penguins and ostriches are less typical members of the bird category.",
     "page": 76,
     "x_ar": [
-      "غلط: النص بيتكلم عن الانتماء لنفس الفئة.",
-      "غلط: مش عن النسيان.",
-      "غلط: العكس هو اللي يحصل، العنصر اللي بيشبه النموذج بيبقى نموذجي.",
-      "صح: a member of that category (ص76)."
+      "صح: less typical (ص76).",
+      "غلط: العكس هو المذكور.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-categorization-new-09",
     "difficulty": "medium",
-    "q": "A penguin or an ostrich is considered a ... member of the bird category, because it deviates from the prototype even though it is still a bird.",
-    "options": [
-      "less typical",
-      "more typical",
-      "non-",
-      "superordinate"
-    ],
-    "answer": 0,
-    "why_ar": "ص76: A penguin or an ostrich would be considered less typical members because they deviate from the prototype, even though they are still birds.",
-    "why_en": "Penguins and ostriches are less typical members of the bird category.",
-    "page": 76,
-    "x_ar": [
-      "صح: less typical members (ص76).",
-      "غلط: العكس، هم أقل تمثيلًا للفئة.",
-      "غلط: الكتاب بيقول إنهم لسه طيور.",
-      "غلط: الـ Superordinate مستوى تصنيف مش درجة تمثيل."
-    ]
-  },
-  {
-    "id": "cog-categorization-new-10",
-    "difficulty": "medium",
-    "q": "Theory-based categorization groups items because they seem to belong together for a ..., even if they do not look alike.",
-    "options": [
-      "fixed rule",
-      "reason",
-      "similarity score",
-      "shared colour"
-    ],
-    "answer": 1,
-    "why_ar": "ص77: We group items together because they seem to belong together for a reason, even if they don't look alike، ومثاله العربية والمفتاح والجراج.",
-    "why_en": "Theory-based categorization groups items that belong together for a reason.",
-    "page": 77,
-    "x_ar": [
-      "غلط: الـ Fixed rule ده الـ classical.",
-      "صح: belong together for a reason (ص77).",
-      "غلط: ده أسلوب الـ prototype والـ exemplar.",
-      "غلط: الشكل مش الأساس هنا."
-    ]
-  },
-  {
-    "id": "cog-categorization-new-11",
-    "difficulty": "medium",
-    "q": "Hierarchical categorization runs through superordinate, basic and ... levels.",
+    "q": "Hierarchical categorization includes superordinate, basic, and ... levels.",
     "options": [
       "subordinate",
       "secondary",
@@ -221,438 +179,417 @@ window.QBANK["cog-categorization"] = [
       "abstract"
     ],
     "answer": 0,
-    "why_ar": "ص77: Hierarchical categorization → superordinate, basic, subordinate levels (Rosch et al., 1976).",
+    "why_ar": "الكتاب ص77 بيقول: \"Hierarchical categorization — superordinate, basic, subordinate levels (Rosch et al., 1976)\" — فالمستوى التالت هو subordinate.",
     "why_en": "Hierarchical categorization has superordinate, basic and subordinate levels.",
     "page": 77,
     "x_ar": [
       "صح: subordinate (ص77).",
-      "غلط: المستوى التالت اسمه subordinate.",
-      "غلط: الـ Social نوع تاني من التصنيف.",
-      "غلط: الـ Abstract صفة للـ theory-based مش مستوى هنا."
+      "غلط: مش المستوى المذكور.",
+      "غلط: ده نوع تصنيف تاني.",
+      "غلط: مش المستوى المذكور."
+    ]
+  },
+  {
+    "id": "cog-categorization-new-10",
+    "difficulty": "medium",
+    "q": "Categorization skills can be developed through experience, exposure, and ... training.",
+    "options": [
+      "financial",
+      "structured",
+      "physical",
+      "musical"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص80 بيقول: \"Categorization skills can be developed through experience, exposure, and structured training\" — فالتدريب منظم.",
+    "why_en": "Categorization develops through experience, exposure and structured training.",
+    "page": 80,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: structured (ص80).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
+    ]
+  },
+  {
+    "id": "cog-categorization-new-11",
+    "difficulty": "medium",
+    "q": "Frequent interaction with varied exemplars enhances flexibility and ...",
+    "options": [
+      "accuracy",
+      "speed",
+      "memory",
+      "attention"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص80 بيقول: \"Frequent interaction with varied exemplars enhances flexibility and accuracy\" — فالتعرض للأمثلة المتنوعة بيحسّن المرونة والدقة.",
+    "why_en": "Varied exemplars enhance flexibility and accuracy.",
+    "page": 80,
+    "x_ar": [
+      "صح: accuracy (ص80).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-categorization-new-12",
     "difficulty": "medium",
-    "q": "Grouping a long list of history events by time period, theme or geographical location instead of memorizing them one by one is a deliberate application of the ... method.",
+    "q": "Cognitive economy means reducing processing ... by grouping.",
     "options": [
-      "theory-based",
-      "social",
-      "hierarchical",
-      "classical"
+      "colour",
+      "load",
+      "speed",
+      "time"
     ],
-    "answer": 3,
-    "why_ar": "ص80: This is a deliberate application of the classical categorization method، لأنك بتحدد معايير واضحة (فترة، موضوع، مكان) وتقسم بيها المعلومات.",
-    "why_en": "Grouping events by clear criteria is a deliberate use of classical categorization.",
-    "page": 80,
+    "answer": 1,
+    "why_ar": "الكتاب ص82 بيقول: \"Cognitive economy — reducing processing load by grouping\" — فالفايدة تقليل عبء المعالجة.",
+    "why_en": "Cognitive economy reduces processing load by grouping.",
+    "page": 82,
     "x_ar": [
-      "غلط: الـ Theory-based بيربط بعِلاقة سببية، مش بتقسيم بمعايير.",
-      "غلط: الـ Social تصنيف الناس.",
-      "غلط: الكتاب بيسميها تطبيق للـ classical هنا.",
-      "صح: deliberate application of the classical method (ص80)."
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: processing load (ص82).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-categorization-new-13",
     "difficulty": "medium",
-    "q": "In mind mapping, you start with a central concept and branch out to create categories and ...",
+    "q": "Categories provide a shared mental ... that allows people to communicate more efficiently.",
     "options": [
-      "prototypes",
-      "theories",
-      "subcategories",
-      "sensory buffers"
+      "sound",
+      "rule",
+      "framework",
+      "image"
     ],
     "answer": 2,
-    "why_ar": "ص81: Mind Mapping → Start with a central concept and branch out to create categories and subcategories، وده بيمثل العلاقات بين الأفكار بصريًا.",
-    "why_en": "Mind mapping branches from a central concept into categories and subcategories.",
-    "page": 81,
+    "why_ar": "الكتاب ص82 بيقول: \"Categories provide a shared mental framework that allows people to communicate more efficiently\" — فالتعبير هو shared mental framework.",
+    "why_en": "Categories provide a shared mental framework for communication.",
+    "page": 82,
     "x_ar": [
-      "غلط: الـ Prototypes جزء من نظرية التصنيف مش خطوة في الـ mind mapping.",
-      "غلط: النظريات مش فرع من خطوات الـ mind mapping.",
-      "صح: categories and subcategories (ص81).",
-      "غلط: ده مصطلح من محاضرة الانتباه."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: framework (ص82).",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-categorization-new-14",
     "difficulty": "medium",
-    "q": "Categories provide a shared mental framework that lets people communicate more efficiently, even when each person has a different specific image of an object such as a chair.",
+    "q": "Similarity judgments are rating similarity between item pairs to reveal category ...",
     "options": [
-      "working memory load",
-      "prototype-free system",
-      "shared mental framework",
-      "sensory register"
+      "sounds",
+      "structures",
+      "colours",
+      "speeds"
     ],
-    "answer": 2,
-    "why_ar": "ص82: Categories provide a shared mental framework that allows people to communicate more efficiently، وبيضرب مثال كلمة chair اللي كل واحد بيتخيلها بشكل مختلف لكن الكل بيفهمها.",
-    "why_en": "Categories give people a shared mental framework for communication.",
-    "page": 82,
+    "answer": 1,
+    "why_ar": "الكتاب ص83 بيقول: \"Similarity judgments — rating similarity between item pairs to reveal category structures\" — فالهدف كشف بنية الفئات.",
+    "why_en": "Similarity judgments reveal category structures.",
+    "page": 83,
     "x_ar": [
-      "غلط: مش ده التعبير المستخدم هنا.",
-      "غلط: مفيش نظام اسمه كده في الكتاب.",
-      "صح: shared mental framework (ص82).",
-      "غلط: الـ Sensory register من محاضرة الذاكرة ومعالجة المعلومات."
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: category structures (ص83).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-categorization-new-15",
     "difficulty": "medium",
-    "q": "If you categorize a fruit as an apple, you can predict that it will be sweet, have a core and grow on a tree. This shows that categorization supports ...",
+    "q": "Neuroimaging and electrophysiology use fMRI and ... to examine neural correlates of categorization.",
     "options": [
-      "physical endurance",
-      "emotional regulation",
-      "selective filtering",
-      "prediction and inference"
+      "MRI contrast",
+      "X-ray",
+      "ultrasound",
+      "EEG"
     ],
     "answer": 3,
-    "why_ar": "ص82-83 تحت Prediction and Inference: categorization allows us to make predictions about new items، ومثال التفاحة إنها هتكون حلوة وليها قلب وبتنمو على شجرة.",
-    "why_en": "Categorizing an apple lets you predict its properties.",
+    "why_ar": "الكتاب ص83 بيقول: \"Neuroimaging and electrophysiology — fMRI and EEG to examine neural correlates of categorization\" — فالأداة التانية هي الـ EEG.",
+    "why_en": "Neuroimaging and electrophysiology use fMRI and EEG.",
     "page": 83,
     "x_ar": [
-      "غلط: مش من فوائد التصنيف المذكورة.",
-      "غلط: تنظيم المشاعر ده موضوع الـ executive attention.",
-      "غلط: الفلترة الانتقائية موضوع محاضرة الانتباه.",
-      "صح: prediction and inference (ص82-83)."
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور.",
+      "صح: EEG (ص83)."
     ]
   },
   {
     "id": "cog-categorization-new-16",
     "difficulty": "medium",
-    "q": "Categorization saves time and mental energy because we apply what we know about a category to a new instance. The book names this benefit cognitive ...",
+    "q": "Mind mapping starts with a central concept and branches out to create categories and ...",
     "options": [
-      "dissonance",
-      "economy",
-      "overload",
-      "flexibility"
+      "theories",
+      "examples",
+      "subcategories",
+      "prototypes"
     ],
-    "answer": 1,
-    "why_ar": "ص82: أول فايدة مذكورة هي Cognitive economy — reducing processing load by grouping، وبعدها الشرح إن التصنيف بيوفر الوقت والطاقة الذهنية.",
-    "why_en": "Reducing processing load by grouping is cognitive economy.",
-    "page": 82,
+    "answer": 2,
+    "why_ar": "الكتاب ص81 بيقول: \"Mind Mapping: ... Start with a central concept and branch out to create categories and subcategories\" — فالتفرعات بتعمل فئات فرعية.",
+    "why_en": "Mind mapping branches into categories and subcategories.",
+    "page": 81,
     "x_ar": [
-      "غلط: الـ Dissonance مش من نص الكتاب.",
-      "صح: Cognitive economy (ص82).",
-      "غلط: الـ Overload عبء، عكس الفايدة.",
-      "غلط: الـ Flexibility مرتبطة بالـ alternating attention."
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "صح: subcategories (ص81).",
+      "غلط: الـ prototypes جزء من نظرية التصنيف."
     ]
   },
   {
     "id": "cog-categorization-new-17",
     "difficulty": "medium",
-    "q": "Which theory does the book say is better at explaining why our categories can be so flexible and why we can recognize unusual examples?",
+    "q": "Which of the following means categories deeply influenced by causal knowledge or personal theories about the world?",
     "options": [
+      "Classical categorization",
       "Prototype theory",
       "Exemplar theory",
-      "Theory-based categorization",
-      "Classical theory"
+      "Theory-based categorization"
     ],
-    "answer": 1,
-    "why_ar": "ص76: عن الـ Exemplar Theory قال إنها better at explaining why our categories can be so flexible and why we can recognize unusual examples، لأنها بتعتمد على أمثلة متعددة مش نموذج واحد.",
-    "why_en": "Exemplar theory explains flexible categories and unusual examples better.",
-    "page": 76,
+    "answer": 3,
+    "why_ar": "الكتاب ص77 بيقول: \"Theory-Based Categorization: This approach suggests that our categories are not just based on perceptual similarity but are deeply influenced by our causal knowledge or personal 'theories' about the world\" — فالتعريف ده للـ theory-based.",
+    "why_en": "Theory-based categorization is driven by causal knowledge and personal theories.",
+    "page": 77,
     "x_ar": [
-      "غلط: الـ Prototype بيتعامل مع العناصر البعيدة عن النموذج كأعضاء أقل تمثيلًا.",
-      "صح: Exemplar Theory (ص76).",
-      "غلط: الـ Theory-based بيتكلم عن المعرفة السببية.",
-      "غلط: الـ Classical بيتعثر مع الحدود غير الصارمة."
+      "غلط: Classical شروط وقواعد.",
+      "غلط: Prototype عضو نموذجي.",
+      "غلط: Exemplar أمثلة مخزنة.",
+      "صح: Theory-Based Categorization (ص77)."
     ]
   },
   {
     "id": "cog-categorization-new-18",
     "difficulty": "medium",
-    "q": "Which type of categorization is guided by causal knowledge and personal theories about how the world works, rather than by looking alike?",
+    "q": "Which of the following means categories defined by a set of necessary and sufficient conditions or rules?",
     "options": [
-      "Theory-based categorization",
       "Social categorization",
       "Classical categorization",
-      "Prototype-based categorization"
+      "Prototype theory",
+      "Exemplar theory"
     ],
-    "answer": 0,
-    "why_ar": "ص77: Theory-Based Categorization → categories are deeply influenced by our causal knowledge or personal \"theories\" about the world، وبنصنف حاجات مع بعض لأنها بتخص لنفس السبب حتى لو مش متشابهة.",
-    "why_en": "Theory-based categorization is driven by causal knowledge and personal theories.",
-    "page": 77,
+    "answer": 1,
+    "why_ar": "الكتاب ص75 بيقول: \"This is the oldest and simplest view, suggesting that categories are defined by a set of necessary and sufficient conditions or rules\" — فالتعريف ده للتصنيف الكلاسيكي.",
+    "why_en": "Classical categorization uses necessary and sufficient conditions.",
+    "page": 75,
     "x_ar": [
-      "صح: Theory-Based Categorization (ص77).",
-      "غلط: الـ Social تصنيف الناس في مجموعات.",
-      "غلط: الـ Classical بيستخدم شروط وقواعد شكلية.",
-      "غلط: الـ Prototype بيستخدم التشابه مع عضو نموذجي."
+      "غلط: Social تصنيف الناس.",
+      "صح: Classical Categorization (ص75).",
+      "غلط: Prototype عضو نموذجي.",
+      "غلط: Exemplar أمثلة مخزنة."
     ]
   },
   {
     "id": "cog-categorization-new-19",
     "difficulty": "medium",
-    "q": "Which type of categorization classifies people into groups such as gender, ethnicity and roles?",
+    "q": "Which of the following means asking participants to classify items into groups?",
     "options": [
-      "Social categorization",
-      "Classical categorization",
-      "Theory-based categorization",
-      "Hierarchical categorization"
+      "Concept mapping",
+      "Sorting tasks",
+      "Similarity judgments",
+      "Reaction-time experiments"
     ],
-    "answer": 0,
-    "why_ar": "ص77: Social categorization → classification of people into groups (e.g., gender, ethnicity, roles).",
-    "why_en": "Social categorization classifies people into groups.",
-    "page": 77,
+    "answer": 1,
+    "why_ar": "الكتاب ص83 بيقول: \"Sorting tasks — asking participants to classify items into groups\" — فالأداة دي هي الـ sorting tasks.",
+    "why_en": "Sorting tasks ask participants to classify items into groups.",
+    "page": 83,
     "x_ar": [
-      "صح: Social categorization (ص77).",
-      "غلط: الـ Classical عن شروط العضوية.",
-      "غلط: الـ Theory-based عن المعرفة السببية.",
-      "غلط: الـ Hierarchical عن مستويات التصنيف مش عن الناس."
+      "غلط: Concept mapping رسم شبكات الفئات.",
+      "صح: Sorting tasks (ص83).",
+      "غلط: Similarity judgments تقييم التشابه.",
+      "غلط: Reaction-time experiments زمن رد الفعل."
     ]
   },
   {
     "id": "cog-categorization-new-20",
     "difficulty": "medium",
-    "q": "Which type of categorization is organized into superordinate, basic and subordinate levels?",
+    "q": "Which of the following means category verification and lexical decision tasks?",
     "options": [
-      "Classical categorization",
-      "Hierarchical categorization",
-      "Exemplar-based categorization",
-      "Social categorization"
+      "Similarity judgments",
+      "Neuroimaging",
+      "Reaction-time experiments",
+      "Sorting tasks"
     ],
-    "answer": 1,
-    "why_ar": "ص77: Hierarchical categorization → superordinate, basic, subordinate levels.",
-    "why_en": "Hierarchical categorization has three levels: superordinate, basic, subordinate.",
-    "page": 77,
+    "answer": 2,
+    "why_ar": "الكتاب ص83 بيقول: \"Reaction-time experiments — category verification and lexical decision tasks\" — فالمصطلح هو reaction-time experiments.",
+    "why_en": "Reaction-time experiments are category verification and lexical decision tasks.",
+    "page": 83,
     "x_ar": [
-      "غلط: الـ Classical قواعد وشروط.",
-      "صح: Hierarchical categorization (ص77).",
-      "غلط: الـ Exemplar بيتكلم عن أمثلة مخزنة.",
-      "غلط: الـ Social تصنيف الناس."
+      "غلط: Similarity judgments تقييم التشابه.",
+      "غلط: Neuroimaging فحص عصبي.",
+      "صح: Reaction-time experiments (ص83).",
+      "غلط: Sorting tasks تصنيف العناصر."
     ]
   },
   {
     "id": "cog-categorization-new-21",
     "difficulty": "medium",
-    "q": "Which step does the book recommend when learning a new concept, using a cat or a dog as the most typical example of a mammal?",
+    "q": "Which of the following means applying prior category knowledge to novel cases?",
     "options": [
-      "Identifying prototypes",
-      "Memorizing exceptions",
-      "Avoiding typical examples",
-      "Skipping feedback"
+      "Social understanding",
+      "Prediction and inference",
+      "Transfer of knowledge",
+      "Cognitive economy"
     ],
-    "answer": 0,
-    "why_ar": "ص80-81 تحت Identify Prototypes: لما تتعلم مفهوم جديد حدد الـ prototype، ومثال الكتاب إنك تستخدم قطة أو كلب كنموذج للثدييات، وبعدين تقارن بيهم الحاجات الأقل تمثيلًا زي الخفاش والحوت.",
-    "why_en": "The book advises identifying the prototype of a new concept.",
-    "page": 80,
+    "answer": 2,
+    "why_ar": "الكتاب ص82 بيقول: \"Transfer of knowledge — applying prior category knowledge to novel cases\" — فالمصطلح هو نقل المعرفة.",
+    "why_en": "Transfer of knowledge applies prior category knowledge to novel cases.",
+    "page": 82,
     "x_ar": [
-      "صح: Identify Prototypes (ص80).",
-      "غلط: الكتاب بيشجع التعرض لأمثلة متنوعة مش حفظ الاستثناءات.",
-      "غلط: العكس، بيدعو لتحديد المثال النموذجي.",
-      "غلط: الكتاب بيقول إن التغذية الراجعة بتسرّع التعلم."
+      "غلط: Social understanding تنظيم الانطباعات.",
+      "غلط: Prediction and inference التوقع من الفئة.",
+      "صح: Transfer of knowledge (ص82).",
+      "غلط: Cognitive economy تقليل عبء المعالجة."
     ]
   },
   {
     "id": "cog-categorization-new-22",
     "difficulty": "medium",
-    "q": "Which measuring tool asks participants to classify items into groups?",
+    "q": "Which of the following means identifying the most typical example when learning a new concept?",
     "options": [
-      "Sorting tasks",
-      "Reaction-time experiments",
-      "Neuroimaging",
-      "Similarity judgments"
+      "Identify prototypes",
+      "Create your own mental categories",
+      "Encounter diverse examples",
+      "Practice causal reasoning"
     ],
     "answer": 0,
-    "why_ar": "ص83: أول أداة قياس هي Sorting tasks — asking participants to classify items into groups.",
-    "why_en": "Sorting tasks ask participants to classify items into groups.",
-    "page": 83,
+    "why_ar": "الكتاب ص80 بيقول: \"Identify Prototypes: When learning a new concept, identify its prototype—the most typical example\" — فالمصطلح هو تحديد الـ prototype.",
+    "why_en": "Identifying prototypes means finding the most typical example.",
+    "page": 80,
     "x_ar": [
-      "صح: Sorting tasks (ص83).",
-      "غلط: تجارب زمن رد الفعل أداة تانية.",
-      "غلط: الـ Neuroimaging بيفحص المراسلات العصبية.",
-      "غلط: الـ Similarity judgments بتقيس التشابه بين أزواج من العناصر."
+      "صح: Identify Prototypes (ص80).",
+      "غلط: إنشاء فئاتك الذهنية خطوة تانية.",
+      "غلط: التعرض لأمثلة متنوعة خطوة تالتة.",
+      "غلط: الاستدلال السببي خطوة رابعة."
     ]
   },
   {
     "id": "cog-categorization-new-23",
     "difficulty": "medium",
-    "q": "Which activity involves physically or digitally sorting items into groups, which the book says strengthens the neural pathways involved in categorizing?",
+    "q": "Which of the following means physically or digitally sorting items into groups to strengthen the neural pathways involved?",
     "options": [
-      "Concept mapping",
-      "Causal reasoning",
+      "Visual sorting",
       "Mind mapping",
-      "Visual sorting"
+      "Concept mapping",
+      "Inquiry-based learning"
     ],
-    "answer": 3,
-    "why_ar": "ص81: Visual Sorting → Physically or digitally sort items into groups، والكتاب بيقول إن فعل ترتيب العناصر وتصنيفها بيقوّي المسارات العصبية المشاركة في العملية.",
-    "why_en": "Visual sorting is physically or digitally grouping items.",
+    "answer": 0,
+    "why_ar": "الكتاب ص81 بيقول: \"Visual Sorting: Physically or digitally sort items into groups ... the act of physically manipulating items to place them in a category strengthens the neural pathways involved\" — فالمصطلح هو الـ visual sorting.",
+    "why_en": "Visual sorting physically or digitally groups items.",
     "page": 81,
     "x_ar": [
-      "غلط: الـ Concept mapping استراتيجية تعليمية مذكورة في ص80 كوسيلة تعليم.",
-      "غلط: الـ Causal reasoning هو الـ theory-based practice.",
-      "غلط: الـ Mind mapping بيرسم العلاقات من مفهوم مركزي.",
-      "صح: Visual Sorting (ص81)."
+      "صح: Visual Sorting (ص81).",
+      "غلط: Mind mapping تفرع من مفهوم مركزي.",
+      "غلط: Concept mapping أداة تعليمية.",
+      "غلط: Inquiry-based learning أسلوب تعليمي."
     ]
   },
   {
     "id": "cog-categorization-new-24",
     "difficulty": "medium",
-    "q": "Which measuring tool rates the similarity between pairs of items to reveal category structures?",
+    "q": "Which of the following means engaging with different cultures and viewpoints to become more flexible in categorizing?",
     "options": [
-      "Electrophysiology",
-      "Category learning tasks",
-      "Similarity judgments",
-      "Sorting tasks"
+      "Practice causal reasoning",
+      "Seek out different perspectives",
+      "Encounter diverse examples",
+      "Create your own mental categories"
     ],
-    "answer": 2,
-    "why_ar": "ص83: Similarity judgments — rating similarity between item pairs to reveal category structures.",
-    "why_en": "Similarity judgments rate how alike pairs of items are.",
-    "page": 83,
+    "answer": 1,
+    "why_ar": "الكتاب ص81 بيقول: \"Seek Out Different Perspectives: ... engage with different cultures, read about different viewpoints, and challenge your own assumptions\" — فده اسم الخطوة في الكتاب.",
+    "why_en": "Seeking different perspectives means engaging with other cultures and viewpoints.",
+    "page": 81,
     "x_ar": [
-      "غلط: الـ Electrophysiology مع الـ neuroimaging لفحص المراسلات العصبية.",
-      "غلط: مهام تعلم الفئات بتقارن rule-based وinformation-integration.",
-      "صح: Similarity judgments (ص83).",
-      "غلط: الـ Sorting tasks بتطلب تصنيف العناصر في مجموعات."
+      "غلط: Practice causal reasoning خطوة رابعة.",
+      "صح: Seek Out Different Perspectives (ص81).",
+      "غلط: Encounter diverse examples خطوة تانية.",
+      "غلط: Create your own mental categories خطوة تانية."
     ]
   },
   {
     "id": "cog-categorization-new-25",
     "difficulty": "medium",
-    "q": "Which of the following is NOT one of the types of categorization the book lists?",
+    "q": "What of the following is not a type of categorization?",
     "options": [
-      "Exemplar-based categorization",
+      "Classical categorization",
+      "Prototype-based categorization",
       "Hierarchical categorization",
-      "Statistical categorization",
-      "Classical categorization"
+      "Statistical categorization"
     ],
-    "answer": 2,
-    "why_ar": "أنواع التصنيف في الكتاب (ص75-77): classical، وprototype-based، وexemplar-based، وtheory-based، وhierarchical، وsocial. مفيش نوع اسمه statistical categorization.",
+    "answer": 3,
+    "why_ar": "الكتاب ص75-77 بيسرد: \"Classical categorization، Prototype-based categorization، Exemplar-based categorization، Theory-based categorization، Hierarchical categorization، Social categorization\" — مفيش نوع اسمه statistical categorization.",
     "why_en": "Statistical categorization is not one of the listed types.",
     "page": 77,
     "x_ar": [
-      "غلط: Exemplar-based مذكور.",
+      "غلط: Classical مذكور.",
+      "غلط: Prototype-based مذكور.",
       "غلط: Hierarchical مذكور.",
-      "صح: مش من الأنواع المذكورة في ص75-77.",
-      "غلط: Classical مذكور."
+      "صح: مش من الأنواع المذكورة (ص75-77)."
     ]
   },
   {
     "id": "cog-categorization-new-26",
     "difficulty": "medium",
-    "q": "Which of the following does the book give as the prototype of the category bird?",
+    "q": "All of the following is a measuring tool for categorization except ...",
     "options": [
-      "A robin or a sparrow",
-      "An ostrich",
-      "A bat",
-      "A penguin"
+      "Similarity judgments",
+      "Reaction-time experiments",
+      "The Stroop Color-Word Test",
+      "Sorting tasks"
     ],
-    "answer": 0,
-    "why_ar": "ص76: The prototype for the category \"bird\" might be a robin or a sparrow، لأنها طيور نموذجية فيها الصفات المتوقعة، أما البطريق والنعامة فأعضاء أقل تمثيلًا.",
-    "why_en": "The book's bird prototype is a robin or a sparrow.",
-    "page": 76,
+    "answer": 2,
+    "why_ar": "الكتاب ص83 بيسرد: \"Sorting tasks، Similarity judgments، Reaction-time experiments، Category learning tasks، Neuroimaging and electrophysiology، Concept-mapping and clustering analysis\" — والـ Stroop أداة للانتباه الانتقائي في ص35.",
+    "why_en": "The Stroop test measures selective attention, not categorization.",
+    "page": 83,
     "x_ar": [
-      "صح: robin or sparrow (ص76).",
-      "غلط: النعامة مثال على عضو أقل تمثيلًا.",
-      "غلط: الخفاش مش طير أصلًا.",
-      "غلط: البطريق مثال على عضو أقل تمثيلًا."
+      "غلط: Similarity judgments مذكورة.",
+      "غلط: Reaction-time experiments مذكورة.",
+      "صح: ده للانتباه الانتقائي (ص35).",
+      "غلط: Sorting tasks مذكورة."
     ]
   },
   {
     "id": "cog-categorization-new-27",
     "difficulty": "medium",
-    "q": "Which of the following does the book give as its example of theory-based categorization?",
+    "q": "All of the following is a benefit of categorization except ...",
     "options": [
-      "A robin and a sparrow",
-      "A triangle with three sides",
-      "A car, a car key and a garage",
-      "A bulldog seen at the park"
+      "Cognitive economy",
+      "Transfer of knowledge",
+      "Social understanding",
+      "Increased sensory acuity"
     ],
-    "answer": 2,
-    "why_ar": "ص77: مثال الـ theory-based هو العربية ومفتاح العربية والجراج، لأنهم بيتجمعوا تحت نظرية getting to work حتى لو مفيش بينهم صفات شكلية مشتركة.",
-    "why_en": "A car, a car key and a garage are grouped by a getting-to-work theory.",
-    "page": 77,
+    "answer": 3,
+    "why_ar": "الكتاب ص82 بيسرد: \"Cognitive economy، Efficient learning and memory retrieval، Transfer of knowledge، Social understanding، Problem solving and decision making\" — وحدة الحواس مش من الفوائد المذكورة.",
+    "why_en": "Increased sensory acuity is not a listed benefit.",
+    "page": 82,
     "x_ar": [
-      "غلط: دي مثال الـ prototype في ص76.",
-      "غلط: ده مثال الـ classical في ص75.",
-      "صح: car, car key, garage (ص77).",
-      "غلط: ده مثال على exemplar للكلاب في ص76."
+      "غلط: Cognitive economy مذكورة.",
+      "غلط: Transfer of knowledge مذكور.",
+      "غلط: Social understanding مذكور.",
+      "صح: مش من الفوائد المذكورة (ص82)."
     ]
   },
   {
     "id": "cog-categorization-new-28",
     "difficulty": "medium",
-    "q": "Which of the following is NOT part of the book's advice on conscious practice and active learning?",
+    "q": "What of the following is not a way to develop categorization skills?",
     "options": [
-      "Creating your own mental categories",
-      "Identifying prototypes",
-      "Taking a similarity-judgment test",
-      "Breaking complex information into smaller categories"
+      "Classification exercises",
+      "Inquiry-based learning",
+      "Avoiding unfamiliar examples",
+      "Concept mapping"
     ],
     "answer": 2,
-    "why_ar": "تحت Conscious Practice and Active Learning في ص80-81: تفكيك المعلومات الكبيرة، وتكوين فئات ذهنية خاصة بيك، وتحديد الـ prototype. الـ similarity judgments أداة قياس للتصنيف في ص83، مش نصيحة تدريب.",
-    "why_en": "Similarity judgments are a measuring tool, not a practice recommendation.",
+    "why_ar": "الكتاب ص80 بيقول: \"concept mapping, classification exercises, and inquiry-based learning promote categorical reasoning\" — وتجنب الأمثلة غير المألوفة عكس المطلوب، لأن الكتاب بيوصي بـ frequent interaction with varied exemplars.",
+    "why_en": "Avoiding unfamiliar examples works against developing categorization.",
     "page": 80,
     "x_ar": [
-      "غلط: ده مذكور.",
-      "غلط: ده مذكور.",
-      "صح: دي أداة قياس في ص83.",
-      "غلط: ده مذكور."
+      "غلط: Classification exercises مذكورة.",
+      "غلط: Inquiry-based learning مذكور.",
+      "صح: ده عكس اللي في ص80.",
+      "غلط: Concept mapping مذكور."
     ]
   },
   {
     "id": "cog-categorization-new-29",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a way to diversify your experiences for better categorization?",
-    "options": [
-      "Encountering diverse examples within a category",
-      "Seeking out different perspectives",
-      "Engaging with different cultures",
-      "Memorizing one prototype per category"
-    ],
-    "answer": 3,
-    "why_ar": "ص81 تحت Diversify Your Experiences: التعرض لأمثلة متنوعة، والبحث عن وجهات نظر مختلفة، والتفاعل مع ثقافات مختلفة. حفظ prototype واحد عكس الهدف، لأن التنوع هو اللي بيبني فهم أوسع للفئة.",
-    "why_en": "Memorizing one prototype is the opposite of diversifying experience.",
-    "page": 81,
-    "x_ar": [
-      "غلط: ده مذكور.",
-      "غلط: ده مذكور.",
-      "غلط: ده مذكور.",
-      "صح: ده عكس المطلوب، والتنوع هو المطلوب (ص81)."
-    ]
-  },
-  {
-    "id": "cog-categorization-new-30",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a benefit of categorization?",
-    "options": [
-      "Transfer of knowledge",
-      "Social understanding",
-      "Increased sensory acuity",
-      "Cognitive economy"
-    ],
-    "answer": 2,
-    "why_ar": "فوائد التصنيف في ص82: cognitive economy، وتعلم واسترجاع أكفأ، ونقل المعرفة، وفهم اجتماعي، وحل مشكلات واتخاذ قرارات، وكفاءة معرفية، وتواصل فعال، وتوقع واستدلال، وتنظيم المعرفة. حدة الحواس مش من الفوائد المذكورة.",
-    "why_en": "Increased sensory acuity is not one of the listed benefits.",
-    "page": 82,
-    "x_ar": [
-      "غلط: نقل المعرفة مذكور.",
-      "غلط: الفهم الاجتماعي مذكور.",
-      "صح: مش من الفوائد المذكورة في ص82.",
-      "غلط: cognitive economy مذكورة."
-    ]
-  },
-  {
-    "id": "cog-categorization-new-31",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a measuring tool for categorization?",
-    "options": [
-      "Reaction-time experiments",
-      "The Stroop Color-Word Test",
-      "Sorting tasks",
-      "Similarity judgments"
-    ],
-    "answer": 1,
-    "why_ar": "أدوات القياس في ص83: sorting tasks، وsimilarity judgments، وreaction-time experiments، وcategory learning tasks، وneuroimaging وelectrophysiology، وconcept-mapping وclustering. الـ Stroop من أدوات قياس الانتباه الانتقائي في ص35.",
-    "why_en": "The Stroop test measures selective attention, not categorization.",
-    "page": 83,
-    "x_ar": [
-      "غلط: Reaction-time experiments مذكورة.",
-      "صح: ده من محاضرة الانتباه (ص35).",
-      "غلط: Sorting tasks مذكورة.",
-      "غلط: Similarity judgments مذكورة."
-    ]
-  },
-  {
-    "id": "cog-categorization-new-32",
     "difficulty": "medium",
     "q": "How many measuring tools for categorization does the book list?",
     "options": [
@@ -662,7 +599,7 @@ window.QBANK["cog-categorization"] = [
       "Seven"
     ],
     "answer": 2,
-    "why_ar": "القايمة في ص83 فيها ست أدوات: sorting tasks، similarity judgments، reaction-time experiments، category learning tasks، neuroimaging and electrophysiology، concept-mapping and clustering analysis.",
+    "why_ar": "الكتاب ص83 بيرقم ست أدوات: \"Sorting tasks، Similarity judgments، Reaction-time experiments، Category learning tasks، Neuroimaging and electrophysiology، Concept-mapping and clustering analysis\" — فهما ستة.",
     "why_en": "The book lists six measuring tools for categorization.",
     "page": 83,
     "x_ar": [
@@ -673,295 +610,358 @@ window.QBANK["cog-categorization"] = [
     ]
   },
   {
-    "id": "cog-categorization-new-33",
+    "id": "cog-categorization-new-30",
     "difficulty": "medium",
-    "q": "Which of the following would the book treat as a less typical member of the bird category?",
+    "q": "What of the following is not a level of hierarchical categorization?",
     "options": [
-      "A canary",
-      "A robin",
-      "A sparrow",
-      "A penguin"
+      "Superordinate",
+      "Basic",
+      "Subordinate",
+      "Peripheral"
     ],
     "answer": 3,
-    "why_ar": "ص76: البطريق والنعامة أقل تمثيلًا لأنهم بيبعدوا عن الـ prototype (أجنحة وريش وقدرة على الطيران)، بينما الروبن والعصفور والكناري طيور نموذجية.",
-    "why_en": "A penguin deviates from the bird prototype and is a less typical member.",
+    "why_ar": "الكتاب ص77 بيقول: \"Hierarchical categorization — superordinate, basic, subordinate levels\" — فالمستويات تلاتة ومفيش مستوى اسمه peripheral.",
+    "why_en": "Peripheral is not one of the three hierarchical levels.",
+    "page": 77,
+    "x_ar": [
+      "غلط: Superordinate مذكور.",
+      "غلط: Basic مذكور.",
+      "غلط: Subordinate مذكور.",
+      "صح: مش من المستويات المذكورة (ص77)."
+    ]
+  },
+  {
+    "id": "cog-categorization-new-31",
+    "difficulty": "medium",
+    "q": "Which of the following is the prototype of the category bird according to the book?",
+    "options": [
+      "A penguin",
+      "An ostrich",
+      "A bat",
+      "A robin or a sparrow"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص76 بيقول: \"The prototype for the category 'bird' might be a robin or a sparrow\" — أما البطريق والنعامة فأعضاء أقل تمثيلًا.",
+    "why_en": "The book's bird prototype is a robin or a sparrow.",
     "page": 76,
     "x_ar": [
-      "غلط: الكناري قريب من النموذج.",
-      "غلط: الروبن هو الـ prototype نفسه.",
-      "غلط: العصفور برضه مثال الـ prototype.",
-      "صح: أقل تمثيلًا لأنه بيبعد عن النموذج (ص76)."
+      "غلط: البطريق أقل تمثيلًا.",
+      "غلط: النعامة أقل تمثيلًا.",
+      "غلط: الخفاش مش طير.",
+      "صح: robin or sparrow (ص76)."
+    ]
+  },
+  {
+    "id": "cog-categorization-new-32",
+    "difficulty": "medium",
+    "q": "Which of the following is the book's example of theory-based categorization?",
+    "options": [
+      "A car, a car key, and a garage",
+      "A robin and a sparrow",
+      "A triangle with three sides",
+      "A bulldog seen at the park"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص77 بيقول: \"A car, a car key, and a garage can be grouped into a single category because they are all part of a 'getting to work' theory\" — فده مثال الـ theory-based.",
+    "why_en": "A car, key and garage group under a getting-to-work theory.",
+    "page": 77,
+    "x_ar": [
+      "صح: car, car key, garage (ص77).",
+      "غلط: ده مثال الـ prototype.",
+      "غلط: ده مثال الـ classical.",
+      "غلط: ده مثال الـ exemplar."
+    ]
+  },
+  {
+    "id": "cog-categorization-new-33",
+    "difficulty": "medium",
+    "q": "All of the following is part of conscious practice and active learning except ...",
+    "options": [
+      "Take a similarity-judgment test",
+      "Break down complex information",
+      "Create your own mental categories",
+      "Identify prototypes"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص80-81 بيسرد تحت Conscious Practice and Active Learning: \"Break Down Complex Information، Create Your Own Mental Categories، Identify Prototypes\" — والـ similarity judgments أداة قياس في ص83.",
+    "why_en": "Similarity judgments are a measuring tool, not a practice.",
+    "page": 80,
+    "x_ar": [
+      "صح: دي أداة قياس (ص83).",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور."
     ]
   },
   {
     "id": "cog-categorization-new-34",
     "difficulty": "medium",
-    "q": "Which of the following is NOT one of the levels of hierarchical categorization?",
+    "q": "All of the following promotes categorical reasoning in education except ...",
     "options": [
-      "Basic",
-      "Subordinate",
-      "Peripheral",
-      "Superordinate"
+      "Concept mapping",
+      "Classification exercises",
+      "Inquiry-based learning",
+      "Rote memorization"
     ],
-    "answer": 2,
-    "why_ar": "ص77: المستويات التلاتة هي superordinate وbasic وsubordinate. الـ Peripheral مش مستوى في التصنيف الهرمي.",
-    "why_en": "Peripheral is not one of the three hierarchical levels.",
-    "page": 77,
+    "answer": 3,
+    "why_ar": "الكتاب ص80 بيقول: \"In educational contexts, concept mapping, classification exercises, and inquiry-based learning promote categorical reasoning\" — والحفظ الصم مش منهم.",
+    "why_en": "Rote memorization is not listed as promoting categorical reasoning.",
+    "page": 80,
     "x_ar": [
-      "غلط: Basic مذكور.",
-      "غلط: Subordinate مذكور.",
-      "صح: مش من المستويات المذكورة في ص77.",
-      "غلط: Superordinate مذكور."
+      "غلط: Concept mapping مذكور.",
+      "غلط: Classification exercises مذكورة.",
+      "غلط: Inquiry-based learning مذكور.",
+      "صح: مش من المذكور (ص80)."
     ]
   },
   {
     "id": "cog-categorization-new-35",
     "difficulty": "medium",
-    "q": "The book says a botanist can categorize a plant by its species, genus and family, and a doctor can categorize symptoms into a disease. Which benefit of categorization does this illustrate?",
+    "q": "Which of the following does the book use to illustrate effective communication through categorization?",
     "options": [
-      "Increased processing speed",
-      "Emotional regulation",
-      "Effective communication",
-      "Organization of knowledge"
+      "The word chair",
+      "The word triangle",
+      "The word game",
+      "The word freedom"
     ],
-    "answer": 3,
-    "why_ar": "ص83 تحت Organization of Knowledge: categorization is how we organize the vast amount of information we learn، وبيضرب مثال الطبيب اللي بيصنف الأعراض لمرض والـ botanist اللي بيصنف النبات، ويقول إن ده أساس الخبرة.",
-    "why_en": "Categorizing plants and symptoms into systems organizes knowledge.",
-    "page": 83,
+    "answer": 0,
+    "why_ar": "الكتاب ص82 بيقول: \"When we use a word like 'chair,' everyone understands what we mean, even if they have a different specific image of a chair in their mind\" — فالمثال هو كلمة chair.",
+    "why_en": "The book uses the word chair to show shared mental frameworks.",
+    "page": 82,
     "x_ar": [
-      "غلط: سرعة المعالجة مش الفايدة اللي بيتكلم عنها هنا.",
-      "غلط: تنظيم المشاعر موضوع الـ executive attention.",
-      "غلط: التواصل الفعال مثاله كلمة chair في ص82.",
-      "صح: Organization of Knowledge (ص83)."
+      "صح: chair (ص82).",
+      "غلط: المثلث مثال على الـ classical في ص75.",
+      "غلط: game مذكورة كمثال على الحدود غير الصارمة.",
+      "غلط: مش المثال المذكور هنا."
     ]
   },
   {
     "id": "cog-categorization-new-36",
     "difficulty": "hard",
-    "q": "Exemplar theory is better at explaining why our categories can be flexible and why we can recognize unusual examples, because it compares new items to ...",
+    "q": "Exemplar theory proposes that we don't store a single ...",
     "options": [
-      "a single ideal member",
-      "all previously encountered members of the category",
-      "the necessary and sufficient rules",
-      "the causal theory behind the category"
+      "feature",
+      "prototype",
+      "rule",
+      "category"
     ],
     "answer": 1,
-    "why_ar": "ص76: الـ Exemplar Theory بتقارن العنصر الجديد بمجموعة كل الأعضاء اللي قابلناها قبل كده، وده اللي بيخليها أقدر على تفسير مرونة الفئات والتعرف على الأمثلة الغريبة.",
-    "why_en": "Exemplar theory compares new items with all previously encountered members.",
+    "why_ar": "الكتاب ص76 بيقول: \"Exemplar Theory: This theory is similar to prototype theory but proposes that we don't store a single prototype\" — فالنظرية دي بتنفي وجود prototype واحد.",
+    "why_en": "Exemplar theory says we do not store a single prototype.",
     "page": 76,
     "x_ar": [
-      "غلط: ده وصف الـ prototype.",
-      "صح: all previously encountered members (ص76).",
-      "غلط: ده وصف الـ classical.",
-      "غلط: ده وصف الـ theory-based."
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: a single prototype (ص76).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-categorization-new-37",
     "difficulty": "hard",
-    "q": "Theory-based categorization is described as more ... than the other approaches, and it explains how we create complex, conceptual categories.",
+    "q": "Theory-based categorization is more ... and explains how we create complex, conceptual categories.",
     "options": [
+      "visual",
       "automatic",
       "abstract",
-      "mechanical",
-      "visual"
+      "mechanical"
     ],
-    "answer": 1,
-    "why_ar": "ص77: This type of categorization is more abstract and explains how we create complex, conceptual categories، لأنه بيعتمد على معرفة سببية مش على شكل أو تشابه.",
-    "why_en": "Theory-based categorization is described as more abstract.",
+    "answer": 2,
+    "why_ar": "الكتاب ص77 بيقول: \"This type of categorization is more abstract and explains how we create complex, conceptual categories\" — فالنوع ده أكثر تجريدًا.",
+    "why_en": "Theory-based categorization is more abstract.",
     "page": 77,
     "x_ar": [
-      "غلط: الـ Automatic صفة معالجة مش تصنيف.",
+      "غلط: مش الوصف المستخدم.",
+      "غلط: مش الوصف المستخدم.",
       "صح: more abstract (ص77).",
-      "غلط: مش ده الوصف.",
-      "غلط: الـ Visual مرتبط بالـ mind mapping."
+      "غلط: مش الوصف المستخدم."
     ]
   },
   {
     "id": "cog-categorization-new-38",
     "difficulty": "hard",
-    "q": "Seeing diverse examples of a category helps you build a more robust ... understanding of it, so you recognize new instances more accurately.",
+    "q": "Once we categorize a four-legged, barking animal as a dog, we can immediately ... that it is likely a pet.",
     "options": [
-      "classical rule-based",
-      "social",
-      "hierarchical",
-      "exemplar theory-based"
+      "measure",
+      "infer",
+      "forget",
+      "encode"
     ],
-    "answer": 3,
-    "why_ar": "ص81: Seeing diverse examples helps you build a more robust exemplar theory-based understanding of the category, allowing you to recognize new instances more accurately.",
-    "why_en": "Diverse examples build an exemplar theory-based understanding.",
-    "page": 81,
+    "answer": 1,
+    "why_ar": "الكتاب ص82 بيقول: \"once we categorize a four-legged, barking animal as a dog, we don't need to learn every single detail about it from scratch; we can immediately infer that it is likely a pet\" — فبعد التصنيف بنستنتج.",
+    "why_en": "After categorizing, we can immediately infer properties.",
+    "page": 82,
     "x_ar": [
-      "غلط: النص مش بيقول rule-based.",
-      "غلط: الـ Social تصنيف الناس.",
-      "غلط: الـ Hierarchical مستويات تصنيف.",
-      "صح: exemplar theory-based (ص81)."
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: infer (ص82).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-categorization-new-39",
     "difficulty": "hard",
-    "q": "Because you can categorize a math problem as long division or algebra and apply rules you already know, categorization supports ...",
+    "q": "By grouping similar problems into categories, we can apply solutions that have worked in the ...",
     "options": [
-      "attention switching",
-      "problem-solving",
-      "sensory acuity",
-      "physical endurance"
+      "past",
+      "future",
+      "lab",
+      "clinic"
     ],
-    "answer": 1,
-    "why_ar": "ص83 تحت Problem-Solving: by grouping similar problems into categories, we can apply solutions that have worked in the past، ومثال مسألة الرياضيات اللي بتتصنف long division أو algebra.",
-    "why_en": "Grouping similar problems lets past solutions apply, which is problem-solving.",
+    "answer": 0,
+    "why_ar": "الكتاب ص83 بيقول: \"By grouping similar problems into categories, we can apply solutions that have worked in the past\" — فبنستخدم حلول نجحت قبل كده.",
+    "why_en": "Grouping problems lets us apply past solutions.",
     "page": 83,
     "x_ar": [
-      "غلط: ده موضوع محاضرة الانتباه.",
-      "صح: problem-solving (ص83).",
-      "غلط: مش من الفوائد المذكورة.",
-      "غلط: مش من الفوائد المذكورة."
+      "صح: in the past (ص83).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-categorization-new-40",
     "difficulty": "hard",
-    "q": "Seeking out different perspectives, engaging with other cultures and challenging your own assumptions helps you see that there is more than one ... way to categorize the world.",
+    "q": "For something to be categorized as a triangle, it must have three straight sides and three angles that add up to ... degrees.",
     "options": [
-      "valid",
-      "rigid",
-      "random",
-      "hierarchical"
+      "90",
+      "270",
+      "360",
+      "180"
     ],
-    "answer": 0,
-    "why_ar": "ص81: This helps you recognize that there is more than one valid way to categorize the world، لأن الخلفية والثقافة بيأثروا بقوة في طريقة التصنيف.",
-    "why_en": "Different perspectives show there is more than one valid way to categorize.",
-    "page": 81,
+    "answer": 3,
+    "why_ar": "الكتاب ص75 بيقول: \"For something to be categorized as a triangle, it must have three straight sides and three angles that add up to 180 degrees\" — فمجموع الزوايا 180.",
+    "why_en": "A triangle's angles add up to 180 degrees.",
+    "page": 75,
     "x_ar": [
-      "صح: more than one valid way (ص81).",
-      "غلط: الفكرة عكس الجمود.",
-      "غلط: مش عشوائي.",
-      "غلط: الـ Hierarchical نوع تصنيف مش وصف لطريقة التفكير هنا."
+      "غلط: مش الرقم المذكور.",
+      "غلط: مش الرقم المذكور.",
+      "غلط: مش الرقم المذكور.",
+      "صح: 180 degrees (ص75)."
     ]
   },
   {
     "id": "cog-categorization-new-41",
     "difficulty": "hard",
-    "q": "For something to count as a triangle it must have three straight sides and angles adding to 180 degrees, and failing any condition disqualifies it. Which categorization model does this illustrate?",
+    "q": "Which of the following means the most typical or ideal member of a category?",
     "options": [
-      "Classical categorization",
-      "Prototype-based categorization",
-      "Exemplar-based categorization",
-      "Theory-based categorization"
+      "Schema",
+      "Prototype",
+      "Exemplar",
+      "Rule"
     ],
-    "answer": 0,
-    "why_ar": "ده مثال الكتاب للـ Classical categorization في ص75، لأن العضوية بتتحقق بشروط ضرورية وكافية، وأي شرط ناقص بيمنع الانتماء.",
-    "why_en": "The triangle example illustrates rule-based classical categorization.",
-    "page": 75,
+    "answer": 1,
+    "why_ar": "الكتاب ص76 بيقول: \"categories are organized around a prototype, which is the most typical or ideal member of a category\" — فالمصطلح هو الـ prototype.",
+    "why_en": "A prototype is the most typical or ideal member of a category.",
+    "page": 76,
     "x_ar": [
-      "صح: مثال الـ classical في ص75.",
-      "غلط: الـ Prototype بيقارن بعضو نموذجي مش بشروط.",
-      "غلط: الـ Exemplar بيقارن بأمثلة مخزنة.",
-      "غلط: الـ Theory-based بيعتمد على معرفة سببية."
+      "غلط: المصطلح ده مش في النص.",
+      "صح: Prototype (ص76).",
+      "غلط: Exemplar أمثلة مخزنة متعددة.",
+      "غلط: Rule قاعدة في التصنيف الكلاسيكي."
     ]
   },
   {
     "id": "cog-categorization-new-42",
     "difficulty": "hard",
-    "q": "A doctor does not just group a patient's fever, cough and fatigue; they use their knowledge of diseases to explain why these symptoms belong together and reach a diagnosis. Which categorization approach is this?",
+    "q": "Which of the following means revealing category networks in learners?",
     "options": [
-      "Hierarchical categorization",
-      "Classical categorization",
-      "Prototype-based categorization",
-      "Theory-based categorization"
+      "Sorting tasks",
+      "Reaction-time experiments",
+      "Category learning tasks",
+      "Concept-mapping and clustering analysis"
     ],
     "answer": 3,
-    "why_ar": "ص81-82: ده مثال الـ theory-based categorization، لأن الطبيب بيستخدم معرفته بالأمراض (نظريته) عشان يفهم ليه الأعراض دي مرتبطة ببعضها، مش لمجرد التشابه.",
-    "why_en": "Using disease knowledge to explain why symptoms group together is theory-based categorization.",
-    "page": 82,
+    "why_ar": "الكتاب ص83 بيقول: \"Concept-mapping and clustering analysis — revealing category networks in learners\" — فالمصطلح هو ده.",
+    "why_en": "Concept-mapping and clustering analysis reveals category networks.",
+    "page": 83,
     "x_ar": [
-      "غلط: الـ Hierarchical عن المستويات مش عن السبب.",
-      "غلط: الـ Classical بيعتمد على شروط شكلية.",
-      "غلط: الـ Prototype بيقارن بحالة نموذجية.",
-      "صح: theory-based categorization (ص81-82)."
+      "غلط: Sorting tasks تصنيف العناصر.",
+      "غلط: Reaction-time experiments زمن رد الفعل.",
+      "غلط: Category learning tasks تعلم قواعد.",
+      "صح: Concept-mapping and clustering analysis (ص83)."
     ]
   },
   {
     "id": "cog-categorization-new-43",
     "difficulty": "hard",
-    "q": "When organizing digital files, grouping documents by project, client or priority instead of plain folders is the book's example of ...",
+    "q": "Which of the following means structuring impressions and guiding interactions?",
     "options": [
-      "using similarity judgments",
-      "practising social categorization",
-      "identifying prototypes",
-      "creating your own mental categories"
+      "Social understanding",
+      "Cognitive economy",
+      "Transfer of knowledge",
+      "Prediction and inference"
     ],
-    "answer": 3,
-    "why_ar": "ص80 تحت Create Your Own Mental Categories: بدل ما تعتمد على فئات جاهزة، اعمل فئاتك حسب المنطق اللي تشوفه، ومثال الكتاب تنظيم الملفات بالمشروع أو العميل أو الأولوية.",
-    "why_en": "Building a file system by project, client or priority is creating your own mental categories.",
-    "page": 80,
+    "answer": 0,
+    "why_ar": "الكتاب ص82 بيقول: \"Social understanding — structuring impressions and guiding interactions\" — فالمصطلح هو الفهم الاجتماعي.",
+    "why_en": "Social understanding structures impressions and guides interactions.",
+    "page": 82,
     "x_ar": [
-      "غلط: الـ similarity judgments أداة قياس في ص83.",
-      "غلط: الـ Social categorization تصنيف الناس.",
-      "غلط: تحديد الـ prototype مثال تاني (قطة وكلب للثدييات).",
-      "صح: creating your own mental categories (ص80)."
+      "صح: Social understanding (ص82).",
+      "غلط: Cognitive economy تقليل عبء المعالجة.",
+      "غلط: Transfer of knowledge نقل المعرفة.",
+      "غلط: Prediction and inference التوقع."
     ]
   },
   {
     "id": "cog-categorization-new-44",
     "difficulty": "hard",
-    "q": "Which measuring approach uses fMRI and EEG to examine the neural correlates of categorization?",
+    "q": "Which of the following means practicing the grouping of a large amount of new information into smaller, more manageable categories?",
     "options": [
-      "Reaction-time experiments",
-      "Category learning tasks",
-      "Neuroimaging and electrophysiology",
-      "Concept-mapping and clustering analysis"
+      "Create your own mental categories",
+      "Encounter diverse examples",
+      "Use mind mapping",
+      "Break down complex information"
     ],
-    "answer": 2,
-    "why_ar": "ص83: Neuroimaging and electrophysiology — fMRI and EEG to examine neural correlates of categorization.",
-    "why_en": "fMRI and EEG belong to neuroimaging and electrophysiology.",
-    "page": 83,
+    "answer": 3,
+    "why_ar": "الكتاب ص80 بيقول: \"Break Down Complex Information: When you encounter a large amount of new information, practice breaking it down into smaller, more manageable categories\" — فده اسم الخطوة.",
+    "why_en": "Breaking down complex information groups large material into manageable categories.",
+    "page": 80,
     "x_ar": [
-      "غلط: تجارب زمن رد الفعل بتقيس التحقق من الفئة والقرار اللفظي.",
-      "غلط: مهام تعلم الفئات بتقارن rule-based وinformation-integration.",
-      "صح: neuroimaging and electrophysiology (ص83).",
-      "غلط: دي بتحلل شبكات الفئات عند المتعلمين."
+      "غلط: Create your own mental categories خطوة تانية.",
+      "غلط: Encounter diverse examples خطوة تالتة.",
+      "غلط: Mind mapping خطوة رابعة.",
+      "صح: Break Down Complex Information (ص80)."
     ]
   },
   {
     "id": "cog-categorization-new-45",
     "difficulty": "hard",
-    "q": "You can recognize a dog breed you have never seen before because you compare it with all the dogs you have known. Which theory does this reasoning follow?",
+    "q": "Which of the following means using category membership to anticipate properties and behaviours of a new item?",
     "options": [
-      "Hierarchical categorization",
-      "Classical theory",
-      "Prototype theory",
-      "Exemplar theory"
+      "Cognitive economy",
+      "Prediction and inference",
+      "Effective communication",
+      "Organization of knowledge"
     ],
-    "answer": 3,
-    "why_ar": "ص76: الـ Exemplar Theory بتقول إننا بنقارن العنصر الجديد بكل الأعضاء اللي قابلناها قبل كده، وده اللي بيفسر قدرتنا على التعرف على أمثلة غير معتادة.",
-    "why_en": "Comparing a new dog with all dogs you have known is exemplar theory.",
-    "page": 76,
+    "answer": 1,
+    "why_ar": "الكتاب ص82 بيقول: \"Prediction and Inference: Categorization allows us to make predictions about new items ... use our knowledge of that category to infer its properties and behaviors\" — فالمصطلح هو prediction and inference.",
+    "why_en": "Prediction and inference use category membership to anticipate properties.",
+    "page": 82,
     "x_ar": [
-      "غلط: الـ Hierarchical عن المستويات.",
-      "غلط: الـ Classical محتاج شروط محددة.",
-      "غلط: الـ Prototype بيقارن بعضو نموذجي واحد.",
-      "صح: exemplar theory (ص76)."
+      "غلط: Cognitive economy تقليل العبء.",
+      "صح: Prediction and inference (ص82).",
+      "غلط: Effective communication التواصل الفعال.",
+      "غلط: Organization of knowledge تنظيم المعرفة."
     ]
   },
   {
     "id": "cog-categorization-new-46",
     "difficulty": "hard",
-    "q": "Which of the following statements about classical categorization is NOT correct according to the book?",
+    "q": "All of the following is true of classical categorization except ...",
     "options": [
-      "It defines membership by necessary and sufficient conditions",
+      "It defines categories by necessary and sufficient conditions",
       "It handles categories with less rigid boundaries well",
       "An object must have all the defining features to belong",
-      "It is the oldest and simplest view of categories"
+      "It is the oldest and simplest view"
     ],
     "answer": 1,
-    "why_ar": "ص75-76: الـ classical هو أقدم وأبسط رأي، وبيعتمد على شروط ضرورية وكافية، ولازم كل الصفات المحددة تتحقق. لكن عيبه بالظبط إنه ما بيتعاملش كويس مع الفئات اللي حدودها مش صارمة زي game وchair.",
+    "why_ar": "الكتاب ص75-76 بيقول: \"The drawback of this view is that it doesn't account for categories with less rigid boundaries, like 'game' or 'chair'\" — فالتعامل مع الحدود غير الصارمة ده عيب النموذج مش ميزة فيه.",
     "why_en": "The classical view does not handle categories with less rigid boundaries well.",
     "page": 76,
     "x_ar": [
       "غلط: دي معلومة صحيحة في ص75.",
-      "صح: دي غلط، والنص بيقول إن ده عيب النموذج (ص76).",
+      "صح: ده عيب النموذج حسب ص76.",
       "غلط: دي معلومة صحيحة في ص75.",
       "غلط: دي معلومة صحيحة في ص75."
     ]
@@ -969,85 +969,85 @@ window.QBANK["cog-categorization"] = [
   {
     "id": "cog-categorization-new-47",
     "difficulty": "hard",
-    "q": "Which of the following correctly states the difference between prototype theory and exemplar theory?",
+    "q": "What of the following is not part of diversifying your experiences?",
     "options": [
-      "Prototype theory compares new items with one typical member; exemplar theory compares them with many stored examples",
-      "Both theories reject the idea of typical members",
-      "Prototype theory was proposed by Medin and Schaffer; exemplar theory by Rosch",
-      "Prototype theory stores many examples; exemplar theory stores one ideal member"
+      "Seek out different perspectives",
+      "Engage with different cultures",
+      "Memorize one prototype per category",
+      "Encounter diverse examples"
     ],
-    "answer": 0,
-    "why_ar": "ص76: الـ Prototype Theory بتعتمد على عضو نموذجي واحد بنقارن بيه، والـ Exemplar Theory بتنفي وجود نموذج واحد وتقارن بمجموعة كل الأعضاء السابقين. والكتاب بينسب الـ prototype لـ Rosch والـ exemplar لـ Medin & Schaffer، فالنسبة المعكوسة غلط.",
-    "why_en": "Prototype theory uses one typical member; exemplar theory uses many stored examples.",
-    "page": 76,
+    "answer": 2,
+    "why_ar": "الكتاب ص81 بيقول تحت Diversify Your Experiences: \"Encounter Diverse Examples، Seek Out Different Perspectives\" — وحفظ prototype واحد عكس الهدف.",
+    "why_en": "Memorizing one prototype is the opposite of diversifying experience.",
+    "page": 81,
     "x_ar": [
-      "صح: ده الفرق في ص76.",
-      "غلط: النظرية النموذجية كلها مبنية على فكرة الأعضاء النموذجيين.",
-      "غلط: النسبة معكوسة، الـ prototype لـ Rosch والـ exemplar لـ Medin & Schaffer.",
-      "غلط: ده عكس الصحيح."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: ده عكس المطلوب (ص81).",
+      "غلط: مذكور."
     ]
   },
   {
     "id": "cog-categorization-new-48",
     "difficulty": "hard",
-    "q": "Which of the following is NOT listed as a way to develop or improve categorization skills?",
+    "q": "Which of the following is the book's example of prediction and inference through categorization?",
     "options": [
-      "Classification exercises",
-      "Inquiry-based learning",
-      "Avoiding unfamiliar examples",
-      "Concept mapping"
+      "Categorizing a robin as a bird",
+      "Categorizing a fruit as an apple and predicting it will be sweet with a core",
+      "Categorizing a car key and a garage under one category",
+      "Categorizing people by gender and ethnicity"
     ],
-    "answer": 2,
-    "why_ar": "ص80: الكتاب بيقول إن التصنيف بيتطور بالخبرة والتعرض والتدريب المنظم، وإن frequent interaction with varied exemplars enhances flexibility and accuracy، وفي السياق التعليمي concept mapping وclassification exercises وinquiry-based learning. تجنب الأمثلة غير المألوفة بيمنع التطور ده.",
-    "why_en": "Avoiding unfamiliar examples works against developing categorization.",
-    "page": 80,
+    "answer": 1,
+    "why_ar": "الكتاب ص82-83 بيقول: \"if you categorize a fruit as an apple, you can predict that it will be sweet, have a core, and grow on a tree\" — فده مثال الـ prediction and inference.",
+    "why_en": "Categorizing a fruit as an apple to predict its properties is prediction and inference.",
+    "page": 83,
     "x_ar": [
-      "غلط: Classification exercises مذكورة.",
-      "غلط: Inquiry-based learning مذكور.",
-      "صح: ده عكس اللي الكتاب بيوصي بيه (ص80).",
-      "غلط: Concept mapping مذكور."
+      "غلط: ده مثال الـ prototype في ص76.",
+      "صح: مثال التفاحة في ص82-83.",
+      "غلط: ده مثال الـ theory-based في ص77.",
+      "غلط: ده مثال الـ social categorization."
     ]
   },
   {
     "id": "cog-categorization-new-49",
     "difficulty": "hard",
-    "q": "Which of the following correctly pairs a type of categorization with its basis?",
+    "q": "All of the following is a visual tool for categorization except ...",
     "options": [
-      "Social categorization: superordinate and subordinate levels",
-      "Classical categorization: the most typical or average member",
-      "Prototype-based categorization: necessary and sufficient features",
-      "Theory-based categorization: causal knowledge and personal theories"
+      "Rote repetition",
+      "Mind mapping",
+      "Visual sorting",
+      "Concept mapping"
     ],
-    "answer": 3,
-    "why_ar": "ص75-77: الـ classical أساسه الشروط الضرورية والكافية، والـ prototype العضو النموذجي، والـ theory-based المعرفة السببية والنظريات الشخصية، والـ social تصنيف الناس في مجموعات. اللي بيبدّل الأساس بين الأنواع غلط.",
-    "why_en": "Theory-based categorization rests on causal knowledge and personal theories.",
-    "page": 77,
+    "answer": 0,
+    "why_ar": "الكتاب ص81 بيقول: \"Use Mind Mapping and Visual Tools ... Mind Mapping ... Visual Sorting\" — والحفظ الصم مش أداة بصرية.",
+    "why_en": "Rote repetition is not a visual tool.",
+    "page": 81,
     "x_ar": [
-      "غلط: المستويات دي في الـ hierarchical مش الـ social.",
-      "غلط: العضو النموذجي أساس الـ prototype.",
-      "غلط: الشروط الضرورية والكافية أساس الـ classical.",
-      "صح: causal knowledge and personal theories (ص77)."
+      "صح: مش من الأدوات المذكورة (ص81).",
+      "غلط: Mind mapping مذكور.",
+      "غلط: Visual sorting مذكور.",
+      "غلط: Concept mapping أداة تعليمية مذكورة."
     ]
   },
   {
     "id": "cog-categorization-new-50",
     "difficulty": "hard",
-    "q": "Which of the following gives the four ways to improve categorization in the book's order?",
+    "q": "According to the book, what accelerates learning of categories?",
     "options": [
-      "Diversify your experiences, conscious practice and active learning, practice causal reasoning, use mind mapping and visual tools",
-      "Conscious practice and active learning, diversify your experiences, use mind mapping and visual tools, practice causal reasoning",
-      "Conscious practice and active learning, use mind mapping and visual tools, diversify your experiences, practice causal reasoning",
-      "Practice causal reasoning, conscious practice and active learning, diversify your experiences, use mind mapping and visual tools"
+      "Memorizing single examples",
+      "Ignoring category boundaries",
+      "Providing feedback, highlighting relevant features, and teaching strategies",
+      "Avoiding varied exemplars"
     ],
-    "answer": 1,
-    "why_ar": "الترتيب في ص80-82: 1 Conscious Practice and Active Learning، 2 Diversify Your Experiences، 3 Use Mind Mapping and Visual Tools، 4 Practice Causal Reasoning.",
-    "why_en": "The order runs conscious practice, diversify experiences, mind mapping, causal reasoning.",
+    "answer": 2,
+    "why_ar": "الكتاب ص80 بيقول: \"Providing feedback, highlighting relevant features, and teaching strategies for distinguishing categories accelerate learning\" — فالتغذية الراجعة وإبراز الصفات المهمة واستراتيجيات التمييز هي اللي بتسرّع التعلم.",
+    "why_en": "Feedback, highlighting relevant features and teaching strategies accelerate category learning.",
     "page": 80,
     "x_ar": [
-      "غلط: البداية غلط، Conscious practice هو الأول.",
-      "صح: نفس ترتيب ص80-82.",
-      "غلط: الـ mind mapping تالت مش تاني.",
-      "غلط: الـ causal reasoning رابع مش أول."
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "صح: نص ص80.",
+      "غلط: الكتاب بيوصي بتعرض أمثلة متنوعة."
     ]
   }
 ];
