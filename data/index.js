@@ -337,7 +337,7 @@ window.QBANK_INDEX = {
           "name_ar": "مقدمة التغذية",
           "name_en": "Introduction",
           "pages": "1-2",
-          "count": 4
+          "count": 50
         },
         {
           "id": "nut-energy",
