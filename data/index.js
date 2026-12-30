@@ -372,7 +372,7 @@ window.QBANK_INDEX = {
           "name_ar": "سوء التغذية",
           "name_en": "Malnutrition",
           "pages": "46-54",
-          "count": 22
+          "count": 50
         },
         {
           "id": "nut-obesity",
