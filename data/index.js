@@ -294,7 +294,7 @@ window.QBANK_INDEX = {
           "name_ar": "مهارات الاستدلال",
           "name_en": "Reasoning skills",
           "pages": "91-100",
-          "count": 25
+          "count": 50
         },
         {
           "id": "cog-problem-solving",
