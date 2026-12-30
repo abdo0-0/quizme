@@ -443,14 +443,14 @@ window.QBANK_INDEX = {
           "name_ar": "الوعي بالذات",
           "name_en": "Self-awareness",
           "pages": "75-77",
-          "count": 16
+          "count": 50
         },
         {
           "id": "com-loss-grief",
           "name_ar": "الفقد والحزن",
           "name_en": "Loss & grief",
           "pages": "81-84",
-          "count": 19
+          "count": 50
         },
         {
           "id": "com-counseling",
