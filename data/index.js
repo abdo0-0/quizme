@@ -287,7 +287,7 @@ window.QBANK_INDEX = {
           "name_ar": "المرونة",
           "name_en": "Flexibility",
           "pages": "84-90",
-          "count": 8
+          "count": 50
         },
         {
           "id": "cog-reasoning",
