@@ -457,7 +457,7 @@ window.QBANK_INDEX = {
           "name_ar": "الإرشاد",
           "name_en": "Counseling",
           "pages": "88-92",
-          "count": 19
+          "count": 50
         },
         {
           "id": "com-stress",
