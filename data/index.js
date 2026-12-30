@@ -429,7 +429,7 @@ window.QBANK_INDEX = {
           "name_ar": "التطبيب عن بعد",
           "name_en": "Tele-health",
           "pages": "22-25",
-          "count": 20
+          "count": 50
         },
         {
           "id": "com-health-team",
