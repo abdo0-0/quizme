@@ -351,7 +351,7 @@ window.QBANK_INDEX = {
           "name_ar": "المغذيات الكبرى",
           "name_en": "Macronutrients",
           "pages": "6-17",
-          "count": 32
+          "count": 50
         },
         {
           "id": "nut-micronutrients",
