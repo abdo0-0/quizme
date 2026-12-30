@@ -85,27 +85,6 @@ window.QBANK["cog-categorization"] = [
     ]
   },
   {
-    "id": "cog-categorization-new-05",
-    "difficulty": "easy",
-    "q": "Which of the following means classification of people into groups such as gender, ethnicity, and roles?",
-    "options": [
-      "Classical categorization",
-      "Exemplar theory",
-      "Social categorization",
-      "Hierarchical categorization"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص77 بيقول: \"Social categorization — classification of people into groups (e.g., gender, ethnicity, roles)\" — فالتعريف ده للتصنيف الاجتماعي.",
-    "why_en": "Social categorization classifies people into groups.",
-    "page": 77,
-    "x_ar": [
-      "غلط: Classical شروط وقواعد.",
-      "غلط: Exemplar نظرية تمثيل.",
-      "صح: Social categorization (ص77).",
-      "غلط: Hierarchical مستويات تصنيف."
-    ]
-  },
-  {
     "id": "cog-categorization-new-06",
     "difficulty": "medium",
     "q": "Classical categorization is the ... and simplest view of categories.",
@@ -166,27 +145,6 @@ window.QBANK["cog-categorization"] = [
       "غلط: العكس هو المذكور.",
       "غلط: مش الكلمة المستخدمة.",
       "غلط: مش الكلمة المستخدمة."
-    ]
-  },
-  {
-    "id": "cog-categorization-new-09",
-    "difficulty": "medium",
-    "q": "Hierarchical categorization includes superordinate, basic, and ... levels.",
-    "options": [
-      "subordinate",
-      "secondary",
-      "social",
-      "abstract"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص77 بيقول: \"Hierarchical categorization — superordinate, basic, subordinate levels (Rosch et al., 1976)\" — فالمستوى التالت هو subordinate.",
-    "why_en": "Hierarchical categorization has superordinate, basic and subordinate levels.",
-    "page": 77,
-    "x_ar": [
-      "صح: subordinate (ص77).",
-      "غلط: مش المستوى المذكور.",
-      "غلط: ده نوع تصنيف تاني.",
-      "غلط: مش المستوى المذكور."
     ]
   },
   {
@@ -337,27 +295,6 @@ window.QBANK["cog-categorization"] = [
     ]
   },
   {
-    "id": "cog-categorization-new-17",
-    "difficulty": "medium",
-    "q": "Which of the following means categories deeply influenced by causal knowledge or personal theories about the world?",
-    "options": [
-      "Classical categorization",
-      "Prototype theory",
-      "Exemplar theory",
-      "Theory-based categorization"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص77 بيقول: \"Theory-Based Categorization: This approach suggests that our categories are not just based on perceptual similarity but are deeply influenced by our causal knowledge or personal 'theories' about the world\" — فالتعريف ده للـ theory-based.",
-    "why_en": "Theory-based categorization is driven by causal knowledge and personal theories.",
-    "page": 77,
-    "x_ar": [
-      "غلط: Classical شروط وقواعد.",
-      "غلط: Prototype عضو نموذجي.",
-      "غلط: Exemplar أمثلة مخزنة.",
-      "صح: Theory-Based Categorization (ص77)."
-    ]
-  },
-  {
     "id": "cog-categorization-new-18",
     "difficulty": "medium",
     "q": "Which of the following means categories defined by a set of necessary and sufficient conditions or rules?",
@@ -505,27 +442,6 @@ window.QBANK["cog-categorization"] = [
     ]
   },
   {
-    "id": "cog-categorization-new-25",
-    "difficulty": "medium",
-    "q": "What of the following is not a type of categorization?",
-    "options": [
-      "Classical categorization",
-      "Prototype-based categorization",
-      "Hierarchical categorization",
-      "Statistical categorization"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص75-77 بيسرد: \"Classical categorization، Prototype-based categorization، Exemplar-based categorization، Theory-based categorization، Hierarchical categorization، Social categorization\" — مفيش نوع اسمه statistical categorization.",
-    "why_en": "Statistical categorization is not one of the listed types.",
-    "page": 77,
-    "x_ar": [
-      "غلط: Classical مذكور.",
-      "غلط: Prototype-based مذكور.",
-      "غلط: Hierarchical مذكور.",
-      "صح: مش من الأنواع المذكورة (ص75-77)."
-    ]
-  },
-  {
     "id": "cog-categorization-new-26",
     "difficulty": "medium",
     "q": "All of the following is a measuring tool for categorization except ...",
@@ -610,27 +526,6 @@ window.QBANK["cog-categorization"] = [
     ]
   },
   {
-    "id": "cog-categorization-new-30",
-    "difficulty": "medium",
-    "q": "What of the following is not a level of hierarchical categorization?",
-    "options": [
-      "Superordinate",
-      "Basic",
-      "Subordinate",
-      "Peripheral"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص77 بيقول: \"Hierarchical categorization — superordinate, basic, subordinate levels\" — فالمستويات تلاتة ومفيش مستوى اسمه peripheral.",
-    "why_en": "Peripheral is not one of the three hierarchical levels.",
-    "page": 77,
-    "x_ar": [
-      "غلط: Superordinate مذكور.",
-      "غلط: Basic مذكور.",
-      "غلط: Subordinate مذكور.",
-      "صح: مش من المستويات المذكورة (ص77)."
-    ]
-  },
-  {
     "id": "cog-categorization-new-31",
     "difficulty": "medium",
     "q": "Which of the following is the prototype of the category bird according to the book?",
@@ -649,27 +544,6 @@ window.QBANK["cog-categorization"] = [
       "غلط: النعامة أقل تمثيلًا.",
       "غلط: الخفاش مش طير.",
       "صح: robin or sparrow (ص76)."
-    ]
-  },
-  {
-    "id": "cog-categorization-new-32",
-    "difficulty": "medium",
-    "q": "Which of the following is the book's example of theory-based categorization?",
-    "options": [
-      "A car, a car key, and a garage",
-      "A robin and a sparrow",
-      "A triangle with three sides",
-      "A bulldog seen at the park"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص77 بيقول: \"A car, a car key, and a garage can be grouped into a single category because they are all part of a 'getting to work' theory\" — فده مثال الـ theory-based.",
-    "why_en": "A car, key and garage group under a getting-to-work theory.",
-    "page": 77,
-    "x_ar": [
-      "صح: car, car key, garage (ص77).",
-      "غلط: ده مثال الـ prototype.",
-      "غلط: ده مثال الـ classical.",
-      "غلط: ده مثال الـ exemplar."
     ]
   },
   {
@@ -754,27 +628,6 @@ window.QBANK["cog-categorization"] = [
       "صح: a single prototype (ص76).",
       "غلط: مش الكلمة المستخدمة.",
       "غلط: مش الكلمة المستخدمة."
-    ]
-  },
-  {
-    "id": "cog-categorization-new-37",
-    "difficulty": "hard",
-    "q": "Theory-based categorization is more ... and explains how we create complex, conceptual categories.",
-    "options": [
-      "visual",
-      "automatic",
-      "abstract",
-      "mechanical"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص77 بيقول: \"This type of categorization is more abstract and explains how we create complex, conceptual categories\" — فالنوع ده أكثر تجريدًا.",
-    "why_en": "Theory-based categorization is more abstract.",
-    "page": 77,
-    "x_ar": [
-      "غلط: مش الوصف المستخدم.",
-      "غلط: مش الوصف المستخدم.",
-      "صح: more abstract (ص77).",
-      "غلط: مش الوصف المستخدم."
     ]
   },
   {
@@ -1048,6 +901,153 @@ window.QBANK["cog-categorization"] = [
       "غلط: مش ده اللي مكتوب.",
       "صح: نص ص80.",
       "غلط: الكتاب بيوصي بتعرض أمثلة متنوعة."
+    ]
+  },
+  {
+    "id": "cog-categorization-fix-01",
+    "difficulty": "easy",
+    "q": "Categorization is the cognitive process of",
+    "options": [
+      "Grouping objects, events, or ideas into classes based on shared properties",
+      "Storing and recalling information over time",
+      "Maintaining focus on one stimulus for a long period",
+      "Adapting to changing circumstances and demands"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص75 بيقول إن التصنيف هو العملية المعرفية اللي بنجمع بيها الأشياء أو الأحداث أو الأفكار في فئات حسب خصائص أو تشابهات مشتركة.",
+    "why_en": "The book (p75) defines categorization as the cognitive process of grouping objects, events, or ideas into classes or categories based on shared properties or similarities.",
+    "page": 75,
+    "x_ar": [
+      "صح: تجميع في فئات حسب خصائص مشتركة (ص75).",
+      "غلط: ده تعريف الذاكرة (ص12).",
+      "غلط: ده الانتباه المستمر (ص37).",
+      "غلط: ده تعريف المرونة (ص85)."
+    ]
+  },
+  {
+    "id": "cog-categorization-fix-02",
+    "difficulty": "medium",
+    "q": "Classical categorization is based on",
+    "options": [
+      "necessary and sufficient features",
+      "the most typical member of a category",
+      "stored examples of previous members",
+      "the underlying theory of the category"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص75 بيقول إن التصنيف الكلاسيكي قائم على خصائص ضرورية وكافية، وهو نموذج أرسطو.",
+    "why_en": "The book (p75) says classical categorization is based on necessary and sufficient features, the Aristotelian model.",
+    "page": 75,
+    "x_ar": [
+      "صح: خصائص ضرورية وكافية (ص75).",
+      "غلط: ده Prototype.",
+      "غلط: ده Exemplar.",
+      "غلط: ده Theory-based."
+    ]
+  },
+  {
+    "id": "cog-categorization-fix-03",
+    "difficulty": "medium",
+    "q": "Prototype theory was proposed by",
+    "options": [
+      "Eleanor Rosch",
+      "Medin & Schaffer",
+      "Murphy",
+      "Aristotle"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص76 بينسب نظرية الPrototype لEleanor Rosch سنة 1975.",
+    "why_en": "The book (p76) attributes prototype theory to Eleanor Rosch (1975).",
+    "page": 76,
+    "x_ar": [
+      "صح: Eleanor Rosch (ص76).",
+      "غلط: دول أصحاب Exemplar.",
+      "غلط: ده اتذكر في التعريف بس (ص75).",
+      "غلط: ده التصنيف الكلاسيكي."
+    ]
+  },
+  {
+    "id": "cog-categorization-fix-04",
+    "difficulty": "medium",
+    "q": "Exemplar-based categorization means",
+    "options": [
+      "Categorizing new items by comparing them to all previously encountered members",
+      "Categorizing items around the most typical member",
+      "Categorizing items by necessary and sufficient conditions",
+      "Categorizing items by the theory behind them"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص76 بيقول إن نظرية الExemplar بتصنف العنصر الجديد بمقارنته بمجموعة كل الأعضاء اللي قابلتها قبل كده.",
+    "why_en": "The book (p76) says exemplar theory categorizes new items by comparing them to a collection of all previously encountered members, or exemplars.",
+    "page": 76,
+    "x_ar": [
+      "صح: مقارنة بكل الأعضاء السابقة (ص76).",
+      "غلط: ده Prototype.",
+      "غلط: ده Classical.",
+      "غلط: ده Theory-based (ص81)."
+    ]
+  },
+  {
+    "id": "cog-categorization-fix-05",
+    "difficulty": "medium",
+    "q": "All of the following is a benefit of categorization except",
+    "options": [
+      "Cognitive economy",
+      "Transfer of knowledge",
+      "Effective communication",
+      "Increased processing load"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص82 عدّد فوائد التصنيف: الاقتصاد المعرفي، التعلم الفعال، نقل المعرفة، الفهم الاجتماعي، والتواصل الفعال، والتصنيف بيقلل الحمل مش بيزوده.",
+    "why_en": "The book (p82) lists cognitive economy, efficient learning, transfer of knowledge, social understanding, and effective communication as benefits; categorization reduces processing load instead of increasing it.",
+    "page": 82,
+    "x_ar": [
+      "غلط: فايدة مذكورة (ص82).",
+      "غلط: فايدة مذكورة.",
+      "غلط: فايدة مذكورة.",
+      "صح: التصنيف بيقلل الحمل مش بيزوده."
+    ]
+  },
+  {
+    "id": "cog-categorization-fix-06",
+    "difficulty": "medium",
+    "q": "How to improve categorization?",
+    "options": [
+      "Identify the prototype when learning a new concept",
+      "Avoid diverse examples within a category",
+      "Rely only on pre-existing categories",
+      "Group items by their features only"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص80 بيقول لما تتعلم مفهوم جديد حدد الPrototype بتاعه، يعني المثال الأكثر شيوعًا.",
+    "why_en": "The book (p80) says when learning a new concept, identify its prototype, the most typical example.",
+    "page": 80,
+    "x_ar": [
+      "صح: حدد الPrototype للمفهوم الجديد (ص80).",
+      "غلط: الكتاب بيشجع تنويع الأمثلة (ص81).",
+      "غلط: الكتاب بيقول اعمل فئات خاصة بيك (ص80).",
+      "غلط: الكتاب بيشجع الTheory-based (ص81)."
+    ]
+  },
+  {
+    "id": "cog-categorization-fix-07",
+    "difficulty": "hard",
+    "q": "The drawback of the classical categorization view is that",
+    "options": [
+      "it doesn't account for categories with less rigid boundaries",
+      "it stores a single prototype for every category",
+      "it compares new items to stored examples",
+      "it depends on the theory behind the category"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص76 بيقول عيب النظرة الكلاسيكية إنها مش بتفسر الفئات اللي حدودها مش صارمة زي game أو chair.",
+    "why_en": "The book (p76) says the drawback of the classical view is that it doesn't account for categories with less rigid boundaries, like \"game\" or \"chair.\"",
+    "page": 76,
+    "x_ar": [
+      "صح: مش بتفسر الفئات المرنة الحدود (ص76).",
+      "غلط: ده كلام الPrototype.",
+      "غلط: ده كلام الExemplar.",
+      "غلط: ده Theory-based."
     ]
   }
 ];

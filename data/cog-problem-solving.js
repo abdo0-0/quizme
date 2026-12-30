@@ -337,27 +337,6 @@ window.QBANK["cog-problem-solving"] = [
     ]
   },
   {
-    "id": "cog-problemsolving-new-17",
-    "difficulty": "medium",
-    "q": "Among the advantages of problem-solving skills, the book says they build confidence and ...",
-    "options": [
-      "competitiveness",
-      "authority",
-      "silence",
-      "independence"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص107 بيقول: \"Advantages: ... Builds confidence and independence\" — فالفايدة بناء الثقة والاستقلالية.",
-    "why_en": "Problem-solving builds confidence and independence.",
-    "page": 107,
-    "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: independence (ص107)."
-    ]
-  },
-  {
     "id": "cog-problemsolving-new-18",
     "difficulty": "medium",
     "q": "Which of the following means the capacity to work with others and clearly articulate problems and solutions?",
@@ -421,27 +400,6 @@ window.QBANK["cog-problem-solving"] = [
     ]
   },
   {
-    "id": "cog-problemsolving-new-21",
-    "difficulty": "medium",
-    "q": "Which of the following assesses planning and problem-solving?",
-    "options": [
-      "The PISA Collaborative Problem-Solving Test",
-      "The Tower of Hanoi",
-      "Raven's Progressive Matrices",
-      "The Problem-Solving Inventory"
-    ],
-    "answer": 1,
-    "why_ar": "الكتاب ص107 بيقول: \"Tower of Hanoi – assesses planning and problem-solving\" — فالأداة دي بتقيس التخطيط وحل المشكلات.",
-    "why_en": "The Tower of Hanoi assesses planning and problem-solving.",
-    "page": 107,
-    "x_ar": [
-      "غلط: PISA تقيس العمل الجماعي.",
-      "صح: Tower of Hanoi (ص107).",
-      "غلط: Raven's تقيس الاستدلال والمجرد.",
-      "غلط: PSI تقرير ذاتي."
-    ]
-  },
-  {
     "id": "cog-problemsolving-new-22",
     "difficulty": "medium",
     "q": "Which of the following evaluates reasoning and abstract problem-solving?",
@@ -502,27 +460,6 @@ window.QBANK["cog-problem-solving"] = [
       "صح: PISA (ص108).",
       "غلط: Tower of Hanoi للتخطيط.",
       "غلط: WCST للمرونة."
-    ]
-  },
-  {
-    "id": "cog-problemsolving-new-25",
-    "difficulty": "medium",
-    "q": "Which of the following measures flexibility and problem-solving?",
-    "options": [
-      "Raven's Progressive Matrices",
-      "The Problem-Solving Inventory",
-      "The Wisconsin Card Sorting Test",
-      "The Tower of Hanoi"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص107 بيقول: \"Wisconsin Card Sorting Test (WCST) – measures flexibility and problem-solving\" — فالأداة دي للمرونة وحل المشكلات.",
-    "why_en": "The WCST measures flexibility and problem-solving.",
-    "page": 107,
-    "x_ar": [
-      "غلط: Raven's للاستدلال.",
-      "غلط: PSI تقرير ذاتي.",
-      "صح: WCST (ص107).",
-      "غلط: Tower of Hanoi للتخطيط."
     ]
   },
   {
@@ -607,69 +544,6 @@ window.QBANK["cog-problem-solving"] = [
       "غلط: مذكور.",
       "صح: عكس المطلوب (ص106).",
       "غلط: مذكور."
-    ]
-  },
-  {
-    "id": "cog-problemsolving-new-30",
-    "difficulty": "medium",
-    "q": "All of the following is an advantage of problem-solving skills except ...",
-    "options": [
-      "Enhances decision-making skills",
-      "Builds confidence and independence",
-      "Guarantees faster completion of every task",
-      "Improves critical and creative thinking"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص107 بيسرد: \"Improves critical and creative thinking. Enhances decision-making skills. Builds confidence and independence. Reduces stress\" — وضمان سرعة إنجاز كل مهمة مش من المزايا.",
-    "why_en": "Guaranteed faster completion is not a listed advantage.",
-    "page": 107,
-    "x_ar": [
-      "غلط: مذكورة.",
-      "غلط: مذكورة.",
-      "صح: مش من المزايا المذكورة (ص107).",
-      "غلط: مذكورة."
-    ]
-  },
-  {
-    "id": "cog-problemsolving-new-31",
-    "difficulty": "medium",
-    "q": "What of the following is not a disadvantage of problem-solving?",
-    "options": [
-      "It removes the need for teamwork",
-      "It can be time-consuming",
-      "Cognitive biases may affect quality",
-      "Stress or fatigue can hinder it"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص107 بيسرد العيوب: \"Can be time-consuming. Some methods may be inefficient. Cognitive biases (e.g., confirmation bias, groupthink) may affect quality. Stress or fatigue can hinder effective problem-solving\" — وإلغاء الحاجة للعمل الجماعي مش منها.",
-    "why_en": "Removing the need for teamwork is not a listed disadvantage.",
-    "page": 107,
-    "x_ar": [
-      "صح: مش من العيوب المذكورة (ص107).",
-      "غلط: مذكور.",
-      "غلط: مذكور.",
-      "غلط: مذكور."
-    ]
-  },
-  {
-    "id": "cog-problemsolving-new-32",
-    "difficulty": "medium",
-    "q": "How many measuring tools for problem-solving does the book list?",
-    "options": [
-      "Six",
-      "Three",
-      "Four",
-      "Five"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص107-108 بيسرد خمس أدوات: \"Tower of Hanoi، Wisconsin Card Sorting Test، Raven's Progressive Matrices، Problem-Solving Inventory، PISA Collaborative Problem-Solving Test\" — فهما خمسة.",
-    "why_en": "The book lists five measuring tools.",
-    "page": 107,
-    "x_ar": [
-      "غلط: مفيش ستة.",
-      "غلط: العدد أكبر.",
-      "غلط: العدد أكبر.",
-      "صح: خمس أدوات (ص107-108)."
     ]
   },
   {
@@ -862,27 +736,6 @@ window.QBANK["cog-problem-solving"] = [
     ]
   },
   {
-    "id": "cog-problemsolving-new-42",
-    "difficulty": "hard",
-    "q": "Analyzing past problems helps you learn from your mistakes and build better ... for the future.",
-    "options": [
-      "teams",
-      "budgets",
-      "strategies",
-      "habits"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص107 بيقول: \"Analyze Past Problems: ... This helps you learn from your mistakes and build better strategies for the future\" — فالنتيجة استراتيجيات أفضل.",
-    "why_en": "Analysing past problems builds better strategies.",
-    "page": 107,
-    "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: better strategies (ص107).",
-      "غلط: مش الكلمة المستخدمة."
-    ]
-  },
-  {
     "id": "cog-problemsolving-new-43",
     "difficulty": "hard",
     "q": "Problem-solving skills are considered a core part of higher-order thinking, ... to intelligence, creativity, and executive functions.",
@@ -1009,27 +862,6 @@ window.QBANK["cog-problem-solving"] = [
     ]
   },
   {
-    "id": "cog-problemsolving-new-49",
-    "difficulty": "hard",
-    "q": "The book lists disadvantages of problem-solving. Which of the following is one of them?",
-    "options": [
-      "It removes the need for teamwork",
-      "It guarantees faster completion of every task",
-      "It reduces creative thinking",
-      "It can be time-consuming"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص107 بيقول: \"Can be time-consuming\" تحت Disadvantages — والباقي مش من العيوب، والكتاب بيقول إنه بيحسّن التفكير الإبداعي.",
-    "why_en": "Being time-consuming is a listed disadvantage.",
-    "page": 107,
-    "x_ar": [
-      "غلط: مش من العيوب.",
-      "غلط: مفيش ضمان للسرعة.",
-      "غلط: الكتاب بيقول بيحسّن الإبداع (ص107).",
-      "صح: Can be time-consuming (ص107)."
-    ]
-  },
-  {
     "id": "cog-problemsolving-new-50",
     "difficulty": "hard",
     "q": "What of the following is not listed among the benefits of problem-solving in the workplace lists?",
@@ -1048,6 +880,174 @@ window.QBANK["cog-problem-solving"] = [
       "غلط: مذكور.",
       "غلط: مذكور.",
       "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-problem-solving-fix-01",
+    "difficulty": "medium",
+    "q": "Deductive reasoning goes",
+    "options": [
+      "from general to specific",
+      "from specific to general",
+      "from incomplete information to the best explanation",
+      "from similar cases to a conclusion"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص92 بيقول إن التفكير الاستنباطي بيمشي من العام للخاص، ولو المقدمات صح فالنتيجة لازم تكون صح.",
+    "why_en": "The book (p92) says deductive reasoning goes from general to specific, and if the premises are true the conclusion must also be true.",
+    "page": 92,
+    "x_ar": [
+      "صح: من العام للخاص (ص92).",
+      "غلط: ده Inductive.",
+      "غلط: ده Abductive.",
+      "غلط: ده Analogical."
+    ]
+  },
+  {
+    "id": "cog-problem-solving-fix-02",
+    "difficulty": "medium",
+    "q": "Abductive reasoning means",
+    "options": [
+      "The best possible explanation for incomplete information",
+      "Reasoning from general to specific",
+      "Drawing comparisons between similar cases",
+      "Applying ethical principles to decisions"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص92 بيقول إن الAbductive reasoning هو أفضل تفسير ممكن لمعلومات ناقصة، وبيستخدم كتير في الطب والتشخيص.",
+    "why_en": "The book (p92) defines abductive reasoning as the best possible explanation for incomplete information, often used in medicine and diagnostics.",
+    "page": 92,
+    "x_ar": [
+      "صح: أفضل تفسير لمعلومات ناقصة (ص92).",
+      "غلط: ده Deductive.",
+      "غلط: ده Analogical (ص93).",
+      "غلط: ده Moral reasoning (ص93)."
+    ]
+  },
+  {
+    "id": "cog-problem-solving-fix-03",
+    "difficulty": "medium",
+    "q": "What is the correct configuration of the problem-solving process?",
+    "options": [
+      "Identify the problem → Analyze the problem → Generate solutions → Evaluate and select → Implement → Review and learn",
+      "Analyze the problem → Identify the problem → Evaluate and select → Generate solutions → Implement → Review and learn",
+      "Identify the problem → Generate solutions → Analyze the problem → Implement → Evaluate and select → Review and learn",
+      "Identify the problem → Analyze the problem → Implement → Generate solutions → Evaluate and select → Review and learn"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص103 بيرتب حل المشكلة: تحديد المشكلة، تحليلها، توليد حلول، تقييم واختيار حل، تنفيذ، ثم مراجعة وتعلم.",
+    "why_en": "The book (p103) orders the problem-solving process as identify and define the problem, analyze the problem, generate potential solutions, evaluate and select a solution, implement the solution, and review and learn.",
+    "page": 103,
+    "x_ar": [
+      "صح: الترتيب زي ما الكتاب كتبه (ص103).",
+      "غلط: التحليل مش الأول.",
+      "غلط: التوليد بعد التحليل.",
+      "غلط: التنفيذ بعد الاختيار."
+    ]
+  },
+  {
+    "id": "cog-problem-solving-fix-04",
+    "difficulty": "medium",
+    "q": "Analytical thinking is",
+    "options": [
+      "A logical, step-by-step approach for closed problems with a single correct answer",
+      "A divergent process for open problems with no single obvious solution",
+      "The ability to evaluate information objectively and identify biases",
+      "The skill to choose the best option from a set of alternatives"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص102 بيقول إن التفكير التحليلي نهج منطقي خطوة بخطوة، وبيستخدم للمشاكل المغلقة اللي ليها إجابة واحدة صح.",
+    "why_en": "The book (p102) describes analytical thinking as a logical, step-by-step approach, often used for \"closed\" problems with a single correct answer.",
+    "page": 102,
+    "x_ar": [
+      "صح: منطقي خطوة بخطوة للمشاكل المغلقة (ص102).",
+      "غلط: ده Creative thinking (ص103).",
+      "غلط: ده Critical thinking (ص103).",
+      "غلط: ده Decision-making (ص103)."
+    ]
+  },
+  {
+    "id": "cog-problem-solving-fix-05",
+    "difficulty": "medium",
+    "q": "Critical thinking in problem-solving means",
+    "options": [
+      "The ability to evaluate information objectively and identify biases",
+      "A logical step-by-step approach to a closed problem",
+      "The ability to gather and analyze information about an issue",
+      "The capacity to work with others and articulate solutions"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص103 بيقول إن التفكير النقدي هو القدرة على تقييم المعلومات بموضوعية وتحديد التحيزات.",
+    "why_en": "The book (p103) defines critical thinking as the ability to evaluate information objectively and identify biases.",
+    "page": 103,
+    "x_ar": [
+      "صح: تقييم موضوعي وتحديد تحيزات (ص103).",
+      "غلط: ده Analytical thinking (ص102).",
+      "غلط: ده Research (ص103).",
+      "غلط: ده Communication & Collaboration (ص103)."
+    ]
+  },
+  {
+    "id": "cog-problem-solving-fix-06",
+    "difficulty": "medium",
+    "q": "All of the following is an element of thought except",
+    "options": [
+      "All reasoning has a purpose",
+      "All reasoning is based on assumptions",
+      "All reasoning is done from some point of view",
+      "All reasoning is free of implications"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص113 بيقول إن كل تفكير بيوصل لحاجة وليه تداعيات ونتائج، فقول إن التفكير خالي من التداعيات غلط.",
+    "why_en": "The book (p113) says all reasoning leads somewhere or has implications and consequences, so reasoning without implications is not one of the elements of thought.",
+    "page": 113,
+    "x_ar": [
+      "غلط: عنصر مذكور (ص111).",
+      "غلط: عنصر مذكور (ص112).",
+      "غلط: عنصر مذكور (ص112).",
+      "صح: كل تفكير ليه تداعيات (ص113)."
+    ]
+  },
+  {
+    "id": "cog-problem-solving-fix-07",
+    "difficulty": "hard",
+    "q": "Anchoring in clinical reasoning is",
+    "options": [
+      "The tendency to lock onto salient features too early and fail to adjust the initial impression",
+      "The tendency to look for confirming evidence rather than disconfirming evidence",
+      "Accepting a diagnosis before it has been fully verified",
+      "Believing we know more than we do"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص98 بيقول إن الAnchoring هو الميل للتمسك بعلامات بارزة بدري جدًا وعدم تعديل الانطباع الأول في ضوء المعلومات اللي بعدها.",
+    "why_en": "The book (p98) defines anchoring as the tendency to lock onto salient features in the patient's presentation too early and fail to adjust this initial impression in the light of later information.",
+    "page": 98,
+    "x_ar": [
+      "صح: تمسك بدري وعدم تعديل الانطباع (ص98).",
+      "غلط: ده Confirmation bias (ص99).",
+      "غلط: ده Premature closure (ص99).",
+      "غلط: ده Overconfidence bias (ص99)."
+    ]
+  },
+  {
+    "id": "cog-problem-solving-fix-08",
+    "difficulty": "hard",
+    "q": "Premature closure is",
+    "options": [
+      "Accepting a diagnosis before it has been fully verified",
+      "Locking onto salient features too early",
+      "Thinking shaped by prior assumptions and preconceptions",
+      "Judging and blaming patients for their illnesses"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص99 بيقول إن Premature closure هو قبول التشخيص قبل ما يتم التحقق منه بالكامل.",
+    "why_en": "The book (p99) defines premature closure as the tendency to accept a diagnosis before it has been fully verified.",
+    "page": 99,
+    "x_ar": [
+      "صح: قبول التشخيص قبل التحقق (ص99).",
+      "غلط: ده Anchoring (ص98).",
+      "غلط: ده Ascertainment bias (ص99).",
+      "غلط: ده Fundamental attribution error (ص99)."
     ]
   }
 ];

@@ -316,27 +316,6 @@ window.QBANK["cog-abstract-thinking"] = [
     ]
   },
   {
-    "id": "cog-abstractthinking-new-16",
-    "difficulty": "medium",
-    "q": "In Piaget's preoperational stage, children develop the ability to think ...",
-    "options": [
-      "abstractly",
-      "logically about abstractions",
-      "symbolically",
-      "through formal hypotheses"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص127 بيقول: \"Preoperational stage: At this point, children develop the ability to think symbolically\" — فالتفكير الرمزي هو ميزة المرحلة دي.",
-    "why_en": "The preoperational stage brings symbolic thinking.",
-    "page": 127,
-    "x_ar": [
-      "غلط: التفكير المجرد في المرحلة الرابعة.",
-      "غلط: مش وصف المرحلة دي.",
-      "صح: think symbolically (ص127).",
-      "غلط: الفرضيات في المرحلة الرابعة."
-    ]
-  },
-  {
     "id": "cog-abstractthinking-new-17",
     "difficulty": "medium",
     "q": "According to the comparison table, abstract thinking focuses on intangible concepts, symbols, patterns, and ... ideas.",
@@ -397,111 +376,6 @@ window.QBANK["cog-abstract-thinking"] = [
       "غلط: Symbolization استخدام الرموز.",
       "غلط: Decontextualization إخراج من السياق.",
       "غلط: Hypothesizing تكوين الفرضيات."
-    ]
-  },
-  {
-    "id": "cog-abstractthinking-new-20",
-    "difficulty": "medium",
-    "q": "Which of the following is often called linear thinking?",
-    "options": [
-      "Divergent thinking",
-      "Creative thinking",
-      "Convergent thinking",
-      "Critical thinking"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص127 بيقول: \"Convergent thinking: Often called linear thinking, this is when a person follows a logical set of steps to select the best solution\" — فالمصطلح هو التفكير التقاربي.",
-    "why_en": "Convergent thinking is often called linear thinking.",
-    "page": 127,
-    "x_ar": [
-      "غلط: Divergent اسمه lateral.",
-      "غلط: Creative توليد أفكار.",
-      "صح: Convergent thinking (ص127).",
-      "غلط: Critical اختبار الحلول."
-    ]
-  },
-  {
-    "id": "cog-abstractthinking-new-21",
-    "difficulty": "medium",
-    "q": "Which of the following is often called lateral thinking?",
-    "options": [
-      "Convergent thinking",
-      "Critical thinking",
-      "Creative thinking",
-      "Divergent thinking"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص127 بيقول: \"Divergent thinking: Often called lateral thinking, this style involves using new thoughts or ideas that are outside of the norm\" — فالمصطلح هو التفكير التباعدي.",
-    "why_en": "Divergent thinking is often called lateral thinking.",
-    "page": 127,
-    "x_ar": [
-      "غلط: Convergent اسمه linear.",
-      "غلط: Critical اختبار الحلول.",
-      "غلط: Creative تعريفه مختلف.",
-      "صح: Divergent thinking (ص127)."
-    ]
-  },
-  {
-    "id": "cog-abstractthinking-new-22",
-    "difficulty": "medium",
-    "q": "Which of the following involves coming up with new ideas or using existing ideas or objects to create something new?",
-    "options": [
-      "Critical thinking",
-      "Convergent thinking",
-      "Creative thinking",
-      "Divergent thinking"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص126 بيقول: \"Creative thinking: This involves coming up with new ideas or using existing ideas or objects to come up with a solution or create something new\" — فالمصطلح هو التفكير الإبداعي.",
-    "why_en": "Creative thinking generates new ideas or new uses.",
-    "page": 126,
-    "x_ar": [
-      "غلط: Critical اختبار الحلول.",
-      "غلط: Convergent اختيار من أفكار موجودة.",
-      "صح: Creative thinking (ص126).",
-      "غلط: Divergent اسمه lateral."
-    ]
-  },
-  {
-    "id": "cog-abstractthinking-new-23",
-    "difficulty": "medium",
-    "q": "Which of the following means testing solutions and analyzing any potential drawbacks?",
-    "options": [
-      "Creative thinking",
-      "Divergent thinking",
-      "Convergent thinking",
-      "Critical thinking"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص127 بيقول: \"Critical thinking: This is a type of thinking in which a person tests solutions and analyzes any potential drawbacks\" — فالمصطلح هو التفكير النقدي.",
-    "why_en": "Critical thinking tests solutions and analyses drawbacks.",
-    "page": 127,
-    "x_ar": [
-      "غلط: Creative توليد أفكار.",
-      "غلط: Divergent برّه الصندوق.",
-      "غلط: Convergent اختيار حل.",
-      "صح: Critical thinking (ص127)."
-    ]
-  },
-  {
-    "id": "cog-abstractthinking-new-24",
-    "difficulty": "medium",
-    "q": "In which of Piaget's stages do abstract thinking skills emerge?",
-    "options": [
-      "Formal operational stage",
-      "Sensorimotor stage",
-      "Preoperational stage",
-      "Concrete operational stage"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص127 بيقول: \"Formal operational stage: ... abstract thinking skills also emerge\" — فالمرحلة الرابعة هي اللي بيظهر فيها التفكير المجرد.",
-    "why_en": "Abstract thinking emerges in the formal operational stage.",
-    "page": 127,
-    "x_ar": [
-      "صح: Formal operational stage (ص127).",
-      "غلط: Sensorimotor المعرفة من الحواس.",
-      "غلط: Preoperational التفكير الرمزي.",
-      "غلط: Concrete operational منطق ملموس."
     ]
   },
   {
@@ -652,48 +526,6 @@ window.QBANK["cog-abstract-thinking"] = [
     ]
   },
   {
-    "id": "cog-abstractthinking-new-32",
-    "difficulty": "medium",
-    "q": "What is the correct configuration of Piaget's stages of intellectual development?",
-    "options": [
-      "Preoperational, sensorimotor, concrete operational, formal operational",
-      "Sensorimotor, preoperational, concrete operational, formal operational",
-      "Sensorimotor, concrete operational, preoperational, formal operational",
-      "Sensorimotor, preoperational, formal operational, concrete operational"
-    ],
-    "answer": 1,
-    "why_ar": "الكتاب ص127 بيسرد: \"Sensorimotor stage، Preoperational stage، Concrete operational stage، Formal operational stage\" — فده الترتيب الصح.",
-    "why_en": "The stages run sensorimotor, preoperational, concrete operational, formal operational.",
-    "page": 127,
-    "x_ar": [
-      "غلط: Sensorimotor الأول.",
-      "صح: نفس ترتيب ص127.",
-      "غلط: Preoperational التانية.",
-      "غلط: Concrete operational قبل formal."
-    ]
-  },
-  {
-    "id": "cog-abstractthinking-new-33",
-    "difficulty": "medium",
-    "q": "How many other types of thinking does the book list alongside abstract and concrete thinking?",
-    "options": [
-      "Three",
-      "Five",
-      "Six",
-      "Four"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص126-127 بيقول: \"Other Types of Thinking ... Creative thinking، Convergent thinking، Critical thinking، Divergent thinking\" — فهما أربعة.",
-    "why_en": "The book lists four other types of thinking.",
-    "page": 126,
-    "x_ar": [
-      "غلط: العدد أكبر.",
-      "غلط: مفيش خمسة.",
-      "غلط: مفيش ستة.",
-      "صح: أربعة (ص126-127)."
-    ]
-  },
-  {
     "id": "cog-abstractthinking-new-34",
     "difficulty": "medium",
     "q": "How many advantages of abstract thinking does the book list?",
@@ -799,27 +631,6 @@ window.QBANK["cog-abstract-thinking"] = [
     ]
   },
   {
-    "id": "cog-abstractthinking-new-39",
-    "difficulty": "hard",
-    "q": "In Piaget's sensorimotor stage, children's knowledge is derived primarily from their ...",
-    "options": [
-      "symbols",
-      "senses",
-      "theories",
-      "peers"
-    ],
-    "answer": 1,
-    "why_ar": "الكتاب ص127 بيقول: \"Sensorimotor stage: During this early period, children's knowledge is derived primarily from their senses\" — فالمعرفة من الحواس.",
-    "why_en": "In the sensorimotor stage knowledge comes from the senses.",
-    "page": 127,
-    "x_ar": [
-      "غلط: الرموز في preoperational.",
-      "صح: from their senses (ص127).",
-      "غلط: النظريات أبعد من المرحلة.",
-      "غلط: مش الكلمة المستخدمة."
-    ]
-  },
-  {
     "id": "cog-abstractthinking-new-40",
     "difficulty": "hard",
     "q": "Hypothesizing and reasoning uses generalized concepts and symbols to make logical deductions, even in situations you have never ...",
@@ -880,27 +691,6 @@ window.QBANK["cog-abstract-thinking"] = [
       "غلط: سوء التواصل اختلاف تعريف المفهوم.",
       "غلط: ده عن التعليمات التفصيلية والحفظ.",
       "صح: disconnect from reality (ص125)."
-    ]
-  },
-  {
-    "id": "cog-abstractthinking-new-43",
-    "difficulty": "hard",
-    "q": "People not being on the same page about what fairness means illustrates ...",
-    "options": [
-      "disconnect from reality",
-      "analysis paralysis",
-      "miscommunication",
-      "difficulty with concrete tasks"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص126 بيقول: \"If people are not on the same page regarding the definition of an abstract concept (e.g., what 'fairness' means), it can lead to misunderstandings and conflict\" تحت Miscommunication — فالمثال ده لسوء التواصل.",
-    "why_en": "Differing definitions of an abstract concept cause miscommunication.",
-    "page": 126,
-    "x_ar": [
-      "غلط: ده حل نظري بيفشل عمليًا.",
-      "غلط: ده زيادة تحليل.",
-      "صح: Miscommunication (ص126).",
-      "غلط: ده عن التعليمات التفصيلية."
     ]
   },
   {
@@ -967,48 +757,6 @@ window.QBANK["cog-abstract-thinking"] = [
     ]
   },
   {
-    "id": "cog-abstractthinking-new-47",
-    "difficulty": "hard",
-    "q": "What of the following is not one of Piaget's four stages of intellectual development?",
-    "options": [
-      "Operational conditioning stage",
-      "Sensorimotor stage",
-      "Preoperational stage",
-      "Concrete operational stage"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص127 بيسرد: \"Sensorimotor stage، Preoperational stage، Concrete operational stage، Formal operational stage\" — مفيش مرحلة باسم operational conditioning.",
-    "why_en": "Operational conditioning is not one of the stages.",
-    "page": 127,
-    "x_ar": [
-      "صح: مش من المراحل (ص127).",
-      "غلط: مذكورة.",
-      "غلط: مذكورة.",
-      "غلط: مذكورة."
-    ]
-  },
-  {
-    "id": "cog-abstractthinking-new-48",
-    "difficulty": "hard",
-    "q": "Which of the following correctly pairs a type of thinking with its alternative name?",
-    "options": [
-      "Convergent thinking: lateral thinking",
-      "Divergent thinking: linear thinking",
-      "Critical thinking: lateral thinking",
-      "Convergent thinking: linear thinking"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص127 بيقول: \"Convergent thinking: Often called linear thinking\" و\"Divergent thinking: Often called lateral thinking\" — فالأسماء مربوطة كده في النص.",
-    "why_en": "Convergent thinking is also called linear thinking.",
-    "page": 127,
-    "x_ar": [
-      "غلط: Convergent اسمه linear.",
-      "غلط: Divergent اسمه lateral.",
-      "غلط: Critical مالوش الاسم ده.",
-      "صح: Convergent = linear (ص127)."
-    ]
-  },
-  {
     "id": "cog-abstractthinking-new-49",
     "difficulty": "hard",
     "q": "According to the table, around what age does abstract thinking begin to develop?",
@@ -1048,6 +796,258 @@ window.QBANK["cog-abstract-thinking"] = [
       "غلط: ده من التحديات.",
       "صح: Better Communication (ص125).",
       "غلط: ده من التحديات."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-01",
+    "difficulty": "medium",
+    "q": "Which of the following means abstract thinking?",
+    "options": [
+      "The ability to understand and use concepts that are not concrete, physical objects",
+      "The ability to maintain focus on a task over a long period",
+      "The cognitive process of grouping objects into categories",
+      "The ability to adapt to changing circumstances"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص122 بيقول إن التفكير المجرد هو القدرة على فهم واستخدام مفاهيم مش مادية ومش حاجات محسوسة.",
+    "why_en": "The book (p122) defines abstract thinking as the ability to understand and use concepts that are not concrete, physical objects.",
+    "page": 122,
+    "x_ar": [
+      "صح: مفاهيم غير مادية (ص122).",
+      "غلط: ده Sustained attention (ص37).",
+      "غلط: ده Categorization (ص75).",
+      "غلط: ده Flexibility (ص85)."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-02",
+    "difficulty": "medium",
+    "q": "All of the following is a step of the abstract thinking process except",
+    "options": [
+      "Decontextualization",
+      "Generalization",
+      "Symbolization",
+      "Memorization"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص122 بيسرد خطوات التفكير المجرد: Decontextualization وGeneralization وSymbolization وHypothesizing and Reasoning، والحفظ مش منهم.",
+    "why_en": "The book (p122) lists decontextualization, generalization, symbolization, and hypothesizing and reasoning as the process of abstract thinking.",
+    "page": 122,
+    "x_ar": [
+      "غلط: خطوة مذكورة (ص122).",
+      "غلط: خطوة مذكورة.",
+      "غلط: خطوة مذكورة.",
+      "صح: الحفظ مش من الخطوات."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-03",
+    "difficulty": "medium",
+    "q": "Decontextualization means",
+    "options": [
+      "Taking a concept or idea out of its specific, real-world context",
+      "Identifying common properties among different objects",
+      "Using symbols, words, or numbers to represent complex ideas",
+      "Forming hypotheses and making logical deductions"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص122 بيقول إن الDecontextualization هي إخراج المفهوم أو الفكرة من سياقها الواقعي المحدد.",
+    "why_en": "The book (p122) defines decontextualization as taking a concept or idea out of its specific, real-world context.",
+    "page": 122,
+    "x_ar": [
+      "صح: إخراج المفهوم من سياقه الواقعي (ص122).",
+      "غلط: ده Generalization.",
+      "غلط: ده Symbolization.",
+      "غلط: ده Hypothesizing and Reasoning."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-04",
+    "difficulty": "medium",
+    "q": "Symbolization means",
+    "options": [
+      "Using symbols, words, or numbers to represent complex ideas",
+      "Taking a concept out of its real-world context",
+      "Identifying common patterns among experiences",
+      "Grouping similar items into categories"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص122 بيقول إن الSymbolization هي استخدام رموز أو كلمات أو أرقام لتمثيل أفكار معقدة.",
+    "why_en": "The book (p122) defines symbolization as using symbols, words, or numbers to represent complex ideas.",
+    "page": 122,
+    "x_ar": [
+      "صح: رموز وكلمات وأرقام لأفكار معقدة (ص122).",
+      "غلط: ده Decontextualization.",
+      "غلط: ده Generalization.",
+      "غلط: ده Conceptual thinking (ص123)."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-05",
+    "difficulty": "medium",
+    "q": "Conceptual thinking is",
+    "options": [
+      "The ability to form and manipulate concepts",
+      "Starting with a general principle and applying it to a specific case",
+      "Observing specific instances to form a generalization",
+      "Seeing relationships between things that seem unrelated"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص123 بيقول إن التفكير المفاهيمي هو القدرة على تكوين المفاهيم والتلاعب فيها.",
+    "why_en": "The book (p123) defines conceptual thinking as the ability to form and manipulate concepts.",
+    "page": 123,
+    "x_ar": [
+      "صح: تكوين المفاهيم والتلاعب فيها (ص123).",
+      "غلط: ده Deductive.",
+      "غلط: ده Inductive.",
+      "غلط: ده Analogical."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-06",
+    "difficulty": "medium",
+    "q": "Analogical thinking is",
+    "options": [
+      "The ability to see relationships between things that seem unrelated",
+      "The ability to form and manipulate concepts",
+      "Starting from a general principle and applying it to a case",
+      "Observing specific instances to form a theory"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص123 بيقول إن التفكير التماثلي هو القدرة على رؤية علاقات بين حاجات شكلها مش مرتبطة.",
+    "why_en": "The book (p123) defines analogical thinking as the ability to see relationships between things that seem unrelated.",
+    "page": 123,
+    "x_ar": [
+      "صح: رؤية علاقات بين حاجات غير مرتبطة (ص123).",
+      "غلط: ده Conceptual.",
+      "غلط: ده Deductive.",
+      "غلط: ده Inductive."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-07",
+    "difficulty": "medium",
+    "q": "How to improve abstract thinking?",
+    "options": [
+      "Learn a new language",
+      "Read only concrete instruction manuals",
+      "Avoid puzzles and brain games",
+      "Rely on physical objects and examples"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص123 بيقول إن تعلم لغة جديدة بيجبرك تفهم تراكيب نحوية وأنظمة رمزية جديدة، وده بيقوي التفكير المجرد.",
+    "why_en": "The book (p123) says learning a new language forces you to grasp new grammatical structures and symbolic systems, which strengthens your abstract reasoning.",
+    "page": 123,
+    "x_ar": [
+      "صح: تعلم لغة جديدة بيقوي التفكير المجرد (ص123).",
+      "غلط: الكتاب بيشجع القراءة المتنوعة.",
+      "غلط: الكتاب بيشجع الألغاز والألعاب.",
+      "غلط: ده عكس اللي الكتاب بيقوله."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-08",
+    "difficulty": "medium",
+    "q": "All of the following is an advantage of abstract thinking except",
+    "options": [
+      "Enhanced problem-solving",
+      "Increased creativity and innovation",
+      "Improved planning and strategic thinking",
+      "Disconnect from reality"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص125 عدّد المزايا: حل مشكلات أحسن، إبداع أكتر، تخطيط أفضل، تواصل أفضل، أما الانفصال عن الواقع فهو تحدي مش ميزة.",
+    "why_en": "The book (p125) lists enhanced problem-solving, increased creativity, improved planning, and better communication as advantages; disconnect from reality is a challenge, not an advantage.",
+    "page": 125,
+    "x_ar": [
+      "غلط: ميزة مذكورة (ص125).",
+      "غلط: ميزة مذكورة.",
+      "غلط: ميزة مذكورة.",
+      "صح: ده تحدي مش ميزة (ص125)."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-09",
+    "difficulty": "hard",
+    "q": "Abstract thinkers use and understand",
+    "options": [
+      "metaphors, analogies, and other figurative language",
+      "words literally, and may struggle with idioms or sarcasm",
+      "concrete physical objects and immediate facts",
+      "sensory experiences from early childhood"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص130 بيقول إن التفكير المجرد بيستخدم ويفهم الاستعارات والتشبيهات واللغة المجازية، أما التفكير المادي فبياخد الكلام حرفيًا.",
+    "why_en": "The book (p130) says abstract thinking uses and understands metaphors, analogies, and other figurative language, while concrete thinking takes words literally.",
+    "page": 130,
+    "x_ar": [
+      "صح: استعارات وتشبيهات ولغة مجازية (ص130).",
+      "غلط: ده Concrete thinking.",
+      "غلط: ده Concrete thinking.",
+      "غلط: ده Concrete thinking."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-10",
+    "difficulty": "hard",
+    "q": "According to Piaget, abstract thinking begins to develop around age",
+    "options": [
+      "12",
+      "6",
+      "3",
+      "18"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص130 بيقول إن التفكير المجرد بيبدأ يتطور حوالي سن 12 حسب نظرية بياجيه.",
+    "why_en": "The book (p130) says abstract thinking begins to develop around age 12, according to psychologist Jean Piaget's theory.",
+    "page": 130,
+    "x_ar": [
+      "صح: حوالي 12 سنة (ص130).",
+      "غلط: الرقم غلط.",
+      "غلط: ده سن الطفولة المبكرة.",
+      "غلط: الرقم غلط."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-11",
+    "difficulty": "hard",
+    "q": "Concrete thinking in problem-solving focuses on",
+    "options": [
+      "the \"how\", the specific immediate steps to complete a task",
+      "the \"why\" a problem exists",
+      "multiple hypothetical solutions",
+      "the underlying structure of the problem"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص130 بيقول إن التفكير المادي بيركز على الHow، يعني الخطوات المحددة الفورية لتنفيذ المهمة.",
+    "why_en": "The book (p130) says concrete thinking focuses on the \"how\", the specific, immediate steps to complete a task.",
+    "page": 130,
+    "x_ar": [
+      "صح: الHow والخطوات الفورية (ص130).",
+      "غلط: ده Abstract thinking.",
+      "غلط: ده Abstract thinking.",
+      "غلط: ده Abstract thinking."
+    ]
+  },
+  {
+    "id": "cog-abstract-thinking-fix-12",
+    "difficulty": "hard",
+    "q": "Abstract thinking focuses on",
+    "options": [
+      "intangible concepts, symbols, patterns, and big-picture ideas",
+      "tangible, physical objects and specific literal experiences",
+      "the immediate facts of a situation",
+      "sensory experiences only"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص130 بيقول إن التفكير المجرد بيركز على مفاهيم غير ملموسة ورموز وأنماط وأفكار عامة.",
+    "why_en": "The book (p130) says abstract thinking focuses on intangible concepts, symbols, patterns, and big-picture ideas.",
+    "page": 130,
+    "x_ar": [
+      "صح: مفاهيم ورموز وأنماط وأفكار عامة (ص130).",
+      "غلط: ده Concrete thinking.",
+      "غلط: ده Concrete thinking.",
+      "غلط: ده Concrete thinking."
     ]
   }
 ];

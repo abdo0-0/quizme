@@ -547,27 +547,6 @@ window.QBANK["cog-attention"] = [
     ]
   },
   {
-    "id": "cog-attention-new-27",
-    "difficulty": "medium",
-    "q": "All of the following is a measuring tool for selective attention except ...",
-    "options": [
-      "Psychomotor Vigilance Task",
-      "Stroop Color-Word Test",
-      "d2 Test of Attention",
-      "Flanker Task"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص35 بيسرد: \"Stroop Color-Word Test، d2 Test of Attention، Flanker Task، Test of Everyday Attention (TEA)\" — والـ PVT من أدوات الانتباه المستمر في ص44.",
-    "why_en": "The Psychomotor Vigilance Task measures sustained attention.",
-    "page": 35,
-    "x_ar": [
-      "صح: ده للانتباه المستمر (ص44).",
-      "غلط: Stroop مذكور.",
-      "غلط: d2 مذكور.",
-      "غلط: Flanker مذكور."
-    ]
-  },
-  {
     "id": "cog-attention-new-28",
     "difficulty": "medium",
     "q": "What of the following is not a form of sustained attention?",
@@ -1030,24 +1009,45 @@ window.QBANK["cog-attention"] = [
     ]
   },
   {
-    "id": "cog-attention-new-50",
-    "difficulty": "hard",
-    "q": "All of the following is an advantage of divided attention except ...",
+    "id": "cog-attention-fix-01",
+    "difficulty": "medium",
+    "q": "Which of the following means selective attention?",
     "options": [
-      "Improved response time",
-      "Decreased accuracy",
-      "Increased efficiency",
-      "Adaptability"
+      "The ability to concentrate on one stimulus while ignoring other irrelevant ones",
+      "The capacity to maintain concentration on a task over a long period",
+      "The ability to attend to multiple tasks at the same time",
+      "The ability to shift focus between two or more separate tasks"
     ],
-    "answer": 1,
-    "why_ar": "الكتاب ص49-50 بيسرد المزايا: \"Increased efficiency، Adaptability، Improved response time\" — أما انخفاض الدقة فمذكور تحت Disadvantages في ص50.",
-    "why_en": "Decreased accuracy is listed as a disadvantage, not an advantage.",
-    "page": 50,
+    "answer": 0,
+    "why_ar": "الكتاب ص30 بيقول إن الانتباه الانتقائي هو القدرة على التركيز على مثير واحد مع تجاهل المثيرات غير المهمة.",
+    "why_en": "The book (p30) defines selective attention as the ability to concentrate on one stimulus while ignoring other irrelevant ones.",
+    "page": 30,
     "x_ar": [
-      "غلط: مذكورة كميزة.",
-      "صح: دي من العيوب في ص50.",
-      "غلط: مذكورة كميزة.",
-      "غلط: مذكورة كميزة."
+      "صح: تركيز على مثير وتجاهل الباقي (ص30).",
+      "غلط: ده Sustained Attention (ص37).",
+      "غلط: ده Divided Attention (ص45).",
+      "غلط: ده Alternating Attention (ص53)."
+    ]
+  },
+  {
+    "id": "cog-attention-fix-02",
+    "difficulty": "hard",
+    "q": "In the spotlight model, the area outside of the fringe is known as",
+    "options": [
+      "Margin",
+      "Focal point",
+      "Fringe",
+      "Zoom lens"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص33 بيقول إن المنطقة اللي بره الFringe في نموذج السبوتلايت اسمها الMargin.",
+    "why_en": "The book (p33) says the area outside of the fringe area of the spotlight is known as the margin.",
+    "page": 33,
+    "x_ar": [
+      "صح: اللي بره الFringe اسمها Margin (ص33).",
+      "غلط: دي مركز التركيز.",
+      "غلط: دي المنطقة اللي حوالين المركز.",
+      "غلط: ده نموذج تاني خالص."
     ]
   }
 ];

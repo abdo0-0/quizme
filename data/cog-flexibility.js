@@ -253,48 +253,6 @@ window.QBANK["cog-flexibility"] = [
     ]
   },
   {
-    "id": "cog-flexibility-new-13",
-    "difficulty": "medium",
-    "q": "Too much flexibility may cause lack of consistency or ...",
-    "options": [
-      "rigidity",
-      "fatigue",
-      "silence",
-      "indecision"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص88 بيقول: \"Too much flexibility may cause lack of consistency or indecision\" — فمن عيوب المرونة الزيادة التردد.",
-    "why_en": "Too much flexibility can cause inconsistency or indecision.",
-    "page": 88,
-    "x_ar": [
-      "غلط: الجمود عكس المرونة.",
-      "غلط: الإجهاد تحدي مختلف.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: indecision (ص88)."
-    ]
-  },
-  {
-    "id": "cog-flexibility-new-14",
-    "difficulty": "medium",
-    "q": "Cognitive rigidity is the ... of flexibility.",
-    "options": [
-      "type",
-      "measure",
-      "opposite",
-      "result"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص88 بيقول: \"Cognitive Rigidity: This is the opposite of flexibility\" — فالجمود المعرفي عكس المرونة.",
-    "why_en": "Cognitive rigidity is the opposite of flexibility.",
-    "page": 88,
-    "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: the opposite (ص88).",
-      "غلط: مش الكلمة المستخدمة."
-    ]
-  },
-  {
     "id": "cog-flexibility-new-15",
     "difficulty": "medium",
     "q": "Feedback-based learning means using errors and feedback to ... responses.",
@@ -376,27 +334,6 @@ window.QBANK["cog-flexibility"] = [
       "غلط: Implementation التطبيق.",
       "صح: Feedback and adjustment (ص86).",
       "غلط: Assessment تقييم البدائل."
-    ]
-  },
-  {
-    "id": "cog-flexibility-new-19",
-    "difficulty": "medium",
-    "q": "Which of the following means the inability to change your thought patterns or behaviors, even when they are not working?",
-    "options": [
-      "Cognitive rigidity",
-      "Fear of the unknown",
-      "Overwhelm",
-      "Perfectionism"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص88 بيقول: \"Cognitive Rigidity: This is the opposite of flexibility. It is the inability to change your thought patterns or behaviors, even when they are not working\" — فالمصطلح هو الجمود المعرفي.",
-    "why_en": "Cognitive rigidity is the inability to change thought patterns.",
-    "page": 88,
-    "x_ar": [
-      "صح: Cognitive Rigidity (ص88).",
-      "غلط: Fear of the unknown الخوف من الجديد.",
-      "غلط: Overwhelm التجمّد أمام التغيير.",
-      "غلط: Perfectionism فكرة الطريقة الواحدة."
     ]
   },
   {
@@ -526,48 +463,6 @@ window.QBANK["cog-flexibility"] = [
     ]
   },
   {
-    "id": "cog-flexibility-new-26",
-    "difficulty": "medium",
-    "q": "All of the following is an advantage of flexibility except ...",
-    "options": [
-      "Facilitates effective communication and collaboration",
-      "Strengthens resilience and stress management",
-      "Guarantees immediate success",
-      "Increases adaptability and innovation"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص88 بيسرد: \"Increases adaptability and innovation. Facilitates effective communication and collaboration. Strengthens resilience and stress management. Supports continuous learning and growth\" — ضمان النجاح الفوري مش من المزايا.",
-    "why_en": "Guaranteed immediate success is not a listed advantage.",
-    "page": 88,
-    "x_ar": [
-      "غلط: مذكورة.",
-      "غلط: مذكورة.",
-      "صح: مش من المزايا المذكورة (ص88).",
-      "غلط: مذكورة."
-    ]
-  },
-  {
-    "id": "cog-flexibility-new-27",
-    "difficulty": "medium",
-    "q": "What of the following is not a disadvantage of too much flexibility?",
-    "options": [
-      "Lack of consistency or indecision",
-      "Weakened long-term commitment",
-      "Loss of core identity in organizations",
-      "Increased cognitive rigidity"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص88 بيسرد: \"Too much flexibility may cause lack of consistency or indecision. May weaken long-term commitment if constant change overrides stability. Organizationally, excessive flexibility can lead to loss of core identity or efficiency\" — والجمود المعرفي عكس المرونة مش نتيجة زيادتها.",
-    "why_en": "Cognitive rigidity is the opposite of flexibility, not a result of it.",
-    "page": 88,
-    "x_ar": [
-      "غلط: مذكور كعيب.",
-      "غلط: مذكور كعيب.",
-      "غلط: مذكور كعيب.",
-      "صح: ده عكس المرونة (ص88)."
-    ]
-  },
-  {
     "id": "cog-flexibility-new-28",
     "difficulty": "medium",
     "q": "All of the following is a way to develop flexibility except ...",
@@ -673,27 +568,6 @@ window.QBANK["cog-flexibility"] = [
     ]
   },
   {
-    "id": "cog-flexibility-new-33",
-    "difficulty": "medium",
-    "q": "What of the following is not a challenge of flexibility?",
-    "options": [
-      "Fear of the unknown",
-      "Perfectionism and all-or-nothing thinking",
-      "Exposure to novelty",
-      "Cognitive rigidity"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص88-89 بيسرد التحديات: \"Cognitive Rigidity، Fear of the Unknown، Perfectionism and All-or-Nothing Thinking، Overwhelm\" — والـ exposure to novelty طريقة لتنمية المرونة في ص89 مش تحدي.",
-    "why_en": "Exposure to novelty develops flexibility; it is not a challenge.",
-    "page": 88,
-    "x_ar": [
-      "غلط: مذكور.",
-      "غلط: مذكور.",
-      "صح: دي طريقة تنمية (ص89).",
-      "غلط: مذكور."
-    ]
-  },
-  {
     "id": "cog-flexibility-new-34",
     "difficulty": "medium",
     "q": "How many parts does the Trail Making Test have?",
@@ -775,27 +649,6 @@ window.QBANK["cog-flexibility"] = [
       "غلط: مش الكلمة المستخدمة.",
       "غلط: مش الكلمة المستخدمة.",
       "صح: reset button (ص86)."
-    ]
-  },
-  {
-    "id": "cog-flexibility-new-38",
-    "difficulty": "hard",
-    "q": "Organizationally, excessive flexibility can lead to loss of core identity or ...",
-    "options": [
-      "history",
-      "colour",
-      "silence",
-      "efficiency"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص88 بيقول: \"Organizationally, excessive flexibility can lead to loss of core identity or efficiency\" — فالمؤسسة ممكن تفقد هويتها أو كفاءتها.",
-    "why_en": "Excessive flexibility can cost an organization its identity or efficiency.",
-    "page": 88,
-    "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: efficiency (ص88)."
     ]
   },
   {
@@ -1048,6 +901,153 @@ window.QBANK["cog-flexibility"] = [
       "صح: دي من العملية الخمس خطوات (ص86).",
       "غلط: دي الخطوة الأولى.",
       "غلط: دي الخطوة التانية."
+    ]
+  },
+  {
+    "id": "cog-flexibility-fix-01",
+    "difficulty": "medium",
+    "q": "Flexibility refers to",
+    "options": [
+      "The ability to adapt effectively to changing circumstances, challenges, or demands",
+      "The ability to store and recall information over time",
+      "The capacity to maintain concentration over a long period",
+      "The process of grouping objects into classes"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص85 بيقول إن المرونة هي قدرة الفرد أو النظام أو المؤسسة على التكيف بفاعلية مع الظروف والتحديات والمتطلبات المتغيرة.",
+    "why_en": "The book (p85) says flexibility refers to the ability of an individual, system, or organization to adapt effectively to changing circumstances, challenges, or demands.",
+    "page": 85,
+    "x_ar": [
+      "صح: تكيف فاعل مع الظروف المتغيرة (ص85).",
+      "غلط: ده تعريف الذاكرة (ص12).",
+      "غلط: ده الانتباه المستمر (ص37).",
+      "غلط: ده تعريف التصنيف (ص75)."
+    ]
+  },
+  {
+    "id": "cog-flexibility-fix-02",
+    "difficulty": "medium",
+    "q": "Cognitive flexibility is",
+    "options": [
+      "The mental ability to switch between different concepts, tasks, or ways of thinking",
+      "The ability to adapt your actions and behaviors in a situation",
+      "The capacity of institutions to respond to social changes",
+      "The capacity of muscles and joints to move through a full range of motion"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص85 بيقول إن المرونة المعرفية هي القدرة الذهنية على التنقل بين مفاهيم أو مهام أو طرق تفكير مختلفة.",
+    "why_en": "The book (p85) defines cognitive flexibility as the mental ability to switch between different concepts, tasks, or ways of thinking.",
+    "page": 85,
+    "x_ar": [
+      "صح: تنقل ذهني بين مفاهيم ومهام (ص85).",
+      "غلط: ده Behavioral flexibility.",
+      "غلط: ده Organizational flexibility (ص86).",
+      "غلط: ده Physical flexibility."
+    ]
+  },
+  {
+    "id": "cog-flexibility-fix-03",
+    "difficulty": "medium",
+    "q": "Behavioral flexibility means",
+    "options": [
+      "Adapting actions or responses to environmental demands",
+      "Switching between different concepts and ways of thinking",
+      "The capacity of institutions to respond to market changes",
+      "Recognizing and adapting to your own emotions"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص85 بيقول إن المرونة السلوكية هي تكييف الأفعال أو الاستجابات مع متطلبات البيئة.",
+    "why_en": "The book (p85) defines behavioral flexibility as adapting actions or responses to environmental demands.",
+    "page": 85,
+    "x_ar": [
+      "صح: تكييف الأفعال مع متطلبات البيئة (ص85).",
+      "غلط: ده Cognitive flexibility.",
+      "غلط: ده Organizational flexibility (ص86).",
+      "غلط: ده Emotional flexibility (ص86)."
+    ]
+  },
+  {
+    "id": "cog-flexibility-fix-04",
+    "difficulty": "medium",
+    "q": "Emotional flexibility involves",
+    "options": [
+      "Recognizing, understanding, and adapting to your own emotions and the emotions of others",
+      "The range of motion around joints and muscles",
+      "The capacity of institutions to respond to technological changes",
+      "The mental ability to switch between tasks"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص86 بيقول إن المرونة العاطفية هي القدرة على إدراك وفهم والتكيف مع مشاعرك ومشاعر الآخرين.",
+    "why_en": "The book (p86) says emotional flexibility involves the ability to recognize, understand, and adapt to your own emotions and the emotions of others.",
+    "page": 86,
+    "x_ar": [
+      "صح: إدراك وتكيف مع مشاعرك ومشاعر غيرك (ص86).",
+      "غلط: ده Physical flexibility.",
+      "غلط: ده Organizational flexibility.",
+      "غلط: ده Cognitive flexibility (ص85)."
+    ]
+  },
+  {
+    "id": "cog-flexibility-fix-05",
+    "difficulty": "medium",
+    "q": "What is the correct configuration of the process of flexibility?",
+    "options": [
+      "Recognition of change → Assessment → Shifting → Implementation → Feedback and adjustment",
+      "Assessment → Recognition of change → Implementation → Shifting → Feedback and adjustment",
+      "Recognition of change → Shifting → Assessment → Feedback and adjustment → Implementation",
+      "Implementation → Assessment → Recognition of change → Shifting → Feedback and adjustment"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص86 بيرتب عملية المرونة: إدراك التغيير، ثم التقييم، ثم التحول، ثم التنفيذ، ثم التغذية الراجعة والتعديل.",
+    "why_en": "The book (p86) orders the process of flexibility as recognition of change, assessment, shifting, implementation, and feedback and adjustment.",
+    "page": 86,
+    "x_ar": [
+      "صح: الترتيب زي ما الكتاب كتبه (ص86).",
+      "غلط: التقييم مش الأول.",
+      "غلط: التحول بعد التقييم مش قبله.",
+      "غلط: التنفيذ مش الأول."
+    ]
+  },
+  {
+    "id": "cog-flexibility-fix-06",
+    "difficulty": "medium",
+    "q": "The Wisconsin Card Sorting Test is used to assess",
+    "options": [
+      "Cognitive flexibility",
+      "Sustained attention",
+      "Working memory capacity",
+      "Selective attention"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص89 بيقول إن Wisconsin Card Sorting Test اختبار عصبي نفسي كلاسيكي بيقيس المرونة المعرفية.",
+    "why_en": "The book (p89) says the Wisconsin Card Sorting Test is a classic neuropsychological test used to assess cognitive flexibility.",
+    "page": 89,
+    "x_ar": [
+      "صح: بيقيس المرونة المعرفية (ص89).",
+      "غلط: ده CPT وSART (ص44).",
+      "غلط: ده N-back (ص48).",
+      "غلط: ده Stroop (ص33)."
+    ]
+  },
+  {
+    "id": "cog-flexibility-fix-07",
+    "difficulty": "hard",
+    "q": "In the Trail Making Test, Part B requires",
+    "options": [
+      "alternating between numbers and letters in a sequence",
+      "connecting numbers in a sequence",
+      "listing words that start with a specific letter",
+      "sorting cards by a changing rule"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص90 بيقول إن الجزء B من Trail Making Test بيتطلب التنقل بين الأرقام والحروف في تسلسل (1-A-2-B-3-C).",
+    "why_en": "The book (p90) says Part B of the Trail Making Test requires alternating between numbers and letters in a sequence (1-A-2-B-3-C...).",
+    "page": 90,
+    "x_ar": [
+      "صح: تنقل بين أرقام وحروف (ص90).",
+      "غلط: ده الجزء A.",
+      "غلط: ده Verbal Fluency Test.",
+      "غلط: ده WCST (ص89)."
     ]
   }
 ];

@@ -274,69 +274,6 @@ window.QBANK["cog-introduction"] = [
     ]
   },
   {
-    "id": "cog-intro-new-14",
-    "difficulty": "medium",
-    "q": "Perceptual speed is the ability to quickly and accurately compare ... information.",
-    "options": [
-      "auditory",
-      "tactile",
-      "verbal",
-      "visual"
-    ],
-    "answer": 3,
-    "why_ar": "ص9: Perceptual Speed – The ability to quickly and accurately compare visual information.",
-    "why_en": "Perceptual speed compares visual information quickly and accurately.",
-    "page": 9,
-    "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: visual (ص9)."
-    ]
-  },
-  {
-    "id": "cog-intro-new-15",
-    "difficulty": "medium",
-    "q": "Cognitive speed is how quickly the brain can process information and ...",
-    "options": [
-      "repeat",
-      "react",
-      "forget",
-      "sleep"
-    ],
-    "answer": 1,
-    "why_ar": "ص9: Cognitive Speed – How quickly the brain can process information and react.",
-    "why_en": "Cognitive speed is how quickly the brain processes information and reacts.",
-    "page": 9,
-    "x_ar": [
-      "غلط: مش ده التعريف.",
-      "صح: react (ص9).",
-      "غلط: مش ده التعريف.",
-      "غلط: مش ده التعريف."
-    ]
-  },
-  {
-    "id": "cog-intro-new-16",
-    "difficulty": "medium",
-    "q": "Which of the following means understanding concepts that aren't directly tangible?",
-    "options": [
-      "Auditory processing",
-      "Abstract thinking",
-      "Critical thinking",
-      "Visual-spatial skills"
-    ],
-    "answer": 1,
-    "why_ar": "ص10: Abstract Thinking – Understanding concepts that aren't directly tangible.",
-    "why_en": "Abstract thinking understands concepts that are not directly tangible.",
-    "page": 10,
-    "x_ar": [
-      "غلط: Auditory processing تحليل الأصوات وتقسيمها.",
-      "صح: Abstract thinking (ص10).",
-      "غلط: Critical thinking تحليل الحقائق وتقييم الحجج.",
-      "غلط: Visual-spatial فهم العالم المادي والأشكال."
-    ]
-  },
-  {
     "id": "cog-intro-new-17",
     "difficulty": "medium",
     "q": "Which of the following means encoding, storing, and retrieving information?",
@@ -694,27 +631,6 @@ window.QBANK["cog-introduction"] = [
     ]
   },
   {
-    "id": "cog-intro-new-34",
-    "difficulty": "medium",
-    "q": "All of the following is a higher-order cognitive skill except ...",
-    "options": [
-      "Language",
-      "Critical thinking",
-      "Abstract thinking",
-      "Processing speed"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص9-10 بيسرد المهارات العليا: \"Language، Executive Functions، Critical Thinking، Abstract Thinking، Visual-Spatial Skills، Auditory Processing\"، أما Processing Speed فمن الـ core skills في ص9.",
-    "why_en": "Processing speed is a core cognitive skill, not a higher-order one.",
-    "page": 9,
-    "x_ar": [
-      "غلط: Language من الـ higher-order.",
-      "غلط: Critical thinking منها.",
-      "غلط: Abstract thinking منها.",
-      "صح: Processing speed من الـ core (ص9)."
-    ]
-  },
-  {
     "id": "cog-intro-new-35",
     "difficulty": "medium",
     "q": "Cognitive process include all of the following except ...",
@@ -799,132 +715,6 @@ window.QBANK["cog-introduction"] = [
     ]
   },
   {
-    "id": "cog-intro-new-39",
-    "difficulty": "hard",
-    "q": "Perception is interpreting and making sense of ... information (visual, auditory, tactile, etc.).",
-    "options": [
-      "numerical",
-      "sensory",
-      "verbal",
-      "written"
-    ],
-    "answer": 1,
-    "why_ar": "الكتاب ص9 بيقول: \"Perception: Interpreting and making sense of sensory information (visual, auditory, tactile, etc.)\" — فالمعلومة هنا حسية.",
-    "why_en": "Perception interprets sensory information.",
-    "page": 9,
-    "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: sensory information (ص9).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
-    ]
-  },
-  {
-    "id": "cog-intro-new-40",
-    "difficulty": "hard",
-    "q": "Which of the following means drawing a general conclusion from specific observations?",
-    "options": [
-      "Deductive reasoning",
-      "Abstract thinking",
-      "Critical thinking",
-      "Inductive reasoning"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص9 بيقول: \"Inductive Reasoning: Drawing a general conclusion from specific observations\" — والـ deductive بالعكس: من العام للخاص.",
-    "why_en": "Inductive reasoning draws a general conclusion from specific observations.",
-    "page": 9,
-    "x_ar": [
-      "غلط: Deductive من العام للخاص.",
-      "غلط: Abstract thinking مفاهيم غير ملموسة.",
-      "غلط: Critical thinking تقييم الحجج.",
-      "صح: Inductive Reasoning (ص9)."
-    ]
-  },
-  {
-    "id": "cog-intro-new-41",
-    "difficulty": "hard",
-    "q": "Which of the following means starting with a general statement and reaching a specific, logical conclusion?",
-    "options": [
-      "Processing speed",
-      "Perception",
-      "Deductive reasoning",
-      "Inductive reasoning"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب ص9 بيقول: \"Deductive Reasoning: Starting with a general statement and reaching a specific, logical conclusion\" — وده عكس الـ inductive.",
-    "why_en": "Deductive reasoning starts general and reaches a specific conclusion.",
-    "page": 9,
-    "x_ar": [
-      "غلط: Processing speed سرعة المعالجة.",
-      "غلط: Perception تفسير المعلومات الحسية.",
-      "صح: Deductive Reasoning (ص9).",
-      "غلط: Inductive من الخاص للعام."
-    ]
-  },
-  {
-    "id": "cog-intro-new-42",
-    "difficulty": "hard",
-    "q": "Which of the following is a set of higher-level cognitive processes that include planning, problem-solving, decision-making and self-regulation?",
-    "options": [
-      "Processing speed",
-      "Perception",
-      "Language",
-      "Executive functions"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص9 بيقول: \"Executive Functions: A set of higher-level cognitive processes that include: Planning، Problem-Solving، Decision-Making، Self-Regulation\" — فالمصطلح هو الـ executive functions.",
-    "why_en": "Executive functions are the higher-level processes including planning and self-regulation.",
-    "page": 9,
-    "x_ar": [
-      "غلط: Processing speed من الـ core skills.",
-      "غلط: Perception من الـ core skills.",
-      "غلط: Language مهارة عليا بس مش المجموعة دي.",
-      "صح: Executive Functions (ص9)."
-    ]
-  },
-  {
-    "id": "cog-intro-new-43",
-    "difficulty": "hard",
-    "q": "Which of the following means analyzing facts, evaluating arguments, and forming reasoned judgments?",
-    "options": [
-      "Critical thinking",
-      "Abstract thinking",
-      "Visual-spatial skills",
-      "Auditory processing"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص10 بيقول: \"Critical Thinking: Analyzing facts, evaluating arguments, and forming reasoned judgments\" — فالتعريف ده للتفكير النقدي.",
-    "why_en": "Critical thinking analyses facts, evaluates arguments and forms reasoned judgments.",
-    "page": 10,
-    "x_ar": [
-      "صح: Critical Thinking (ص10).",
-      "غلط: Abstract thinking مفاهيم غير ملموسة.",
-      "غلط: Visual-spatial فهم العالم المادي.",
-      "غلط: Auditory processing تحليل الأصوات."
-    ]
-  },
-  {
-    "id": "cog-intro-new-44",
-    "difficulty": "hard",
-    "q": "Which of the following means analyzing, blending, and segmenting sounds to understand speech?",
-    "options": [
-      "Auditory processing",
-      "Visual-spatial skills",
-      "Language",
-      "Processing speed"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص10 بيقول: \"Auditory Processing: Analyzing, blending, and segmenting sounds to understand speech and other auditory information\" — فالمصطلح هو auditory processing.",
-    "why_en": "Auditory processing analyses, blends and segments sounds to understand speech.",
-    "page": 10,
-    "x_ar": [
-      "صح: Auditory Processing (ص10).",
-      "غلط: Visual-spatial عن الأشكال والأنماط.",
-      "غلط: Language فهم وإنتاج اللغة.",
-      "غلط: Processing speed سرعة المعالجة."
-    ]
-  },
-  {
     "id": "cog-intro-new-45",
     "difficulty": "hard",
     "q": "What of the following is not a type of attention?",
@@ -967,48 +757,6 @@ window.QBANK["cog-introduction"] = [
     ]
   },
   {
-    "id": "cog-intro-new-47",
-    "difficulty": "hard",
-    "q": "What of the following is not an executive function?",
-    "options": [
-      "Visual-spatial skills",
-      "Planning",
-      "Problem-solving",
-      "Decision-making"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص9-10 بيرقم تحت Executive Functions: \"Planning، Problem-Solving، Decision-Making، Self-Regulation\"، أما Visual-Spatial Skills فمهارة عليا منفصلة في ص10.",
-    "why_en": "Visual-spatial skills are a separate higher-order skill, not an executive function.",
-    "page": 10,
-    "x_ar": [
-      "صح: Visual-spatial مهارة منفصلة (ص10).",
-      "غلط: Planning من الـ executive functions.",
-      "غلط: Problem-solving منها.",
-      "غلط: Decision-making منها."
-    ]
-  },
-  {
-    "id": "cog-intro-new-48",
-    "difficulty": "hard",
-    "q": "What is the correct configuration of the higher-order cognitive skills?",
-    "options": [
-      "Language, executive functions, critical thinking, abstract thinking, visual-spatial skills, auditory processing",
-      "Executive functions, language, critical thinking, abstract thinking, visual-spatial skills, auditory processing",
-      "Language, critical thinking, executive functions, abstract thinking, auditory processing, visual-spatial skills",
-      "Language, executive functions, abstract thinking, critical thinking, visual-spatial skills, auditory processing"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص9-10 بيرقم المهارات العليا: \"1. Language، 2. Executive Functions، 3. Critical Thinking، 4. Abstract Thinking، 5. Visual-Spatial Skills، 6. Auditory Processing\" — فالترتيب الصح هو ده.",
-    "why_en": "The higher-order skills are numbered language, executive functions, critical thinking, abstract thinking, visual-spatial, auditory processing.",
-    "page": 9,
-    "x_ar": [
-      "صح: نفس ترتيب ص9-10.",
-      "غلط: Language رقم 1.",
-      "غلط: Executive functions رقم 2.",
-      "غلط: Critical thinking رقم 3 قبل abstract."
-    ]
-  },
-  {
     "id": "cog-intro-new-49",
     "difficulty": "hard",
     "q": "Physical exercise improves cognition because it improves blood flow and ...",
@@ -1048,6 +796,258 @@ window.QBANK["cog-introduction"] = [
       "غلط: Encoding قبل Storage.",
       "غلط: Application آخر خطوة.",
       "غلط: Attention خطوة تانية."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-01",
+    "difficulty": "medium",
+    "q": "Which of the following means cognition?",
+    "options": [
+      "Mental processes involved in acquiring knowledge and understanding",
+      "Physical processes of body growth and repair",
+      "The ability of muscles to move through a full range of motion",
+      "The process of grouping objects and events into classes"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص6 بيقول إن Cognition هي العمليات الذهنية اللي بنكتسب بيها المعرفة والفهم عن طريق التفكير والخبرة والحواس.",
+    "why_en": "The book (p6) says cognition refers to the mental processes involved in acquiring knowledge and understanding through thought, experience, and the senses.",
+    "page": 6,
+    "x_ar": [
+      "صح: عمليات ذهنية لاكتساب المعرفة والفهم (ص6).",
+      "غلط: دي عمليات جسمانية مش معرفية.",
+      "غلط: ده تعريف المرونة الجسدية (ص85).",
+      "غلط: ده تعريف التصنيف (ص75)."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-02",
+    "difficulty": "medium",
+    "q": "What of the following is not a component of cognition?",
+    "options": [
+      "Perception",
+      "Language",
+      "Learning",
+      "Circulation"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص6 عدّد مكونات الإدراك: Perception وAttention وMemory وLanguage وLearning وReasoning & Problem-Solving وExecutive Functions، والدورة الدموية مش منهم.",
+    "why_en": "The book (p6) lists the components of cognition as perception, attention, memory, language, learning, reasoning and problem-solving, and executive functions; circulation is not one of them.",
+    "page": 6,
+    "x_ar": [
+      "غلط: Perception من المكونات (ص6).",
+      "غلط: Language من المكونات.",
+      "غلط: Learning من المكونات.",
+      "صح: Circulation مش من مكونات الإدراك."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-03",
+    "difficulty": "medium",
+    "q": "The term executive functions means",
+    "options": [
+      "Planning, organizing, decision-making, cognitive flexibility, and self-control",
+      "Encoding, storing, and retrieving information",
+      "Interpreting sensory information",
+      "Understanding and producing communication"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص6 بيقول إن Executive Functions هي التخطيط والتنظيم واتخاذ القرار والمرونة المعرفية وضبط النفس.",
+    "why_en": "The book (p6) defines executive functions as planning, organizing, decision-making, cognitive flexibility, and self-control.",
+    "page": 6,
+    "x_ar": [
+      "صح: تخطيط وتنظيم وقرار ومرونة وضبط نفس (ص6).",
+      "غلط: ده تعريف الذاكرة (ص12).",
+      "غلط: ده تعريف الإدراك الحسي (ص6).",
+      "غلط: ده تعريف اللغة (ص6)."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-04",
+    "difficulty": "medium",
+    "q": "How we use cognition in clinical psychology?",
+    "options": [
+      "Cognitive-behavioral therapy to restructure thoughts",
+      "Assessing cognitive impairments such as dementia and TBI",
+      "Designing strategies for effective learning",
+      "Multitasking and planning in daily life"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص7 بيقول إن في علم النفس الإكلينيكي بنستخدم الإدراك في العلاج المعرفي السلوكي CBT لإعادة بناء الأفكار.",
+    "why_en": "The book (p7) says that in clinical psychology cognition is used in cognitive-behavioral therapy (CBT) to restructure thoughts.",
+    "page": 7,
+    "x_ar": [
+      "صح: CBT لإعادة بناء الأفكار (ص7).",
+      "غلط: دي في الطب والتأهيل.",
+      "غلط: دي في التعليم.",
+      "غلط: دي في الحياة اليومية."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-05",
+    "difficulty": "hard",
+    "q": "What is the correct configuration of the cognitive process?",
+    "options": [
+      "Input → Attention → Encoding → Storage → Retrieval → Application",
+      "Attention → Input → Storage → Encoding → Retrieval → Application",
+      "Input → Encoding → Attention → Retrieval → Storage → Application",
+      "Input → Attention → Storage → Encoding → Application → Retrieval"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص6-7 بيرتب العملية المعرفية: Input ثم Attention ثم Encoding ثم Storage ثم Retrieval ثم Application، فأول ترتيب هو الصح.",
+    "why_en": "The book (p6-7) orders the cognitive process as input, attention, encoding, storage, retrieval, and application.",
+    "page": 6,
+    "x_ar": [
+      "صح: الترتيب زي ما الكتاب كتبه (ص6-7).",
+      "غلط: Attention مش الأول.",
+      "غلط: Encoding بعد Attention مش قبلها.",
+      "غلط: Retrieval بعد Storage مش بعد Application."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-06",
+    "difficulty": "hard",
+    "q": "Which of the following means encoding?",
+    "options": [
+      "Transforming information into mental representations",
+      "Keeping information in short-term or long-term memory",
+      "Selection of relevant information",
+      "Accessing stored knowledge when needed"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص6 بيقول إن Encoding هو تحويل المعلومات لتمثيلات ذهنية.",
+    "why_en": "The book (p6) defines encoding as transforming information into mental representations.",
+    "page": 6,
+    "x_ar": [
+      "صح: تحويل المعلومات لتمثيلات ذهنية (ص6).",
+      "غلط: ده Storage.",
+      "غلط: ده Attention.",
+      "غلط: ده Retrieval (ص7)."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-07",
+    "difficulty": "hard",
+    "q": "How to improve cognition?",
+    "options": [
+      "Mindfulness and meditation that enhances attention and working memory",
+      "Cognitive training that reduces neuroplasticity",
+      "Physical exercise that decreases blood flow to the brain",
+      "Social interaction that limits cognitive domains"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص7 بيقول إن التأمل والMindfulness بيحسنوا الانتباه والذاكرة العاملة، والرياضة بتحسن تدفق الدم والمرونة العصبية، فالتلاتة التانيين فيهم كلمة غلط.",
+    "why_en": "The book (p7) says mindfulness and meditation enhance attention and working memory, while physical exercise improves blood flow and neuroplasticity.",
+    "page": 7,
+    "x_ar": [
+      "صح: التأمل بيحسن الانتباه والذاكرة العاملة (ص7).",
+      "غلط: التدريب المعرفي بيبني المرونة العصبية مش بيقللها.",
+      "غلط: الرياضة بتزود تدفق الدم مش بتقلله.",
+      "غلط: التفاعل الاجتماعي بينشط مجالات كتير مش بيحدها."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-08",
+    "difficulty": "hard",
+    "q": "All of the following is a way to improve cognition except",
+    "options": [
+      "Cognitive training",
+      "Mindfulness and meditation",
+      "Physical exercise",
+      "Sensory deprivation"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص7 عدّد طرق تحسين الإدراك: تدريب معرفي، تأمل، رياضة، نمط حياة صحي، تعلم مستمر، وتفاعل اجتماعي، والحرمان الحسي مش منهم.",
+    "why_en": "The book (p7) lists cognitive training, mindfulness and meditation, physical exercise, healthy lifestyle, continuous learning, and social interaction as ways to improve cognition; sensory deprivation is not one of them.",
+    "page": 7,
+    "x_ar": [
+      "غلط: مذكور في القائمة (ص7).",
+      "غلط: مذكور في القائمة.",
+      "غلط: مذكور في القائمة.",
+      "صح: Sensory deprivation مش من الطرق."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-09",
+    "difficulty": "hard",
+    "q": "Cognitive skills are considered",
+    "options": [
+      "The \"toolbox\" of the brain",
+      "The permanent storage system of the brain",
+      "A physical ability of muscles and joints",
+      "A type of sensory memory only"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص8 بيقول فكر في المهارات المعرفية على إنها صندوق العدة بتاع المخ.",
+    "why_en": "The book (p8) says to think of cognitive skills as the \"toolbox\" of the brain.",
+    "page": 8,
+    "x_ar": [
+      "صح: صندوق العدة بتاع المخ (ص8).",
+      "غلط: ده وصف الذاكرة طويلة المدى (ص12).",
+      "غلط: دي المرونة الجسدية (ص85).",
+      "غلط: الذاكرة الحسية نوع واحد بس (ص12)."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-10",
+    "difficulty": "hard",
+    "q": "Attention includes all of the following except",
+    "options": [
+      "Sustained attention",
+      "Selective attention",
+      "Divided attention",
+      "Procedural attention"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص8 بيحط تحت الانتباه: الانتباه المستمر والانتقائي والمقسم، وProcedural attention مش موجود.",
+    "why_en": "The book (p8) lists sustained attention, selective attention, and divided attention under attention; procedural attention is not one of them.",
+    "page": 8,
+    "x_ar": [
+      "غلط: مذكور (ص8).",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: مش نوع من أنواع الانتباه."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-11",
+    "difficulty": "hard",
+    "q": "Working memory is the ability to",
+    "options": [
+      "Hold and manipulate information temporarily for immediate use",
+      "Store information more permanently, from facts to experiences",
+      "Briefly store a small amount of information",
+      "Maintain focus over a prolonged period"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص8 بيوصف الذاكرة العاملة بأنها الاحتفاظ بالمعلومات والتلاعب فيها مؤقتًا للاستخدام الفوري.",
+    "why_en": "The book (p8) describes working memory as holding and manipulating information temporarily for immediate use.",
+    "page": 8,
+    "x_ar": [
+      "صح: احتفاظ وتلاعب مؤقت للاستخدام الفوري (ص8).",
+      "غلط: ده Long-Term Memory.",
+      "غلط: ده Short-Term Memory.",
+      "غلط: ده Sustained Attention (ص37)."
+    ]
+  },
+  {
+    "id": "cog-introduction-fix-12",
+    "difficulty": "hard",
+    "q": "Logic and reasoning includes",
+    "options": [
+      "Deductive and inductive reasoning",
+      "Visual and acoustic encoding",
+      "Episodic and semantic memory",
+      "Sustained and divided attention"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص8 بيقول إن Logic and Reasoning بتشمل التفكير الاستنباطي والاستقرائي.",
+    "why_en": "The book (p8) says logic and reasoning includes deductive and inductive reasoning.",
+    "page": 8,
+    "x_ar": [
+      "صح: استنباطي واستقرائي (ص8).",
+      "غلط: دي أنواع الترميز (ص14).",
+      "غلط: دي أنواع الذاكرة الصريحة (ص13).",
+      "غلط: دي أنواع الانتباه (ص8)."
     ]
   }
 ];

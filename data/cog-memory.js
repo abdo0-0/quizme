@@ -274,27 +274,6 @@ window.QBANK["cog-memory"] = [
     ]
   },
   {
-    "id": "cog-memory-new-14",
-    "difficulty": "medium",
-    "q": "Cognitive rehabilitation for patients with memory impairments is listed under ... approaches.",
-    "options": [
-      "cognitive",
-      "training",
-      "lifestyle",
-      "clinical"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص16 بيقول: \"Clinical approaches: Cognitive rehabilitation for patients with memory impairments\" — فالتأهيل المعرفي تحت المقاربات الإكلينيكية.",
-    "why_en": "Cognitive rehabilitation is listed under clinical approaches.",
-    "page": 16,
-    "x_ar": [
-      "غلط: الـ cognitive strategies فيها chunking وmnemonics.",
-      "غلط: الـ training methods فيها brain games.",
-      "غلط: الـ lifestyle factors نوم ورياضة وأكل.",
-      "صح: clinical approaches (ص16)."
-    ]
-  },
-  {
     "id": "cog-memory-new-15",
     "difficulty": "medium",
     "q": "Which of the following means the brain's permanent storage system?",
@@ -547,48 +526,6 @@ window.QBANK["cog-memory"] = [
     ]
   },
   {
-    "id": "cog-memory-new-27",
-    "difficulty": "medium",
-    "q": "All of the following is a cognitive strategy to improve memory except ...",
-    "options": [
-      "Chunking",
-      "Mnemonics and visualization",
-      "Repetition and spaced learning",
-      "Cognitive rehabilitation"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب ص16 بيقول تحت Cognitive strategies: \"Chunking (grouping information)، Mnemonics and visualization، Repetition and spaced learning\" — والـ cognitive rehabilitation تحت Clinical approaches.",
-    "why_en": "Cognitive rehabilitation is a clinical approach, not a cognitive strategy.",
-    "page": 16,
-    "x_ar": [
-      "غلط: Chunking من الـ cognitive strategies.",
-      "غلط: Mnemonics منها.",
-      "غلط: Repetition منها.",
-      "صح: دي clinical approach (ص16)."
-    ]
-  },
-  {
-    "id": "cog-memory-new-28",
-    "difficulty": "medium",
-    "q": "What of the following is not a lifestyle factor for better memory?",
-    "options": [
-      "Healthy diet",
-      "Brain games",
-      "Adequate sleep",
-      "Regular physical exercise"
-    ],
-    "answer": 1,
-    "why_ar": "الكتاب ص16 بيقول تحت Lifestyle factors: \"Adequate sleep، Regular physical exercise، Healthy diet (Omega-3, antioxidants)\" — أما الـ brain games فتحت Training methods.",
-    "why_en": "Brain games are a training method, not a lifestyle factor.",
-    "page": 16,
-    "x_ar": [
-      "غلط: Healthy diet مذكور.",
-      "صح: Brain games تحت Training methods (ص16).",
-      "غلط: Adequate sleep مذكور.",
-      "غلط: Physical exercise مذكور."
-    ]
-  },
-  {
     "id": "cog-memory-new-29",
     "difficulty": "medium",
     "q": "All of the following is a factor influencing retrieval except ...",
@@ -628,27 +565,6 @@ window.QBANK["cog-memory"] = [
       "غلط: Automatic مذكور.",
       "صح: ده نوع encoding (ص14).",
       "غلط: Serial مذكور."
-    ]
-  },
-  {
-    "id": "cog-memory-new-31",
-    "difficulty": "medium",
-    "q": "All of the following is a way to improve information processing except ...",
-    "options": [
-      "Medication",
-      "Attention training",
-      "Memory strategies",
-      "Cognitive flexibility training"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص22 بيقول: \"Attention training، Memory strategies، Problem-solving exercises، Cognitive flexibility training، Lifestyle habits\" — الأدوية مش من الطرق المذكورة.",
-    "why_en": "Medication is not one of the listed ways to improve information processing.",
-    "page": 22,
-    "x_ar": [
-      "صح: مش من الطرق المذكورة (ص22).",
-      "غلط: Attention training مذكور.",
-      "غلط: Memory strategies مذكور.",
-      "غلط: Cognitive flexibility training مذكور."
     ]
   },
   {
@@ -715,27 +631,6 @@ window.QBANK["cog-memory"] = [
     ]
   },
   {
-    "id": "cog-memory-new-35",
-    "difficulty": "medium",
-    "q": "Which of the following means step-by-step processing, such as spelling a word letter by letter?",
-    "options": [
-      "Serial processing",
-      "Parallel processing",
-      "Automatic processing",
-      "Controlled processing"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص19 بيقول: \"Serial Processing → step-by-step processing (e.g., spelling a word letter by letter)\" — فهو معالجة خطوة بخطوة.",
-    "why_en": "Serial processing handles one piece of information at a time.",
-    "page": 19,
-    "x_ar": [
-      "صح: Serial processing (ص19).",
-      "غلط: Parallel معالجة أكتر من مسار في نفس الوقت.",
-      "غلط: Automatic من غير مجهود واعي.",
-      "غلط: Controlled محتاج مجهود واعي."
-    ]
-  },
-  {
     "id": "cog-memory-new-36",
     "difficulty": "hard",
     "q": "Short-term memory has a limited capacity of about ...",
@@ -775,27 +670,6 @@ window.QBANK["cog-memory"] = [
       "غلط: الصور مرتبطة بالـ visual encoding.",
       "غلط: الأصوات مرتبطة بالـ acoustic.",
       "غلط: مش ده السبب المذكور."
-    ]
-  },
-  {
-    "id": "cog-memory-new-38",
-    "difficulty": "hard",
-    "q": "People typically forget a significant amount of new information within ... of learning it.",
-    "options": [
-      "two hours",
-      "24 hours",
-      "one week",
-      "one month"
-    ],
-    "answer": 1,
-    "why_ar": "الكتاب ص22 بيقول: \"people typically forget a significant amount of new information within 24 hours of learning it\" — فالمدة 24 ساعة.",
-    "why_en": "People forget much new information within 24 hours.",
-    "page": 22,
-    "x_ar": [
-      "غلط: أقصر من المذكور.",
-      "صح: 24 hours (ص22).",
-      "غلط: أطول من المذكور.",
-      "غلط: أطول من المذكور."
     ]
   },
   {
@@ -967,27 +841,6 @@ window.QBANK["cog-memory"] = [
     ]
   },
   {
-    "id": "cog-memory-new-47",
-    "difficulty": "hard",
-    "q": "What of the following is not a training method to improve memory?",
-    "options": [
-      "Cognitive rehabilitation",
-      "Brain games",
-      "Working memory tasks",
-      "Mindfulness and meditation"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص16 بيقول تحت Training methods: \"Brain games and working memory tasks، Mindfulness and meditation (improve focus)\" — أما الـ cognitive rehabilitation فتحت Clinical approaches.",
-    "why_en": "Cognitive rehabilitation is a clinical approach, not a training method.",
-    "page": 16,
-    "x_ar": [
-      "صح: دي clinical approach (ص16).",
-      "غلط: Brain games مذكورة.",
-      "غلط: Working memory tasks مذكورة.",
-      "غلط: Mindfulness مذكور."
-    ]
-  },
-  {
     "id": "cog-memory-new-48",
     "difficulty": "hard",
     "q": "All of the following is a strategy for consolidation and retention except ...",
@@ -1048,6 +901,153 @@ window.QBANK["cog-memory"] = [
       "صح: milliseconds–2 seconds (ص20).",
       "غلط: دي مدة الـ short-term memory.",
       "غلط: مش المدة المذكورة."
+    ]
+  },
+  {
+    "id": "cog-memory-fix-01",
+    "difficulty": "medium",
+    "q": "Which of the following means sensory memory?",
+    "options": [
+      "The shortest form of memory, lasting less than a second",
+      "Memory that holds about 7 items for 15-30 seconds",
+      "The brain's permanent storage system",
+      "Skills and habits performed without conscious awareness"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص12 بيقول إن الذاكرة الحسية هي أقصر أنواع الذاكرة وبتدوم أقل من ثانية.",
+    "why_en": "The book (p12) says sensory memory is the shortest form of memory, lasting less than a second.",
+    "page": 12,
+    "x_ar": [
+      "صح: أقصر نوع وأقل من ثانية (ص12).",
+      "غلط: ده Short-Term Memory.",
+      "غلط: ده Long-Term Memory.",
+      "غلط: ده Procedural Memory (ص13)."
+    ]
+  },
+  {
+    "id": "cog-memory-fix-02",
+    "difficulty": "medium",
+    "q": "Short-term memory holds about ... items for ...",
+    "options": [
+      "7 items for 15-30 seconds",
+      "3 items for 1 minute",
+      "12 items for 5 seconds",
+      "Unlimited items for a lifetime"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص12 بيقول إن الذاكرة قصيرة المدى بتحفظ كمية صغيرة حوالي 7 عناصر لمدة قصيرة غالبًا 15-30 ثانية.",
+    "why_en": "The book (p12) says short-term memory holds a small amount of information, about 7 items, for a brief period, typically 15-30 seconds.",
+    "page": 12,
+    "x_ar": [
+      "صح: 7 عناصر لمدة 15-30 ثانية (ص12).",
+      "غلط: العدد والمدة غلط.",
+      "غلط: العدد والمدة غلط.",
+      "غلط: ده وصف الذاكرة طويلة المدى."
+    ]
+  },
+  {
+    "id": "cog-memory-fix-03",
+    "difficulty": "medium",
+    "q": "All of the following is a type of implicit memory except",
+    "options": [
+      "Procedural memory",
+      "Priming",
+      "Conditioned responses",
+      "Episodic memory"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص14 بيحط تحت الذاكرة الضمنية Procedural وPriming وConditioning، أما Episodic فدي ذاكرة صريحة (ص13).",
+    "why_en": "The book (p14) lists implicit memory as procedural memory, priming, and conditioning, while episodic memory is explicit.",
+    "page": 14,
+    "x_ar": [
+      "غلط: Procedural ضمنية (ص14).",
+      "غلط: Priming ضمنية.",
+      "غلط: Conditioned responses ضمنية.",
+      "صح: Episodic صريحة مش ضمنية (ص13)."
+    ]
+  },
+  {
+    "id": "cog-memory-fix-04",
+    "difficulty": "medium",
+    "q": "Which of the following means episodic memory?",
+    "options": [
+      "Memories of specific personal events and experiences",
+      "General knowledge and facts",
+      "Skills and habits",
+      "Improved performance due to prior exposure"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص13 بيقول إن Episodic Memory هي ذكريات الأحداث والتجارب الشخصية المحددة.",
+    "why_en": "The book (p13) defines episodic memory as memories of specific personal events and experiences.",
+    "page": 13,
+    "x_ar": [
+      "صح: أحداث وتجارب شخصية (ص13).",
+      "غلط: ده Semantic.",
+      "غلط: ده Procedural.",
+      "غلط: ده Priming."
+    ]
+  },
+  {
+    "id": "cog-memory-fix-05",
+    "difficulty": "medium",
+    "q": "Chunking is useful when trying to remember",
+    "options": [
+      "dates and phone numbers",
+      "the meaning of new concepts",
+      "procedural skills",
+      "emotional events"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص24 بيقول إن الChunking مفيد لما تحاول تفتكر معلومات زي التواريخ وأرقام التليفونات.",
+    "why_en": "The book (p24) says chunking is useful when trying to remember information like dates and phone numbers.",
+    "page": 24,
+    "x_ar": [
+      "صح: تواريخ وأرقام تليفونات (ص24).",
+      "غلط: ده Semantic encoding (ص21).",
+      "غلط: ده Procedural memory (ص13).",
+      "غلط: ده دور الأميجدالا (ص15)."
+    ]
+  },
+  {
+    "id": "cog-memory-fix-06",
+    "difficulty": "hard",
+    "q": "Which type of encoding is the most effective way to transfer information to long-term memory?",
+    "options": [
+      "Semantic encoding",
+      "Visual encoding",
+      "Acoustic encoding",
+      "Rote repetition"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21 بيقول إن الترميز الدلالي هو أنجح طريقة لنقل المعلومات للذاكرة طويلة المدى لأنه بيعمل روابط وترابطات أكتر.",
+    "why_en": "The book (p21) says semantic encoding is generally the most effective way to transfer information to long-term memory because it creates more connections and associations.",
+    "page": 21,
+    "x_ar": [
+      "صح: الترميز الدلالي أنجح طريقة (ص21).",
+      "غلط: ده للصور بس.",
+      "غلط: ده للأصوات.",
+      "غلط: التكرار مش أنجح طريقة."
+    ]
+  },
+  {
+    "id": "cog-memory-fix-07",
+    "difficulty": "hard",
+    "q": "Cerebellum and basal ganglia are responsible for",
+    "options": [
+      "Procedural memory",
+      "Emotional memory",
+      "Formation of new long-term memories",
+      "Working memory and organization"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص15 بيقول إن الCerebellum والBasal Ganglia مسؤولين عن الذاكرة الإجرائية.",
+    "why_en": "The book (p15) says the cerebellum and basal ganglia are responsible for procedural memory.",
+    "page": 15,
+    "x_ar": [
+      "صح: الذاكرة الإجرائية (ص15).",
+      "غلط: دي الأميجدالا.",
+      "غلط: ده الHippocampus.",
+      "غلط: ده الPrefrontal Cortex."
     ]
   }
 ];
