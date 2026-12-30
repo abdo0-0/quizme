@@ -167,47 +167,5 @@ window.QBANK["cog-introduction"] = [
       "غلط، لأن الذاكرة الإجرائية بتخزن مهارات الحركة زي ركوب العجل.",
       "صح، لأن الذاكرة العاملة بتحتفظ بالمعلومات وتجردها مؤقتًا للاستخدام الفوري."
     ]
-  },
-  {
-    "id": "cog-012",
-    "difficulty": "medium",
-    "q": "According to Piaget, children move through the stages of cognitive development:",
-    "options": [
-      "At exactly the same age in every child across all populations",
-      "In the same order, but at ages that may vary between children",
-      "In different orders depending on the child's culture and language",
-      "Only after formal schooling has begun in the primary years"
-    ],
-    "answer": 1,
-    "why_ar": "بياجيه قال إن كل الأطفال بيعدّوا على المراحل بنفس الترتيب، لكن العمر اللي بيحصل فيه الانتقال ممكن يختلف من طفل لطفل.",
-    "why_en": "Piaget held that all children progress through the stages in the same order, but the age at which they progress may vary.",
-    "page": 4,
-    "x_ar": [
-      "غلط، لأن بياجيه ما قالش إن الأعمار ثابته بالظبط عند كل الأطفال.",
-      "صح، لأن بياجيه أكد إن الأطفال بيمروا بالنفس الترتيب ولكن الأعمار بتختلف.",
-      "غلط، لأن الترتيب ثابت لكل الأطفال ومش بيتغير حسب الثقافة.",
-      "غلط، لأن النمو المعرفي بيأبدأ من المولد مش مع دخول المدرسة بس."
-    ]
-  },
-  {
-    "id": "cog-013",
-    "difficulty": "easy",
-    "q": "Cognitive development refers to:",
-    "options": [
-      "The growth in height and weight during childhood years",
-      "The maturation of the heart and lungs after birth",
-      "The development of muscles used for walking and running",
-      "The mind and how it works as children think and learn"
-    ],
-    "answer": 3,
-    "why_ar": "النمو المعرفي بيتكلم عن العقل وإزاي بيشتغل: إزاي الطفل بيفكر ويشوف عالمه ويستخدم اللي اتعلمه.",
-    "why_en": "Cognitive development refers to the mind and how it works: how children think, see their world and use what they learn.",
-    "page": 4,
-    "x_ar": [
-      "غلط، لأن زيادة الطول والوزن ده نمو جسدي مش معرفي.",
-      "غلط، لأن نضج القلب والرئتين ده نمو أعضاء ووظائف أعضاء.",
-      "غلط، لأن نمو العضلات للمشي والجري ده نمو حركي.",
-      "صح، لأن النمو المعرفي بيخص العقل وطريقة تفكير الطفل وتعلُّمه."
-    ]
   }
 ];
