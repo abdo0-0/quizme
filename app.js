@@ -1384,8 +1384,11 @@
       { href: '#/s/' + found.subject.id, label: found.subject.name_en });
     html += passageBlock(lectureId, false);
 
+    var tags = tagsOf(lectureId);
+    var split = tags.length > 1;
+
     // resume
-    if (st.answered) {
+    if (st.answered && !split) {
       var set = buildSet(lectureId, 'all');
       var next = -1;
       for (var i = 0; i < set.length; i++) {
@@ -1407,11 +1410,24 @@
     // the action sits in the middle of whatever space is left, so a short
     // lecture screen reads as a start screen instead of a half-empty page
     html += '<div class="start">';
-    if (st.total) {
+    if (st.total && !split) {
       html += '<a class="btn btn--primary btn--block btn--start" href="#/q/' + esc(lectureId) + '/all">' +
         (st.total === 1 ? 'Start' : 'Start the ' + st.total + ' questions') + '</a>';
-    } else {
+    } else if (!st.total) {
       html += '<p class="empty">Questions for this lecture are still being added.</p>';
+    }
+    if (split) {
+      html += '<section class="types"><h2 class="types__head">Each type on its own</h2>';
+      tags.forEach(function (t) {
+        var done = questions(lectureId).filter(function (q) {
+          return q.tag === t.tag && st.answers[q.id];
+        }).length;
+        html += '<a class="types__row" href="#/q/' + esc(lectureId) + '/tag:' + encodeURIComponent(t.tag) + '">' +
+          '<span class="types__name">' + esc(t.tag) + '</span>' +
+          '<span class="types__meta">' + t.count + ' questions' + (done ? ' · ' + done + ' done' : '') + '</span>' +
+          chevron() + '</a>';
+      });
+      html += '</section>';
     }
     var missed = reviewSet(lectureId).length;
     if (missed) {
@@ -1421,23 +1437,6 @@
         chevron() + '</a>';
     }
     html += '</div>';
-
-    // one row per type, so a lecture that covers several types can be practised
-    // one type at a time instead of only as one block
-    var tags = tagsOf(lectureId);
-    if (tags.length > 1) {
-      html += '<section class="types"><h2 class="types__head">Practise one type</h2>';
-      tags.forEach(function (t) {
-        var done = questions(lectureId).filter(function (q) {
-          return q.tag === t.tag && st.answers[q.id];
-        }).length;
-        html += '<a class="types__row" href="#/q/' + esc(lectureId) + '/tag:' + encodeURIComponent(t.tag) + '">' +
-          '<span class="types__name">' + esc(t.tag) + '</span>' +
-          '<span class="types__meta">' + t.count + ' questions' + (done ? ' · ' + done + ' answered' : '') + '</span>' +
-          chevron() + '</a>';
-      });
-      html += '</section>';
-    }
 
     html += '</div>';
     return html;
