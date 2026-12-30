@@ -1847,7 +1847,7 @@
      open with every option explained. */
   function revealBlock(q, open) {
     if (!open) {
-      return '<div class="reveal reveal--locked">' +
+      return '<div class="reveal reveal--locked" data-reveal role="button" tabindex="0">' +
         '<div class="reveal__sum">' + VITALS + '<span>اشرحلي</span>' +
         '<span class="reveal__lock">' + LOCK + '</span></div></div>';
     }
@@ -1910,6 +1910,17 @@
       .replace(/\n{2,}/g, '<br><br>')
       .replace(/\n/g, '<br>');
   }
+
+  // opening اشرحلي before answering reveals the answer and the explanation
+  // without recording anything
+  document.addEventListener('click', function (e) {
+    var row = e.target.closest ? e.target.closest('[data-reveal]') : null;
+    if (!row) return;
+    var card0 = row.closest('[data-q]');
+    var q0 = card0 && questionById(card0.getAttribute('data-q'));
+    if (!q0) return;
+    row.outerHTML = revealBlock(q0, true);
+  });
 
   document.addEventListener('click', function (e) {
     var btn = e.target.closest ? e.target.closest('[data-askai]') : null;
