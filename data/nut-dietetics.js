@@ -2,512 +2,596 @@ window.QBANK = window.QBANK || {};
 window.QBANK["nut-dietetics"] = [
   {
     "id": "nut-diet-new-01",
-    "difficulty": "medium",
-    "q": "Dietetics means the practical application of the principles of nutrition, and it includes ...",
+    "difficulty": "easy",
+    "q": "Dietetics means practical application of the principles of nutrition and it includes",
     "options": [
       "the planning of meals for the well and the sick",
-      "the laboratory analysis of foods",
-      "the manufacture of food products",
-      "the marketing of therapeutic foods"
+      "the analysis of blood samples",
+      "the manufacture of drugs",
+      "the design of hospitals"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيعرّف Dietetics بأنها التطبيق العملي لمبادئ التغذية، وبتشمل تخطيط الوجبات للأصحاء والمرضى.",
-    "why_en": "Dietetics is the practical application of nutrition principles, including planning meals for the well and the sick.",
+    "why_ar": "الديتيتكس تطبيق عملي بيشمل تخطيط الوجبات للأصحاء والمرضى. | الكتاب: Dietetics means practical application of the principles of nutrition; it includes the planning of meals for the well and the sick.",
+    "why_en": "Dietetics means practical application of the principles of nutrition; it includes the planning of meals for the well and the sick.",
     "page": 68,
     "x_ar": [
-      "صح: نص التعريف ص68.",
-      "غلط: تحليل الأكل معملي مش التعريف.",
-      "غلط: التصنيع مش مجال الديتيتكس.",
-      "غلط: التسويق مش في التعريف."
+      "صح: ص68.",
+      "غلط: تحليل الدم مش مجالها.",
+      "غلط: الأدوية مش مجالها.",
+      "غلط: تصميم المستشفى مش مجالها."
     ]
   },
   {
     "id": "nut-diet-new-02",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT one of the objectives of a therapeutic diet given in the book?",
+    "difficulty": "easy",
+    "q": "Objectives of a therapeutic diet include",
     "options": [
-      "suiting the manifestations of the disease such as pyrexia or diarrhea",
-      "increasing the cost of hospital catering",
-      "compensating for any existing or expected deficiency",
-      "meeting the particular dietary needs of the case such as restriction of protein or fat"
+      "increasing hospital costs",
+      "suit manifestations of the disease as in pyrexia or diarrhea",
+      "stopping all nutrients",
+      "changing the patient's religion"
     ],
     "answer": 1,
-    "why_ar": "أهداف الوجبة العلاجية: تناسب مظاهر المرض، تغطي احتياجات الحالة الخاصة، تساعد في تشبع المخزون واستعادة الوظائف، وتعوّض أي نقص موجود أو متوقع. زيادة التكلفة مش هدف.",
-    "why_en": "The objectives are fitting the disease, meeting special needs, restoring reserves and compensating deficiencies.",
+    "why_ar": "من الأهداف ملاءمة مظاهر المرض زي الحمى والإسهال. | الكتاب: 1. Suit manifestations of the disease as in pyrexia, or diarrhea.",
+    "why_en": "1. Suit manifestations of the disease as in pyrexia, or diarrhea.",
     "page": 68,
     "x_ar": [
-      "غلط: ملاءمة مظاهر المرض هدف أول.",
-      "صح: زيادة التكلفة مش هدف ص68.",
-      "غلط: تعويض النقص هدف رابع.",
-      "غلط: احتياجات الحالة هدف تاني."
+      "غلط: التكلفة مش هدف.",
+      "صح: ص68.",
+      "غلط: منع العناصر خطر.",
+      "غلط: مش هدف."
     ]
   },
   {
     "id": "nut-diet-new-03",
-    "difficulty": "medium",
-    "q": "Which term does the book use for the dietary management of patients with diet-related medical conditions in the form of assessment, education, counseling and recommendation of special nutrition supplements?",
+    "difficulty": "easy",
+    "q": "Objectives of a therapeutic diet include",
     "options": [
-      "nutritional support",
-      "dietetics",
-      "medical nutrition therapy",
-      "nutrition screening"
+      "adding salt to all meals",
+      "increasing appetite for sweets",
+      "compensate for any existing or expected deficiency",
+      "removing all fat"
     ],
     "answer": 2,
-    "why_ar": "ده تعريف Medical nutrition therapy: إدارة غذائية للمرضى بأمراض مرتبطة بالأكل، عن طريق التقييم والتثقيف والإرشاد وتوصية مكملات، لتحسين الصحة وتقليل تكلفة الرعاية.",
-    "why_en": "Medical nutrition therapy is the dietary management of diet-related conditions through assessment, education and counseling.",
+    "why_ar": "من الأهداف تعويض أي نقص موجود أو متوقع. | الكتاب: 4. Compensate for any existing or expected deficiency.",
+    "why_en": "4. Compensate for any existing or expected deficiency.",
     "page": 68,
     "x_ar": [
-      "غلط: الدعم التغذوي عن توفير العناصر.",
-      "غلط: الديتيتكس أوسع وبتشمل الأصحاء.",
-      "صح: نص التعريف ص68.",
-      "غلط: الفرز مجرد كشف للمعرضين للخطر."
+      "غلط: الملح مش هدف.",
+      "غلط: مش هدف.",
+      "صح: ص68.",
+      "غلط: مش هدف عام."
     ]
   },
   {
     "id": "nut-diet-new-04",
-    "difficulty": "medium",
-    "q": "The book attributes the rapid worldwide increase in chronic diseases such as diabetes, hypertension and hyperlipidaemia to ...",
+    "difficulty": "easy",
+    "q": "Which of the following means the dietary management of patients with diet-related medical conditions in the form of assessment, education and counseling and recommendation of special nutrition supplements?",
     "options": [
-      "lack of vaccination",
-      "genetic factors only",
-      "infectious diseases",
-      "an unhealthy eating pattern and a sedentary lifestyle"
+      "nutrition screening",
+      "dietetics",
+      "nutritional support",
+      "medical nutrition therapy"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيربط زيادة الأمراض المزمنة بتغيير الناس لنمط أكل غير صحي وحياة قليلة الحركة، وعشان كده المكون الغذائي بيفضل حجر الأساس في إدارتها.",
-    "why_en": "The rise in chronic disease is attributed to unhealthy eating patterns and sedentary lifestyles.",
+    "why_ar": "ده تعريف MNT. | الكتاب: Medical nutrition therapy (MNT): Refers to the dietary management of patients with diet-related medical conditions in the form of assessment, education and counseling and recommendation of special nutrition supplements.",
+    "why_en": "Medical nutrition therapy (MNT): Refers to the dietary management of patients with diet-related medical conditions in the form of assessment, education and counseling and recommendation of special nutrition supplements.",
     "page": 68,
     "x_ar": [
-      "غلط: التطعيم مش في الجملة.",
-      "غلط: الكتاب بيذكر نمط الحياة والأكل.",
-      "غلط: الأمراض المعدية مش السبب المذكور.",
-      "صح: نص الكتاب ص68."
+      "غلط: الفرز كشف.",
+      "غلط: الديتيتكس أوسع.",
+      "غلط: الدعم عن التوفير.",
+      "صح: ص68."
     ]
   },
   {
     "id": "nut-diet-new-05",
-    "difficulty": "easy",
-    "q": "Type 2 diabetes is the more common form of diabetes, mainly occurring in elder persons and associated with ...",
+    "difficulty": "medium",
+    "q": "The increasing prevalence of chronic diseases such as diabetes, hypertension and hyperlipidaemia is a result of",
     "options": [
-      "obesity",
+      "unhealthy eating pattern and sedentary lifestyle",
+      "genetic factors only",
+      "infectious diseases",
+      "vaccination failure"
+    ],
+    "answer": 0,
+    "why_ar": "السبب نمط أكل غير صحي وحياة قليلة الحركة. | الكتاب: The rapidly increasing worldwide prevalence of chronic diseases such as diabetes mellitus, hypertension and hyperlipidaemia as a result of population's progress to adopt an unhealthy eating pattern and sedentary lifestyle.",
+    "why_en": "The rapidly increasing worldwide prevalence of chronic diseases such as diabetes mellitus, hypertension and hyperlipidaemia as a result of population's progress to adopt an unhealthy eating pattern and sedentary lifestyle.",
+    "page": 68,
+    "x_ar": [
+      "صح: ص68.",
+      "غلط: الجينات وحدها مش السبب.",
+      "غلط: العدوى مش السبب.",
+      "غلط: التطعيم مش علاقة."
+    ]
+  },
+  {
+    "id": "nut-diet-new-06",
+    "difficulty": "medium",
+    "q": "Type 2 diabetes is the more common form of diabetes, mainly occurring in elder persons and associated with",
+    "options": [
       "underweight",
+      "obesity",
       "vitamin A deficiency",
       "iodine deficiency"
     ],
-    "answer": 0,
-    "why_ar": "الكتاب بيقول إن النوع التاني أشيع، وبيحصل أكتر في كبار السن، ومرتبط بالسمنة.",
-    "why_en": "Type 2 diabetes is the commoner form, occurs mainly in older people and is associated with obesity.",
+    "answer": 1,
+    "why_ar": "النوع التاني مرتبط بالسمنة. | الكتاب: Type 2 diabetes is the more common form of diabetes, mainly occurring in elder persons and is associated with obesity among the population.",
+    "why_en": "Type 2 diabetes is the more common form of diabetes, mainly occurring in elder persons and is associated with obesity among the population.",
     "page": 69,
     "x_ar": [
-      "صح: نص الكتاب ص69.",
-      "غلط: النقص في الوزن مش المرتبط.",
+      "غلط: النقص مش مرتبط.",
+      "صح: ص69.",
       "غلط: فيتامين A مش علاقة.",
       "غلط: اليود مش علاقة."
     ]
   },
   {
-    "id": "nut-diet-new-06",
-    "difficulty": "hard",
-    "q": "In type 1 diabetes, the book says the main effort should be directed towards ...",
+    "id": "nut-diet-new-07",
+    "difficulty": "medium",
+    "q": "In type 1 diabetes the main effort should be directed towards",
     "options": [
+      "salt restriction only",
       "weight loss only",
       "dietary manipulation and insulin therapy to improve glycemic control",
-      "reducing salt only",
-      "increasing fat intake"
-    ],
-    "answer": 1,
-    "why_ar": "في النوع الأول التركيز على تعديل الأكل مع العلاج بالأنسولين لتحسين التحكم في سكر الدم، والأنسولين لازم يتدمج مع نمط الأكل والنشاط.",
-    "why_en": "In type 1 diabetes the effort goes to dietary manipulation plus insulin therapy for glycemic control.",
-    "page": 69,
-    "x_ar": [
-      "غلط: فقد الوزن مش الهدف الأساسي في النوع الأول.",
-      "صح: نص الكتاب ص69.",
-      "غلط: الملح جزء صغير من الصورة.",
-      "غلط: زيادة الدهون عكس التوصية."
-    ]
-  },
-  {
-    "id": "nut-diet-new-07",
-    "difficulty": "hard",
-    "q": "Individuals using rapid-acting insulin by injection or a pump should adjust the meal and snack insulin doses based on ...",
-    "options": [
-      "their body weight only",
-      "the fat content only",
-      "the carbohydrate content of the meals and snacks",
-      "the time of day only"
+      "fat increase"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن مستخدمي الأنسولين سريع المفعول بيعدلوا جرعات الوجبات والسناكس حسب محتوى الكربوهيدرات، أما اللي على جرعات ثابتة فالكربوهيدرات لازم تكون ثابتة في التوقيت والكمية.",
-    "why_en": "Rapid-acting insulin users adjust doses according to the carbohydrate content of meals and snacks.",
+    "why_ar": "النوع الأول: تعديل الأكل مع الأنسولين. | الكتاب: Type 1 diabetes: the main effort should be directed towards dietary manipulation and insulin therapy to improve glycemic control.",
+    "why_en": "Type 1 diabetes: the main effort should be directed towards dietary manipulation and insulin therapy to improve glycemic control.",
     "page": 69,
     "x_ar": [
-      "غلط: الوزن مش المعيار في الجملة.",
-      "غلط: الدهون مش المعيار.",
-      "صح: نص الكتاب ص69.",
-      "غلط: التوقيت مش المعيار."
+      "غلط: الملح جزء.",
+      "غلط: الوزن مش الهدف.",
+      "صح: ص69.",
+      "غلط: زيادة الدهون عكس التوصية."
     ]
   },
   {
     "id": "nut-diet-new-08",
     "difficulty": "medium",
-    "q": "For overweight people with type 2 diabetes, the book recommends gradual weight loss of ...",
+    "q": "Individuals using rapid-acting insulin should adjust meal and snack insulin doses based on",
     "options": [
-      "no weight loss",
-      "2 to 3 kg per week",
-      "0.25 kg per month",
-      "0.25 to 1.0 kg per week"
+      "the time of day",
+      "the fat content only",
+      "their body weight only",
+      "the carbohydrate content of the meals and snacks"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيوصي بفقد وزن تدريجي من 0.25 لـ1 كجم في الأسبوع عن طريق الأكل وتعديل نمط الحياة.",
-    "why_en": "Gradual weight loss of 0.25 to 1.0 kg per week is recommended in type 2 diabetes.",
+    "why_ar": "الجرعة بتتعدل حسب كربوهيدرات الوجبة. | الكتاب: Individuals using rapid-acting insulin by injection or an insulin pump should adjust the meal and snack insulin doses based on the carbohydrate content of the meals and snacks.",
+    "why_en": "Individuals using rapid-acting insulin by injection or an insulin pump should adjust the meal and snack insulin doses based on the carbohydrate content of the meals and snacks.",
     "page": 69,
     "x_ar": [
-      "غلط: الكتاب بيوصي بفقد وزن.",
-      "غلط: 2-3 كجم في الأسبوع سريع وخطير.",
-      "غلط: الوحدة في الكتاب أسبوعية.",
-      "صح: نص الكتاب ص69."
+      "غلط: التوقيت مش المعيار.",
+      "غلط: الدهون مش المعيار.",
+      "غلط: الوزن مش المعيار.",
+      "صح: ص69."
     ]
   },
   {
     "id": "nut-diet-new-09",
-    "difficulty": "hard",
-    "q": "In diabetes, the overweight patient is started on a reducing diet of approximately 1000-1600 kcal daily, while the lean patient is put on ...",
+    "difficulty": "medium",
+    "q": "For overweight people with type 2 diabetes, gradual weight loss of ... is recommended",
     "options": [
-      "an isocaloric diet",
-      "a 500 kcal diet",
-      "a high fat diet",
-      "total fasting"
+      "0.25 to 1.0 kg/week",
+      "2 to 3 kg/week",
+      "0.25 kg/month",
+      "no weight loss"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن مريض السكري الزايد وزنه بيبدأ بوجبة مخفضة 1000-1600 كالوري، أما النحيف فبيتحط على وجبة متعادلة السعرات (isocaloric).",
-    "why_en": "Overweight diabetic patients get a 1000-1600 kcal reducing diet; lean patients get an isocaloric diet.",
+    "why_ar": "فقد تدريجي 0.25-1 كجم أسبوعياً. | الكتاب: Type 2 diabetes: gradual weight loss (0.25 to 1.0kg/week) for overweight people via diet and lifestyle modifications.",
+    "why_en": "Type 2 diabetes: gradual weight loss (0.25 to 1.0kg/week) for overweight people via diet and lifestyle modifications.",
     "page": 69,
     "x_ar": [
-      "صح: نص الكتاب ص69.",
-      "غلط: 500 كالوري قليل جداً.",
-      "غلط: الدهون العالية مش توصية.",
-      "غلط: الصيام الكامل مرفوض."
+      "صح: ص69.",
+      "غلط: سريع وخطير.",
+      "غلط: الوحدة أسبوعية.",
+      "غلط: الكتاب بيوصي بالفقد."
     ]
   },
   {
     "id": "nut-diet-new-10",
     "difficulty": "medium",
-    "q": "Which type of carbohydrate does the book prefer in diabetes because it is fiber rich, slowly absorbed and prevents rapid swings in blood glucose?",
+    "q": "The overweight diabetic patient is started on a reducing diet of approximately",
     "options": [
-      "simple sugars",
-      "unrefined carbohydrate",
-      "glucose syrup",
-      "fruit juice"
+      "2000-2500 Kcal daily",
+      "1000-1600 Kcal daily",
+      "500 Kcal daily",
+      "3000 Kcal daily"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيفضل الكربوهيدرات غير المكررة لأنها غنية بالألياف وبتتمتص ببطء فبتمنع التقلبات السريعة في سكر الدم، وبيقول أكل تفاحة أحسن من شرب نفس الكمية عصير.",
-    "why_en": "Unrefined fiber-rich carbohydrate is slowly absorbed and prevents rapid glucose swings.",
+    "why_ar": "الوجبة المخفضة 1000-1600 كالوري. | الكتاب: The overweight diabetic patient is started on a reducing diet of approximately 1000-1600 Kcal daily.",
+    "why_en": "The overweight diabetic patient is started on a reducing diet of approximately 1000-1600 Kcal daily.",
     "page": 69,
     "x_ar": [
-      "غلط: السكريات البسيطة بتعمل تقلبات سريعة.",
-      "صح: نص الكتاب ص69.",
-      "غلط: شراب الجلوكوز سريع الامتصاص.",
-      "غلط: عصير الفاكهة أقل تفضيلاً من الفاكهة الكاملة."
+      "غلط: أعلى من المخفضة.",
+      "صح: ص69.",
+      "غلط: 500 قليل جداً.",
+      "غلط: 3000 عالي."
     ]
   },
   {
     "id": "nut-diet-new-11",
     "difficulty": "medium",
-    "q": "In the medical nutrition therapy of diabetes, fat should be reduced to ...",
+    "q": "The lean diabetic patient is put on",
     "options": [
-      "about 50% of the total energy intake",
-      "less than 10% of the total energy intake",
-      "less than 30% of the total energy intake",
-      "no limit at all"
+      "a high fat diet",
+      "a reducing diet",
+      "an isocaloric diet",
+      "total fasting"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن الدهون تقل عن 30% من إجمالي الطاقة، ومنها 10% أحماض دهنية مشبعة وأقل من 7% من إجمالي السعرات، والباقي من الأحادية والمتعددة.",
-    "why_en": "Fat should be less than 30 percent of total energy intake in diabetes.",
+    "why_ar": "النحيف على وجبة متعادلة السعرات. | الكتاب: The lean patient is put on isocaloric diet.",
+    "why_en": "The lean patient is put on isocaloric diet.",
     "page": 69,
     "x_ar": [
-      "غلط: 50% نسبة الكربوهيدرات.",
-      "غلط: 10% هي نسبة الدهون المشبعة.",
-      "صح: نص الكتاب ص69.",
-      "غلط: الكتاب بيحدد حد أقصى."
+      "غلط: الدهون العالية ممنوعة.",
+      "غلط: المخفضة للزايد.",
+      "صح: ص69.",
+      "غلط: الصيام ممنوع."
     ]
   },
   {
     "id": "nut-diet-new-12",
-    "difficulty": "hard",
-    "q": "Cholesterol should not exceed 300 mg daily in general, but the book says diabetics should lower dietary cholesterol to ...",
+    "difficulty": "medium",
+    "q": "Unrefined carbohydrates are preferred because they are fiber rich and",
     "options": [
-      "zero",
-      "less than 500 mg per day",
-      "1000 mg per day",
-      "less than 200 mg per day"
+      "high in sugar",
+      "quickly absorbed",
+      "free from fiber",
+      "slowly absorbed preventing rapid swings in blood glucose"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول الكوليسترول في الأكل ما يزيدش عن 300 مجم يومياً، ولمرضى السكري أقل من 200 مجم يومياً.",
-    "why_en": "Diabetics should keep dietary cholesterol below 200 mg per day.",
-    "page": 70,
+    "why_ar": "الكربوهيدرات غير المكررة بطيئة الامتصاص فبتمنع التقلبات. | الكتاب: Unrefined CHO are fiber rich rather than simple sugars which is slowly absorbed preventing rapid swings in blood glucose.",
+    "why_en": "Unrefined CHO are fiber rich rather than simple sugars which is slowly absorbed preventing rapid swings in blood glucose.",
+    "page": 69,
     "x_ar": [
-      "غلط: الكتاب بيقول أقل من 200 مش صفر.",
-      "غلط: 500 أعلى من الحد.",
-      "غلط: 1000 رقم كبير.",
-      "صح: نص الكتاب ص70."
+      "غلط: قليلة السكر البسيط.",
+      "غلط: سريعة الامتصاص مش صح.",
+      "غلط: غنية بالألياف.",
+      "صح: ص69."
     ]
   },
   {
     "id": "nut-diet-new-13",
-    "difficulty": "hard",
-    "q": "Which of the following is recommended in the diabetes nutrition therapy given in the book?",
+    "difficulty": "medium",
+    "q": "The book says eating an apple is better than",
     "options": [
-      "two or more servings of fish per week, except commercially fried fish fillets",
-      "a high protein diet for weight loss",
-      "using protein to treat night time hypoglycemia",
-      "increasing trans fat intake"
+      "drinking the same amount of CHO as apple juice",
+      "eating a banana",
+      "drinking water",
+      "eating vegetables"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيوصي بحصتين أو أكتر من السمك أسبوعياً (ما عدا الفيليه المقلي تجارياً) للحصول على أوميجا 3، وبيمنع استخدام البروتين لعلاج نقص السكر، وبيقلل الدهون المتحولة.",
-    "why_en": "Two or more servings of fish weekly, except commercially fried fillets, are recommended.",
-    "page": 70,
+    "why_ar": "الكتاب بيفضل التفاحة على نفس كمية الكربوهيدرات عصير. | الكتاب: So eating an apple is better than drinking the same amount of CHO as apple juice.",
+    "why_en": "So eating an apple is better than drinking the same amount of CHO as apple juice.",
+    "page": 69,
     "x_ar": [
-      "صح: نص الكتاب ص70.",
-      "غلط: الكتاب بيقول الوجبات عالية البروتين مش موصى بيها.",
-      "غلط: الكتاب بيقول البروتين ما يستخدمش لعلاج نقص السكر.",
-      "غلط: الدهون المتحولة تقلل مش تزيد."
+      "صح: ص69.",
+      "غلط: الموز مش المقارنة.",
+      "غلط: المية مش المقارنة.",
+      "غلط: الخضار مش المقارنة."
     ]
   },
   {
     "id": "nut-diet-new-14",
     "difficulty": "medium",
-    "q": "For individuals with diabetes and normal renal function, the book says the usual protein intake of ... of energy should be modified.",
+    "q": "In diabetes, fat should be reduced to",
     "options": [
-      "50-60 %",
-      "15-20 %",
-      "5 %",
-      "40 %"
+      "less than 10% of energy",
+      "less than 30% of the total energy intake",
+      "50% of energy",
+      "no limit"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن المدخول المعتاد من البروتين 15-20% من الطاقة لازم يتعدل في مرضى السكري بوظائف كلى طبيعية.",
-    "why_en": "Usual protein intake of 15-20 percent of energy should be modified in diabetes with normal renal function.",
-    "page": 70,
+    "why_ar": "الدهون أقل من 30% من الطاقة. | الكتاب: Fat: should be reduced to less than 30% of the total energy intake.",
+    "why_en": "Fat: should be reduced to less than 30% of the total energy intake.",
+    "page": 69,
     "x_ar": [
-      "غلط: 50-60% نسبة الكربوهيدرات.",
-      "صح: نص الكتاب ص70.",
-      "غلط: 5% أقل من المعتاد.",
-      "غلط: 40% أعلى من المعتاد."
+      "غلط: 10% للدهون المشبعة.",
+      "صح: ص69.",
+      "غلط: 50% للكربوهيدرات.",
+      "غلط: فيه حد أقصى."
     ]
   },
   {
     "id": "nut-diet-new-15",
     "difficulty": "medium",
-    "q": "Salt should be limited in diabetes to less than 6 g daily if the patient is normotensive, and to ... if hypertensive.",
+    "q": "Diabetics should lower dietary cholesterol to",
     "options": [
-      "6 g",
-      "10 g",
-      "3 g",
-      "1 g"
+      "500 mg/day",
+      "300 mg/day",
+      "<200mg/day",
+      "1000 mg/day"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول الملح أقل من 6 جرام يومياً لو الضغط طبيعي، و3 جرام لو فيه ارتفاع ضغط.",
-    "why_en": "Salt is limited to under 6 g daily, or 3 g if hypertensive.",
+    "why_ar": "الكوليسترول لمرضى السكري أقل من 200 مجم. | الكتاب: Cholesterol should not exceed 300 mg daily. Diabetics should lower dietary cholesterol to <200mg/day.",
+    "why_en": "Cholesterol should not exceed 300 mg daily. Diabetics should lower dietary cholesterol to <200mg/day.",
     "page": 70,
     "x_ar": [
-      "غلط: 6 جرام للضغط الطبيعي.",
-      "غلط: 10 جرام أعلى من الحد.",
-      "صح: نص الكتاب ص70.",
-      "غلط: 1 جرام قليل جداً."
+      "غلط: 500 أعلى.",
+      "غلط: 300 للعامة.",
+      "صح: ص70.",
+      "غلط: 1000 أعلى."
     ]
   },
   {
     "id": "nut-diet-new-16",
-    "difficulty": "easy",
-    "q": "How much dietary fibre per day does the book recommend for people with diabetes?",
+    "difficulty": "medium",
+    "q": "In diabetes, two or more servings per week are recommended of",
     "options": [
-      "no fibre",
-      "5-10 g",
-      "60-70 g",
-      "25-30 g"
+      "sweets",
+      "fried chicken",
+      "butter",
+      "fish"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيوصي مرضى السكري بأكل متنوع غني بالألياف بكمية 25-30 جرام يومياً، وبيذكر 30 جرام في سياق ترويج الشبع والمساعدة في فقد الوزن.",
-    "why_en": "25-30 g of dietary fibre per day is recommended in diabetes.",
+    "why_ar": "حصتين سمك أسبوعياً لتوفير أوميجا 3. | الكتاب: Two or more servings of fish per week (with the exception of commercially fried fish fillets) provide ω-3 polyunsaturated fatty acids and are recommended.",
+    "why_en": "Two or more servings of fish per week (with the exception of commercially fried fish fillets) provide ω-3 polyunsaturated fatty acids and are recommended.",
     "page": 70,
     "x_ar": [
-      "غلط: الكتاب بيشجع الألياف.",
-      "غلط: 5-10 جرام قليل.",
-      "غلط: 60-70 جرام كبير.",
-      "صح: نص الكتاب ص70."
+      "غلط: الحلويات ممنوعة.",
+      "غلط: المقلي مش توصية.",
+      "غلط: الزبد دهون مشبعة.",
+      "صح: ص70."
     ]
   },
   {
     "id": "nut-diet-new-17",
-    "difficulty": "hard",
-    "q": "Among people at high risk of developing type 2 diabetes, the book describes structured programs that emphasize moderate weight loss of 7% of body weight and regular physical activity of ...",
+    "difficulty": "medium",
+    "q": "In diabetes, protein should not be used to treat",
     "options": [
-      "150 minutes per week",
-      "30 minutes per week",
-      "500 minutes per day",
-      "no activity"
+      "acute or night time hypoglycaemia",
+      "obesity",
+      "hypertension",
+      "constipation"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول البرامج المنظمة للوقاية من السكري بتركز على فقد وزن متوسط 7% من وزن الجسم ونشاط بدني منتظم 150 دقيقة في الأسبوع مع تقليل السعرات.",
-    "why_en": "High-risk prevention programs target 7 percent weight loss and 150 minutes of activity per week.",
+    "why_ar": "البروتين مايستخدمش لعلاج نقص السكر. | الكتاب: In individuals with type 2 diabetes, ingested protein can increase insulin response without increasing plasma glucose concentrations. Therefore, protein should not be used to treat acute or prevent night time hypoglycaemia.",
+    "why_en": "In individuals with type 2 diabetes, ingested protein can increase insulin response without increasing plasma glucose concentrations. Therefore, protein should not be used to treat acute or prevent night time hypoglycaemia.",
     "page": 70,
     "x_ar": [
-      "صح: نص الكتاب ص70.",
-      "غلط: 30 دقيقة في الأسبوع قليل جداً.",
-      "غلط: 500 دقيقة يومياً مبالغة.",
-      "غلط: الكتاب بيشترط نشاط."
+      "صح: ص70.",
+      "غلط: السمنة مش الجملة.",
+      "غلط: الضغط مش الجملة.",
+      "غلط: الإمساك مش الجملة."
     ]
   },
   {
     "id": "nut-diet-new-18",
     "difficulty": "medium",
-    "q": "In the medical nutrition therapy for heart failure, the book says large meals should be avoided, weight reduced if necessary, and ...",
+    "q": "Salt should be limited to ... if the diabetic patient is normotensive",
     "options": [
-      "protein should be stopped",
-      "salt restriction is important",
-      "water should be unlimited",
-      "fat should be increased"
+      "3 g daily",
+      "<6 g daily",
+      "10 g daily",
+      "1 g daily"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول في فشل القلب: تجنب الوجبات الكبيرة وتقليل الوزن لو لازم، وتقييد الملح مهم، وتجنب الأكل الغني بالملح أو الملح المضاف في الطبخ وعلى السفرة.",
-    "why_en": "Salt restriction is important in heart failure, along with avoiding large meals and reducing weight.",
-    "page": 72,
+    "why_ar": "أقل من 6 جرام لو الضغط طبيعي و3 لو مرتفع. | الكتاب: Salt: Should be limited to <6 g daily if normotensive and 3 g if hypertensive.",
+    "why_en": "Salt: Should be limited to <6 g daily if normotensive and 3 g if hypertensive.",
+    "page": 70,
     "x_ar": [
-      "غلط: البروتين مش ممنوع.",
-      "صح: نص الكتاب ص72.",
-      "غلط: المية مش مطلقة.",
-      "غلط: زيادة الدهون مش توصية."
+      "غلط: 3 لمرضى الضغط.",
+      "صح: ص70.",
+      "غلط: 10 أعلى.",
+      "غلط: 1 قليل."
     ]
   },
   {
     "id": "nut-diet-new-19",
-    "difficulty": "medium",
-    "q": "Which dietary pattern does the book give for hypertension, rich in fruits and vegetables and low fat dairy and reduced in saturated fats and cholesterol?",
+    "difficulty": "easy",
+    "q": "People with diabetes are encouraged to consume dietary fibre of",
     "options": [
-      "the elemental diet",
-      "the ketogenic diet",
-      "the DASH diet",
-      "the polymeric diet"
+      "60-70 gm/day",
+      "5-10 gm/day",
+      "25-30 gm/day",
+      "no fibre"
     ],
     "answer": 2,
-    "why_ar": "الـ DASH هو النمط الغذائي لوقف ارتفاع الضغط في الكتاب: فواكه وخضار 8-10 حصص، وألبان قليلة الدسم 2-3 حصص، وتقليل الدهون المشبعة والكوليسترول.",
-    "why_en": "The DASH diet is the hypertension pattern rich in fruits, vegetables and low fat dairy.",
-    "page": 73,
+    "why_ar": "الألياف 25-30 جم يومياً. | الكتاب: people with diabetes are encouraged to consume a variety of fibre-containing foods (25-30gm dietary fibre /day).",
+    "why_en": "people with diabetes are encouraged to consume a variety of fibre-containing foods (25-30gm dietary fibre /day).",
+    "page": 70,
     "x_ar": [
-      "غلط: الإيليمنتال دايت تغذية أنبوبية.",
-      "غلط: الكيتوجينيك مش في الكتاب.",
-      "صح: نص الكتاب ص73.",
-      "غلط: البوليمري دايت تغذية أنبوبية كذلك."
+      "غلط: كبير.",
+      "غلط: قليل.",
+      "صح: ص70.",
+      "غلط: الألياف مطلوبة."
     ]
   },
   {
     "id": "nut-diet-new-20",
-    "difficulty": "medium",
-    "q": "Which of the following nutrients does the book say the DASH diet is high in?",
+    "difficulty": "hard",
+    "q": "Structured programs for people at high risk of type 2 diabetes emphasize moderate weight loss of",
     "options": [
-      "added sugar",
-      "sodium and chloride",
-      "saturated fat",
-      "calcium, magnesium and potassium"
+      "no weight loss",
+      "20% body weight",
+      "50% body weight",
+      "7% body weight"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن الـ DASH قليل الدهون وخصوصاً المشبعة والكوليسترول، بروتين معتدل، عالي الألياف، وعالي الكالسيوم والمغنسيوم والبوتاسيوم.",
-    "why_en": "DASH is high in fibre, calcium, magnesium and potassium.",
-    "page": 73,
+    "why_ar": "فقد وزن 7% ونشاط 150 دقيقة أسبوعياً. | الكتاب: structured programs that emphasize lifestyle changes that include moderate weight loss (7% body weight) and regular physical activity (150minutes/week).",
+    "why_en": "structured programs that emphasize lifestyle changes that include moderate weight loss (7% body weight) and regular physical activity (150minutes/week).",
+    "page": 70,
     "x_ar": [
-      "غلط: السكريات المضافة بتقل.",
-      "غلط: الصوديوم بيتقلل مش بيتزود.",
-      "غلط: الدهون المشبعة بتقل.",
-      "صح: نص الكتاب ص73."
+      "غلط: فيه هدف للفقد.",
+      "غلط: 20% كبير.",
+      "غلط: 50% كبير.",
+      "صح: ص70."
     ]
   },
   {
     "id": "nut-diet-new-21",
     "difficulty": "medium",
-    "q": "In the lifestyle modifications for hypertension, overweight or obese persons should lose weight, ideally attaining a BMI of ...",
+    "q": "In heart failure, dietary modifications include avoiding large meals and",
     "options": [
-      "less than 25 kg/m2",
-      "less than 35 kg/m2",
-      "less than 20 kg/m2",
-      "more than 30 kg/m2"
+      "reducing weight if necessary",
+      "increasing salt",
+      "increasing fluids",
+      "increasing fat"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن ناقصي الوزن أو البدناء لازم يخسوا ويوصلوا لـ BMI أقل من 25، وغير البدناء يحافظوا على BMI مرغوب أقل من 25.",
-    "why_en": "Weight loss should aim at a BMI below 25 kg/m2 in hypertension.",
+    "why_ar": "فشل القلب: تجنب الوجبات الكبيرة وتقليل الوزن لو لازم وتقييد الملح. | الكتاب: Dietary modifications where large meals should be avoided and if necessary weight reduced.",
+    "why_en": "Dietary modifications where large meals should be avoided and if necessary weight reduced.",
     "page": 72,
     "x_ar": [
-      "صح: نص الكتاب ص72.",
-      "غلط: 35 رقم عالي.",
-      "غلط: أقل من 20 نحافة.",
-      "غلط: أكثر من 30 سمنة."
+      "صح: ص72.",
+      "غلط: الملح بيتقيد.",
+      "غلط: السوائل مش مطلقة.",
+      "غلط: الدهون مش تزيد."
     ]
   },
   {
     "id": "nut-diet-new-22",
-    "difficulty": "medium",
-    "q": "The reduced salt intake recommended for hypertension corresponds to ...",
+    "difficulty": "hard",
+    "q": "In heart failure, salt restriction is important and foods rich in salt or added salt in cooking and",
     "options": [
-      "6 g/day of sodium",
-      "1.5 g/day of sodium or 3.8 g/day of sodium chloride",
-      "10 g/day of salt",
-      "no salt restriction"
+      "at the table is allowed",
+      "at the table should be avoided",
+      "in drinks is allowed",
+      "in fruit is allowed"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيحدد تقليل الملح بما يعادل 1.5 جرام صوديوم أو 3.8 جرام كلوريد صوديوم في اليوم.",
-    "why_en": "The hypertension recommendation is 1.5 g sodium or 3.8 g sodium chloride daily.",
+    "why_ar": "الملح المضاف على السفرة يتجنب كذلك. | الكتاب: Salt restriction is important and foods rich in salt or added salt in cooking and at the table should be avoided.",
+    "why_en": "Salt restriction is important and foods rich in salt or added salt in cooking and at the table should be avoided.",
     "page": 72,
     "x_ar": [
-      "غلط: 6 جرام صوديوم رقم كبير.",
-      "صح: نص الكتاب ص72.",
-      "غلط: 10 جرام أعلى بكتير.",
-      "غلط: الكتاب بيوصي بتقليل الملح."
+      "غلط: السفرة كذلك.",
+      "صح: ص72.",
+      "غلط: المشروبات مش في الجملة.",
+      "غلط: الفواكه مش في الجملة."
     ]
   },
   {
     "id": "nut-diet-new-23",
-    "difficulty": "hard",
-    "q": "Among the dietary modifications that lower blood pressure, the book recommends increasing potassium intake to ...",
+    "difficulty": "medium",
+    "q": "For hypertension, overweight persons should lose weight ideally attaining a BMI of",
     "options": [
-      "10 g/day",
-      "1 g/day",
-      "4.7 g/day",
-      "4.7 g/week"
+      "<20kg/m2",
+      "<35kg/m2",
+      "<25kg/m2",
+      ">30kg/m2"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيوصي بزيادة البوتاسيوم لـ4.7 جرام في اليوم كجزء من تعديلات نمط الحياة لخفض الضغط.",
-    "why_en": "Potassium intake should be increased to 4.7 g per day.",
-    "page": 73,
+    "why_ar": "الهدف BMI أقل من 25. | الكتاب: Weight loss for overweight or obese persons, lose weight, ideally attaining a BMI <25kg/m2.",
+    "why_en": "Weight loss for overweight or obese persons, lose weight, ideally attaining a BMI <25kg/m2.",
+    "page": 72,
     "x_ar": [
-      "غلط: 10 جرام مبالغة.",
-      "غلط: 1 جرام قليل.",
-      "صح: نص الكتاب ص73.",
-      "غلط: الوحدة يومية مش أسبوعية."
+      "غلط: 20 نحافة.",
+      "غلط: 35 عالي.",
+      "صح: ص72.",
+      "غلط: أكبر من 30 سمنة."
     ]
   },
   {
     "id": "nut-diet-new-24",
-    "difficulty": "easy",
-    "q": "In the medical nutrition therapy for hyperlipidaemia, total fat should provide ...",
+    "difficulty": "hard",
+    "q": "The reduced salt intake for hypertension corresponds to",
     "options": [
-      "more than 40% of total calories",
-      "50% to 60% of total calories",
-      "less than 5% of total calories",
-      "20% to 30% of total calories"
+      "no restriction",
+      "6g/day of sodium",
+      "10g/day of salt",
+      "1.5g/day of sodium or 3.8g/day sodium chloride"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيحدد إجمالي الدهون 20-30% من السعرات، والمشبعة أقل من 7%، والمتحولة أقل من 1%.",
-    "why_en": "Total fat should be 20 to 30 percent of total calories in hyperlipidaemia.",
-    "page": 73,
+    "why_ar": "1.5 جم صوديوم أو 3.8 جم ملح. | الكتاب: Reduced salt intake: Lower salt (sodium chloride) intake (corresponding to 1.5g/day of sodium or 3.8g/day sodium chloride).",
+    "why_en": "Reduced salt intake: Lower salt (sodium chloride) intake (corresponding to 1.5g/day of sodium or 3.8g/day sodium chloride).",
+    "page": 72,
     "x_ar": [
-      "غلط: أكثر من 40% أعلى من الحد.",
-      "غلط: 50-60% نسبة الكربوهيدرات.",
-      "غلط: أقل من 5% قليل جداً.",
-      "صح: نص الكتاب ص73."
+      "غلط: فيه تقييد.",
+      "غلط: 6 جم صوديوم كبير.",
+      "غلط: 10 جم أعلى.",
+      "صح: ص72."
     ]
   },
   {
     "id": "nut-diet-new-25",
+    "difficulty": "medium",
+    "q": "Which of the following means the dietary pattern rich in fruits, vegetables and low fat dairy products and reduced in saturated fats and cholesterol?",
+    "options": [
+      "the DASH diet",
+      "the ketogenic diet",
+      "the elemental diet",
+      "the polymeric diet"
+    ],
+    "answer": 0,
+    "why_ar": "الـ DASH نمط خضار وفواكه وألبان قليلة الدسم. | الكتاب: Dietary Approaches to Stop Hypertension (DASH) Diet: dietary patterns Consume a diet rich in fruits and vegetables (8 to 10 servings/ day), rich in low fat dairy products (2 to 3 servings/day) and reduced in saturated fats and cholesterol.",
+    "why_en": "Dietary Approaches to Stop Hypertension (DASH) Diet: dietary patterns Consume a diet rich in fruits and vegetables (8 to 10 servings/ day), rich in low fat dairy products (2 to 3 servings/day) and reduced in saturated fats and cholesterol.",
+    "page": 73,
+    "x_ar": [
+      "صح: ص73.",
+      "غلط: مش في الكتاب.",
+      "غلط: تغذية أنبوبية.",
+      "غلط: تغذية أنبوبية."
+    ]
+  },
+  {
+    "id": "nut-diet-new-26",
+    "difficulty": "medium",
+    "q": "In hypertension, potassium intake should be increased to",
+    "options": [
+      "1g/day",
+      "4.7g/day",
+      "10g/day",
+      "4.7g/week"
+    ],
+    "answer": 1,
+    "why_ar": "البوتاسيوم 4.7 جم يومياً. | الكتاب: Increased potassium intake Increase potassium intake to (4.7g/day).",
+    "why_en": "Increased potassium intake Increase potassium intake to (4.7g/day).",
+    "page": 73,
+    "x_ar": [
+      "غلط: 1 جم قليل.",
+      "صح: ص73.",
+      "غلط: 10 جم كبير.",
+      "غلط: الوحدة يومية."
+    ]
+  },
+  {
+    "id": "nut-diet-new-27",
     "difficulty": "hard",
-    "q": "In the hyperlipidaemia guidelines, saturated fat should be limited to ...",
+    "q": "The DASH diet is high in",
+    "options": [
+      "saturated fat",
+      "sodium",
+      "calcium, magnesium and potassium",
+      "added sugar"
+    ],
+    "answer": 2,
+    "why_ar": "DASH عالي الكالسيوم والمغنسيوم والبوتاسيوم. | الكتاب: the DASH diet emphasize on the following nutrients: High in fiber, High in calcium, magnesium and potassium.",
+    "why_en": "the DASH diet emphasize on the following nutrients: High in fiber, High in calcium, magnesium and potassium.",
+    "page": 73,
+    "x_ar": [
+      "غلط: المشبعة بتقل.",
+      "غلط: الصوديوم بيتقلل.",
+      "صح: ص73.",
+      "غلط: السكر بيقل."
+    ]
+  },
+  {
+    "id": "nut-diet-new-28",
+    "difficulty": "medium",
+    "q": "In hyperlipidaemia, total fat should be",
+    "options": [
+      "more than 40%",
+      "50% to 60% of total calories",
+      "less than 5%",
+      "20% to 30% of total calories"
+    ],
+    "answer": 3,
+    "why_ar": "إجمالي الدهون 20-30%. | الكتاب: Total fat 20% to 30% of total calories.",
+    "why_en": "Total fat 20% to 30% of total calories.",
+    "page": 73,
+    "x_ar": [
+      "غلط: أكثر من 40% عالي.",
+      "غلط: 50-60% للكربوهيدرات.",
+      "غلط: أقل من 5% قليل.",
+      "صح: ص73."
+    ]
+  },
+  {
+    "id": "nut-diet-new-29",
+    "difficulty": "hard",
+    "q": "In hyperlipidaemia, saturated fat should be",
     "options": [
       "less than 7% of total calories",
       "less than 1% of total calories",
@@ -515,539 +599,455 @@ window.QBANK["nut-dietetics"] = [
       "30% of total calories"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول الدهون المشبعة أقل من 7% من السعرات، والمتحولة أقل من 1%، والمتعددة غير المشبعة 6-10%، والأحادية لحد 10%.",
-    "why_en": "Saturated fat is limited to less than 7 percent of total calories.",
+    "why_ar": "المشبعة أقل من 7%. | الكتاب: Saturated fat Less than 7% of total calories.",
+    "why_en": "Saturated fat Less than 7% of total calories.",
     "page": 73,
     "x_ar": [
-      "صح: نص الكتاب ص73.",
-      "غلط: 1% هو حد الدهون المتحولة.",
-      "غلط: 20% أعلى من الحد.",
-      "غلط: 30% هو حد إجمالي الدهون."
-    ]
-  },
-  {
-    "id": "nut-diet-new-26",
-    "difficulty": "medium",
-    "q": "In chronic kidney disease, the book gives protein needs of 0.6-0.8 grams/kg/day, and says that if proteinuria exceeds 1.5 g/day, ...",
-    "options": [
-      "protein should be stopped completely",
-      "an equal amount of protein should be added to the dietary limit",
-      "protein should be halved",
-      "the patient should fast"
-    ],
-    "answer": 1,
-    "why_ar": "الكتاب بيقول إن البروتين في مرض الكلى المزمن 0.6-0.8 جم/كجم/يوم، ولو البروتين في البول زاد عن 1.5 جم/يوم بيتضاف مقدار مساوي للحد الغذائي.",
-    "why_en": "If proteinuria exceeds 1.5 g/day, an equal amount of protein is added to the dietary limit.",
-    "page": 74,
-    "x_ar": [
-      "غلط: إيقاف البروتين خالص خطر.",
-      "صح: نص الكتاب ص74.",
-      "غلط: التنصيف مش القاعدة.",
-      "غلط: الصيام مش علاج."
-    ]
-  },
-  {
-    "id": "nut-diet-new-27",
-    "difficulty": "hard",
-    "q": "In hemodialysis, the protein requirement given in the book rises to ...",
-    "options": [
-      "3 grams/kg/day",
-      "0.6-0.8 grams/kg/day",
-      "1.2-1.5 grams/kg/day",
-      "0.2 grams/kg/day"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب بيقول إن احتياج البروتين في الغسيل الدموي 1.2-1.5 جم/كجم/يوم، لأن الغسيل بيفقد أحماض أمينية وبروتين.",
-    "why_en": "Hemodialysis patients need 1.2-1.5 g of protein per kg per day.",
-    "page": 74,
-    "x_ar": [
-      "غلط: 3 جرام مبالغة.",
-      "غلط: 0.6-0.8 للمرض المزمن من غير غسيل.",
-      "صح: نص الكتاب ص74.",
-      "غلط: 0.2 جرام خطير."
-    ]
-  },
-  {
-    "id": "nut-diet-new-28",
-    "difficulty": "medium",
-    "q": "Patients with viral acute hepatitis should be given a healthy balanced diet with a small increase in protein intake of ...",
-    "options": [
-      "no protein",
-      "0.6 g/kg body weight",
-      "3 g/kg body weight",
-      "1.2-1.5 g/kg body weight"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب بيقول إن مريض الالتهاب الكبدي الفيروسي الحاد بياخد وجبة صحية متوازنة مع زيادة صغيرة في البروتين 1.2-1.5 جم/كجم.",
-    "why_en": "Viral acute hepatitis needs a balanced diet with protein at 1.2-1.5 g/kg.",
-    "page": 74,
-    "x_ar": [
-      "غلط: منع البروتين مش توصية.",
-      "غلط: 0.6 قليل لمرضى الكلى.",
-      "غلط: 3 جرام زيادة كبيرة.",
-      "صح: نص الكتاب ص74."
-    ]
-  },
-  {
-    "id": "nut-diet-new-29",
-    "difficulty": "medium",
-    "q": "Which condition does the book say excessive protein administration may precipitate in patients with liver disease?",
-    "options": [
-      "hepatic encephalopathy",
-      "hypoglycemia",
-      "osteomalacia",
-      "nephrotic syndrome"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب بيقول إن زيادة البروتين في مرض الكبد ممكن تسرّع أو تعمل اعتلال دماغي كبدي (hepatic encephalopathy)، عشان كده بيتجنبوا الإفراط ويبدأوا البروتين بالتدريج مع تحسن الحالة.",
-    "why_en": "Excessive protein may precipitate hepatic encephalopathy in liver disease.",
-    "page": 75,
-    "x_ar": [
-      "صح: نص الكتاب ص75.",
-      "غلط: نقص السكر بيحصل في الالتهاب الخاطف مش بسبب البروتين.",
-      "غلط: لين العظام مش علاقة.",
-      "غلط: المتلازمة الكلوية مش في الجملة."
+      "صح: ص73.",
+      "غلط: 1% للترانس.",
+      "غلط: 20% عالي.",
+      "غلط: 30% لإجمالي الدهون."
     ]
   },
   {
     "id": "nut-diet-new-30",
-    "difficulty": "medium",
-    "q": "In acute liver disease, the book says severe reductions in fat intake should be avoided because ...",
+    "difficulty": "hard",
+    "q": "In hyperlipidaemia, dietary cholesterol should be",
     "options": [
-      "fat is needed for the liver to regenerate",
-      "low-fat diets are unpalatable and may enhance anorexia and under-nutrition",
-      "fat prevents encephalopathy",
-      "fat lowers blood sugar"
+      "300 mg daily",
+      "less than 200mg daily",
+      "500 mg daily",
+      "1000 mg daily"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن تقليل الدهون بشكل شديد لازم يتجنب لأن الوجبات قليلة الدهون طعمها مش مقبول وممكن تزود فقدان الشهية وسوء التغذية، والأفضل وجبات صغيرة متكررة.",
-    "why_en": "Severe fat restriction is avoided because low-fat diets are unpalatable and worsen anorexia.",
-    "page": 74,
+    "why_ar": "الكوليسترول أقل من 200 مجم. | الكتاب: Cholesterol Less than 200mg daily.",
+    "why_en": "Cholesterol Less than 200mg daily.",
+    "page": 73,
     "x_ar": [
-      "غلط: التفسير المذكور هو الطعم والشهية.",
-      "صح: نص الكتاب ص74.",
-      "غلط: الدهون مش بتمنع الاعتلال الدماغي.",
-      "غلط: الدهون مش بتقلل السكر في الجملة."
+      "غلط: 300 للعامة.",
+      "صح: ص73.",
+      "غلط: 500 أعلى.",
+      "غلط: 1000 أعلى."
     ]
   },
   {
     "id": "nut-diet-new-31",
     "difficulty": "medium",
-    "q": "Which term does the book use for the highest bone mass a person can reach, which can be increased by good diet and exercise in childhood and adolescence?",
+    "q": "In hypertriglyceridaemia, it is important to restrict",
     "options": [
-      "bone density",
-      "bone turnover",
-      "peak bone mass",
-      "osteoid mass"
+      "water",
+      "all vegetables",
+      "simple carbohydrates such as glucose and alcohol",
+      "fibre"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن الوقاية الأولية من الهشاشة تبدأ في الطفولة والمراهقة، لأن الـ peak bone mass ممكن تزيد بالعادات الغذائية والتمرين.",
-    "why_en": "Peak bone mass can be increased by good diet and exercise in childhood and adolescence.",
-    "page": 75,
+    "why_ar": "في ارتفاع الدهون الثلاثية بتتقييد الكربوهيدرات البسيطة والكحول. | الكتاب: For individuals with hypertriglyceridaemia, in addition to the above measures, it is important to restrict the intake of simple carbohydrates such as glucose and alcohol.",
+    "why_en": "For individuals with hypertriglyceridaemia, in addition to the above measures, it is important to restrict the intake of simple carbohydrates such as glucose and alcohol.",
+    "page": 73,
     "x_ar": [
-      "غلط: الكثافة مقياس مش القمة نفسها.",
-      "غلط: دوران العظم عملية مستمرة مش القمة.",
-      "صح: نص الكتاب ص75.",
-      "غلط: مش المصطلح في الكتاب."
+      "غلط: المية مش بتتقييد.",
+      "غلط: الخضار مش بتتقييد.",
+      "صح: ص73.",
+      "غلط: الألياف موصى بيها."
     ]
   },
   {
     "id": "nut-diet-new-32",
     "difficulty": "medium",
-    "q": "Which term does the book use for the compound whose breakdown produces uric acid, one third of which comes from the diet and two thirds from endogenous production?",
+    "q": "In chronic kidney disease, protein needs are",
     "options": [
-      "oxalate",
-      "protein",
-      "phosphate",
-      "purine"
+      "0.2 grams/Kg/day",
+      "1.2-1.5 grams/Kg/day",
+      "3 grams/Kg/day",
+      "0.6-0.8 grams/Kg/day"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن تكسير البيورين بينتج حمض اليوريك، وتلت الحمل بيجي من الأكل وتلتين من الإنتاج الداخلي، وده أساس فكرة الوجبة قليلة البيورين في النقرس.",
-    "why_en": "Purine breakdown produces uric acid, one third from diet and two thirds endogenous.",
-    "page": 76,
+    "why_ar": "البروتين في المرض المزمن 0.6-0.8 جم/كجم. | الكتاب: Protein needs: 0.6-0.8 grams/Kg/day. In chronic kidney disease.",
+    "why_en": "Protein needs: 0.6-0.8 grams/Kg/day. In chronic kidney disease.",
+    "page": 74,
     "x_ar": [
-      "غلط: الأوكسالات تخص حصوات الكلى.",
-      "غلط: البروتين مش المصطلح.",
-      "غلط: الفوسفات مش علاقة بحمض اليوريك.",
-      "صح: نص الكتاب ص76."
+      "غلط: 0.2 خطر.",
+      "غلط: ده في الغسيل.",
+      "غلط: 3 كبير.",
+      "صح: ص74."
     ]
   },
   {
     "id": "nut-diet-new-33",
     "difficulty": "hard",
-    "q": "Which term does the book use for the large uric acid deposits that may persist in patients with gout despite uric acid lowering drug therapy?",
+    "q": "In hemodialysis, protein needs are",
     "options": [
-      "tophi",
-      "calculi",
-      "plaques",
-      "nodules"
+      "1.2-1.5 grams/Kg/day",
+      "0.6-0.8 grams/Kg/day",
+      "0.2 grams/Kg/day",
+      "3 grams/Kg/day"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن تقليل البيورين في الأكل ممكن يساعد في خفض حمض اليوريك عند مرضى النقرس اللي عندهم tophi كبيرة رغم العلاج الدوائي.",
-    "why_en": "Tophi are the large uric acid deposits that may persist despite drug therapy.",
-    "page": 76,
+    "why_ar": "في الغسيل 1.2-1.5 جم/كجم. | الكتاب: 1.2-1.5 grams/Kg/day in hemodialysis.",
+    "why_en": "1.2-1.5 grams/Kg/day in hemodialysis.",
+    "page": 74,
     "x_ar": [
-      "صح: نص الكتاب ص76.",
-      "غلط: الحصوات تخص الكلى.",
-      "غلط: اللويحات تخص الشرايين.",
-      "غلط: العقيدات مصطلح عام."
+      "صح: ص74.",
+      "غلط: ده للمرض المزمن.",
+      "غلط: 0.2 خطر.",
+      "غلط: 3 كبير."
     ]
   },
   {
     "id": "nut-diet-new-34",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT one of the nutritional goals for the prevention and treatment of osteoporosis given in the book?",
+    "difficulty": "hard",
+    "q": "If proteinuria exceeds 1.5 g/day, the book says",
     "options": [
-      "adequate intake of calcium and vitamin D",
-      "high caffeine intake to stimulate bone formation",
-      "avoidance of excessive sodium intake",
-      "avoidance of excessive phosphorus ingestion"
+      "protein should be stopped",
+      "an equal amount of protein should be added to the dietary limit",
+      "protein should be halved",
+      "the patient should fast"
     ],
     "answer": 1,
-    "why_ar": "أهداف الكتاب: كالسيوم وفيتامين D كافيين، بروتين حسب المرجع، تجنب الفوسفور الزائد بنسبة كالسيوم/فوسفور 1:1، وجبة غنية بالفواكه والخضار، تجنب الصوديوم الزائد، وتقييد الكافيين عند قلة الكالسيوم، ومنع الكحول تماماً. الكافيين العالي مش هدف.",
-    "why_en": "The goals include calcium, vitamin D, protein, avoiding excess phosphorus and sodium, and limiting caffeine.",
-    "page": 75,
+    "why_ar": "لو البروتين في البول زاد عن 1.5 جم يتضاف مقدار مساوي. | الكتاب: If proteinuria exceeds 1.5 g/day, an equal amount of protein should be added to the dietary limit.",
+    "why_en": "If proteinuria exceeds 1.5 g/day, an equal amount of protein should be added to the dietary limit.",
+    "page": 74,
     "x_ar": [
-      "غلط: الكالسيوم وفيتامين D أول الأهداف.",
-      "صح: الكافيين العالي مش هدف ص75.",
-      "غلط: تجنب الصوديوم الزائد هدف.",
-      "غلط: تجنب الفوسفور الزائد هدف."
+      "غلط: الإيقاف خطر.",
+      "صح: ص74.",
+      "غلط: التنصيف مش القاعدة.",
+      "غلط: الصيام مش علاج."
     ]
   },
   {
     "id": "nut-diet-new-35",
-    "difficulty": "easy",
-    "q": "In the osteoporosis guidelines, the book gives the calcium to phosphorus ratio as ...",
+    "difficulty": "medium",
+    "q": "In renal disease, the diet includes",
     "options": [
-      "1:5",
-      "2:1",
-      "1:1",
-      "3:1"
+      "protein increase in CKD",
+      "potassium increase in hyperkalemia",
+      "sodium restriction in hypertension",
+      "salt increase"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول تجنب الإفراط في الفوسفور، ونسبة الكالسيوم للفوسفور 1:1.",
-    "why_en": "The calcium to phosphorus ratio should be 1:1.",
-    "page": 75,
+    "why_ar": "تقييد الصوديوم في ارتفاع الضغط. | الكتاب: Sodium restriction in hypertension.",
+    "why_en": "Sodium restriction in hypertension.",
+    "page": 74,
     "x_ar": [
-      "غلط: 1:5 فوسفور عالي جداً.",
-      "غلط: 2:1 مش النسبة المذكورة.",
-      "صح: نص الكتاب ص75.",
-      "غلط: 3:1 مش في الكتاب."
+      "غلط: البروتين بيتقيد.",
+      "غلط: البوتاسيوم بيتقيد في فرط البوتاسيوم.",
+      "صح: ص74.",
+      "غلط: الملح بيتقيد."
     ]
   },
   {
     "id": "nut-diet-new-36",
     "difficulty": "medium",
-    "q": "Which term does the book use for the condition in which, in addition to the hyperlipidaemia measures, simple carbohydrates such as glucose and alcohol must be restricted?",
+    "q": "In viral acute hepatitis, protein intake should be",
     "options": [
-      "hypercalcaemia",
-      "hypercholesterolaemia",
-      "hypolipidaemia",
-      "hypertriglyceridaemia"
+      "zero",
+      "0.6 g/kg",
+      "3 g/kg",
+      "1.2-1.5 g/kg body weight"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن مرضى ارتفاع الدهون الثلاثية (hypertriglyceridaemia) محتاجين فوق إجراءات خفض الدهون تقييد الكربوهيدرات البسيطة زي الجلوكوز والكحول.",
-    "why_en": "In hypertriglyceridaemia, simple carbohydrates such as glucose and alcohol must be restricted.",
-    "page": 73,
+    "why_ar": "الالتهاب الكبدي الفيروسي: بروتين 1.2-1.5 جم/كجم. | الكتاب: Patients with viral acute hepatitis should be administered a healthy balanced diet, with a small increase in protein intake [1.2–1.5 g/kg body weight].",
+    "why_en": "Patients with viral acute hepatitis should be administered a healthy balanced diet, with a small increase in protein intake [1.2–1.5 g/kg body weight].",
+    "page": 74,
     "x_ar": [
-      "غلط: ارتفاع الكالسيوم مش علاقة.",
-      "غلط: ارتفاع الكوليسترول بند مختلف.",
-      "غلط: نقص الدهون مش الحالة.",
-      "صح: نص الكتاب ص73."
+      "غلط: منع البروتين خطر.",
+      "غلط: ده لمرض الكلى.",
+      "غلط: 3 كبير.",
+      "صح: ص74."
     ]
   },
   {
     "id": "nut-diet-new-37",
     "difficulty": "hard",
-    "q": "According to the book, which of the following practices may worsen gout symptoms and should be avoided?",
+    "q": "Severe reductions in fat intake in liver disease should be avoided because low fat diets are unpalatable and may",
     "options": [
-      "fasting or following a high protein diet to lose weight",
-      "gradual weight loss of 0.5 to 1.0 kg weekly",
-      "drinking 8 to 12 cups of fluid daily",
-      "eating fresh cherries"
+      "enhance a patient's anorexia and under-nutrition",
+      "cure encephalopathy",
+      "increase appetite",
+      "prevent jaundice"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن الصيام أو الوجبات عالية البروتين لإنقاص الوزن ممنوعة لأنها ممكن تزيد أعراض النقرس، والصحيح فقد وزن تدريجي 0.5-1 كجم أسبوعياً.",
-    "why_en": "Fasting and high protein diets for weight loss may worsen gout and should be avoided.",
-    "page": 76,
+    "why_ar": "الوجبات قليلة الدهون بترفع فقدان الشهية وسوء التغذية. | الكتاب: Severe reductions in fat intake should be avoided since low-fat diets are unpalatable and may enhance a patient's anorexia and under-nutrition.",
+    "why_en": "Severe reductions in fat intake should be avoided since low-fat diets are unpalatable and may enhance a patient's anorexia and under-nutrition.",
+    "page": 74,
     "x_ar": [
-      "صح: نص الكتاب ص76.",
-      "غلط: الفقد التدريجي هو المطلوب.",
-      "غلط: السوائل موصى بيها.",
-      "غلط: الكريز مفيد في خفض اليوريك."
+      "صح: ص74.",
+      "غلط: مش بتعالج الاعتلال.",
+      "غلط: بتقلل الشهية.",
+      "غلط: الصفراء مش في الجملة."
     ]
   },
   {
     "id": "nut-diet-new-38",
-    "difficulty": "hard",
-    "q": "Which syndrome does the book describe as due to a combination of poor appetite and rapid metabolism, with muscle wasting and continuing depletion of nutrient stores at an accelerated rate?",
+    "difficulty": "medium",
+    "q": "In liver disease, small and frequent meals are",
     "options": [
-      "refeeding syndrome",
-      "cancer cachexia syndrome",
-      "short bowel syndrome",
-      "maternal depletion syndrome"
+      "not allowed",
+      "generally better tolerated",
+      "only for children",
+      "only at night"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن Cancer cachexia بتحصل من قلة الشهية مع أيض سريع، والجسم مايقدرش يستجيب بنفس طريقة الصيام العادي، فبيفضل ينزف مخزونه بسرعة وبتظهر ضمور عضلي وتدهور صحي.",
-    "why_en": "Cancer cachexia combines poor appetite with rapid metabolism and accelerated depletion of stores.",
-    "page": 82,
+    "why_ar": "الوجبات الصغيرة المتكررة بتتحمل أحسن. | الكتاب: Small and frequent meals are generally better tolerated.",
+    "why_en": "Small and frequent meals are generally better tolerated.",
+    "page": 74,
     "x_ar": [
-      "غلط: إعادة التغذية مرتبطة ببدء الدعم.",
-      "صح: نص الكتاب ص82.",
-      "غلط: الأمعاء القصيرة حالة تشريحية.",
-      "غلط: نزف الأمهات موضوع تاني."
+      "غلط: مسموحة.",
+      "صح: ص74.",
+      "غلط: مش للأطفال بس.",
+      "غلط: مش بالليل بس."
     ]
   },
   {
     "id": "nut-diet-new-39",
-    "difficulty": "medium",
-    "q": "Which of the following is listed in the book as a food high in purine to reduce or eliminate in gout?",
+    "difficulty": "hard",
+    "q": "Which of the following means the condition that excessive protein administration may precipitate in liver disease?",
     "options": [
-      "plain water",
-      "fresh cherries",
-      "sardines",
-      "omega 3 oil"
+      "osteomalacia",
+      "hypoglycemia",
+      "hepatic encephalopathy",
+      "nephrotic syndrome"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيذكر أكلات عالية البيورين: الأسبرجس ومرق اللحوم والمشروم والمussels والسردين. الكريز والمية وأوميجا 3 من التوصيات المفيدة.",
-    "why_en": "Sardines are listed among the purine-rich foods to reduce in gout.",
-    "page": 76,
+    "why_ar": "زيادة البروتين ممكن تعمل اعتلال دماغي كبدي. | الكتاب: Excessive protein administration should be avoided because it may precipitate hepatic encephalopathy.",
+    "why_en": "Excessive protein administration should be avoided because it may precipitate hepatic encephalopathy.",
+    "page": 75,
     "x_ar": [
-      "غلط: المية موصى بيها.",
-      "غلط: الكريز موصى بيه لخفض اليوريك.",
-      "صح: السردين من أكلات البيورين العالية ص76.",
-      "غلط: أوميجا 3 موصى بيها لتقليل الالتهاب."
+      "غلط: لين العظام نقص D.",
+      "غلط: نقص السكر في الالتهاب الخاطف.",
+      "صح: ص75.",
+      "غلط: المتلازمة الكلوية مش في الجملة."
     ]
   },
   {
     "id": "nut-diet-new-40",
     "difficulty": "medium",
-    "q": "Which term does the book use for the indigestion condition in which patients should avoid high-fat foods, sugar, caffeine, spices and alcohol?",
+    "q": "Which of the following means all mammalian muscle meat including beef, pork, lamb and goat?",
     "options": [
-      "steatorrhea",
-      "dysphagia",
-      "cachexia",
-      "dyspepsia"
+      "organ meat",
+      "processed meat",
+      "white meat",
+      "red meat"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن مرضى عسر الهضم (dyspepsia) لازم يتجنبوا الأكل عالي الدهون والسكر والكافيين والتوابل والكحول.",
-    "why_en": "Dyspepsia patients should avoid high-fat foods, sugar, caffeine, spices and alcohol.",
-    "page": 77,
+    "why_ar": "اللحوم الحمراء لحوم عضلات الثدييات. | الكتاب: Red meat refers to all mammalian muscle meat, including, beef, pork, lamb and goat.",
+    "why_en": "Red meat refers to all mammalian muscle meat, including, beef, pork, lamb and goat.",
+    "page": 80,
     "x_ar": [
-      "غلط: الستياتوريا دهون في البراز.",
-      "غلط: عسر البلع مشكلة بلع.",
-      "غلط: الكاشيكسيا ضمور سرطاني.",
-      "صح: نص الكتاب ص77."
+      "غلط: لحوم الأعضاء مش التعريف.",
+      "غلط: المصنعة تعريف تاني.",
+      "غلط: مش المصطلح.",
+      "صح: ص80."
     ]
   },
   {
     "id": "nut-diet-new-41",
     "difficulty": "medium",
-    "q": "Which of the following is advised in the medical nutrition therapy of peptic ulcer disease?",
+    "q": "For prevention of osteoporosis, adequate intake is needed of",
     "options": [
-      "eating at least 3 small meals per day, and 6 is better",
-      "eating one large meal before bedtime",
-      "drinking strong coffee with meals",
-      "eating high-fat fried foods"
+      "calcium and vitamin D throughout life stages",
+      "iron and vitamin C",
+      "sodium and potassium",
+      "fat and sugar"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيوصي بـ3 وجبات صغيرة على الأقل يومياً والأفضل 6، ووقت كافي لكل وجبة وأكل بطيء ومضغ جيد، وتجنب الوجبات الكبيرة خصوصاً قبل النوم.",
-    "why_en": "At least three small meals daily, with six being better, is advised in peptic ulcer disease.",
-    "page": 77,
+    "why_ar": "الهدف الأول: كالسيوم وفيتامين D في كل مراحل العمر. | الكتاب: The main nutritional goals for the prevention and treatment of osteoporosis are: Adequate intake of calcium and vitamin D throughout life stages.",
+    "why_en": "The main nutritional goals for the prevention and treatment of osteoporosis are: Adequate intake of calcium and vitamin D throughout life stages.",
+    "page": 75,
     "x_ar": [
-      "صح: نص الكتاب ص77.",
-      "غلط: الوجبات الكبيرة قبل النوم ممنوعة.",
-      "غلط: القهوة بتقلل.",
-      "غلط: الأكل المقلي عالي الدهون مش توصية."
+      "صح: ص75.",
+      "غلط: مش الهدف الأول.",
+      "غلط: مش الهدف.",
+      "غلط: مش الهدف."
     ]
   },
   {
     "id": "nut-diet-new-42",
-    "difficulty": "hard",
-    "q": "Which of the following should be reduced in peptic ulcer disease according to the book?",
+    "difficulty": "medium",
+    "q": "Which of the following means meat transformed through salting, fermentation, smoking or other processes to enhance flavor or improve preservation?",
     "options": [
-      "plain water",
-      "decaffeinated and regular coffee, cocoa and tea",
-      "non-residue foods",
-      "small frequent meals"
+      "red meat",
+      "processed meat",
+      "fresh meat",
+      "white meat"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول قلل القهوة العادية ومنزوعة الكافيين والكاكاو والشاي، وامتنع عن الكحول والفلفل، وتجنب العصائر قليلة الحموضة لو بتعمل مشاكل.",
-    "why_en": "Coffee, cocoa and tea should be reduced in peptic ulcer disease.",
-    "page": 77,
+    "why_ar": "اللحوم المصنعة بتتحول بالتمليح أو التدخين. | الكتاب: Processed meat refers to meat that has been transformed through salting, fermentation, smoking, or other processes to enhance flavor or improve preservation.",
+    "why_en": "Processed meat refers to meat that has been transformed through salting, fermentation, smoking, or other processes to enhance flavor or improve preservation.",
+    "page": 80,
     "x_ar": [
-      "غلط: المية مش مشكلة.",
-      "صح: نص الكتاب ص77.",
-      "غلط: الأكل غير الليفي موصى بيه.",
-      "غلط: الوجبات الصغيرة المتكررة موصى بيها."
+      "غلط: الحمراء تعريف تاني.",
+      "صح: ص80.",
+      "غلط: الطازجة مش مصنعة.",
+      "غلط: مش المصطلح."
     ]
   },
   {
     "id": "nut-diet-new-43",
-    "difficulty": "medium",
-    "q": "Which term does the book use for all mammalian muscle meat, including beef, pork, lamb and goat?",
+    "difficulty": "hard",
+    "q": "Processed meat was classified as",
     "options": [
-      "white meat",
-      "processed meat",
-      "red meat",
-      "organ meat"
+      "Group 2B, possibly carcinogenic",
+      "Group 2A, probably carcinogenic",
+      "Group 1, carcinogenic to humans",
+      "Group 3, not classifiable"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيعرّف اللحوم الحمراء بأنها كل لحوم عضلات الثدييات، وبيذكر البقر والخنزير والضأن والماعز.",
-    "why_en": "Red meat refers to all mammalian muscle meat such as beef, pork, lamb and goat.",
+    "why_ar": "اللحوم المصنعة مجموعة 1. | الكتاب: Processed meat was classified as Group 1, carcinogenic to humans.",
+    "why_en": "Processed meat was classified as Group 1, carcinogenic to humans.",
     "page": 80,
     "x_ar": [
-      "غلط: اللحوم البيضاء مصطلح تاني.",
-      "غلط: المصنعة هي اللي بتتحول بالتمليح أو التدخين.",
-      "صح: نص التعريف ص80.",
-      "غلط: لحوم الأعضاء مش التعريف ده."
+      "غلط: مش التصنيف.",
+      "غلط: للحمراء.",
+      "صح: ص80.",
+      "غلط: مش التصنيف."
     ]
   },
   {
     "id": "nut-diet-new-44",
-    "difficulty": "medium",
-    "q": "Which term does the book use for meat that has been transformed through salting, fermentation, smoking or other processes to enhance flavour or improve preservation?",
+    "difficulty": "hard",
+    "q": "Red meat was classified as",
     "options": [
-      "cured fish",
-      "red meat",
-      "fresh meat",
-      "processed meat"
+      "Group 4, probably not carcinogenic",
+      "Group 1, carcinogenic to humans",
+      "Group 2B, possibly carcinogenic",
+      "Group 2A, probably carcinogenic to humans"
     ],
     "answer": 3,
-    "why_ar": "اللحوم المصنعة Processed meat هي اللي بتتحول بالتمليح أو التخمر أو التدخين أو عمليات تانية لتحسين الطعم أو الحفظ، وأمثلتها الهوت دوج والهامبرجر والسجق واللحم المملح.",
-    "why_en": "Processed meat is transformed by salting, fermentation, smoking or other processes.",
+    "why_ar": "اللحوم الحمراء مجموعة 2A. | الكتاب: Red meat was classified as Group 2A, probably carcinogenic to humans.",
+    "why_en": "Red meat was classified as Group 2A, probably carcinogenic to humans.",
     "page": 80,
     "x_ar": [
-      "غلط: الكتاب بيتكلم عن اللحوم مش الأسماك.",
-      "غلط: اللحوم الحمراء تعريف مختلف.",
-      "غلط: اللحوم الطازجة مش مصنعة.",
-      "صح: نص التعريف ص80."
+      "غلط: مش التصنيف.",
+      "غلط: للمصنعة.",
+      "غلط: مش التصنيف.",
+      "صح: ص80."
     ]
   },
   {
     "id": "nut-diet-new-45",
-    "difficulty": "hard",
-    "q": "In which IARC group was processed meat classified?",
+    "difficulty": "medium",
+    "q": "In gout, adequate fluid intake is",
     "options": [
-      "Group 1, carcinogenic to humans",
-      "Group 2A, probably carcinogenic",
-      "Group 2B, possibly carcinogenic",
-      "Group 3, not classifiable"
+      "8 to 12 cups daily",
+      "1 to 2 cups daily",
+      "20 cups daily",
+      "no fluids"
     ],
     "answer": 0,
-    "why_ar": "اللحوم المصنعة اتصنفت في المجموعة 1 (مسرطنة للإنسان)، واللحوم الحمراء في المجموعة 2A (محتمل أنها مسرطنة).",
-    "why_en": "Processed meat is Group 1, carcinogenic to humans.",
-    "page": 80,
+    "why_ar": "سوائل 8-12 كوب يومياً لزيادة إخراج حمض اليوريك. | الكتاب: Adequate fluid intake: 8 to 12 cups daily is important in helping to increase uric acid excretion via urine.",
+    "why_en": "Adequate fluid intake: 8 to 12 cups daily is important in helping to increase uric acid excretion via urine.",
+    "page": 76,
     "x_ar": [
-      "صح: نص الكتاب ص80.",
-      "غلط: 2A للحوم الحمراء.",
-      "غلط: 2B مش التصنيف المذكور.",
-      "غلط: 3 مش التصنيف المذكور."
+      "صح: ص76.",
+      "غلط: قليل جداً.",
+      "غلط: كثير.",
+      "غلط: السوائل مطلوبة."
     ]
   },
   {
     "id": "nut-diet-new-46",
     "difficulty": "hard",
-    "q": "In which IARC group was red meat classified?",
+    "q": "Overweight individuals with gout are encouraged to lose weight gradually",
     "options": [
-      "Group 1, carcinogenic to humans",
-      "Group 2A, probably carcinogenic to humans",
-      "Group 2B, possibly carcinogenic",
-      "Group 4, probably not carcinogenic"
+      "2 to 3 kg weekly",
+      "0.5 to 1.0kg weekly",
+      "0.5 kg monthly",
+      "not at all"
     ],
     "answer": 1,
-    "why_ar": "اللحوم الحمراء في المجموعة 2A يعني محتمل أنها مسرطنة للإنسان، أما المصنعة فمجموعة 1.",
-    "why_en": "Red meat is Group 2A, probably carcinogenic to humans.",
-    "page": 80,
+    "why_ar": "فقد تدريجي 0.5-1 كجم أسبوعياً. | الكتاب: Overweight individuals with gout are strongly encouraged to lose weight gradually 0.5 to 1.0kg weekly.",
+    "why_en": "Overweight individuals with gout are strongly encouraged to lose weight gradually 0.5 to 1.0kg weekly.",
+    "page": 76,
     "x_ar": [
-      "غلط: مجموعة 1 للمصنعة.",
-      "صح: نص الكتاب ص80.",
-      "غلط: 2B مش التصنيف.",
-      "غلط: 4 مش التصنيف."
+      "غلط: سريع.",
+      "صح: ص76.",
+      "غلط: الوحدة أسبوعية.",
+      "غلط: الفقد مطلوب."
     ]
   },
   {
     "id": "nut-diet-new-47",
-    "difficulty": "medium",
-    "q": "Which cancer does the book say eating processed meat causes according to the IARC working group?",
+    "difficulty": "hard",
+    "q": "Eating 50 grams of processed meat every day increased the risk of colorectal cancer by",
     "options": [
-      "skin cancer",
-      "lung cancer",
-      "colorectal cancer",
-      "brain cancer"
+      "2 %",
+      "80 %",
+      "18 %",
+      "50 %"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن مجموعة العمل في IARC خلصت إن أكل اللحوم المصنعة بيسبب سرطان القولون والمستقيم، وظهر ارتباط بسرطان المعدة بس الدليل مش قاطع.",
-    "why_en": "Processed meat causes colorectal cancer according to the IARC working group.",
+    "why_ar": "50 جم لحوم مصنعة يومياً تزود الخطر 18%. | الكتاب: It was found that eating 50 grams of processed meat every day increased the risk of colorectal cancer by 18%.",
+    "why_en": "It was found that eating 50 grams of processed meat every day increased the risk of colorectal cancer by 18%.",
     "page": 81,
     "x_ar": [
-      "غلط: سرطان الجلد مش مذكور.",
-      "غلط: سرطان الرئة مرتبط بالتدخين في المثال.",
-      "صح: نص الكتاب ص81.",
-      "غلط: سرطان المخ مش مذكور."
+      "غلط: أقل من الرقم.",
+      "غلط: مبالغة.",
+      "صح: ص81.",
+      "غلط: مش الرقم."
     ]
   },
   {
     "id": "nut-diet-new-48",
-    "difficulty": "easy",
-    "q": "Eating 50 grams of processed meat every day increases the risk of colorectal cancer by ...",
+    "difficulty": "hard",
+    "q": "Which of the following means the syndrome due to a combination of poor appetite and rapid metabolism with muscle wasting and poor health?",
     "options": [
-      "50 %",
-      "80 %",
-      "2 %",
-      "18 %"
+      "maternal depletion syndrome",
+      "refeeding syndrome",
+      "short bowel syndrome",
+      "cancer cachexia syndrome"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن أكل 50 جرام لحوم مصنعة يومياً بيزود خطر سرطان القولون والمستقيم بنسبة 18%، وده يعادل هامبرجر أو سجق.",
-    "why_en": "50 g of processed meat daily raises colorectal cancer risk by 18 percent.",
-    "page": 81,
+    "why_ar": "كاشيكسيا السرطان: قلة شهية وأيض سريع. | الكتاب: Cancer cachexia is due to combination of poor appetite and rapid metabolism. Poor food intake leads to muscle wasting and general poor health.",
+    "why_en": "Cancer cachexia is due to combination of poor appetite and rapid metabolism. Poor food intake leads to muscle wasting and general poor health.",
+    "page": 82,
     "x_ar": [
-      "غلط: 50% مش الرقم المذكور.",
-      "غلط: 80% مبالغة.",
-      "غلط: 2% أقل من الرقم.",
-      "صح: نص الكتاب ص81."
+      "غلط: نزف الأمهات.",
+      "غلط: إعادة التغذية.",
+      "غلط: الأمعاء القصيرة.",
+      "صح: ص82."
     ]
   },
   {
     "id": "nut-diet-new-49",
     "difficulty": "medium",
-    "q": "Which term does the book use for a strong dislike for certain foods, listed among the causes of cancer cachexia?",
+    "q": "In peptic ulcer disease, patients should reduce",
     "options": [
-      "food aversion",
-      "dysphagia",
-      "anorexia",
-      "dysgeusia"
+      "decaffeinated and regular coffee, cocoa and tea",
+      "plain water",
+      "non-residue foods",
+      "small meals"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيذكر Food aversion، يعني كره شديد لأكلات معينة، كسبب من أسباب كاشيكسيا السرطان، ومعاه تغير الطعم والغثيان والقيء ومشاكل المضغ والبلع.",
-    "why_en": "Food aversion is a strong dislike for certain foods and a cause of cancer cachexia.",
-    "page": 82,
+    "why_ar": "تقلل القهوة والكاكاو والشاي. | الكتاب: 1- Reduce decaffeinated and regular coffee, cocoa, and tea intake.",
+    "why_en": "1- Reduce decaffeinated and regular coffee, cocoa, and tea intake.",
+    "page": 77,
     "x_ar": [
-      "صح: نص الكتاب ص82.",
-      "غلط: عسر البلع بند منفصل.",
-      "غلط: فقدان الشهية بند منفصل كذلك.",
-      "غلط: تغير التذوق بند تاني."
+      "صح: ص77.",
+      "غلط: المية مش مشكلة.",
+      "غلط: الأكل غير الليفي موصى بيه.",
+      "غلط: الوجبات الصغيرة موصى بيها."
     ]
   },
   {
     "id": "nut-diet-new-50",
     "difficulty": "medium",
-    "q": "Which carcinogenic chemicals does the book name as forming during meat processing?",
+    "q": "In peptic ulcer disease, patients should eat",
     "options": [
-      "vitamin C and beta carotene",
-      "N-nitroso compounds and polycyclic aromatic hydrocarbons",
-      "omega 3 fatty acids",
-      "calcium and phosphorus"
+      "one large meal at bedtime",
+      "at least 3 small meals per day, 6 better",
+      "two large meals",
+      "nothing by mouth"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن المواد المسرطنة اللي بتتكون أثناء تصنيع اللحوم تشمل مركبات N-nitroso والهيدروكربونات العطرية متعددة الحلقات، والطهي عالي الحرارة بيزود مواد تانية زي الأمينات العطرية غير المتجانسة.",
-    "why_en": "N-nitroso compounds and polycyclic aromatic hydrocarbons form during meat processing.",
-    "page": 81,
+    "why_ar": "3 وجبات صغيرة على الأقل والأفضل 6. | الكتاب: 6- Eat at least 3 small meals per day, 6 better, of reasonable bulk.",
+    "why_en": "6- Eat at least 3 small meals per day, 6 better, of reasonable bulk.",
+    "page": 77,
     "x_ar": [
-      "غلط: دي مواد واقية مش مسرطنة.",
-      "صح: نص الكتاب ص81.",
-      "غلط: أوميجا 3 مفيدة.",
-      "غلط: الكالسيوم والفوسفور معادن."
+      "غلط: الوجبة الكبيرة قبل النوم ممنوعة.",
+      "صح: ص77.",
+      "غلط: وجبتين كبيرتين مش توصية.",
+      "غلط: الصيام مش توصية."
     ]
   }
 ];
