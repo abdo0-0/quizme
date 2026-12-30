@@ -486,7 +486,7 @@ window.QBANK_INDEX = {
           "name_ar": "ارتفاع ضغط الدم",
           "name_en": "Systemic hypertension",
           "pages": "36-44",
-          "count": 37
+          "count": 50
         },
         {
           "id": "med-pneumonia",
