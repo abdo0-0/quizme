@@ -627,7 +627,7 @@ window.QBANK_INDEX = {
           "name_ar": "إصابة الخلية والتكيّفات",
           "name_en": "Cell injury & adaptation",
           "pages": "19-23",
-          "count": 48
+          "count": 50
         },
         {
           "id": "path-neoplasia",

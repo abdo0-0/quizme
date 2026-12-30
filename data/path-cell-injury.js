@@ -1,1011 +1,1053 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["path-cell-injury"] = [
   {
-    "id": "path-cell-injury-001",
+    "id": "path-cell-injury-new-01",
     "difficulty": "easy",
-    "q": "The cellular response to injury depends on:",
+    "q": "Which of the following means the commonest, earliest and mildest form of cell injury?",
     "options": [
-      "the cell type and the extent of injury",
-      "the age of the patient only",
-      "the colour of the affected organ only",
-      "the presence of fever only"
+      "Cellular swelling",
+      "Fatty change",
+      "Necrosis",
+      "Apoptosis"
     ],
     "answer": 0,
-    "why_en": "The book states the cellular response varies with the type of cell and tissue and with the extent and type of injury.",
-    "why_ar": "استجابة الخلية للإصابة بتختلف حسب نوع الخلية والنسيج وكمان حسب حجم ونوع الإصابة.",
-    "page": 19,
+    "why_ar": "الكتاب ص18: Cellular swelling — The commonest, earliest and mildest form of cell injury.",
+    "why_en": "Cellular swelling is the commonest, earliest and mildest form of cell injury.",
+    "page": 18,
     "x_ar": [
-      "صح، استجابة الخلية بتعتمد فعلاً على نوعها وحجم الإصابة.",
-      "غلط، العمر مش العامل الوحيد اللي بيحدد الاستجابة.",
-      "غلط، لون العضو ملوش علاقة باستجابة الخلية للإصابة.",
-      "غلط، الحمى مش هي العامل الوحيد اللي بيحدد الاستجابة."
+      "صح: Cellular swelling (ص18).",
+      "غلط: Fatty change مش الأشيع ولا الأخف.",
+      "غلط: Necrosis موت خلوي.",
+      "غلط: Apoptosis موت مبرمج."
     ]
   },
   {
-    "id": "path-cell-injury-002",
-    "difficulty": "medium",
-    "q": "Which of the following is an acquired cause of cell injury?",
-    "options": [
-      "Genetic defect",
-      "Chromosomal abnormality",
-      "Hypoxia",
-      "Inherited enzyme deficiency"
-    ],
-    "answer": 2,
-    "why_en": "Hypoxia is listed among the acquired causes; genetic defect is the separate non-acquired group.",
-    "why_ar": "نقص الأكسجين (hypoxia) من الأسباب المكتسبة، أما العيب الوراثي فمجموعة منفصلة.",
-    "page": 19,
-    "x_ar": [
-      "غلط، العيوب الوراثية بتعتبر مجموعة منفصلة عن الأسباب المكتسبة.",
-      "غلط، التشوهات الكروموسومية مش من الأسباب المكتسبة.",
-      "صح، نقص الأكسجين (Hypoxia) من الأسباب المكتسبة لإصابة الخلية.",
-      "غلط، نقص الإنزيمات الوراثي مش مكتسب."
-    ]
-  },
-  {
-    "id": "path-cell-injury-003",
-    "difficulty": "medium",
-    "q": "The acquired causes of cell injury listed in the book include:",
-    "options": [
-      "only hypoxia and infection",
-      "only genetic defects",
-      "only nutritional imbalance",
-      "hypoxia, physical agents"
-    ],
-    "answer": 3,
-    "why_en": "The acquired causes are hypoxia, physical agents, chemical agents, microbial agents, immunologic agents and nutritional imbalance.",
-    "why_ar": "الأسباب المكتسبة: نقص الأكسجين، عوامل فيزيائية، كيميائية، ميكروبية، مناعية، وعدم توازن غذائي.",
-    "page": 19,
-    "x_ar": [
-      "غلط، الأسباب المكتسبة بتشمل حاجات تانية كتير غير دول.",
-      "غلط، العيوب الوراثية مش من الأسباب المكتسبة.",
-      "غلط، عدم التوازن الغذائي سبب واحد بس من ضمن أسباب تانية.",
-      "صح، نقص الأكسجين والعوامل الفيزيائية من الأسباب المكتسبة المذكورة."
-    ]
-  },
-  {
-    "id": "path-cell-injury-004",
-    "difficulty": "medium",
-    "q": "After the stress is removed, a cell that adapted to injury may:",
-    "options": [
-      "always die",
-      "revert back to normal",
-      "always become a tumour cell",
-      "undergo caseous necrosis"
-    ],
-    "answer": 1,
-    "why_en": "One response is adaptation, after which the cell reverts to normal when the stress is removed.",
-    "why_ar": "من استجابات الخلية إنها تتأقلم، ولما المهيّج يزول بترجع طبيعية تاني.",
-    "page": 19,
-    "x_ar": [
-      "غلط، الخلية ممكن ترجع طبيعية لو المهيج زال.",
-      "صح، الخلية اللي اتأقلمت بترجع لحالتها الطبيعية بعد زوال السبب.",
-      "غلط، مش دايماً بتتحول لورم.",
-      "غلط، النيكروزيس الجبني مش نتيجة طبيعية لزوال المهيج."
-    ]
-  },
-  {
-    "id": "path-cell-injury-005",
+    "id": "path-cell-injury-new-02",
     "difficulty": "easy",
-    "q": "The commonest, earliest and mildest form of cell injury is:",
+    "q": "Which of the following means accumulation of neutral fat within parenchymal cells?",
     "options": [
-      "fatty change",
-      "cellular swelling",
-      "coagulative necrosis",
-      "apoptosis"
+      "Fatty change",
+      "Cellular swelling",
+      "Autolysis",
+      "Caseous necrosis"
     ],
-    "answer": 1,
-    "why_en": "Cellular swelling is described as the commonest, earliest and mildest form of cell injury.",
-    "why_ar": "تورم الخلية (cellular swelling) هو أشيع وأبكر وأخف شكل من أشكال إصابة الخلية.",
+    "answer": 0,
+    "why_ar": "الكتاب ص19: Fatty change (steatosis) — Accumulation of neutral fat within parenchymal cells.",
+    "why_en": "Fatty change is the accumulation of neutral fat within parenchymal cells.",
+    "page": 19,
+    "x_ar": [
+      "صح: Fatty change (ص19).",
+      "غلط: Cellular swelling تورم بماء.",
+      "غلط: Autolysis هضم ذاتي.",
+      "غلط: Caseous necrosis تنخر جبني."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-03",
+    "difficulty": "easy",
+    "q": "Which of the following means focal death of a group of cells within a living body?",
+    "options": [
+      "Necrosis",
+      "Apoptosis",
+      "Autolysis",
+      "Degeneration"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: Necrosis — Definition: focal death of a group of cells within a living body.",
+    "why_en": "Necrosis is focal death of a group of cells within a living body.",
     "page": 20,
     "x_ar": [
-      "غلط، التغير الدهني مش هو الشكل الأولي أو الأخف.",
-      "صح، تورم الخلية هو أشيع وأخف وأول شكل للإصابة.",
-      "غلط، النيكروزيس التخثري إصابة غير قابلة للعلاج.",
-      "غلط، الأبوبتوزيس نوع من أنواع موت الخلية مش تورمها."
+      "صح: Necrosis (ص20).",
+      "غلط: Apoptosis موت خلية واحدة مبرمج.",
+      "غلط: Autolysis هضم ذاتي.",
+      "غلط: Degeneration تلف قابل للعكس."
     ]
   },
   {
-    "id": "path-cell-injury-006",
-    "difficulty": "medium",
-    "q": "Which of the following is a synonym for cellular swelling?",
+    "id": "path-cell-injury-new-04",
+    "difficulty": "easy",
+    "q": "Which of the following means programmed cell death?",
     "options": [
-      "Signet ring change",
+      "Apoptosis",
+      "Necrosis",
+      "Autolysis",
+      "Coagulative necrosis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Apoptosis — a form of programmed cell death to remove diseased and unnecessary tissue (cell suicide).",
+    "why_en": "Apoptosis is programmed cell death.",
+    "page": 21,
+    "x_ar": [
+      "صح: Apoptosis (ص21).",
+      "غلط: Necrosis موت مرضي مع تحلل النسيج.",
+      "غلط: Autolysis هضم ذاتي بالإنزيمات.",
+      "غلط: Coagulative necrosis نوع من التنخر."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-05",
+    "difficulty": "easy",
+    "q": "Which of the following means self-digestion of the cell by its own hydrolytic enzymes liberated from lysosomes?",
+    "options": [
+      "Autolysis",
+      "Necrosis",
+      "Apoptosis",
+      "Fatty change"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: Autolysis — Self-digestion of the cell by its own hydrolytic enzymes liberated from lysosomes.",
+    "why_en": "Autolysis is self-digestion by the cell's own lysosomal enzymes.",
+    "page": 20,
+    "x_ar": [
+      "صح: Autolysis (ص20).",
+      "غلط: Necrosis موت بؤري لمجموعة خلايا.",
+      "غلط: Apoptosis موت مبرمج.",
+      "غلط: Fatty change تراكم دهن."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-06",
+    "difficulty": "medium",
+    "q": "All of the following is a synonym of cellular swelling except ...",
+    "options": [
       "Cloudy swelling",
-      "Fibrinoid change",
-      "Caseation"
-    ],
-    "answer": 1,
-    "why_en": "Cloudy swelling, hydropic change and vacuolar degeneration are synonyms of cellular swelling.",
-    "why_ar": "التورم الغيمي (cloudy swelling) والتغير المائي (hydropic change) والتنكس الفجوي كلها أسماء لتورم الخلية.",
-    "page": 20,
-    "x_ar": [
-      "غلط، ده مصطلح تاني خالص.",
-      "صح، التورم الغيمي هو اسم تاني لتورم الخلية.",
-      "غلط، التغير الفيبرينويدي نوع مختلف من الإصابة.",
-      "غلط، التنكس الجبني مش اسم لتورم الخلية."
-    ]
-  },
-  {
-    "id": "path-cell-injury-007",
-    "difficulty": "medium",
-    "q": "Vacuolar degeneration is another name for:",
-    "options": [
-      "fatty change",
-      "coagulative necrosis",
-      "apoptosis",
-      "cellular swelling"
+      "Hydropic change",
+      "Vacuolar degeneration",
+      "Coagulative necrosis"
     ],
     "answer": 3,
-    "why_en": "Vacuolar degeneration is a synonym of cellular swelling, named for the cytoplasmic vacuolation.",
-    "why_ar": "التنكس الفجوي اسم تاني لتورم الخلية، واتسمى كده بسبب الفجوات في السيتوبلازم.",
-    "page": 20,
+    "why_ar": "الكتاب ص18: Synonyms: cloudy swelling · hydropic change · vacuolar degeneration (cytoplasmic vacuolation) — والتنخر التخثري نوع من التنخر غير القابل للعكس.",
+    "why_en": "Coagulative necrosis is a type of necrosis, not a synonym of cellular swelling.",
+    "page": 18,
     "x_ar": [
-      "غلط، التغير الدهني حاجة تانية خالص.",
-      "غلط، النيكروزيس التخثري موت للخلية.",
-      "غلط، الأبوبتوزيس موت مبرمج للخلية.",
-      "صح، التنكس الفجوي هو اسم تاني لتورم الخلية بسبب الفجوات."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Coagulative necrosis نوع تنخر (ص18)."
     ]
   },
   {
-    "id": "path-cell-injury-008",
+    "id": "path-cell-injury-new-07",
     "difficulty": "medium",
-    "q": "Causes of cellular swelling include:",
+    "q": "All of the following is an acquired cause of cell injury except ...",
     "options": [
-      "only viral infections",
-      "only ischaemia of the brain",
-      "only genetic defects",
-      "bacterial toxins and burns"
+      "Hypoxia",
+      "Physical agents",
+      "Microbial agents",
+      "Genetic defect"
     ],
     "answer": 3,
-    "why_en": "The book lists bacterial toxins, chemicals, poisons, burns and high fever as causes of cellular swelling.",
-    "why_ar": "أسباب تورم الخلية: سموم البكتيريا والكيماويات والسُموم والحروق والحرارة العالية.",
-    "page": 20,
+    "why_ar": "الكتاب ص18: A. Genetic defect. B. Acquired causes: hypoxia · physical agents · chemical agents · microbial agents · immunologic agents · nutritional imbalance — فالعيب الجيني سبب منفصل مش مكتسب.",
+    "why_en": "Genetic defect is listed separately from the acquired causes.",
+    "page": 18,
     "x_ar": [
-      "غلط، الأسباب مش بس فيروسات.",
-      "غلط، نقص تروية المخ مش السبب الوحيد.",
-      "غلط، العيوب الوراثية مش سبب للتورم.",
-      "صح، سموم البكتيريا والحروق من أسباب تورم الخلية."
+      "غلط: Hypoxia مكتسب.",
+      "غلط: Physical agents مكتسب.",
+      "غلط: Microbial agents مكتسب.",
+      "صح: Genetic defect سبب منفصل (ص18)."
     ]
   },
   {
-    "id": "path-cell-injury-009",
+    "id": "path-cell-injury-new-08",
     "difficulty": "medium",
-    "q": "Grossly, an organ affected by cellular swelling is:",
+    "q": "The cellular response to injury depends on the type of cell and tissue as well as on the ... and type of the injury.",
     "options": [
-      "shrunken and dark",
-      "enlarged and greasy to touch",
-      "firm with a brown cut surface",
-      "enlarged and pale on section"
+      "extent",
+      "site",
+      "age",
+      "colour"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص18: The cellular response to injury varies and depends on the type of cell and tissue involved as well as on the extent and type of the injury.",
+    "why_en": "The response depends on the extent and type of the injury.",
+    "page": 18,
+    "x_ar": [
+      "صح: extent (ص18).",
+      "غلط: site مش مذكور.",
+      "غلط: age مش مذكور.",
+      "غلط: colour مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-09",
+    "difficulty": "medium",
+    "q": "The injured cell may recover (reversible cell injury) or ... (irreversible cell injury).",
+    "options": [
+      "die",
+      "adapt",
+      "divide",
+      "shrink"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص18: The injured cell may recover (reversible cell injury) or die (irreversible cell injury).",
+    "why_en": "Irreversible cell injury means the cell dies.",
+    "page": 18,
+    "x_ar": [
+      "صح: die (ص18).",
+      "غلط: adapt استجابة تانية منفصلة.",
+      "غلط: divide مش مذكور.",
+      "غلط: shrink وصف السيتوبلازم في الاستماتة."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-10",
+    "difficulty": "medium",
+    "q": "All of the following is a cause of cellular swelling except ...",
+    "options": [
+      "Bacterial toxins",
+      "Chemicals",
+      "Burns",
+      "Hypoxia"
     ],
     "answer": 3,
-    "why_en": "The affected organ, such as kidney, liver or heart muscle, is enlarged with a bulging pale cut surface.",
-    "why_ar": "العضو المتأثر (كلى أو كبد أو عضلة قلب) بيكبر وسطحه المقطوع بيبرز للخارج وبيكون شاحب.",
-    "page": 20,
+    "why_ar": "الكتاب ص19: Causes: bacterial toxins, chemicals, poisons, burns, high fever — ونقص التأكسج مذكور كسبب للتغير الدهني (ص19) مش للتورم الخلوي.",
+    "why_en": "Hypoxia is not among the listed causes of cellular swelling.",
+    "page": 19,
     "x_ar": [
-      "غلط، العضو بيكبر مش بيصغر.",
-      "غلط، ده وصف الكبد الدهني مش التورم الخلوي.",
-      "غلط، العضو بيكون شاحب مش بني.",
-      "صح، العضو المتأثر بيكبر وبيكون شاحب في المقطع."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Hypoxia مش من أسباب التورم (ص19)."
     ]
   },
   {
-    "id": "path-cell-injury-010",
-    "difficulty": "hard",
-    "q": "Microscopically, cellular swelling shows:",
-    "options": [
-      "fat vacuoles pushing the nucleus to the periphery",
-      "loss of cellular outlines with preserved architecture",
-      "swollen cells compressing capillaries, clear vacuoles",
-      "chromatin condensation with blebbing"
-    ],
-    "answer": 2,
-    "why_en": "The cells are swollen and compress surrounding capillaries, and small clear vacuoles are seen inside them.",
-    "why_ar": "الخلايا بتتورم وتضغط الشعيرات حوالينها، وبيظهر جواها فجوات صغيرة صافية.",
-    "page": 20,
-    "x_ar": [
-      "غلط، ده وصف التغير الدهني.",
-      "غلط، ده وصف النيكروزيس التخثري.",
-      "صح، الخلايا بتتورم وتضغط الشعيرات وتظهر فجوات صافية.",
-      "غلط، ده وصف الأبوبتوزيس."
-    ]
-  },
-  {
-    "id": "path-cell-injury-011",
+    "id": "path-cell-injury-new-11",
     "difficulty": "medium",
-    "q": "Cloudy swelling of the renal tubules is seen in:",
+    "q": "In cellular swelling, the affected organ is enlarged and the cut surface bulges outwards and is ...",
     "options": [
-      "cirrhosis",
+      "pale",
+      "greasy",
+      "yellow",
+      "black"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص19: the affected organ (kidney, liver, heart muscle) is enlarged; the cut surface bulges outwards and is pale.",
+    "why_en": "In cellular swelling the cut surface bulges outwards and is pale.",
+    "page": 19,
+    "x_ar": [
+      "صح: pale (ص19).",
+      "غلط: greasy وصف الكبد الدهني.",
+      "غلط: yellow وصف التغير الدهني.",
+      "غلط: black لون صبغة الأوزميك."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-12",
+    "difficulty": "medium",
+    "q": "In cellular swelling, the cells are swollen and the surrounding capillaries are ...",
+    "options": [
+      "compressed",
+      "dilated",
+      "necrotic",
+      "ruptured"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص19: cells are swollen and the surrounding capillaries are compressed; small clear vacuoles are seen inside the cells.",
+    "why_en": "Swollen cells compress the surrounding capillaries.",
+    "page": 19,
+    "x_ar": [
+      "صح: compressed (ص19).",
+      "غلط: dilated مش مذكور.",
+      "غلط: necrotic مش مذكور.",
+      "غلط: ruptured مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-13",
+    "difficulty": "medium",
+    "q": "Cloudy swelling of renal tubules occurs in ...",
+    "options": [
       "nephritis",
-      "pulmonary embolism",
-      "gangrene"
+      "hepatitis",
+      "pancreatitis",
+      "thyroiditis"
     ],
-    "answer": 1,
-    "why_en": "The book gives cloudy swelling of renal tubules in nephritis and of liver cells in viral hepatitis as examples.",
-    "why_ar": "تورم أنابيب الكلى الغيمي بيحصل في التهاب الكلى، وتورم خلايا الكبد في التهاب الكبد الفيروسي.",
-    "page": 20,
+    "answer": 0,
+    "why_ar": "الكتاب ص19: Examples: cloudy swelling of renal tubules in nephritis; liver cells in viral hepatitis.",
+    "why_en": "Cloudy swelling of renal tubules is seen in nephritis.",
+    "page": 19,
     "x_ar": [
-      "غلط، التليف الكبدي مش مثال للتورم الغيمي.",
-      "صح، التهاب الكلى بيسبب تورم غيمي في الأنابيب.",
-      "غلط، الانسداد الرئوي ملوش علاقة مباشرة.",
-      "غلط، الغرغرينا نوع من النيكروزيس."
+      "صح: nephritis (ص19).",
+      "غلط: hepatitis للكبد مش الأنابيب الكلوية.",
+      "غلط: pancreatitis مش مذكور.",
+      "غلط: thyroiditis مش مذكور."
     ]
   },
   {
-    "id": "path-cell-injury-012",
-    "difficulty": "easy",
-    "q": "Fatty change (steatosis) is defined as:",
-    "options": [
-      "accumulation of fluid in the interstitial spaces",
-      "deposition of calcium in dead tissue",
-      "accumulation of glycogen in the nucleus",
-      "accumulation of neutral fat within parenchymal cells"
-    ],
-    "answer": 3,
-    "why_en": "Steatosis is accumulation of neutral fat within parenchymal cells.",
-    "why_ar": "التنكس الدهني هو تراكم دهون متعادلة داخل خلايا الحشوات.",
-    "page": 20,
-    "x_ar": [
-      "غلط، ده وصف الوذمة (Edema).",
-      "غلط، ده وصف التكلس.",
-      "غلط، ده وصف تراكم الجليكوجين.",
-      "صح، التنكس الدهني هو تراكم الدهون المتعادلة داخل الخلايا."
-    ]
-  },
-  {
-    "id": "path-cell-injury-013",
+    "id": "path-cell-injury-new-14",
     "difficulty": "medium",
-    "q": "Fatty change is commonest in the liver but may also occur in:",
+    "q": "Fatty change is common in the liver but may occur in the heart, skeletal muscle and ...",
     "options": [
-      "brain and spinal cord",
-      "bone and cartilage",
-      "peripheral nerves only",
-      "heart, skeletal muscle and kidneys"
+      "kidneys",
+      "spleen",
+      "brain",
+      "lungs"
     ],
-    "answer": 3,
-    "why_en": "Fatty change is common in the liver but may occur in the heart, skeletal muscle and kidneys.",
-    "why_ar": "التنكس الدهني أشيع في الكبد لكن ممكن يحصل في القلب والعضلات الهيكلية والكلى.",
-    "page": 20,
+    "answer": 0,
+    "why_ar": "الكتاب ص19: common in the liver but may occur in heart, skeletal muscle and kidneys.",
+    "why_en": "Fatty change may also occur in the heart, skeletal muscle and kidneys.",
+    "page": 19,
     "x_ar": [
-      "غلط، المخ مش مكان شائع للتنكس الدهني.",
-      "غلط، العظم والغضاريف مش أماكن شائعة.",
-      "غلط، الأعصاب الطرفية مش المكان الأساسي.",
-      "صح، القلب والعضلات والكلى أماكن ممكن يحصل فيها تنكس دهني."
+      "صح: kidneys (ص19).",
+      "غلط: spleen مش مذكور.",
+      "غلط: brain مش مذكور.",
+      "غلط: lungs مش مذكور."
     ]
   },
   {
-    "id": "path-cell-injury-014",
-    "difficulty": "hard",
-    "q": "The liver is the commonest site of fat accumulation because:",
-    "options": [
-      "it has no blood supply",
-      "it plays a central role in fat metabolism",
-      "it contains no lysosomes",
-      "it cannot regenerate"
-    ],
-    "answer": 1,
-    "why_en": "The liver plays a central role in fat metabolism, which is why fatty change is commonest there.",
-    "why_ar": "الكبد بيلعب دور مركزي في تمثيل الدهون، وعشان كده التنكس الدهني أشيع فيه.",
-    "page": 20,
-    "x_ar": [
-      "غلط، الكبد عنده إمداد دموي.",
-      "صح، الكبد بيلعب دور مركزي في تمثيل الدهون.",
-      "غلط، الكبد فيه ليسوسومات.",
-      "غلط، الكبد عنده قدرة على التجدد."
-    ]
-  },
-  {
-    "id": "path-cell-injury-015",
+    "id": "path-cell-injury-new-15",
     "difficulty": "medium",
-    "q": "The most common cause of fatty liver is:",
+    "q": "The liver is the commonest site of fatty change because it plays the central role in ... metabolism.",
+    "options": [
+      "fat",
+      "protein",
+      "iron",
+      "bilirubin"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص19: The liver is the commonest site because it plays the central role in fat metabolism.",
+    "why_en": "The liver is the commonest site of fatty change because of its central role in fat metabolism.",
+    "page": 19,
+    "x_ar": [
+      "صح: fat (ص19).",
+      "غلط: protein مش مذكور.",
+      "غلط: iron مش مذكور.",
+      "غلط: bilirubin مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-16",
+    "difficulty": "medium",
+    "q": "The most common cause of fatty liver is ...",
     "options": [
       "excess alcohol consumption",
-      "excess vitamin intake",
-      "iron deficiency",
-      "excessive exercise"
+      "starvation",
+      "diabetes mellitus",
+      "obesity"
     ],
     "answer": 0,
-    "why_en": "Excess alcohol consumption is stated as the most common cause of fatty liver.",
-    "why_ar": "الإفراط في شرب الكحول هو أشيع سبب للكبد الدهني حسب الكتاب.",
-    "page": 20,
+    "why_ar": "الكتاب ص19: 1. Excess alcohol consumption (most common) · 2. starvation · 3. malnutrition · 4. obesity · 5. diabetes mellitus.",
+    "why_en": "Excess alcohol consumption is the most common cause of fatty liver.",
+    "page": 19,
     "x_ar": [
-      "صح، الإفراط في الكحول هو أشيع سبب للكبد الدهني.",
-      "غلط، الفيتامينات مش سبب للكبد الدهني.",
-      "غلط، نقص الحديد ملوش علاقة.",
-      "غلط، الرياضة مش سبب للكبد الدهني."
+      "صح: excess alcohol (ص19).",
+      "غلط: starvation سبب لكن مش الأشيع.",
+      "غلط: diabetes سبب لكن مش الأشيع.",
+      "غلط: obesity سبب لكن مش الأشيع."
     ]
   },
   {
-    "id": "path-cell-injury-016",
-    "difficulty": "hard",
-    "q": "Starvation causes fatty liver by:",
+    "id": "path-cell-injury-new-17",
+    "difficulty": "medium",
+    "q": "All of the following is a cause of fatty liver except ...",
     "options": [
-      "mobilizing fat from its stores",
-      "blocking fat synthesis in the liver",
-      "increasing protein synthesis",
-      "causing caseous necrosis"
+      "Starvation",
+      "Obesity",
+      "Diabetes mellitus",
+      "Hypertension"
     ],
-    "answer": 0,
-    "why_en": "Starvation mobilizes fat from its stores, leading to fatty change in the liver.",
-    "why_ar": "الصيام بيحرك الدهون من مخازنها فبتتجمع في الكبد.",
-    "page": 20,
+    "answer": 3,
+    "why_ar": "الكتاب ص19 بيسرد عشرة أسباب: الكحول، المجاعة، سوء التغذية، السمنة، داء السكري، الأمراض المزمنة، نقص التأكسج، سموم الكبد، بعض الأدوية، أمراض الكبد — وارتفاع ضغط الدم مش منهم.",
+    "why_en": "Hypertension is not among the ten listed causes of fatty liver.",
+    "page": 19,
     "x_ar": [
-      "صح، الصيام بيحرك الدهون من المخازن للكبد.",
-      "غلط، الصيام مش بيمنع تصنيع الدهون.",
-      "غلط، الصيام مش بيزود تصنيع البروتين.",
-      "غلط، الصيام مش بيسبب نيكروزيس جبني."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Hypertension مش من الأسباب (ص19)."
     ]
   },
   {
-    "id": "path-cell-injury-017",
-    "difficulty": "hard",
-    "q": "Which of the following is listed as a hepatotoxin causing fatty liver?",
+    "id": "path-cell-injury-new-18",
+    "difficulty": "medium",
+    "q": "All of the following is a hepatotoxin except ...",
     "options": [
-      "Penicillin",
-      "Insulin",
       "Carbon tetrachloride",
-      "Vitamin C"
+      "Chloroform",
+      "Ether",
+      "Oestrogen"
     ],
-    "answer": 2,
-    "why_en": "Carbon tetrachloride, chloroform, ether and aflatoxins are the hepatotoxins listed.",
-    "why_ar": "رابع كلوريد الكربون والكلوروفورم والإيثر والأفلاتوكسينات هي سُموم الكبد المذكورة.",
-    "page": 21,
+    "answer": 3,
+    "why_ar": "الكتاب ص19: hepatotoxins (carbon tetrachloride, chloroform, ether, aflatoxins) — والإستروجين مذكور تحت بعض الأدوية مش تحت سموم الكبد.",
+    "why_en": "Oestrogen is listed under certain drugs, not under hepatotoxins.",
+    "page": 19,
     "x_ar": [
-      "غلط، البنسلين مش سم كبدي.",
-      "غلط، الأنسولين مش سم كبدي.",
-      "صح، رابع كلوريد الكربون من سموم الكبد المعروفة.",
-      "غلط، فيتامين سي مش سم كبدي."
+      "غلط: مذكور كسم كبد.",
+      "غلط: مذكور كسم كبد.",
+      "غلط: مذكور كسم كبد.",
+      "صح: Oestrogen من الأدوية (ص19)."
     ]
   },
   {
-    "id": "path-cell-injury-018",
-    "difficulty": "hard",
-    "q": "Which group of drugs is stated to cause fatty liver?",
-    "options": [
-      "Antacids and laxatives",
-      "Diuretics only",
-      "Oestrogen, steroids and tetracycline",
-      "Iron supplements"
-    ],
-    "answer": 2,
-    "why_en": "The book lists oestrogen, steroids and tetracycline among the causes of fatty liver.",
-    "why_ar": "الكتاب بيذكر الإستروجين والستيرويدات والتتراسيكلين كأسباب للكبد الدهني.",
-    "page": 21,
-    "x_ar": [
-      "غلط، مضادات الحموضة مش سبب.",
-      "غلط، مدرات البول مش سبب.",
-      "صح، الإستروجين والستيرويدات والتتراسيكلين بيسببوا كبد دهني.",
-      "غلط، مكملات الحديد مش سبب."
-    ]
-  },
-  {
-    "id": "path-cell-injury-019",
+    "id": "path-cell-injury-new-19",
     "difficulty": "medium",
-    "q": "Grossly, a fatty liver is:",
+    "q": "In fatty liver the cut surface bulges slightly, is pale-yellow and ... to touch.",
     "options": [
-      "shrunken and black",
-      "enlarged, rounded, pale yellow and greasy",
-      "firm and brown with a bulging cut surface",
-      "small with a capsule"
-    ],
-    "answer": 1,
-    "why_en": "The fatty liver is enlarged with rounded margins, and its cut surface bulges slightly, is pale yellow and greasy to touch.",
-    "why_ar": "الكبد الدهني بيكبر وحوافه مستديرة، وسطحه المقطوع أصفر شاحب ودهني الملمس.",
-    "page": 21,
-    "x_ar": [
-      "غلط، الكبد الدهني مش أسود.",
-      "صح، الكبد الدهني بيكبر وبيكون أصفر ودهني الملمس.",
-      "غلط، ده وصف التورم الخلوي.",
-      "غلط، الكبد الدهني مش صغير."
-    ]
-  },
-  {
-    "id": "path-cell-injury-020",
-    "difficulty": "hard",
-    "q": "A mottled nutmeg appearance of the liver occurs in:",
-    "options": [
-      "severe diffuse fatty change",
-      "coagulative necrosis of the liver",
-      "mild spotty fatty change",
-      "bilharzial fibrosis"
-    ],
-    "answer": 2,
-    "why_en": "Fatty change may be diffuse in severe injury or spotty in mild injury with a mottled nutmeg appearance.",
-    "why_ar": "التغير الدهني ممكن يكون منتشر في الإصابة الشديدة أو بقعي في الخفيفة وبيدي شكل جوزة الطيب المبقع.",
-    "page": 21,
-    "x_ar": [
-      "غلط، التغير المنتشر مش بيدي شكل بقعي.",
-      "غلط، النيكروزيس مش بيدي شكل جوزة الطيب.",
-      "صح، التغير الدهني البسيط بيدي شكل بقعي (جوزة الطيب).",
-      "غلط، التليف البلهارسي حاجة تانية خالص."
-    ]
-  },
-  {
-    "id": "path-cell-injury-021",
-    "difficulty": "medium",
-    "q": "The signet ring appearance of hepatocytes in fatty change is due to:",
-    "options": [
-      "chromatin condensation in the nucleus",
-      "accumulation of haemosiderin pigment",
-      "a vacuole pushing the nucleus aside",
-      "swelling of the mitochondria"
-    ],
-    "answer": 2,
-    "why_en": "As the fat vacuoles enlarge they push the nucleus to the periphery of the cell, giving a signet ring appearance.",
-    "why_ar": "لما فجوات الدهن تكبر بتدفع النواة للطرف فبيبقى شكل الخلية زي الخاتم (signet ring).",
-    "page": 21,
-    "x_ar": [
-      "غلط، ده وصف الأبوبتوزيس.",
-      "غلط، ده وصف تراكم الهيموسيديرين.",
-      "صح، فجوة الدهن بتكبر وتزق النواة للطرف فتعمل شكل الخاتم.",
-      "غلط، ده وصف التورم الخلوي."
-    ]
-  },
-  {
-    "id": "path-cell-injury-022",
-    "difficulty": "hard",
-    "q": "Fatty cysts in the liver form when:",
-    "options": [
-      "cells rupture and lipid vacuoles coalesce",
-      "the nucleus divides repeatedly",
-      "collagen is deposited around the fat",
-      "the fat is replaced by calcium"
+      "greasy",
+      "firm",
+      "soft",
+      "dry"
     ],
     "answer": 0,
-    "why_en": "The cells then rupture and the lipid vacuoles coalesce to form fatty cysts.",
-    "why_ar": "الخلايا بتتقطع وفجوات الدهن بتتحد مع بعض فتكوّن أكياس دهنية.",
-    "page": 21,
+    "why_ar": "الكتاب ص19: cut surface bulges slightly, pale-yellow, greasy to touch.",
+    "why_en": "The fatty liver cut surface is pale-yellow and greasy to touch.",
+    "page": 19,
     "x_ar": [
-      "صح، الخلايا بتفرقع والفجوات بتتحد وتعمل أكياس دهنية.",
-      "غلط، انقسام النواة ملوش علاقة.",
-      "غلط، الكولاجين بيعمل تليف مش أكياس دهنية.",
-      "غلط، الدهون مش بتتحول لكالسيوم."
+      "صح: greasy (ص19).",
+      "غلط: firm وصف التنخر التخثري المبكر.",
+      "غلط: soft وصف التنخر المتقدم.",
+      "غلط: dry مش مذكور."
     ]
   },
   {
-    "id": "path-cell-injury-023",
+    "id": "path-cell-injury-new-20",
     "difficulty": "medium",
-    "q": "Fat in tissue can be demonstrated by special stains. Sudan III stains fat:",
+    "q": "Mild fatty injury is spotty with a mottled ... appearance.",
+    "options": [
+      "nutmeg",
+      "signet ring",
+      "cloudy",
+      "caseous"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص19: Diffuse in severe injury or spotty in mild injury with mottled nutmeg appearance.",
+    "why_en": "Mild fatty injury gives a mottled nutmeg appearance.",
+    "page": 19,
+    "x_ar": [
+      "صح: nutmeg (ص19).",
+      "غلط: signet ring مظهر النواة المدفوعة.",
+      "غلط: cloudy وصف التورم الغائم.",
+      "غلط: caseous نوع تنخر."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-21",
+    "difficulty": "medium",
+    "q": "In fatty change, the vacuoles enlarge and push the ... to the periphery, giving a signet ring appearance.",
+    "options": [
+      "nucleus",
+      "mitochondria",
+      "lysosome",
+      "membrane"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: initially small (microvesicular), then larger pushing the nucleus to the periphery (signet ring appearance).",
+    "why_en": "The enlarging fat vacuole pushes the nucleus to the periphery.",
+    "page": 20,
+    "x_ar": [
+      "صح: nucleus (ص20).",
+      "غلط: mitochondria مش مذكورة.",
+      "غلط: lysosome مش مذكور.",
+      "غلط: membrane مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-22",
+    "difficulty": "medium",
+    "q": "Sudan III stains fat ...",
     "options": [
       "orange",
       "black",
       "blue",
+      "red"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: Special stains: Sudan III stains fat orange; osmic acid stains fat black.",
+    "why_en": "Sudan III stains fat orange.",
+    "page": 20,
+    "x_ar": [
+      "صح: orange (ص20).",
+      "غلط: black لحمض الأوزميك.",
+      "غلط: blue مش مذكور.",
+      "غلط: red مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-23",
+    "difficulty": "medium",
+    "q": "Osmic acid stains fat ...",
+    "options": [
+      "black",
+      "orange",
+      "blue",
       "green"
     ],
     "answer": 0,
-    "why_en": "Sudan III stains fat orange, while osmic acid stains fat black.",
-    "why_ar": "صبغة سودان 3 بتصبغ الدهون برتقالي، وحمض الأوزميوم بيصبغها أسود.",
-    "page": 21,
-    "x_ar": [
-      "صح، صبغة سودان 3 بتصبغ الدهون باللون البرتقالي.",
-      "غلط، الأسود ده لون حمض الأوزميوم.",
-      "غلط، الأزرق مش لون صبغة الدهون.",
-      "غلط، الأخضر مش لون صبغة الدهون."
-    ]
-  },
-  {
-    "id": "path-cell-injury-024",
-    "difficulty": "medium",
-    "q": "Osmic acid stains fat:",
-    "options": [
-      "orange",
-      "red",
-      "yellow",
-      "black"
-    ],
-    "answer": 3,
-    "why_en": "Osmic acid stains fat black; Sudan III stains it orange.",
-    "why_ar": "حمض الأوزميوم بيصبغ الدهون أسود، أما سودان 3 فبرتقالي.",
-    "page": 21,
-    "x_ar": [
-      "غلط، البرتقالي ده لون سودان 3.",
-      "غلط، الأحمر مش لون صبغة الأوزميوم.",
-      "غلط، الأصفر مش لون صبغة الأوزميوم.",
-      "صح، حمض الأوزميوم بيصبغ الدهون باللون الأسود."
-    ]
-  },
-  {
-    "id": "path-cell-injury-025",
-    "difficulty": "hard",
-    "q": "Regarding the severity of fatty change, the book states that:",
-    "options": [
-      "it is always irreversible",
-      "mild, or severe with cell death",
-      "it never affects cell survival",
-      "it always progresses to cirrhosis"
-    ],
-    "answer": 1,
-    "why_en": "Depending on the cause and amount of accumulation, fatty change may be mild and reversible or severe with irreversible injury and cell death.",
-    "why_ar": "حسب السبب وكمية الدهون، التغير الدهني ممكن يكون بسيط ويرجع، أو شديد ويسبب إصابة غير قابلة للعلاج وموت الخلية.",
+    "why_ar": "الكتاب ص20: osmic acid stains fat black.",
+    "why_en": "Osmic acid stains fat black.",
     "page": 20,
     "x_ar": [
-      "غلط، التغير الدهني ممكن يكون رجعي.",
-      "صح، ممكن يكون بسيط ويرجع أو شديد ويسبب موت الخلية.",
-      "غلط، ممكن يأثر على حياة الخلية.",
-      "غلط، مش دايماً بيتحول لتليف."
+      "صح: black (ص20).",
+      "غلط: orange لسودان III.",
+      "غلط: blue مش مذكور.",
+      "غلط: green مش مذكور."
     ]
   },
   {
-    "id": "path-cell-injury-026",
-    "difficulty": "easy",
-    "q": "Irreversible cell injury (cell death) includes:",
-    "options": [
-      "cellular swelling and fatty change",
-      "autolysis, necrosis and apoptosis",
-      "hypertrophy and hyperplasia",
-      "resolution and organisation"
-    ],
-    "answer": 1,
-    "why_en": "Irreversible cell injury includes autolysis, necrosis and apoptosis; swelling and fatty change are reversible.",
-    "why_ar": "الإصابة غير القابلة للعلاج تشمل التحلل الذاتي والنيكروزيس والأبوبتوزيس، أما التورم والتنكس الدهني فرجعيين.",
-    "page": 21,
-    "x_ar": [
-      "غلط، دول إصابات رجعية.",
-      "صح، التحلل الذاتي والنيكروزيس والأبوبتوزيس إصابات غير رجعية.",
-      "غلط، دول تكيفات خلوية.",
-      "غلط، دول عمليات إصلاح."
-    ]
-  },
-  {
-    "id": "path-cell-injury-027",
+    "id": "path-cell-injury-new-24",
     "difficulty": "medium",
-    "q": "Autolysis is defined as:",
+    "q": "Irreversible cell injury includes all of the following except ...",
     "options": [
-      "self-digestion by its own lysosomal enzymes",
-      "programmed cell death of a single cell",
-      "focal death of a group of cells in a living body",
-      "accumulation of fat in the cytoplasm"
-    ],
-    "answer": 0,
-    "why_en": "Autolysis is self-digestion by the cell's own hydrolytic lysosomal enzymes.",
-    "why_ar": "التحلل الذاتي هو هضم الخلية لنفسها بإنزيماتها المحللة اللي بتتحرر من الليسوسومات.",
-    "page": 21,
-    "x_ar": [
-      "صح، التحلل الذاتي هو هضم الخلية لنفسها بإنزيماتها.",
-      "غلط، ده تعريف الأبوبتوزيس.",
-      "غلط، ده تعريف النيكروزيس.",
-      "غلط، ده تعريف التغير الدهني."
-    ]
-  },
-  {
-    "id": "path-cell-injury-028",
-    "difficulty": "hard",
-    "q": "Autolysis occurring as a postmortem change is characterized by:",
-    "options": [
-      "the presence of inflammation",
-      "caseous necrosis",
-      "chromatin condensation",
-      "the absence of inflammation"
+      "Autolysis",
+      "Necrosis",
+      "Apoptosis",
+      "Degeneration"
     ],
     "answer": 3,
-    "why_en": "Autolysis occurs in the living body with inflammation, and as a postmortem change with absence of inflammation.",
-    "why_ar": "التحلل الذاتي في الجسم الحي بيكون معاه التهاب، أما بعد الموت فبيحصل من غير التهاب.",
-    "page": 21,
+    "why_ar": "الكتاب ص20: Irreversible cell injury (cell death) — Includes autolysis, necrosis and apoptosis — والتنكس هو التلف القابل للعكس (ص18).",
+    "why_en": "Degeneration is reversible cell injury, not part of irreversible injury.",
+    "page": 20,
     "x_ar": [
-      "غلط، الالتهاب مش موجود بعد الموت.",
-      "غلط، النيكروزيس الجبني مش نوع من التحلل الذاتي.",
-      "غلط، تكثف الكروماتين مش علامة التحلل الذاتي.",
-      "صح، التحلل الذاتي بعد الموت بيحصل من غير التهاب."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Degeneration تلف قابل للعكس (ص18)."
     ]
   },
   {
-    "id": "path-cell-injury-029",
-    "difficulty": "easy",
-    "q": "Necrosis is defined as:",
-    "options": [
-      "programmed death of a single cell",
-      "self-digestion by lysosomal enzymes",
-      "focal death of a group of cells within a living body",
-      "accumulation of neutral fat in cells"
-    ],
-    "answer": 2,
-    "why_en": "Necrosis is focal death of a group of cells within a living body.",
-    "why_ar": "النيكروزيس هو موت بؤري لمجموعة خلايا داخل الجسم الحي.",
-    "page": 22,
-    "x_ar": [
-      "غلط، ده تعريف الأبوبتوزيس.",
-      "غلط، ده تعريف التحلل الذاتي.",
-      "صح، النيكروزيس هو موت بؤري لمجموعة خلايا في جسم حي.",
-      "غلط، ده تعريف التغير الدهني."
-    ]
-  },
-  {
-    "id": "path-cell-injury-030",
+    "id": "path-cell-injury-new-25",
     "difficulty": "medium",
-    "q": "Which of the following is the most common type of necrosis?",
+    "q": "Autolysis occurs in the living body with inflammation, or as a ... change without inflammation.",
     "options": [
-      "Liquefactive necrosis",
-      "Caseous necrosis",
-      "Coagulative necrosis",
-      "Fat necrosis"
+      "postmortem",
+      "chronic",
+      "neoplastic",
+      "reversible"
     ],
-    "answer": 2,
-    "why_en": "Coagulative necrosis is stated to be the most common type of necrosis.",
-    "why_ar": "النيكروزيس التخثري (coagulative) هو أشيع أنواع النيكروزيس.",
-    "page": 22,
+    "answer": 0,
+    "why_ar": "الكتاب ص20: Causes: occurs in the living body with inflammation; or as a postmortem change without inflammation.",
+    "why_en": "Autolysis may occur postmortem without inflammation.",
+    "page": 20,
     "x_ar": [
-      "غلط، النيكروزيس المميع مش الأشيع.",
-      "غلط، النيكروزيس الجبني مش الأشيع.",
-      "صح، النيكروزيس التخثري هو أشيع أنواع النيكروزيس.",
-      "غلط، النيكروزيس الدهني مش الأشيع."
+      "صح: postmortem (ص20).",
+      "غلط: chronic مش مذكور.",
+      "غلط: neoplastic مش مذكور.",
+      "غلط: reversible مش مذكور."
     ]
   },
   {
-    "id": "path-cell-injury-031",
+    "id": "path-cell-injury-new-26",
     "difficulty": "medium",
-    "q": "Coagulative necrosis results most commonly from:",
+    "q": "All of the following is a type of necrosis except ...",
+    "options": [
+      "Coagulative",
+      "Liquefactive",
+      "Caseous",
+      "Apoptotic"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص20: Types (5): coagulative · liquefactive · caseous · fat · fibrinoid — والاستماتة شكل منفصل من موت الخلية مش نوع تنخر.",
+    "why_en": "Apoptosis is a separate form of cell death, not a type of necrosis.",
+    "page": 20,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Apoptotic مش نوع تنخر (ص20)."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-27",
+    "difficulty": "medium",
+    "q": "Coagulative necrosis results from ... and less often from bacterial and chemical agents.",
     "options": [
       "ischaemia",
-      "autoimmunity",
       "hypersensitivity",
-      "vitamin deficiency"
-    ],
-    "answer": 0,
-    "why_en": "Coagulative necrosis results from ischaemia, and less often from bacterial and chemical agents.",
-    "why_ar": "النيكروزيس التخثري بينتج أساسًا عن نقص الدم (ischaemia)، وأقل شيوعًا عن عوامل بكتيرية أو كيميائية.",
-    "page": 22,
-    "x_ar": [
-      "صح، نقص الدم (Ischaemia) هو السبب الرئيسي للنيكروزيس التخثري.",
-      "غلط، المناعة مش السبب الرئيسي.",
-      "غلط، الحساسية مش السبب الرئيسي.",
-      "غلط، نقص الفيتامينات مش السبب الرئيسي."
-    ]
-  },
-  {
-    "id": "path-cell-injury-032",
-    "difficulty": "hard",
-    "q": "Coagulative necrosis occurs in infarction of all organs except the:",
-    "options": [
-      "kidney",
-      "heart",
-      "central nervous system",
-      "spleen"
-    ],
-    "answer": 2,
-    "why_en": "Coagulative necrosis occurs in infarction of liver, kidney, heart and spleen, but not in the CNS.",
-    "why_ar": "النيكروزيس التخثري بيحصل في احتشاء الكبد والكلى والقلب والطحال، لكن مش في الجهاز العصبي المركزي.",
-    "page": 22,
-    "x_ar": [
-      "غلط، الكلى بيحصل فيها نيكروزيس تخثري.",
-      "غلط، القلب بيحصل فيه نيكروزيس تخثري.",
-      "صح، الجهاز العصبي المركزي بيحصل فيه نيكروزيس مميع مش تخثري.",
-      "غلط، الطحال بيحصل فيه نيكروزيس تخثري."
-    ]
-  },
-  {
-    "id": "path-cell-injury-033",
-    "difficulty": "hard",
-    "q": "The hallmark of coagulative necrosis is:",
-    "options": [
-      "complete loss of all cellular outlines",
-      "outlines and architecture preserved",
-      "chromatin condensation with blebbing",
-      "a central area of caseation"
-    ],
-    "answer": 1,
-    "why_en": "The hallmark is that cell outlines are maintained and the general tissue architecture is preserved, though cytoplasmic and nuclear details are lost.",
-    "why_ar": "العلامة المميزة إن حدود الخلايا بتفضل محفوظة والتركيب العام للنسيج بيتحفظ، مع ضياع تفاصيل السيتوبلازم والنواة.",
-    "page": 22,
-    "x_ar": [
-      "غلط، الحدود مش بتضيع تماماً.",
-      "صح، العلامة المميزة هي حفظ حدود الخلايا والتركيب العام.",
-      "غلط، ده وصف الأبوبتوزيس.",
-      "غلط، ده وصف النيكروزيس الجبني."
-    ]
-  },
-  {
-    "id": "path-cell-injury-034",
-    "difficulty": "medium",
-    "q": "In coagulative necrosis, the necrosed cells appear:",
-    "options": [
-      "basophilic and shrunken",
-      "filled with fat vacuoles",
-      "completely calcified",
-      "more eosinophilic than normal"
-    ],
-    "answer": 3,
-    "why_en": "The necrosed cells are swollen and appear more eosinophilic than normal, with nuclear changes.",
-    "why_ar": "الخلايا الميتة بتظهر متورمة وأكتر ميلاً للون الايوسين (eosinophilic) من الطبيعي، مع تغيرات في النواة.",
-    "page": 22,
-    "x_ar": [
-      "غلط، الخلايا مش بتنكمش في التخثري.",
-      "غلط، ده وصف التغير الدهني.",
-      "غلط، التكلس مش علامة مميزة.",
-      "صح، الخلايا بتبان أكتر ميلاً للون الايوسين (حمضية)."
-    ]
-  },
-  {
-    "id": "path-cell-injury-035",
-    "difficulty": "medium",
-    "q": "Liquefactive necrosis occurs in:",
-    "options": [
-      "the heart and spleen",
-      "the liver only",
-      "CNS and abscess centres",
-      "the breast after trauma"
-    ],
-    "answer": 2,
-    "why_en": "Liquefactive necrosis occurs in CNS necrosis and in the centre of pyogenic abscesses.",
-    "why_ar": "النيكروزيس المميع بيحصل في نيكروزيس الجهاز العصبي المركزي وفي مركز الخراريج القيحية.",
-    "page": 22,
-    "x_ar": [
-      "غلط، القلب بيحصل فيه تخثري.",
-      "غلط، الكبد بيحصل فيه تخثري.",
-      "صح، الجهاز العصبي والخراريج بيحصل فيهم نيكروزيس مميع.",
-      "غلط، الثدي بيحصل فيه نيكروزيس دهني."
-    ]
-  },
-  {
-    "id": "path-cell-injury-036",
-    "difficulty": "medium",
-    "q": "Caseous necrosis is characteristic of:",
-    "options": [
-      "pyogenic abscess",
-      "tuberculosis",
-      "cerebral infarction",
-      "breast trauma"
-    ],
-    "answer": 1,
-    "why_en": "The book lists caseous necrosis as occurring in TB.",
-    "why_ar": "النيكروزيس الجبني (caseous) بيحصل في مرض السل (TB).",
-    "page": 22,
-    "x_ar": [
-      "غلط، الخراريج بتعمل نيكروزيس مميع.",
-      "صح، النيكروزيس الجبني علامة مميزة لمرض السل.",
-      "غلط، احتشاء المخ بيعمل نيكروزيس مميع.",
-      "غلط، صدمة الثدي بتعمل نيكروزيس دهني."
-    ]
-  },
-  {
-    "id": "path-cell-injury-037",
-    "difficulty": "medium",
-    "q": "Fat necrosis is common in the breast due to:",
-    "options": [
       "trauma",
-      "tuberculosis",
-      "ischaemia",
-      "autoimmunity"
+      "infection"
     ],
     "answer": 0,
-    "why_en": "The book states fat necrosis is common in the breast due to trauma.",
-    "why_ar": "النيكروزيس الدهني شائع في الثدي بسبب الرضوض (trauma).",
-    "page": 22,
+    "why_ar": "الكتاب ص20: Results from ischaemia and less often from bacterial and chemical agents.",
+    "why_en": "Coagulative necrosis results from ischaemia.",
+    "page": 20,
     "x_ar": [
-      "صح، الرضوض (Trauma) هي السبب الشائع للنيكروزيس الدهني في الثدي.",
-      "غلط، السل بيعمل نيكروزيس جبني.",
-      "غلط، نقص الدم بيعمل نيكروزيس تخثري.",
-      "غلط، المناعة مش السبب الرئيسي هنا."
+      "صح: ischaemia (ص20).",
+      "غلط: hypersensitivity مش مذكور.",
+      "غلط: trauma مش مذكور هنا.",
+      "غلط: infection أقل شيوعًا من نقص التروية."
     ]
   },
   {
-    "id": "path-cell-injury-038",
-    "difficulty": "hard",
-    "q": "Which of the following is listed as a type of necrosis in the book?",
-    "options": [
-      "Cloudy necrosis",
-      "Hydropic necrosis",
-      "Signet necrosis",
-      "Fibrinoid necrosis"
-    ],
-    "answer": 3,
-    "why_en": "The five types listed are coagulative, liquefactive, caseous, fat and fibrinoid necrosis.",
-    "why_ar": "الأنواع الخمسة في الكتاب: التخثري والمميع والجبني والدهني والفيبرينويدي.",
-    "page": 22,
-    "x_ar": [
-      "غلط، التورم الغيمي مش نوع نيكروزيس.",
-      "غلط، التغير المائي مش نوع نيكروزيس.",
-      "غلط، شكل الخاتم مش نوع نيكروزيس.",
-      "صح، النيكروزيس الفيبرينويدي واحد من الأنواع الخمسة."
-    ]
-  },
-  {
-    "id": "path-cell-injury-039",
-    "difficulty": "easy",
-    "q": "Apoptosis is best described as:",
-    "options": [
-      "programmed cell death of unwanted tissue",
-      "focal death of a group of cells in a living body",
-      "self-digestion by lysosomal enzymes after death",
-      "accumulation of neutral fat in the cytoplasm"
-    ],
-    "answer": 0,
-    "why_en": "Apoptosis means 'dropping off' and is a form of programmed cell death, sometimes called cell suicide.",
-    "why_ar": "الأبوبتوزيس موت مبرمج للخلية عشان تشيل الأنسجة المريضة وغير اللازمة، وبيتسمى أحيانًا انتحار الخلية.",
-    "page": 22,
-    "x_ar": [
-      "صح، الأبوبتوزيس هو موت مبرمج للخلايا غير المرغوب فيها.",
-      "غلط، ده تعريف النيكروزيس.",
-      "غلط، ده تعريف التحلل الذاتي.",
-      "غلط، ده تعريف التغير الدهني."
-    ]
-  },
-  {
-    "id": "path-cell-injury-040",
+    "id": "path-cell-injury-new-28",
     "difficulty": "medium",
-    "q": "Which of the following is a physiologic example of apoptosis?",
+    "q": "Coagulative necrosis occurs in infarction of all organs but not in the ...",
     "options": [
-      "Cell death in a tumour exposed to chemotherapy",
-      "Cell death by cytotoxic T cells in rejection",
-      "Involution of the thymus in early age",
-      "Cell death in viral hepatitis"
-    ],
-    "answer": 2,
-    "why_en": "Physiologic apoptosis includes involution of the thymus in early age, endometrial shedding and normal cell turnover.",
-    "why_ar": "الأمثلة الفسيولوجية تشمل ضمور التيموس في السن المبكر وانسلاخ بطانة الرحم والتجديد الطبيعي للخلايا.",
-    "page": 22,
-    "x_ar": [
-      "غلط، ده مثال مرضي.",
-      "غلط، ده مثال مرضي.",
-      "صح، ضمور التيموس في السن المبكر مثال فسيولوجي للأبوبتوزيس.",
-      "غلط، ده مثال مرضي."
-    ]
-  },
-  {
-    "id": "path-cell-injury-041",
-    "difficulty": "medium",
-    "q": "Physiologic involution of hormone-dependent tissues, such as regression of the lactating breast, is an example of:",
-    "options": [
-      "apoptosis",
-      "coagulative necrosis",
-      "fat necrosis",
-      "autolysis"
+      "CNS",
+      "liver",
+      "spleen",
+      "kidney"
     ],
     "answer": 0,
-    "why_en": "Physiologic involution of hormone-dependent tissues, including endometrial shedding and regression of the lactating breast, occurs by apoptosis.",
-    "why_ar": "ضمور الأنسجة المعتمدة على الهرمونات زي انسلاخ بطانة الرحم وضمور الثدي المرضع بيحصل بالأبوبتوزيس.",
-    "page": 22,
+    "why_ar": "الكتاب ص20: occurs in infarction of all organs (liver, kidney, heart, spleen) but not in the CNS.",
+    "why_en": "Coagulative necrosis does not occur in the CNS.",
+    "page": 20,
     "x_ar": [
-      "صح، ضمور الأنسجة المعتمدة على الهرمونات بيحصل بالأبوبتوزيس.",
-      "غلط، النيكروزيس التخثري مش فسيولوجي.",
-      "غلط، النيكروزيس الدهني مش فسيولوجي.",
-      "غلط، التحلل الذاتي مش فسيولوجي."
+      "صح: CNS (ص20).",
+      "غلط: liver فيه تنخر تخثري.",
+      "غلط: spleen فيه تنخر تخثري.",
+      "غلط: kidney فيه تنخر تخثري."
     ]
   },
   {
-    "id": "path-cell-injury-042",
-    "difficulty": "hard",
-    "q": "Which of the following is a pathological example of apoptosis?",
+    "id": "path-cell-injury-new-29",
+    "difficulty": "medium",
+    "q": "Which of the following types of necrosis occurs in the CNS and in the centre of pyogenic abscesses?",
     "options": [
-      "Normal turnover of cells",
+      "Liquefactive",
+      "Coagulative",
+      "Caseous",
+      "Fat"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Liquefactive: in CNS necrosis and in the centre of pyogenic abscesses.",
+    "why_en": "Liquefactive necrosis occurs in the CNS and the centre of pyogenic abscesses.",
+    "page": 21,
+    "x_ar": [
+      "صح: Liquefactive (ص21).",
+      "غلط: Coagulative لا يحدث في CNS.",
+      "غلط: Caseous في السل.",
+      "غلط: Fat في الثدي بسبب الرضوح."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-30",
+    "difficulty": "medium",
+    "q": "Which of the following types of necrosis is common in the breast due to trauma?",
+    "options": [
+      "Fat necrosis",
+      "Caseous necrosis",
+      "Fibrinoid necrosis",
+      "Coagulative necrosis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Fat: common in the breast due to trauma.",
+    "why_en": "Fat necrosis is common in the breast due to trauma.",
+    "page": 21,
+    "x_ar": [
+      "صح: Fat (ص21).",
+      "غلط: Caseous في السل.",
+      "غلط: Fibrinoid في الأوعية.",
+      "غلط: Coagulative من نقص التروية."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-31",
+    "difficulty": "medium",
+    "q": "Caseous necrosis occurs in ...",
+    "options": [
+      "TB",
+      "the CNS",
+      "the breast",
+      "infarction"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Caseous: in TB.",
+    "why_en": "Caseous necrosis occurs in tuberculosis.",
+    "page": 21,
+    "x_ar": [
+      "صح: TB (ص21).",
+      "غلط: CNS مميّع.",
+      "غلط: breast تنخر دهني.",
+      "غلط: infarction تنخر تخثري."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-32",
+    "difficulty": "medium",
+    "q": "Apoptosis means ...",
+    "options": [
+      "dropping off",
+      "self-digestion",
+      "protein denaturation",
+      "coagulation"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Definition: dropping off — a form of programmed cell death to remove diseased and unnecessary tissue (cell suicide).",
+    "why_en": "Apoptosis literally means dropping off.",
+    "page": 21,
+    "x_ar": [
+      "صح: dropping off (ص21).",
+      "غلط: self-digestion هو التحلل الذاتي.",
+      "غلط: protein denaturation في التنخر التخثري.",
+      "غلط: coagulation مش معنى الاستماتة."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-33",
+    "difficulty": "medium",
+    "q": "All of the following is a physiological example of apoptosis except ...",
+    "options": [
       "Development of the embryo",
-      "Endometrial shedding",
-      "death by chemotherapy"
+      "Involution of the thymus",
+      "Normal turnover of cells",
+      "Rejection reactions"
     ],
     "answer": 3,
-    "why_en": "Pathological apoptosis includes cell death in tumours exposed to chemotherapy, death by cytotoxic T cells in rejection, and cell death in viral infections such as hepatitis.",
-    "why_ar": "الأمثلة المرضية تشمل موت الخلايا في الأورام المعالجة كيميائيًا، وموت الخلايا بالخلايا التائية السامة في رفض الطعم، والالتهاب الكبدي الفيروسي.",
-    "page": 23,
+    "why_ar": "الكتاب ص21: الأمثلة الفسيولوجية هي نمو الجنين، الضمور الفسيولوجي في الأنسجة المعتمدة على الهرمونات، ضمور الغدة التيموسية، الإحلال الطبيعي للخلايا — وتفاعلات الرفض من الأمثلة المرضية.",
+    "why_en": "Rejection reactions are a pathological example of apoptosis.",
+    "page": 21,
     "x_ar": [
-      "غلط، ده فسيولوجي.",
-      "غلط، ده فسيولوجي.",
-      "غلط، ده فسيولوجي.",
-      "صح، موت الخلايا بالعلاج الكيميائي مثال مرضي للأبوبتوزيس."
+      "غلط: فسيولوجي.",
+      "غلط: فسيولوجي.",
+      "غلط: فسيولوجي.",
+      "صح: Rejection reactions مرضي (ص21)."
     ]
   },
   {
-    "id": "path-cell-injury-043",
+    "id": "path-cell-injury-new-34",
     "difficulty": "medium",
-    "q": "In apoptosis, the nucleus shows:",
+    "q": "All of the following is a pathological example of apoptosis except ...",
     "options": [
-      "chromatin condensation",
+      "Tumour cells exposed to chemotherapeutic agents",
+      "Viral hepatitis",
+      "Cell death in malignant tumours",
+      "Endometrial shedding"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص21: الأمثلة المرضية تشمل خلايا الأورام المعرضة للعلاج الكيميائي، والعدوى الفيروسية مثل التهاب الكبد، وموت الخلايا في الأورام الخبيثة — وتساقط بطانة الرحم من الأمثلة الفسيولوجية.",
+    "why_en": "Endometrial shedding is a physiological example of apoptosis.",
+    "page": 21,
+    "x_ar": [
+      "غلط: مرضي.",
+      "غلط: مرضي.",
+      "غلط: مرضي.",
+      "صح: Endometrial shedding فسيولوجي (ص21)."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-35",
+    "difficulty": "medium",
+    "q": "In apoptosis the nucleus shows chromatin ...",
+    "options": [
+      "condensation",
       "disruption",
-      "loss of all nuclear detail with preserved outline",
-      "fat vacuoles"
+      "lysis",
+      "swelling"
     ],
     "answer": 0,
-    "why_en": "In apoptosis the nucleus shows chromatin condensation, while in necrosis the nucleus is disrupted.",
-    "why_ar": "في الأبوبتوزيس النواة بيحصل فيها تكثف للكروماتين، أما في النيكروزيس فالنواة بتتحلل.",
-    "page": 23,
+    "why_ar": "الكتاب ص21 في جدول المقارنة: Nucleus — Disruption في التنخر، وChromatin condensation في الاستماتة.",
+    "why_en": "Apoptosis shows chromatin condensation.",
+    "page": 21,
     "x_ar": [
-      "صح، تكثف الكروماتين علامة مميزة للأبوبتوزيس.",
-      "غلط، النواة مش بتتمزق في الأبوبتوزيس.",
-      "غلط، ده وصف النيكروزيس.",
-      "غلط، ده وصف التغير الدهني."
+      "صح: condensation (ص21).",
+      "غلط: disruption في التنخر.",
+      "غلط: lysis مش مذكور للنواة.",
+      "غلط: swelling وصف السيتوبلازم في التنخر."
     ]
   },
   {
-    "id": "path-cell-injury-044",
-    "difficulty": "medium",
-    "q": "An inflammatory response is:",
-    "options": [
-      "absent in necrosis and present in apoptosis",
-      "present in necrosis and absent in apoptosis",
-      "present in both",
-      "absent in both"
-    ],
-    "answer": 1,
-    "why_en": "The necrosis-versus-apoptosis table shows an inflammatory response in necrosis but not in apoptosis.",
-    "why_ar": "الجدول بيقول إن الاستجابة الالتهابية موجودة في النيكروزيس ومش موجودة في الأبوبتوزيس.",
-    "page": 23,
-    "x_ar": [
-      "غلط، الالتهاب موجود في النيكروزيس.",
-      "صح، الالتهاب موجود في النيكروزيس ومش موجود في الأبوبتوزيس.",
-      "غلط، الالتهاب مش موجود في الأبوبتوزيس.",
-      "غلط، الالتهاب موجود في النيكروزيس."
-    ]
-  },
-  {
-    "id": "path-cell-injury-045",
+    "id": "path-cell-injury-new-36",
     "difficulty": "hard",
-    "q": "Regarding lysosomes and the cell membrane in apoptosis:",
+    "q": "In apoptosis the cell membrane is intact with ...",
     "options": [
-      "lysosomes and cell membrane stay intact",
-      "lysosomes break down and the membrane loses its integrity",
-      "both lysosomes and membrane break down",
-      "lysosomes swell and the membrane ruptures"
+      "blebbing",
+      "loss of integrity",
+      "rupture",
+      "swelling"
     ],
     "answer": 0,
-    "why_en": "In apoptosis the lysosomes are intact and the cell membrane is intact with blebbing; in necrosis both are lost.",
-    "why_ar": "في الأبوبتوزيس الليسوسومات سليمة والغشاء الخلوي سليم مع بروزات (blebbing)، أما في النيكروزيس فالاتنين بيتدمرا.",
-    "page": 23,
+    "why_ar": "الكتاب ص22: Cell membrane — Loss of integrity في التنخر، وIntact with blebbing في الاستماتة.",
+    "why_en": "The apoptotic cell membrane stays intact with blebbing.",
+    "page": 22,
     "x_ar": [
-      "صح، في الأبوبتوزيس الليسوسومات والغشاء الخلوي بيفضلوا سلام.",
-      "غلط، ده بيحصل في النيكروزيس.",
-      "غلط، ده بيحصل في النيكروزيس.",
-      "غلط، ده بيحصل في النيكروزيس."
+      "صح: blebbing (ص22).",
+      "غلط: loss of integrity في التنخر.",
+      "غلط: rupture مش مذكور للاستماتة.",
+      "غلط: swelling للميتوكوندريا في التنخر."
     ]
   },
   {
-    "id": "path-cell-injury-046",
+    "id": "path-cell-injury-new-37",
     "difficulty": "hard",
-    "q": "The cytoplasm and mitochondria in apoptosis show:",
+    "q": "In necrosis all of the following occurs except ...",
     "options": [
-      "swelling of both",
-      "shrinkage of cytoplasm and compaction of mitochondria",
-      "no change at all",
-      "rupture of both"
-    ],
-    "answer": 1,
-    "why_en": "Apoptosis shows cytoplasmic shrinkage and mitochondrial compaction, whereas necrosis shows swelling of both.",
-    "why_ar": "في الأبوبتوزيس السيتوبلازم بينكمش والميتوكوندريا بتتكثف، أما في النيكروزيس فالاتنين بيتورموا.",
-    "page": 23,
-    "x_ar": [
-      "غلط، ده بيحصل في النيكروزيس.",
-      "صح، السيتوبلازم بينكمش والميتوكوندريا بتتكثف في الأبوبتوزيس.",
-      "غلط، فيه تغيرات بتحصل.",
-      "غلط، ده بيحصل في النيكروزيس."
-    ]
-  },
-  {
-    "id": "path-cell-injury-047",
-    "difficulty": "medium",
-    "q": "Regarding the stimulus, apoptosis differs from necrosis in that apoptosis:",
-    "options": [
-      "occurs only with pathologic stimuli",
-      "occurs only after cell death of the whole body",
-      "occurs with physiologic or pathologic stimuli",
-      "occurs only with ischaemia"
-    ],
-    "answer": 2,
-    "why_en": "Apoptosis can be triggered by physiologic or pathologic stimuli, while necrosis follows a pathologic stimulus.",
-    "why_ar": "الأبوبتوزيس ممكن يحصل بمهيّج فسيولوجي أو مرضي، أما النيكروزيس فبمهيّج مرضي بس.",
-    "page": 23,
-    "x_ar": [
-      "غلط، الأبوبتوزيس ممكن يكون فسيولوجي.",
-      "غلط، الأبوبتوزيس مش بيحصل بعد موت الجسم كله.",
-      "صح، الأبوبتوزيس بيحصل بمهيجات فسيولوجية أو مرضية.",
-      "غلط، النيكروزيس هو اللي بيحصل بنقص الدم."
-    ]
-  },
-  {
-    "id": "path-cell-injury-048",
-    "difficulty": "hard",
-    "q": "Chemical mediators are:",
-    "options": [
-      "absent in necrosis and present in apoptosis",
-      "present in both processes equally",
-      "absent in both processes",
-      "present in necrosis and absent in apoptosis"
+      "Swelling of the cytoplasm",
+      "Breakdown of lysosomes",
+      "Loss of membrane integrity",
+      "Chromatin condensation"
     ],
     "answer": 3,
-    "why_en": "The comparison table lists chemical mediators as present in necrosis and absent in apoptosis.",
-    "why_ar": "الجدول بيقول إن الوسائط الكيميائية موجودة في النيكروزيس ومش موجودة في الأبوبتوزيس.",
-    "page": 23,
+    "why_ar": "الكتاب ص22: في التنخر السيتوبلازم متورم والجسيمات الحالة تتحلل وغشاء الخلية يفقد سلامته — أما تكثف الكروماتين فمن صفات الاستماتة.",
+    "why_en": "Chromatin condensation belongs to apoptosis, not necrosis.",
+    "page": 22,
     "x_ar": [
-      "غلط، الوسائط مش موجودة في الأبوبتوزيس.",
-      "غلط، الوسائط مش موجودة في الأبوبتوزيس.",
-      "غلط، الوسائط موجودة في النيكروزيس.",
-      "صح، الوسائط الكيميائية موجودة في النيكروزيس ومش في الأبوبتوزيس."
+      "غلط: مذكور في التنخر.",
+      "غلط: مذكور في التنخر.",
+      "غلط: مذكور في التنخر.",
+      "صح: تكثف الكروماتين للاستماتة (ص22)."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-38",
+    "difficulty": "hard",
+    "q": "In apoptosis the lysosomes are ...",
+    "options": [
+      "intact",
+      "broken down",
+      "swollen",
+      "absent"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص22: Lysosomes — Break down في التنخر، وIntact في الاستماتة.",
+    "why_en": "Apoptotic lysosomes remain intact.",
+    "page": 22,
+    "x_ar": [
+      "صح: intact (ص22).",
+      "غلط: break down في التنخر.",
+      "غلط: swollen للميتوكوندريا في التنخر.",
+      "غلط: absent مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-39",
+    "difficulty": "hard",
+    "q": "In necrosis the inflammatory response is ...",
+    "options": [
+      "present",
+      "absent",
+      "delayed",
+      "variable"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص22: Inflammatory response — Present في التنخر، Absent في الاستماتة.",
+    "why_en": "Necrosis provokes an inflammatory response.",
+    "page": 22,
+    "x_ar": [
+      "صح: present (ص22).",
+      "غلط: absent في الاستماتة.",
+      "غلط: delayed مش مذكور.",
+      "غلط: variable مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-40",
+    "difficulty": "hard",
+    "q": "All of the following is a feature of apoptosis except ...",
+    "options": [
+      "Cytoplasmic shrinkage",
+      "Mitochondrial compaction",
+      "Intact lysosomes",
+      "Present chemical mediators"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص22: Chemical mediators — Present في التنخر، Absent في الاستماتة — والانكماش والتراص والجسيمات السليمة كلها من صفات الاستماتة.",
+    "why_en": "Chemical mediators are absent in apoptosis.",
+    "page": 22,
+    "x_ar": [
+      "غلط: من صفات الاستماتة.",
+      "غلط: من صفات الاستماتة.",
+      "غلط: من صفات الاستماتة.",
+      "صح: الوسطاء غائبون في الاستماتة (ص22)."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-41",
+    "difficulty": "hard",
+    "q": "The hallmark of coagulative necrosis is that the outlines of the cells are ...",
+    "options": [
+      "maintained",
+      "lost",
+      "fragmented",
+      "calcified"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Microscopic — the hallmark: outlines of the cells are maintained with preservation of the general tissue architecture, so the cell type can still be recognized.",
+    "why_en": "The hallmark of coagulative necrosis is that cell outlines are maintained.",
+    "page": 21,
+    "x_ar": [
+      "صح: maintained (ص21).",
+      "غلط: lost تفقد لاحقًا فقط عند عدم البنية.",
+      "غلط: fragmented مش مذكور.",
+      "غلط: calcified مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-42",
+    "difficulty": "hard",
+    "q": "Necrosed cells in coagulative necrosis are swollen and more ...",
+    "options": [
+      "eosinophilic",
+      "basophilic",
+      "pale",
+      "vacuolated"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Necrosed cells are swollen, more eosinophilic, with nuclear changes.",
+    "why_en": "Necrosed cells are more eosinophilic.",
+    "page": 21,
+    "x_ar": [
+      "صح: eosinophilic (ص21).",
+      "غلط: basophilic عكس الوصف.",
+      "غلط: pale وصف البؤر عيانيًا.",
+      "غلط: vacuolated وصف التورم الخلوي."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-43",
+    "difficulty": "hard",
+    "q": "Early coagulative necrosis shows protein ... , so the foci are pale, firm and slightly swollen.",
+    "options": [
+      "denaturation",
+      "digestion",
+      "accumulation",
+      "loss"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: Gross: early — protein denaturation, foci are pale, firm and slightly swollen.",
+    "why_en": "Early coagulative necrosis shows protein denaturation.",
+    "page": 20,
+    "x_ar": [
+      "صح: denaturation (ص20).",
+      "غلط: digestion بيحصل مع التقدم.",
+      "غلط: accumulation مش مذكور.",
+      "غلط: loss مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-44",
+    "difficulty": "hard",
+    "q": "All of the following is a cause of necrosis except ...",
+    "options": [
+      "Hypoxia",
+      "Chemical and physical agents",
+      "Immunological injury",
+      "Autolysis"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص20: Causes: hypoxia, chemical and physical agents, microbial agents, immunological injury — والتحلل الذاتي شكل منفصل من موت الخلية مش سبب للتنخر.",
+    "why_en": "Autolysis is a separate form of cell death, not a cause of necrosis.",
+    "page": 20,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Autolysis شكل منفصل (ص20)."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-45",
+    "difficulty": "hard",
+    "q": "Fatty change may be mild and reversible, or severe producing irreversible injury and ...",
+    "options": [
+      "cell death",
+      "fibrosis",
+      "calcification",
+      "inflammation"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص19: Depending on cause and amount, fatty change may be mild and reversible, or severe producing irreversible injury and cell death.",
+    "why_en": "Severe fatty change produces irreversible injury and cell death.",
+    "page": 19,
+    "x_ar": [
+      "صح: cell death (ص19).",
+      "غلط: fibrosis مش مذكور.",
+      "غلط: calcification مش مذكور.",
+      "غلط: inflammation مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-46",
+    "difficulty": "hard",
+    "q": "In severe fatty injury the change is ...",
+    "options": [
+      "diffuse",
+      "spotty",
+      "focal",
+      "absent"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص19: Diffuse in severe injury or spotty in mild injury with mottled nutmeg appearance.",
+    "why_en": "Severe fatty injury is diffuse, while mild injury is spotty.",
+    "page": 19,
+    "x_ar": [
+      "صح: diffuse (ص19).",
+      "غلط: spotty في الإصابة الخفيفة.",
+      "غلط: focal مش مذكور.",
+      "غلط: absent مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-47",
+    "difficulty": "hard",
+    "q": "In fatty change the cells rupture and the vacuoles coalesce forming ...",
+    "options": [
+      "fatty cysts",
+      "fatty streaks",
+      "signet rings",
+      "vacuoles"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: cells rupture and vacuoles coalesce forming fatty cysts.",
+    "why_en": "Ruptured cells and coalesced vacuoles form fatty cysts.",
+    "page": 20,
+    "x_ar": [
+      "صح: fatty cysts (ص20).",
+      "غلط: fatty streaks مش مذكور.",
+      "غلط: signet ring مظهر قبل الانفجار.",
+      "غلط: vacuoles هي الفجوات نفسها."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-48",
+    "difficulty": "hard",
+    "q": "What is the correct configuration of the stages of a fat vacuole in the hepatocyte?",
+    "options": [
+      "Small microvesicular vacuoles, larger vacuoles pushing the nucleus to the periphery, rupture and coalescence into fatty cysts",
+      "Larger vacuoles pushing the nucleus to the periphery, small microvesicular vacuoles, rupture and coalescence into fatty cysts",
+      "Small microvesicular vacuoles, rupture and coalescence into fatty cysts, larger vacuoles pushing the nucleus to the periphery",
+      "Rupture and coalescence into fatty cysts, small microvesicular vacuoles, larger vacuoles pushing the nucleus to the periphery"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: initially small (microvesicular), then larger pushing the nucleus to the periphery (signet ring appearance); cells rupture and vacuoles coalesce forming fatty cysts.",
+    "why_en": "Fat vacuoles start small, enlarge to push the nucleus aside, then rupture and coalesce into cysts.",
+    "page": 20,
+    "x_ar": [
+      "صح: نفس ترتيب ص20.",
+      "غلط: الفجوات بتبدأ صغيرة.",
+      "غلط: الانفجار آخر مرحلة.",
+      "غلط: الانفجار مش أول مرحلة."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-49",
+    "difficulty": "hard",
+    "q": "Coagulative necrosis occurs in infarction of the CNS. This statement is ...",
+    "options": [
+      "false, because the CNS does not show coagulative necrosis",
+      "true, as written in the book",
+      "true, because the CNS infarcts like other organs",
+      "false, because the CNS shows caseous necrosis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: occurs in infarction of all organs (liver, kidney, heart, spleen) but not in the CNS — والجهاز العصبي المركزي تنخره مميّع (ص21).",
+    "why_en": "The book excludes the CNS from coagulative necrosis, so the statement is false.",
+    "page": 20,
+    "x_ar": [
+      "صح: CNS مستثنى من التنخر التخثري (ص20).",
+      "غلط: الجملة مش زي الكتاب.",
+      "غلط: CNS استثناء صريح.",
+      "غلط: الجبني في السل مش في CNS."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-50",
+    "difficulty": "hard",
+    "q": "Apoptosis occurs only in pathological conditions. This statement is ...",
+    "options": [
+      "false, because it occurs in both physiological and pathological conditions",
+      "true, as written in the book",
+      "true, because it is programmed cell death",
+      "false, because it occurs only in physiological conditions"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: occurs in both physiological and pathological conditions — وفي جدول المقارنة المؤثر مرضي أو فسيولوجي.",
+    "why_en": "Apoptosis occurs in both physiological and pathological conditions.",
+    "page": 21,
+    "x_ar": [
+      "صح: فسيولوجي ومرضي (ص21).",
+      "غلط: الجملة مش زي الكتاب.",
+      "غلط: كونه مبرمج مش معناه مرضي بس.",
+      "غلط: بيحصل في الحالتين."
     ]
   }
 ];
