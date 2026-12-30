@@ -379,7 +379,7 @@ window.QBANK_INDEX = {
           "name_ar": "السمنة",
           "name_en": "Obesity",
           "pages": "55-57",
-          "count": 11
+          "count": 50
         },
         {
           "id": "nut-assessment",
