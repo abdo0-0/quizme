@@ -493,7 +493,7 @@ window.QBANK_INDEX = {
           "name_ar": "الالتهاب الرئوي",
           "name_en": "Pneumonia",
           "pages": "55-57",
-          "count": 22
+          "count": 50
         },
         {
           "id": "med-asthma",
