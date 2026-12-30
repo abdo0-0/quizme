@@ -280,7 +280,7 @@ window.QBANK_INDEX = {
           "name_ar": "التصنيف",
           "name_en": "Categorization",
           "pages": "74-83",
-          "count": 11
+          "count": 50
         },
         {
           "id": "cog-flexibility",
