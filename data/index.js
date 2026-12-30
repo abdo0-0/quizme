@@ -500,7 +500,7 @@ window.QBANK_INDEX = {
           "name_ar": "الربو الشعبي",
           "name_en": "Bronchial asthma",
           "pages": "57-59",
-          "count": 22
+          "count": 50
         },
         {
           "id": "med-rheumatology",
@@ -634,7 +634,7 @@ window.QBANK_INDEX = {
           "name_ar": "الأورام",
           "name_en": "Neoplasia",
           "pages": "24-35",
-          "count": 87
+          "count": 50
         },
         {
           "id": "path-circulatory",
