@@ -3,677 +3,593 @@ window.QBANK["cog-flexibility"] = [
   {
     "id": "cog-flexibility-new-01",
     "difficulty": "easy",
-    "q": "Which cognitive skill is the ability to adapt to new or changing situations by shifting your mindset, behaviors and strategies in response to new information?",
+    "q": "Which of the following means the ability to adapt to new or changing situations?",
     "options": [
+      "Rehearsal",
       "Flexibility",
       "Categorization",
-      "Sustained attention",
-      "Rehearsal"
+      "Attention"
     ],
-    "answer": 0,
-    "why_ar": "ص85: Flexibility is the ability to adapt to new or changing situations، وبتشمل تغيير طريقة التفكير والسلوك والاستراتيجيات مع المعلومات الجديدة.",
-    "why_en": "Flexibility is adapting by shifting mindset, behaviours and strategies.",
+    "answer": 1,
+    "why_ar": "الكتاب ص85 بيقول: \"Flexibility is the ability to adapt to new or changing situations\" — فالتعريف ده للمرونة.",
+    "why_en": "Flexibility is the ability to adapt to new or changing situations.",
     "page": 85,
     "x_ar": [
-      "صح: التعريف ده في ص85.",
-      "غلط: الـ Categorization تجميع الأشياء في فئات.",
-      "غلط: الـ Sustained attention تركيز طويل على مهمة.",
-      "غلط: الـ Rehearsal تكرار واعي للمعلومة."
+      "غلط: Rehearsal تكرار المعلومة.",
+      "صح: Flexibility (ص85).",
+      "غلط: Categorization تجميع في فئات.",
+      "غلط: Attention تركيز الانتباه."
     ]
   },
   {
     "id": "cog-flexibility-new-02",
     "difficulty": "easy",
-    "q": "Which type of flexibility is the mental ability to switch between different concepts, tasks or ways of thinking?",
+    "q": "Which of the following means the mental ability to switch between different concepts, tasks, or ways of thinking?",
     "options": [
-      "Organizational flexibility",
-      "Behavioral flexibility",
+      "Physical flexibility",
+      "Emotional flexibility",
       "Cognitive flexibility",
-      "Physical flexibility"
+      "Behavioral flexibility"
     ],
     "answer": 2,
-    "why_ar": "ص85: Cognitive flexibility هي القدرة الذهنية على التنقل بين المفاهيم والمهام وطرق التفكير المختلفة، وهي مكوّن أساسي في الـ executive function.",
-    "why_en": "Cognitive flexibility is switching between concepts, tasks and ways of thinking.",
+    "why_ar": "الكتاب ص85 بيقول: \"Cognitive Flexibility: This is the mental ability to switch between different concepts, tasks, or ways of thinking\" — فالتعريف ده للمرونة المعرفية.",
+    "why_en": "Cognitive flexibility switches between concepts, tasks or ways of thinking.",
     "page": 85,
     "x_ar": [
-      "غلط: الـ Organizational عن المؤسسات.",
-      "غلط: الـ Behavioral هي تطبيق ده على السلوك.",
-      "صح: Cognitive flexibility (ص85).",
-      "غلط: الـ Physical عن مدى حركة المفاصل والعضلات."
+      "غلط: Physical مدى الحركة.",
+      "غلط: Emotional تنظيم المشاعر.",
+      "صح: Cognitive Flexibility (ص85).",
+      "غلط: Behavioral تطبيق عملي."
     ]
   },
   {
     "id": "cog-flexibility-new-03",
     "difficulty": "easy",
-    "q": "Flexibility allows you to move away from ... thinking and find new solutions to problems.",
+    "q": "Which of the following means the capacity of muscles and joints to move through a full range of motion?",
     "options": [
-      "rigid",
-      "creative",
-      "abstract",
-      "divided"
+      "Behavioral flexibility",
+      "Cognitive flexibility",
+      "Physical flexibility",
+      "Organizational flexibility"
     ],
-    "answer": 0,
-    "why_ar": "ص85: This cognitive skill allows you to move away from rigid thinking and find new solutions to problems.",
-    "why_en": "Flexibility moves you away from rigid thinking.",
-    "page": 85,
+    "answer": 2,
+    "why_ar": "الكتاب ص86 بيقول: \"Physical flexibility – the capacity of muscles and joints to move through a full range of motion\" — فالتعريف ده للمرونة البدنية.",
+    "why_en": "Physical flexibility is the range of motion of muscles and joints.",
+    "page": 86,
     "x_ar": [
-      "صح: rigid thinking (ص85).",
-      "غلط: الكتاب بيقول إن المرونة بتساعد على الإبداع مش إنها بتبعد عنه.",
-      "غلط: الـ Abstract حاجة تانية خالص.",
-      "غلط: الـ Divided نوع انتباه."
+      "غلط: Behavioral تعديل الأفعال.",
+      "غلط: Cognitive التنقل الذهني.",
+      "صح: Physical flexibility (ص86).",
+      "غلط: Organizational عن المؤسسات."
     ]
   },
   {
     "id": "cog-flexibility-new-04",
     "difficulty": "easy",
-    "q": "Which type of flexibility is the capacity of muscles and joints to move through a full range of motion?",
+    "q": "Behavioral flexibility is the practical application of ... flexibility.",
     "options": [
-      "Cognitive flexibility",
-      "Behavioral flexibility",
-      "Emotional flexibility",
-      "Physical flexibility"
+      "organizational",
+      "cognitive",
+      "physical",
+      "emotional"
     ],
-    "answer": 3,
-    "why_ar": "ص86: Physical flexibility → the capacity of muscles and joints to move through a full range of motion.",
-    "why_en": "Physical flexibility is the range of motion of muscles and joints.",
+    "answer": 1,
+    "why_ar": "الكتاب ص86 بيقول: \"Behavioral Flexibility: This refers to the ability to adapt your actions and behaviors in a given situation. It's the practical application of cognitive flexibility\" — فالتطبيق العملي للمرونة المعرفية.",
+    "why_en": "Behavioral flexibility is the practical application of cognitive flexibility.",
     "page": 86,
     "x_ar": [
-      "غلط: الـ Cognitive عن التنقل الذهني.",
-      "غلط: الـ Behavioral عن تعديل الأفعال حسب متطلبات الموقف.",
-      "غلط: الـ Emotional عن المشاعر.",
-      "صح: Physical flexibility (ص86)."
+      "غلط: مش ده اللي مكتوب.",
+      "صح: cognitive (ص86).",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب."
     ]
   },
   {
     "id": "cog-flexibility-new-05",
     "difficulty": "easy",
-    "q": "Which type of flexibility is described as the practical application of cognitive flexibility?",
+    "q": "Which of the following means the capacity of institutions to respond to market, technological, or social changes?",
     "options": [
+      "Cognitive flexibility",
       "Organizational flexibility",
-      "Emotional flexibility",
-      "Behavioral flexibility",
-      "Physical flexibility"
+      "Physical flexibility",
+      "Emotional flexibility"
     ],
-    "answer": 2,
-    "why_ar": "ص85-86: Behavioral Flexibility → the ability to adapt your actions and behaviors in a given situation. It's the practical application of cognitive flexibility.",
-    "why_en": "Behavioral flexibility is the practical application of cognitive flexibility.",
+    "answer": 1,
+    "why_ar": "الكتاب ص86 بيقول: \"Organizational flexibility – the capacity of institutions to respond to market, technological, or social changes\" — فالتعريف ده للمرونة التنظيمية.",
+    "why_en": "Organizational flexibility is an institution's capacity to respond to change.",
     "page": 86,
     "x_ar": [
-      "غلط: الـ Organizational عن المؤسسات.",
-      "غلط: الـ Emotional عن تنظيم المشاعر.",
-      "صح: practical application of cognitive flexibility (ص86).",
-      "غلط: الـ Physical عن الحركة."
+      "غلط: Cognitive التنقل الذهني.",
+      "صح: Organizational flexibility (ص86).",
+      "غلط: Physical مدى الحركة.",
+      "غلط: Emotional المشاعر."
     ]
   },
   {
     "id": "cog-flexibility-new-06",
     "difficulty": "medium",
-    "q": "In psychology and education, flexibility usually means cognitive flexibility, the capacity to shift thinking and strategies when faced with ... situations.",
+    "q": "Flexibility allows you to move away from ... thinking and find new solutions to problems.",
     "options": [
-      "repetitive",
-      "structured",
-      "novel",
-      "familiar"
+      "divided",
+      "creative",
+      "rigid",
+      "abstract"
     ],
     "answer": 2,
-    "why_ar": "ص85: In psychology and education, it often means cognitive flexibility, the capacity to shift thinking and strategies when faced with novel situations.",
-    "why_en": "Cognitive flexibility is shifting strategies in novel situations.",
+    "why_ar": "الكتاب ص85 بيقول: \"This cognitive skill allows you to move away from rigid thinking and find new solutions to problems\" — فالاتجاه من الجمود للاكتشاف.",
+    "why_en": "Flexibility moves you away from rigid thinking.",
     "page": 85,
     "x_ar": [
-      "غلط: العكس، الكتاب بيقول novel.",
-      "غلط: مش ده اللي مكتوب.",
-      "صح: novel situations (ص85).",
-      "غلط: المواقف المألوفة مش محتاجة تنقل كبير."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: rigid thinking (ص85).",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-07",
     "difficulty": "medium",
-    "q": "In physical domains, flexibility means the ... around joints and muscles.",
+    "q": "In physical domains, flexibility means the ... of motion around joints and muscles.",
     "options": [
-      "strength of contraction",
-      "speed of reflex",
-      "thickness of tissue",
-      "range of motion"
+      "length",
+      "range",
+      "speed",
+      "strength"
     ],
-    "answer": 3,
-    "why_ar": "ص85: In physical domains, it means the range of motion around joints and muscles.",
-    "why_en": "Physical flexibility is the range of motion around joints and muscles.",
+    "answer": 1,
+    "why_ar": "الكتاب ص85 بيقول: \"In physical domains, it means the range of motion around joints and muscles\" — فالتعبير هو range of motion.",
+    "why_en": "In physical domains flexibility means range of motion.",
     "page": 85,
     "x_ar": [
-      "غلط: مش عن قوة الانقباض.",
-      "غلط: مش عن سرعة الانعكاس.",
-      "غلط: مش عن سماكة الأنسجة.",
-      "صح: range of motion (ص85)."
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: range of motion (ص85).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-08",
     "difficulty": "medium",
-    "q": "Cognitive flexibility is described as a key component of ... function and is essential for problem-solving and creativity.",
+    "q": "Behavioral flexibility means adapting actions or responses to ... demands.",
     "options": [
-      "immune",
-      "executive",
-      "sensory",
-      "motor"
+      "environmental",
+      "financial",
+      "verbal",
+      "physical"
     ],
-    "answer": 1,
-    "why_ar": "ص85: It is a key component of executive function and is essential for problem-solving and creativity.",
-    "why_en": "Cognitive flexibility is a key component of executive function.",
-    "page": 85,
+    "answer": 0,
+    "why_ar": "الكتاب ص86 بيقول: \"Behavioral flexibility – adapting actions or responses to environmental demands\" — فالمطالب بيئية.",
+    "why_en": "Behavioral flexibility adapts actions to environmental demands.",
+    "page": 86,
     "x_ar": [
-      "غلط: مش من نص الكتاب.",
-      "صح: executive function (ص85).",
-      "غلط: مش عن الوظايف الحسية.",
-      "غلط: مش عن الوظايف الحركية."
+      "صح: environmental demands (ص86).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-09",
     "difficulty": "medium",
-    "q": "Changing your route to work when you meet an unexpected traffic jam is the book's example of ... flexibility.",
+    "q": "Emotional flexibility involves the ability to recognize, understand, and adapt to your own emotions and the emotions of ...",
     "options": [
-      "emotional",
-      "organizational",
-      "cognitive",
-      "behavioral"
+      "others",
+      "machines",
+      "texts",
+      "numbers"
     ],
-    "answer": 3,
-    "why_ar": "ص86: مثال الـ Behavioral Flexibility هو تغيير طريقك للشغل لما تلاقي زحمة غير متوقعة، لأنها تعديل في الفعل نفسه مش في طريقة التفكير بس.",
-    "why_en": "Changing your route during a traffic jam is behavioral flexibility.",
+    "answer": 0,
+    "why_ar": "الكتاب ص86 بيقول: \"Emotional Flexibility: This involves the ability to recognize, understand, and adapt to your own emotions and the emotions of others\" — فبتشمل مشاعر الآخرين كذلك.",
+    "why_en": "Emotional flexibility covers your emotions and other people's.",
     "page": 86,
     "x_ar": [
-      "غلط: الـ Emotional مثالها الحفاظ على الهدوء في خلاف.",
-      "غلط: الـ Organizational عن المؤسسات.",
-      "غلط: الـ Cognitive مثالها التنقل بين حل لغز والتخيل الإبداعي.",
-      "صح: مثال الـ behavioral flexibility (ص86)."
+      "صح: emotions of others (ص86).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-10",
     "difficulty": "medium",
-    "q": "Organizational flexibility is the capacity of institutions to respond to market, technological or ... changes.",
+    "q": "Shifting means abandoning old ... or positions.",
     "options": [
-      "chemical",
-      "seasonal",
-      "genetic",
-      "social"
+      "habits",
+      "places",
+      "people",
+      "strategies"
     ],
     "answer": 3,
-    "why_ar": "ص86: Organizational flexibility → the capacity of institutions to respond to market, technological, or social changes.",
-    "why_en": "Organizational flexibility responds to market, technological or social change.",
+    "why_ar": "الكتاب ص86 بيقول: \"Shifting → abandoning old strategies or positions\" — فالشيفت تخلي عن الاستراتيجيات القديمة.",
+    "why_en": "Shifting is abandoning old strategies or positions.",
     "page": 86,
     "x_ar": [
-      "غلط: مش من النص.",
-      "غلط: مش من النص.",
-      "غلط: مش من النص.",
-      "صح: social changes (ص86)."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: old strategies (ص86)."
     ]
   },
   {
     "id": "cog-flexibility-new-11",
     "difficulty": "medium",
-    "q": "Emotional flexibility allows you to regulate your feelings and respond appropriately in social situations, such as remaining ... during a disagreement.",
+    "q": "Implementation means applying the ... approach.",
     "options": [
-      "neutral",
-      "calm",
-      "silent",
-      "distant"
+      "old",
+      "same",
+      "hidden",
+      "new"
     ],
-    "answer": 1,
-    "why_ar": "ص86: Emotional Flexibility → recognizing, understanding and adapting to your own emotions and those of others، وبيقول مثال remaining calm during a disagreement.",
-    "why_en": "Emotional flexibility lets you stay calm during a disagreement.",
+    "answer": 3,
+    "why_ar": "الكتاب ص86 بيقول: \"Implementation → applying the new approach\" — فالتنفيذ تطبيق الأسلوب الجديد.",
+    "why_en": "Implementation applies the new approach.",
     "page": 86,
     "x_ar": [
-      "غلط: الحياد مش التعبير المستخدم.",
-      "صح: remaining calm (ص86).",
-      "غلط: الصمت مش المثال المذكور.",
-      "غلط: مش ده اللي مكتوب."
+      "غلط: العكس هو المطلوب.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: the new approach (ص86)."
     ]
   },
   {
     "id": "cog-flexibility-new-12",
     "difficulty": "medium",
-    "q": "In the flexibility process, shifting means ... old strategies or positions.",
+    "q": "The three-step mental loop of flexibility begins with ... a change.",
     "options": [
-      "rehearsing",
-      "defending",
       "measuring",
-      "abandoning"
+      "detecting",
+      "repeating",
+      "ignoring"
     ],
-    "answer": 3,
-    "why_ar": "ص86: خطوات العملية: Recognition of change ثم Assessment ثم Shifting، والشيفت هو abandoning old strategies or positions، وبعدها Implementation.",
-    "why_en": "Shifting means abandoning old strategies or positions.",
+    "answer": 1,
+    "why_ar": "الكتاب ص86 بيقول: \"1. Detecting a Change: The first step is to recognize that a situation has changed or that your current approach is not working\" — فالخطوة الأولى اكتشاف التغيير.",
+    "why_en": "The loop begins by detecting a change.",
     "page": 86,
     "x_ar": [
-      "غلط: الـ Rehearsal مش من خطوات العملية.",
-      "غلط: الكتاب بيقول التخلي مش الدفاع.",
-      "غلط: القياس أداة تقييم مش خطوة هنا.",
-      "صح: abandoning old strategies (ص86)."
+      "غلط: مش الخطوة الأولى.",
+      "صح: Detecting a Change (ص86).",
+      "غلط: مش الخطوة الأولى.",
+      "غلط: مش الخطوة الأولى."
     ]
   },
   {
     "id": "cog-flexibility-new-13",
     "difficulty": "medium",
-    "q": "The three-step mental loop of flexibility begins with ... , which requires paying attention to feedback from the environment, other people or your own internal state.",
+    "q": "Too much flexibility may cause lack of consistency or ...",
     "options": [
-      "shifting your mindset",
-      "adapting and responding",
-      "evaluating alternatives",
-      "detecting a change"
+      "rigidity",
+      "fatigue",
+      "silence",
+      "indecision"
     ],
     "answer": 3,
-    "why_ar": "ص86: الخطوة الأولى Detecting a Change → recognize that a situation has changed or that your approach is not working، وده بيتطلب الانتباه للتغذية الراجعة.",
-    "why_en": "The loop starts by detecting a change.",
-    "page": 86,
+    "why_ar": "الكتاب ص88 بيقول: \"Too much flexibility may cause lack of consistency or indecision\" — فمن عيوب المرونة الزيادة التردد.",
+    "why_en": "Too much flexibility can cause inconsistency or indecision.",
+    "page": 88,
     "x_ar": [
-      "غلط: ده الخطوة التانية.",
-      "غلط: ده الخطوة التالتة.",
-      "غلط: تقييم البدائل جزء من الـ assessment في وصف العملية الخمس خطوات.",
-      "صح: detecting a change (ص86)."
+      "غلط: الجمود عكس المرونة.",
+      "غلط: الإجهاد تحدي مختلف.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: indecision (ص88)."
     ]
   },
   {
     "id": "cog-flexibility-new-14",
     "difficulty": "medium",
-    "q": "Shifting your mindset is described as pressing a mental ... button, because you let go of your initial plan or belief.",
+    "q": "Cognitive rigidity is the ... of flexibility.",
     "options": [
-      "pause",
-      "delete",
-      "reset",
-      "record"
+      "type",
+      "measure",
+      "opposite",
+      "result"
     ],
     "answer": 2,
-    "why_ar": "ص86-87: Shifting Your Mindset → you mentally let go of your initial plan or belief. It's like pressing a mental \"reset\" button.",
-    "why_en": "Shifting your mindset is like pressing a mental reset button.",
-    "page": 86,
+    "why_ar": "الكتاب ص88 بيقول: \"Cognitive Rigidity: This is the opposite of flexibility\" — فالجمود المعرفي عكس المرونة.",
+    "why_en": "Cognitive rigidity is the opposite of flexibility.",
+    "page": 88,
     "x_ar": [
-      "غلط: الـ Pause مش التعبير المستخدم.",
-      "غلط: الكتاب بيقول reset مش delete.",
-      "صح: mental reset button (ص86-87).",
-      "غلط: مش ده التعبير المستخدم."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: the opposite (ص88).",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-15",
     "difficulty": "medium",
-    "q": "The book warns that too much flexibility may cause lack of consistency or ...",
+    "q": "Feedback-based learning means using errors and feedback to ... responses.",
     "options": [
-      "rigidity",
-      "overload",
-      "burnout",
-      "indecision"
+      "refine",
+      "repeat",
+      "hide",
+      "copy"
     ],
-    "answer": 3,
-    "why_ar": "ص88: Too much flexibility may cause lack of consistency or indecision، وده من عيوب المرونة الزيادة.",
-    "why_en": "Excessive flexibility can cause inconsistency or indecision.",
-    "page": 88,
+    "answer": 0,
+    "why_ar": "الكتاب ص89 بيقول: \"Feedback-based learning: using errors and feedback to refine responses\" — فالهدف تحسين الاستجابات.",
+    "why_en": "Feedback-based learning refines responses using errors and feedback.",
+    "page": 89,
     "x_ar": [
-      "غلط: الجمود هو العكس مش نتيجة الزيادة.",
-      "غلط: الـ Overload تحدي مختلف في ص89.",
-      "غلط: الـ Burnout مرتبط بالـ perfectionism في ص89.",
-      "صح: lack of consistency or indecision (ص88)."
+      "صح: refine responses (ص89).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-16",
     "difficulty": "medium",
-    "q": "The flexibility process ends with feedback and adjustment, which means ... from results for future flexibility.",
+    "q": "Physical flexibility includes regular stretching, yoga, and dynamic ...",
     "options": [
-      "hiding",
-      "measuring",
-      "learning",
-      "rehearsing"
+      "readings",
+      "warm-ups",
+      "cool-downs",
+      "lectures"
     ],
-    "answer": 2,
-    "why_ar": "ص86: آخر خطوة هي Feedback and adjustment → learning from results for future flexibility.",
-    "why_en": "The process ends by learning from results.",
-    "page": 86,
+    "answer": 1,
+    "why_ar": "الكتاب ص89 بيقول: \"Physical flexibility: regular stretching, yoga, and dynamic warm-ups\" — فالتعبير هو dynamic warm-ups.",
+    "why_en": "Physical flexibility includes stretching, yoga and dynamic warm-ups.",
+    "page": 89,
     "x_ar": [
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: القياس أداة منفصلة، مش وصف الخطوة.",
-      "صح: learning from results (ص86).",
-      "غلط: مش ده اللي مكتوب."
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: dynamic warm-ups (ص89).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-17",
     "difficulty": "medium",
-    "q": "Which way to develop flexibility is described as engaging with new environments, cultures and challenges?",
+    "q": "Which of the following means evaluating alternative responses?",
     "options": [
-      "Cognitive training",
-      "Exposure to novelty",
-      "Feedback-based learning",
-      "Physical flexibility"
+      "Assessment",
+      "Shifting",
+      "Implementation",
+      "Recognition of change"
     ],
-    "answer": 1,
-    "why_ar": "ص89: Exposure to novelty → engaging with new environments, cultures, and challenges.",
-    "why_en": "Exposure to novelty means engaging with new environments, cultures and challenges.",
-    "page": 89,
+    "answer": 0,
+    "why_ar": "الكتاب ص86 بيقول: \"Assessment → evaluating alternative responses\" — فالمصطلح هو الـ assessment.",
+    "why_en": "Assessment is evaluating alternative responses.",
+    "page": 86,
     "x_ar": [
-      "غلط: الـ Cognitive training تدريب على task-switching وproblem-solving وmindfulness.",
-      "صح: Exposure to novelty (ص89).",
-      "غلط: الـ Feedback-based learning استخدام الأخطاء والتغذية الراجعة.",
-      "غلط: الـ Physical flexibility تمارين الإطالة واليوجا."
+      "صح: Assessment (ص86).",
+      "غلط: Shifting تخلي عن الاستراتيجيات القديمة.",
+      "غلط: Implementation تطبيق الأسلوب الجديد.",
+      "غلط: Recognition of change ملاحظة المتطلبات الجديدة."
     ]
   },
   {
     "id": "cog-flexibility-new-18",
     "difficulty": "medium",
-    "q": "Which type of flexibility involves recognizing, understanding and adapting to your own emotions and the emotions of others?",
+    "q": "Which of the following means learning from results for future flexibility?",
     "options": [
-      "Cognitive flexibility",
-      "Emotional flexibility",
-      "Physical flexibility",
-      "Behavioral flexibility"
+      "Shifting",
+      "Implementation",
+      "Feedback and adjustment",
+      "Assessment"
     ],
-    "answer": 1,
-    "why_ar": "ص86: Emotional Flexibility → the ability to recognize, understand, and adapt to your own emotions and the emotions of others، وبتساعدك تنظّم مشاعرك وترد بشكل مناسب.",
-    "why_en": "Emotional flexibility handles your emotions and other people's.",
+    "answer": 2,
+    "why_ar": "الكتاب ص86 بيقول: \"Feedback and adjustment → learning from results for future flexibility\" — فالمصطلح هو feedback and adjustment.",
+    "why_en": "Feedback and adjustment is learning from results.",
     "page": 86,
     "x_ar": [
-      "غلط: الـ Cognitive عن التنقل بين المفاهيم.",
-      "صح: Emotional flexibility (ص86).",
-      "غلط: الـ Physical عن الحركة.",
-      "غلط: الـ Behavioral عن تعديل الأفعال."
+      "غلط: Shifting التخلي عن القديم.",
+      "غلط: Implementation التطبيق.",
+      "صح: Feedback and adjustment (ص86).",
+      "غلط: Assessment تقييم البدائل."
     ]
   },
   {
     "id": "cog-flexibility-new-19",
     "difficulty": "medium",
-    "q": "Which term does the book use for the opposite of flexibility, meaning the inability to change your thought patterns or behaviors even when they are not working?",
+    "q": "Which of the following means the inability to change your thought patterns or behaviors, even when they are not working?",
     "options": [
       "Cognitive rigidity",
       "Fear of the unknown",
-      "All-or-nothing thinking",
-      "Cognitive overload"
+      "Overwhelm",
+      "Perfectionism"
     ],
     "answer": 0,
-    "why_ar": "ص88: Cognitive Rigidity → This is the opposite of flexibility. It is the inability to change your thought patterns or behaviors, even when they are not working.",
-    "why_en": "Cognitive rigidity is the inability to change thought patterns when they fail.",
+    "why_ar": "الكتاب ص88 بيقول: \"Cognitive Rigidity: This is the opposite of flexibility. It is the inability to change your thought patterns or behaviors, even when they are not working\" — فالمصطلح هو الجمود المعرفي.",
+    "why_en": "Cognitive rigidity is the inability to change thought patterns.",
     "page": 88,
     "x_ar": [
       "صح: Cognitive Rigidity (ص88).",
-      "غلط: ده تحدي تاني في ص88.",
-      "غلط: ده تحدي تالت في ص89.",
-      "غلط: الـ Cognitive overload مفهوم مختلف."
+      "غلط: Fear of the unknown الخوف من الجديد.",
+      "غلط: Overwhelm التجمّد أمام التغيير.",
+      "غلط: Perfectionism فكرة الطريقة الواحدة."
     ]
   },
   {
     "id": "cog-flexibility-new-20",
     "difficulty": "medium",
-    "q": "Which challenge of flexibility involves stepping outside your comfort zone, which can trigger anxiety and make people cling to familiar routines even when those routines are not optimal?",
+    "q": "Which of the following means engaging with new environments, cultures, and challenges?",
     "options": [
-      "Overwhelm",
-      "Fear of the unknown",
-      "Cognitive rigidity",
-      "Perfectionism"
+      "Organizational strategies",
+      "Exposure to novelty",
+      "Cognitive training",
+      "Feedback-based learning"
     ],
     "answer": 1,
-    "why_ar": "ص88-89: Fear of the Unknown → Flexibility requires stepping outside of your comfort zone، وده بيسبب قلق وخوف، فالناس بتتمسك بالروتين المألوف حتى لو مش الأفضل.",
-    "why_en": "Fear of the unknown makes people cling to familiar routines.",
+    "why_ar": "الكتاب ص89 بيقول: \"Exposure to novelty: engaging with new environments, cultures, and challenges\" — فالمصطلح هو exposure to novelty.",
+    "why_en": "Exposure to novelty means engaging with new environments and cultures.",
     "page": 89,
     "x_ar": [
-      "غلط: الـ Overwhelm بيحصل لما التغيير سريع جدًا.",
-      "صح: Fear of the Unknown (ص89).",
-      "غلط: الـ Cognitive rigidity عدم القدرة على التغيير نفسه.",
-      "غلط: الـ Perfectionism تحدي تاني مرتبط بفكرة الطريقة الوحيدة الصحيحة."
+      "غلط: Organizational strategies استراتيجيات مؤسسية.",
+      "صح: Exposure to novelty (ص89).",
+      "غلط: Cognitive training تدريب معرفي.",
+      "غلط: Feedback-based learning تغذية راجعة."
     ]
   },
   {
     "id": "cog-flexibility-new-21",
     "difficulty": "medium",
-    "q": "Which challenge of flexibility makes it hard to adapt because you believe there is only one right way to do something?",
+    "q": "Which of the following means cross-training, scenario planning, and decentralized decision-making?",
     "options": [
-      "Perfectionism and all-or-nothing thinking",
-      "Cognitive rigidity",
-      "Fear of the unknown",
-      "Overwhelm"
+      "Physical flexibility",
+      "Exposure to novelty",
+      "Organizational strategies",
+      "Cognitive training"
     ],
-    "answer": 0,
-    "why_ar": "ص89: Perfectionism and All-or-Nothing Thinking → If you believe there is only one \"right\" way to do something, you may be unwilling to try a different approach، وده بيوصل لإحباط كبير وburnout.",
-    "why_en": "All-or-nothing thinking assumes one right way, which blocks adaptation.",
+    "answer": 2,
+    "why_ar": "الكتاب ص89 بيقول: \"Organizational strategies: cross-training, scenario planning, and decentralized decision-making\" — فالمصطلح هو organizational strategies.",
+    "why_en": "Organizational strategies include cross-training and scenario planning.",
     "page": 89,
     "x_ar": [
-      "صح: Perfectionism and all-or-nothing thinking (ص89).",
-      "غلط: الجمود المعرفي مفهوم أوسع ومذكور كعكس المرونة.",
-      "غلط: الخوف من المجهول عن الخروج من منطقة الراحة.",
-      "غلط: الـ Overwhelm عن التجمّد أمام التغيير السريع."
+      "غلط: Physical flexibility إطالة ويوجا.",
+      "غلط: Exposure to novelty بيئات جديدة.",
+      "صح: Organizational strategies (ص89).",
+      "غلط: Cognitive training task-switching وmindfulness."
     ]
   },
   {
     "id": "cog-flexibility-new-22",
     "difficulty": "medium",
-    "q": "Which challenge leaves a person frozen or shut down when a situation changes rapidly and they lack the mental tools to process the new information?",
+    "q": "Which of the following is a classic neuropsychological test used to assess cognitive flexibility?",
     "options": [
-      "Perfectionism",
-      "Cognitive rigidity",
-      "Overwhelm",
-      "Fear of the unknown"
+      "Verbal Fluency Test",
+      "Cognitive Flexibility Inventory",
+      "Wisconsin Card Sorting Test",
+      "Trail Making Test"
     ],
     "answer": 2,
-    "why_ar": "ص89: Overwhelm → When a situation changes rapidly, it can feel overwhelming. If you lack the mental tools to process the new information and adapt, you may freeze or shut down.",
-    "why_en": "Overwhelm makes a person freeze or shut down.",
+    "why_ar": "الكتاب ص89 بيقول: \"The Wisconsin Card Sorting Test (WCST): This is a classic neuropsychological test used to assess cognitive flexibility\" — فالمصطلح هو الـ WCST.",
+    "why_en": "The Wisconsin Card Sorting Test assesses cognitive flexibility.",
     "page": 89,
     "x_ar": [
-      "غلط: الـ Perfectionism عن فكرة الطريقة الواحدة الصحيحة.",
-      "غلط: الجمود المعرفي عدم القدرة على تغيير النمط.",
-      "صح: Overwhelm (ص89).",
-      "غلط: الخوف من المجهول عن القلق والتمسك بالروتين."
+      "غلط: Verbal Fluency قايمة كلمات.",
+      "غلط: CFI استبيان تقرير ذاتي.",
+      "صح: WCST (ص89).",
+      "غلط: TMT يقيس المرونة وسرعة العين واليد."
     ]
   },
   {
     "id": "cog-flexibility-new-23",
     "difficulty": "medium",
-    "q": "Which way to develop flexibility uses errors and feedback to refine responses?",
+    "q": "Which of the following is a two-part test that measures cognitive flexibility and visual-motor speed?",
     "options": [
-      "Cognitive training",
-      "Feedback-based learning",
-      "Organizational strategies",
-      "Exposure to novelty"
+      "Wisconsin Card Sorting Test",
+      "Verbal Fluency Test",
+      "Stroop Color-Word Test",
+      "Trail Making Test"
     ],
-    "answer": 1,
-    "why_ar": "ص89: Feedback-based learning → using errors and feedback to refine responses.",
-    "why_en": "Feedback-based learning refines responses using errors and feedback.",
-    "page": 89,
+    "answer": 3,
+    "why_ar": "الكتاب ص90 بيقول: \"Trail Making Test (TMT): This two-part test measures cognitive flexibility and visual-motor speed\" — فالمصطلح هو الـ TMT.",
+    "why_en": "The Trail Making Test measures cognitive flexibility and visual-motor speed.",
+    "page": 90,
     "x_ar": [
-      "غلط: الـ Cognitive training عن task-switching وproblem-solving وmindfulness.",
-      "صح: Feedback-based learning (ص89).",
-      "غلط: الـ Organizational strategies عن cross-training وscenario planning.",
-      "غلط: التعرض للجديد عن البيئات والثقافات."
+      "غلط: WCST ترتيب كروت.",
+      "غلط: Verbal Fluency كلمات في وقت محدد.",
+      "غلط: Stroop من محاضرة الانتباه.",
+      "صح: Trail Making Test (ص90)."
     ]
   },
   {
     "id": "cog-flexibility-new-24",
     "difficulty": "medium",
-    "q": "Which organizational strategy for flexibility involves preparing for different possible futures?",
+    "q": "Which of the following is a self-report tool that assesses a person's perceived flexibility in daily life?",
     "options": [
-      "Scenario planning",
-      "Decentralized decision-making",
-      "Dynamic warm-ups",
-      "Cross-training"
+      "Sorting tasks",
+      "Questionnaires and behavioral checklists",
+      "Reaction-time experiments",
+      "Trail Making Test"
     ],
-    "answer": 0,
-    "why_ar": "ص89: Organizational strategies بتشمل cross-training، وscenario planning، وdecentralized decision-making، والـ scenario planning هو التخطيط لسيناريوهات مستقبلية مختلفة.",
-    "why_en": "Scenario planning prepares for different possible futures.",
-    "page": 89,
+    "answer": 1,
+    "why_ar": "الكتاب ص90 بيقول: \"Questionnaires and Behavioral Checklists: Clinicians and researchers also use self-report questionnaires to assess a person's perceived flexibility in daily life\" — فالمصطلح هو ده.",
+    "why_en": "Questionnaires and behavioral checklists assess perceived flexibility.",
+    "page": 90,
     "x_ar": [
-      "صح: Scenario planning (ص89).",
-      "غلط: ده توزيع اتخاذ القرار مش التخطيط للمستقبل.",
-      "غلط: الـ Dynamic warm-ups جزء من الـ physical flexibility.",
-      "غلط: الـ Cross-training تدريب الأفراد على مهام متعددة."
+      "غلط: Sorting tasks من محاضرة التصنيف.",
+      "صح: Questionnaires and behavioral checklists (ص90).",
+      "غلط: Reaction-time experiments من محاضرة التصنيف.",
+      "غلط: TMT مهمة أداء."
     ]
   },
   {
     "id": "cog-flexibility-new-25",
     "difficulty": "medium",
-    "q": "The book lists five types of flexibility. Which of the following is NOT one of them?",
+    "q": "What of the following is not a type of flexibility?",
     "options": [
-      "Motivational flexibility",
-      "Cognitive flexibility",
       "Behavioral flexibility",
-      "Organizational flexibility"
+      "Organizational flexibility",
+      "Motivational flexibility",
+      "Cognitive flexibility"
     ],
-    "answer": 0,
-    "why_ar": "الأنواع في ص85-86: cognitive، وbehavioral، وorganizational، وphysical، وemotional. مفيش نوع اسمه motivational flexibility.",
-    "why_en": "Motivational flexibility is not one of the five listed types.",
+    "answer": 2,
+    "why_ar": "الكتاب ص85-86 بيسرد: \"cognitive flexibility، behavioral flexibility، organizational flexibility، physical flexibility، emotional flexibility\" — مفيش نوع اسمه motivational flexibility.",
+    "why_en": "Motivational flexibility is not one of the five types.",
     "page": 86,
     "x_ar": [
-      "صح: مش من الأنواع المذكورة في ص85-86.",
-      "غلط: Cognitive flexibility مذكور.",
-      "غلط: Behavioral flexibility مذكور.",
-      "غلط: Organizational flexibility مذكور."
+      "غلط: Behavioral مذكور.",
+      "غلط: Organizational مذكور.",
+      "صح: مش من الأنواع المذكورة (ص85-86).",
+      "غلط: Cognitive مذكور."
     ]
   },
   {
     "id": "cog-flexibility-new-26",
     "difficulty": "medium",
-    "q": "Which of the following gives the process of flexibility in the book's order?",
+    "q": "All of the following is an advantage of flexibility except ...",
     "options": [
-      "Recognition of change, assessment, implementation, shifting, feedback and adjustment",
-      "Recognition of change, assessment, shifting, implementation, feedback and adjustment",
-      "Recognition of change, shifting, assessment, implementation, feedback and adjustment",
-      "Assessment, recognition of change, implementation, shifting, feedback and adjustment"
-    ],
-    "answer": 1,
-    "why_ar": "الترتيب في ص86: Recognition of change → Assessment → Shifting → Implementation → Feedback and adjustment.",
-    "why_en": "The process runs recognition, assessment, shifting, implementation, feedback and adjustment.",
-    "page": 86,
-    "x_ar": [
-      "غلط: التنفيذ بيجي بعد الشيفت.",
-      "صح: نفس ترتيب ص86.",
-      "غلط: التقييم بيجي قبل الشيفت.",
-      "غلط: التعرف على التغيير أول خطوة."
-    ]
-  },
-  {
-    "id": "cog-flexibility-new-27",
-    "difficulty": "medium",
-    "q": "Which of the following gives the three-step mental loop of flexibility in the book's order?",
-    "options": [
-      "Shifting your mindset, detecting a change, adapting and responding",
-      "Adapting and responding, detecting a change, shifting your mindset",
-      "Detecting a change, shifting your mindset, adapting and responding",
-      "Detecting a change, adapting and responding, shifting your mindset"
+      "Facilitates effective communication and collaboration",
+      "Strengthens resilience and stress management",
+      "Guarantees immediate success",
+      "Increases adaptability and innovation"
     ],
     "answer": 2,
-    "why_ar": "الترتيب في ص86-87: 1 Detecting a Change، 2 Shifting Your Mindset، 3 Adapting and Responding.",
-    "why_en": "The loop runs detecting a change, shifting your mindset, adapting and responding.",
-    "page": 86,
-    "x_ar": [
-      "غلط: اكتشاف التغيير أول خطوة.",
-      "غلط: التكيّف آخر خطوة مش أولها.",
-      "صح: نفس ترتيب ص86-87.",
-      "غلط: الشيفت بيجي قبل التكيّف."
-    ]
-  },
-  {
-    "id": "cog-flexibility-new-28",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT listed as an advantage of flexibility?",
-    "options": [
-      "It facilitates effective communication and collaboration",
-      "It strengthens resilience and stress management",
-      "It guarantees immediate success in every task",
-      "It increases adaptability and innovation"
-    ],
-    "answer": 2,
-    "why_ar": "مزايا المرونة في ص88: زيادة التكيّف والابتكار، وتسهيل التواصل والتعاون، وتقوية المرونة النفسية وإدارة التوتر، ودعم التعلم المستمر والنمو. ضمان النجاح الفوري مش من المزايا المذكورة.",
+    "why_ar": "الكتاب ص88 بيسرد: \"Increases adaptability and innovation. Facilitates effective communication and collaboration. Strengthens resilience and stress management. Supports continuous learning and growth\" — ضمان النجاح الفوري مش من المزايا.",
     "why_en": "Guaranteed immediate success is not a listed advantage.",
     "page": 88,
     "x_ar": [
       "غلط: مذكورة.",
       "غلط: مذكورة.",
-      "صح: مش من المزايا المذكورة في ص88.",
+      "صح: مش من المزايا المذكورة (ص88).",
       "غلط: مذكورة."
     ]
   },
   {
-    "id": "cog-flexibility-new-29",
+    "id": "cog-flexibility-new-27",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a disadvantage of too much flexibility?",
+    "q": "What of the following is not a disadvantage of too much flexibility?",
     "options": [
-      "Increased cognitive rigidity",
       "Lack of consistency or indecision",
-      "Weakened long-term commitment if constant change overrides stability",
-      "Loss of core identity or efficiency in organizations"
+      "Weakened long-term commitment",
+      "Loss of core identity in organizations",
+      "Increased cognitive rigidity"
     ],
-    "answer": 0,
-    "why_ar": "عيوب المرونة الزيادة في ص88: قلة الثبات أو التردد، وإضعاف الالتزام طويل المدى لو التغيير المستمر غلب الاستقرار، وفقدان الهوية الأساسية أو الكفاءة على مستوى المؤسسات. الجمود المعرفي هو عكس المرونة، مش نتيجة زيادتها.",
-    "why_en": "Cognitive rigidity is the opposite of flexibility, not a result of excess flexibility.",
+    "answer": 3,
+    "why_ar": "الكتاب ص88 بيسرد: \"Too much flexibility may cause lack of consistency or indecision. May weaken long-term commitment if constant change overrides stability. Organizationally, excessive flexibility can lead to loss of core identity or efficiency\" — والجمود المعرفي عكس المرونة مش نتيجة زيادتها.",
+    "why_en": "Cognitive rigidity is the opposite of flexibility, not a result of it.",
     "page": 88,
     "x_ar": [
-      "صح: ده عكس المرونة (ص88).",
       "غلط: مذكور كعيب.",
       "غلط: مذكور كعيب.",
-      "غلط: مذكور كعيب."
+      "غلط: مذكور كعيب.",
+      "صح: ده عكس المرونة (ص88)."
     ]
   },
   {
-    "id": "cog-flexibility-new-30",
+    "id": "cog-flexibility-new-28",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a way to develop flexibility?",
+    "q": "All of the following is a way to develop flexibility except ...",
     "options": [
       "Cognitive training",
       "Exposure to novelty",
       "Feedback-based learning",
-      "Avoiding unfamiliar environments"
+      "Avoiding new environments"
     ],
     "answer": 3,
-    "why_ar": "طرق تنمية المرونة في ص89: cognitive training، وexposure to novelty، وfeedback-based learning، وorganizational strategies، وphysical flexibility. تجنب البيئات غير المألوفة عكس المطلوب.",
-    "why_en": "Avoiding unfamiliar environments works against developing flexibility.",
+    "why_ar": "الكتاب ص89 بيسرد: \"Cognitive training، Exposure to novelty، Feedback-based learning، Organizational strategies، Physical flexibility\" — وتجنب البيئات الجديدة عكس الـ exposure to novelty.",
+    "why_en": "Avoiding new environments works against developing flexibility.",
     "page": 89,
     "x_ar": [
       "غلط: مذكور.",
       "غلط: مذكور.",
       "غلط: مذكور.",
-      "صح: ده عكس Exposure to novelty (ص89)."
+      "صح: ده عكس المطلوب (ص89)."
     ]
   },
   {
-    "id": "cog-flexibility-new-31",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a measuring tool for flexibility?",
-    "options": [
-      "The Trail Making Test",
-      "Verbal Fluency Tests",
-      "The Stroop Color-Word Test",
-      "The Wisconsin Card Sorting Test"
-    ],
-    "answer": 2,
-    "why_ar": "أدوات قياس المرونة في ص89-90: WCST، وTrail Making Test، وVerbal Fluency Tests، والاستبيانات وقوايم السلوك زي CFI. الـ Stroop من أدوات قياس الانتباه الانتقائي في ص35.",
-    "why_en": "The Stroop test measures selective attention, not flexibility.",
-    "page": 90,
-    "x_ar": [
-      "غلط: TMT مذكور.",
-      "غلط: Verbal Fluency مذكور.",
-      "صح: ده من محاضرة الانتباه (ص35).",
-      "غلط: WCST مذكور."
-    ]
-  },
-  {
-    "id": "cog-flexibility-new-32",
-    "difficulty": "medium",
-    "q": "How many parts does the Trail Making Test have?",
-    "options": [
-      "One",
-      "Two",
-      "Three",
-      "Four"
-    ],
-    "answer": 1,
-    "why_ar": "ص90: Trail Making Test (TMT) → This two-part test measures cognitive flexibility and visual-motor speed، والجزء A أرقام متسلسلة والجزء B تبديل بين أرقام وحروف.",
-    "why_en": "The Trail Making Test has two parts.",
-    "page": 90,
-    "x_ar": [
-      "غلط: الكتاب بيقول جزئين.",
-      "صح: two-part test (ص90).",
-      "غلط: مش تلاتة.",
-      "غلط: مش أربعة."
-    ]
-  },
-  {
-    "id": "cog-flexibility-new-33",
+    "id": "cog-flexibility-new-29",
     "difficulty": "medium",
     "q": "How many measuring tools for flexibility does the book list?",
     "options": [
@@ -683,7 +599,7 @@ window.QBANK["cog-flexibility"] = [
       "Six"
     ],
     "answer": 1,
-    "why_ar": "القايمة في ص89-90 فيها أربع أدوات: Wisconsin Card Sorting Test، وTrail Making Test، وVerbal Fluency Tests، والاستبيانات وقوايم السلوك.",
+    "why_ar": "الكتاب ص89-90 بيسرد أربع أدوات: \"Wisconsin Card Sorting Test، Trail Making Test، Verbal Fluency Tests، Questionnaires and Behavioral Checklists\" — فهما أربعة.",
     "why_en": "The book lists four measuring tools for flexibility.",
     "page": 89,
     "x_ar": [
@@ -694,360 +610,444 @@ window.QBANK["cog-flexibility"] = [
     ]
   },
   {
-    "id": "cog-flexibility-new-34",
+    "id": "cog-flexibility-new-30",
     "difficulty": "medium",
-    "q": "Which of the following does Part B of the Trail Making Test require?",
+    "q": "All of the following is a measuring tool for flexibility except ...",
     "options": [
-      "Alternating between numbers and letters",
-      "Listing words that start with a specific letter",
-      "Sorting cards by colour",
-      "Connecting numbers in sequence only"
+      "Verbal Fluency Tests",
+      "Stroop Color-Word Test",
+      "Wisconsin Card Sorting Test",
+      "Trail Making Test"
     ],
-    "answer": 0,
-    "why_ar": "ص90: Part A requires connecting numbers in a sequence (1-2-3-4...)، بينما Part B requires alternating between numbers and letters in a sequence (1-A-2-B-3-C...).",
-    "why_en": "Part B alternates between numbers and letters.",
+    "answer": 1,
+    "why_ar": "الكتاب ص89-90 بيسرد: \"WCST، TMT، Verbal Fluency Tests، Questionnaires and Behavioral Checklists\" — والـ Stroop أداة للانتباه الانتقائي في ص35.",
+    "why_en": "The Stroop test measures selective attention.",
     "page": 90,
     "x_ar": [
-      "صح: alternating between numbers and letters (ص90).",
-      "غلط: ده اختبار الطلاقة اللفظية.",
-      "غلط: ده Wisconsin Card Sorting Test.",
-      "غلط: ده الجزء A."
+      "غلط: Verbal Fluency مذكور.",
+      "صح: ده للانتباه الانتقائي (ص35).",
+      "غلط: WCST مذكور.",
+      "غلط: TMT مذكور."
+    ]
+  },
+  {
+    "id": "cog-flexibility-new-31",
+    "difficulty": "medium",
+    "q": "What is the correct configuration of the flexibility process?",
+    "options": [
+      "Recognition of change, assessment, shifting, implementation, feedback and adjustment",
+      "Recognition of change, shifting, assessment, implementation, feedback and adjustment",
+      "Assessment, recognition of change, implementation, shifting, feedback and adjustment",
+      "Recognition of change, assessment, implementation, shifting, feedback and adjustment"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص86 بيقول: \"Recognition of change → noticing new demands. Assessment → evaluating alternative responses. Shifting → abandoning old strategies or positions. Implementation → applying the new approach. Feedback and adjustment\" — فده الترتيب الصح.",
+    "why_en": "The process runs recognition, assessment, shifting, implementation, feedback.",
+    "page": 86,
+    "x_ar": [
+      "صح: نفس ترتيب ص86.",
+      "غلط: التقييم قبل الشيفت.",
+      "غلط: التعرف على التغيير أول خطوة.",
+      "غلط: التنفيذ بعد الشيفت."
+    ]
+  },
+  {
+    "id": "cog-flexibility-new-32",
+    "difficulty": "medium",
+    "q": "What is the correct configuration of the three-step mental loop of flexibility?",
+    "options": [
+      "Detecting a change, shifting your mindset, adapting and responding",
+      "Detecting a change, adapting and responding, shifting your mindset",
+      "Shifting your mindset, detecting a change, adapting and responding",
+      "Adapting and responding, detecting a change, shifting your mindset"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص86-87 بيرقم: \"1. Detecting a Change، 2. Shifting Your Mindset، 3. Adapting and Responding\" — فده الترتيب الصح.",
+    "why_en": "The loop runs detecting a change, shifting your mindset, adapting and responding.",
+    "page": 86,
+    "x_ar": [
+      "صح: نفس ترتيب ص86-87.",
+      "غلط: الشيفت قبل التكيّف.",
+      "غلط: الاكتشاف أول خطوة.",
+      "غلط: التكيّف آخر خطوة."
+    ]
+  },
+  {
+    "id": "cog-flexibility-new-33",
+    "difficulty": "medium",
+    "q": "What of the following is not a challenge of flexibility?",
+    "options": [
+      "Fear of the unknown",
+      "Perfectionism and all-or-nothing thinking",
+      "Exposure to novelty",
+      "Cognitive rigidity"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص88-89 بيسرد التحديات: \"Cognitive Rigidity، Fear of the Unknown، Perfectionism and All-or-Nothing Thinking، Overwhelm\" — والـ exposure to novelty طريقة لتنمية المرونة في ص89 مش تحدي.",
+    "why_en": "Exposure to novelty develops flexibility; it is not a challenge.",
+    "page": 88,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: دي طريقة تنمية (ص89).",
+      "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-flexibility-new-34",
+    "difficulty": "medium",
+    "q": "How many parts does the Trail Making Test have?",
+    "options": [
+      "Four",
+      "One",
+      "Two",
+      "Three"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص90 بيقول: \"Trail Making Test (TMT): This two-part test measures cognitive flexibility and visual-motor speed\" — فله جزئين.",
+    "why_en": "The Trail Making Test has two parts.",
+    "page": 90,
+    "x_ar": [
+      "غلط: مش أربعة.",
+      "غلط: الكتاب بيقول جزئين.",
+      "صح: two-part test (ص90).",
+      "غلط: مش تلاتة."
     ]
   },
   {
     "id": "cog-flexibility-new-35",
     "difficulty": "medium",
-    "q": "Which of the following is the book's example of cognitive flexibility?",
+    "q": "What does Part B of the Trail Making Test require?",
     "options": [
-      "Regular stretching and yoga",
-      "Changing your route to work during a traffic jam",
-      "Switching from solving a logic puzzle to brainstorming creative ideas",
-      "Remaining calm during a disagreement"
+      "Sorting cards by colour",
+      "Alternating between numbers and letters",
+      "Connecting numbers in sequence only",
+      "Listing words that start with a letter"
     ],
-    "answer": 2,
-    "why_ar": "ص85: مثال المرونة المعرفية هو شخص يقدر ينتقل من حل لغز منطقي إلى توليد أفكار إبداعية. تغيير الطريق مثال سلوكي، والهدوء في الخلاف مثال عاطفي، والإطالة مثال بدني.",
-    "why_en": "Switching from a logic puzzle to creative brainstorming is cognitive flexibility.",
-    "page": 85,
+    "answer": 1,
+    "why_ar": "الكتاب ص90 بيقول: \"Part A requires connecting numbers in a sequence (1-2-3-4...), while Part B requires alternating between numbers and letters in a sequence (1-A-2-B-3-C...)\" — فالجزء B تبديل بين أرقام وحروف.",
+    "why_en": "Part B alternates between numbers and letters.",
+    "page": 90,
     "x_ar": [
-      "غلط: ده مثال الـ physical flexibility.",
-      "غلط: ده مثال الـ behavioral flexibility.",
-      "صح: مثال المرونة المعرفية في ص85.",
-      "غلط: ده مثال الـ emotional flexibility."
+      "غلط: ده Wisconsin Card Sorting Test.",
+      "صح: alternating between numbers and letters (ص90).",
+      "غلط: ده الجزء A.",
+      "غلط: ده اختبار الطلاقة اللفظية."
     ]
   },
   {
     "id": "cog-flexibility-new-36",
     "difficulty": "hard",
-    "q": "The Trail Making Test is a two-part test that measures cognitive flexibility and visual-... speed.",
+    "q": "Flexibility refers to the ability of an individual, system, or organization to adapt effectively to changing ...",
     "options": [
-      "verbal",
-      "spatial",
-      "auditory",
-      "motor"
+      "circumstances",
+      "colours",
+      "letters",
+      "numbers"
     ],
-    "answer": 3,
-    "why_ar": "ص90: Trail Making Test (TMT) → This two-part test measures cognitive flexibility and visual-motor speed.",
-    "why_en": "The Trail Making Test measures cognitive flexibility and visual-motor speed.",
-    "page": 90,
+    "answer": 0,
+    "why_ar": "الكتاب ص85 بيقول: \"Flexibility refers to the ability of an individual, system, or organization to adapt effectively to changing circumstances, challenges, or demands\" — فالتكيّف مع الظروف المتغيرة.",
+    "why_en": "Flexibility is adapting effectively to changing circumstances.",
+    "page": 85,
     "x_ar": [
-      "غلط: الطلاقة اللفظية اختبار تاني.",
-      "غلط: مش ده المصطلح في النص.",
-      "غلط: مش ده المصطلح في النص.",
-      "صح: visual-motor speed (ص90)."
+      "صح: changing circumstances (ص85).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-37",
     "difficulty": "hard",
-    "q": "In the Trail Making Test, the time taken to complete Part B relative to Part A is a key measure of a person's ability to switch between ...",
+    "q": "Shifting your mindset is like pressing a mental ... button.",
     "options": [
-      "verbal categories",
-      "physical postures",
-      "mental sets",
-      "visual fields"
+      "record",
+      "pause",
+      "delete",
+      "reset"
     ],
-    "answer": 2,
-    "why_ar": "ص90: The time taken to complete Part B relative to Part A is a key measure of a person's ability to switch between mental sets.",
-    "why_en": "Part B relative to Part A measures switching between mental sets.",
-    "page": 90,
+    "answer": 3,
+    "why_ar": "الكتاب ص86 بيقول: \"It's like pressing a mental 'reset' button\" — فالتشبيه بزر إعادة الضبط.",
+    "why_en": "Shifting your mindset is like pressing a mental reset button.",
+    "page": 86,
     "x_ar": [
-      "غلط: الفئات اللفظية في اختبار الطلاقة.",
-      "غلط: مش ده اللي مكتوب.",
-      "صح: between mental sets (ص90).",
-      "غلط: مش عن المجالات البصرية."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: reset button (ص86)."
     ]
   },
   {
     "id": "cog-flexibility-new-38",
     "difficulty": "hard",
-    "q": "Verbal fluency tests measure the ability to search your mental lexicon and switch between different ..., which is a form of cognitive flexibility.",
+    "q": "Organizationally, excessive flexibility can lead to loss of core identity or ...",
     "options": [
-      "motor patterns",
-      "subcategories",
-      "alphabets",
-      "languages"
+      "history",
+      "colour",
+      "silence",
+      "efficiency"
     ],
-    "answer": 1,
-    "why_ar": "ص90: Verbal Fluency Tests → This measures the ability to search your mental lexicon and switch between different subcategories, which is a form of cognitive flexibility.",
-    "why_en": "Verbal fluency measures switching between subcategories in the mental lexicon.",
-    "page": 90,
+    "answer": 3,
+    "why_ar": "الكتاب ص88 بيقول: \"Organizationally, excessive flexibility can lead to loss of core identity or efficiency\" — فالمؤسسة ممكن تفقد هويتها أو كفاءتها.",
+    "why_en": "Excessive flexibility can cost an organization its identity or efficiency.",
+    "page": 88,
     "x_ar": [
-      "غلط: مش عن الأنماط الحركية.",
-      "صح: different subcategories (ص90).",
-      "غلط: مش عن الحروف الأبجدية.",
-      "غلط: مش عن اللغات."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: efficiency (ص88)."
     ]
   },
   {
     "id": "cog-flexibility-new-39",
     "difficulty": "hard",
-    "q": "The book says flexibility is a key component of executive function and is measured using various neuropsychological and ... tests.",
+    "q": "Verbal fluency tests ask a person to list as many words as they can that fit a specific ...",
     "options": [
-      "behavioral",
-      "genetic",
-      "imaging",
-      "physiological"
+      "category",
+      "letter only",
+      "sentence",
+      "number"
     ],
     "answer": 0,
-    "why_ar": "ص89: Flexibility is a key component of executive function, and it is measured using various neuropsychological and behavioral tests.",
-    "why_en": "Flexibility is measured with neuropsychological and behavioral tests.",
-    "page": 89,
+    "why_ar": "الكتاب ص90 بيقول: \"a person is asked to list as many words as they can that fit a specific category (e.g., 'animals') or start with a specific letter\" — فالفئة أو الحرف هما المدخل.",
+    "why_en": "Verbal fluency asks for words in a category or starting with a letter.",
+    "page": 90,
     "x_ar": [
-      "صح: behavioral tests (ص89).",
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: الـ Imaging أداة في محاضرة التصنيف.",
-      "غلط: مش ده اللي مكتوب."
+      "صح: specific category (ص90).",
+      "غلط: الحرف بديل مش الوحيد.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-flexibility-new-40",
     "difficulty": "hard",
-    "q": "Self-report tools such as the Cognitive Flexibility Inventory ask about a person's ability to consider alternatives, view challenges as opportunities, and ... with change.",
+    "q": "The time taken to complete Part B relative to Part A is a key measure of a person's ability to switch between mental ...",
     "options": [
-      "cope",
-      "compete",
-      "comply",
-      "conceal"
+      "images",
+      "words",
+      "numbers",
+      "sets"
     ],
-    "answer": 0,
-    "why_ar": "ص90: Questionnaires and Behavioral Checklists → tools such as the Cognitive Flexibility Inventory (CFI) ask about a person's ability to consider alternatives, view challenges as opportunities, and cope with change.",
-    "why_en": "The CFI asks about considering alternatives and coping with change.",
+    "answer": 3,
+    "why_ar": "الكتاب ص90 بيقول: \"The time taken to complete Part B relative to Part A is a key measure of a person's ability to switch between mental sets\" — فالمصطلح هو mental sets.",
+    "why_en": "Part B relative to Part A measures switching between mental sets.",
     "page": 90,
     "x_ar": [
-      "صح: cope with change (ص90).",
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: مش ده اللي مكتوب."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: mental sets (ص90)."
     ]
   },
   {
     "id": "cog-flexibility-new-41",
     "difficulty": "hard",
-    "q": "Which test gives a person a deck of cards with different shapes, colours and numbers, and changes the sorting rule without warning to see how fast the person adapts?",
+    "q": "Which of the following means stepping outside your comfort zone, which can trigger anxiety and fear?",
     "options": [
-      "The Trail Making Test",
-      "The Wisconsin Card Sorting Test",
-      "The Verbal Fluency Test",
-      "The Cognitive Flexibility Inventory"
+      "Overwhelm",
+      "Cognitive rigidity",
+      "Perfectionism",
+      "Fear of the unknown"
     ],
-    "answer": 1,
-    "why_ar": "ص89-90: Wisconsin Card Sorting Test (WCST) → deck of cards with different shapes, colors, and numbers، والقاعدة بتتغير من غير تحذير، والاختبار بيقيس سرعة اكتشاف القاعدة الجديدة وتعديل استراتيجية الترتيب.",
-    "why_en": "The Wisconsin Card Sorting Test changes the sorting rule without warning.",
+    "answer": 3,
+    "why_ar": "الكتاب ص88-89 بيقول: \"Fear of the Unknown: Flexibility requires stepping outside of your comfort zone, which can trigger anxiety and fear\" — فالمصطلح هو الخوف من المجهول.",
+    "why_en": "Fear of the unknown is anxiety from leaving your comfort zone.",
     "page": 89,
     "x_ar": [
-      "غلط: الـ TMT عن توصيل أرقام وحروف.",
-      "صح: WCST (ص89-90).",
-      "غلط: اختبار الطلاقة بيطلب كلمات في وقت محدد.",
-      "غلط: الـ CFI استبيان تقرير ذاتي."
+      "غلط: Overwhelm التجمّد أمام التغيير السريع.",
+      "غلط: Cognitive rigidity عدم القدرة على التغيير.",
+      "غلط: Perfectionism فكرة الطريقة الواحدة.",
+      "صح: Fear of the Unknown (ص89)."
     ]
   },
   {
     "id": "cog-flexibility-new-42",
     "difficulty": "hard",
-    "q": "Which test requires connecting numbers in sequence in one part and alternating between numbers and letters in the other?",
+    "q": "Which of the following means believing there is only one right way to do something?",
     "options": [
-      "The Trail Making Test",
-      "The Verbal Fluency Test",
-      "The Stroop Color-Word Test",
-      "The Wisconsin Card Sorting Test"
+      "Perfectionism and all-or-nothing thinking",
+      "Fear of the unknown",
+      "Overwhelm",
+      "Cognitive rigidity"
     ],
     "answer": 0,
-    "why_ar": "ص90: Trail Making Test → Part A توصيل أرقام (1-2-3-4)، وPart B تبديل بين أرقام وحروف (1-A-2-B-3-C)، والفرق في الوقت بين الجزئين بيقيس القدرة على التنقل بين الأوضاع الذهنية.",
-    "why_en": "The Trail Making Test uses numbers then alternating numbers and letters.",
-    "page": 90,
+    "why_ar": "الكتاب ص89 بيقول: \"Perfectionism and All-or-Nothing Thinking: ... If you believe there is only one 'right' way to do something, you may be unwilling to try a different approach\" — فالمصطلح هو ده.",
+    "why_en": "All-or-nothing thinking assumes one right way.",
+    "page": 89,
     "x_ar": [
-      "صح: Trail Making Test (ص90).",
-      "غلط: اختبار الطلاقة بيطلب قايمة كلمات.",
-      "غلط: الـ Stroop من محاضرة الانتباه.",
-      "غلط: الـ WCST بترتيب كروت بقاعدة متغيرة."
+      "صح: Perfectionism and all-or-nothing thinking (ص89).",
+      "غلط: Fear of the unknown الخروج من منطقة الراحة.",
+      "غلط: Overwhelm التجمّد.",
+      "غلط: Cognitive rigidity عدم التغيير."
     ]
   },
   {
     "id": "cog-flexibility-new-43",
     "difficulty": "hard",
-    "q": "Which test asks a person to list as many words as possible that fit a category such as animals or start with a specific letter within a time limit?",
+    "q": "Which of the following means a person may freeze or shut down because they lack the mental tools to process new information?",
     "options": [
-      "Trail Making Test",
-      "Wisconsin Card Sorting Test",
-      "Verbal Fluency Tests",
-      "Similarity judgments"
+      "Fear of the unknown",
+      "Perfectionism",
+      "Cognitive rigidity",
+      "Overwhelm"
     ],
-    "answer": 2,
-    "why_ar": "ص90: Verbal Fluency Tests → list as many words as they can that fit a specific category (e.g., \"animals\") or start with a specific letter (e.g., \"F\") within a time limit.",
-    "why_en": "Verbal fluency asks for words in a category or starting with a letter.",
-    "page": 90,
+    "answer": 3,
+    "why_ar": "الكتاب ص89 بيقول: \"Overwhelm: When a situation changes rapidly, it can feel overwhelming. If you lack the mental tools to process the new information and adapt, you may freeze or shut down\" — فالمصطلح هو الـ overwhelm.",
+    "why_en": "Overwhelm makes a person freeze or shut down.",
+    "page": 89,
     "x_ar": [
-      "غلط: الـ TMT توصيل أرقام وحروف.",
-      "غلط: الـ WCST ترتيب كروت.",
-      "صح: Verbal Fluency Tests (ص90).",
-      "غلط: الـ Similarity judgments أداة في محاضرة التصنيف."
+      "غلط: Fear of the unknown قلق من الجديد.",
+      "غلط: Perfectionism طريقة واحدة صحيحة.",
+      "غلط: Cognitive rigidity عدم التغيير.",
+      "صح: Overwhelm (ص89)."
     ]
   },
   {
     "id": "cog-flexibility-new-44",
     "difficulty": "hard",
-    "q": "Which measuring approach uses self-report items to assess a person's perceived flexibility in daily life?",
+    "q": "Which of the following means searching your mental lexicon and switching between different subcategories?",
     "options": [
-      "Questionnaires and behavioral checklists",
-      "Neuroimaging and electrophysiology",
-      "Category learning tasks",
-      "Reaction-time experiments"
+      "Wisconsin Card Sorting Test",
+      "Verbal fluency tests",
+      "Similarity judgments",
+      "Trail Making Test"
     ],
-    "answer": 0,
-    "why_ar": "ص90: Questionnaires and Behavioral Checklists → clinicians and researchers use self-report questionnaires to assess perceived flexibility in daily life، وزي الـ Cognitive Flexibility Inventory.",
-    "why_en": "Self-report questionnaires and checklists assess perceived flexibility.",
+    "answer": 1,
+    "why_ar": "الكتاب ص90 بيقول: \"This measures the ability to search your mental lexicon and switch between different subcategories, which is a form of cognitive flexibility\" — والمقصود بيه اختبار الطلاقة اللفظية.",
+    "why_en": "Verbal fluency measures searching the mental lexicon and switching subcategories.",
     "page": 90,
     "x_ar": [
-      "صح: Questionnaires and behavioral checklists (ص90).",
-      "غلط: ده أسلوب قياس في محاضرة التصنيف.",
-      "غلط: ده في محاضرة التصنيف.",
-      "غلط: ده في محاضرة التصنيف."
+      "غلط: WCST ترتيب كروت بقاعدة متغيرة.",
+      "صح: Verbal Fluency Tests (ص90).",
+      "غلط: Similarity judgments من محاضرة التصنيف.",
+      "غلط: TMT توصيل أرقام وحروف."
     ]
   },
   {
     "id": "cog-flexibility-new-45",
     "difficulty": "hard",
-    "q": "Which step of the flexibility process is defined as evaluating alternative responses?",
+    "q": "Which of the following means the ability to recognize, understand, and adapt to your own emotions and the emotions of others?",
     "options": [
-      "Implementation",
-      "Recognition of change",
-      "Assessment",
-      "Shifting"
+      "Emotional flexibility",
+      "Behavioral flexibility",
+      "Physical flexibility",
+      "Cognitive flexibility"
     ],
-    "answer": 2,
-    "why_ar": "ص86: Assessment → evaluating alternative responses، وهي الخطوة اللي بين التعرف على التغيير والشيفت.",
-    "why_en": "Assessment is evaluating alternative responses.",
+    "answer": 0,
+    "why_ar": "الكتاب ص86 بيقول: \"Emotional Flexibility: This involves the ability to recognize, understand, and adapt to your own emotions and the emotions of others\" — فالمصطلح هو المرونة العاطفية.",
+    "why_en": "Emotional flexibility handles your emotions and other people's.",
     "page": 86,
     "x_ar": [
-      "غلط: الـ Implementation تطبيق الأسلوب الجديد.",
-      "غلط: دي ملاحظة المتطلبات الجديدة.",
-      "صح: Assessment (ص86).",
-      "غلط: الـ Shifting هو التخلي عن الاستراتيجية القديمة."
+      "صح: Emotional flexibility (ص86).",
+      "غلط: Behavioral تعديل الأفعال.",
+      "غلط: Physical مدى الحركة.",
+      "غلط: Cognitive التنقل بين المفاهيم."
     ]
   },
   {
     "id": "cog-flexibility-new-46",
     "difficulty": "hard",
-    "q": "Which of the following is NOT one of the five steps in the book's process of flexibility?",
+    "q": "All of the following is part of the flexibility process except ...",
     "options": [
-      "Recognition of change",
-      "Assessment",
       "Shifting",
-      "Rehearsal"
+      "Rehearsal",
+      "Recognition of change",
+      "Assessment"
     ],
-    "answer": 3,
-    "why_ar": "الخطوات الخمس في ص86: Recognition of change، وAssessment، وShifting، وImplementation، وFeedback and adjustment. الـ Rehearsal مش من خطوات المرونة.",
-    "why_en": "Rehearsal is not one of the five flexibility steps.",
+    "answer": 1,
+    "why_ar": "الكتاب ص86 بيقول: \"Recognition of change، Assessment، Shifting، Implementation، Feedback and adjustment\" — والـ rehearsal مش من خطوات عملية المرونة.",
+    "why_en": "Rehearsal is not one of the flexibility process steps.",
     "page": 86,
     "x_ar": [
-      "غلط: مذكورة.",
-      "غلط: مذكورة.",
-      "غلط: مذكورة.",
-      "صح: مش من الخطوات المذكورة في ص86."
+      "غلط: مذكور.",
+      "صح: مش من الخطوات المذكورة (ص86).",
+      "غلط: مذكور.",
+      "غلط: مذكور."
     ]
   },
   {
     "id": "cog-flexibility-new-47",
     "difficulty": "hard",
-    "q": "Which of the following is NOT part of the cognitive training the book recommends for flexibility?",
+    "q": "What of the following is not part of cognitive training for flexibility?",
     "options": [
-      "Practising task-switching",
-      "Practising problem-solving",
-      "Mindfulness",
-      "Regular stretching"
+      "Regular stretching",
+      "Practicing task-switching",
+      "Practicing problem-solving",
+      "Mindfulness"
     ],
-    "answer": 3,
-    "why_ar": "ص89: Cognitive training → practicing task-switching, problem-solving, and mindfulness. الإطالة المنتظمة تحت الـ physical flexibility، مش الـ cognitive training.",
-    "why_en": "Regular stretching belongs to physical flexibility, not cognitive training.",
+    "answer": 0,
+    "why_ar": "الكتاب ص89 بيقول: \"Cognitive training: practicing task-switching, problem-solving, and mindfulness\" — والإطالة المنتظمة تحت الـ physical flexibility.",
+    "why_en": "Stretching belongs to physical flexibility, not cognitive training.",
     "page": 89,
     "x_ar": [
+      "صح: ده تحت physical flexibility (ص89).",
       "غلط: مذكور.",
       "غلط: مذكور.",
-      "غلط: مذكور.",
-      "صح: ده تحت الـ physical flexibility (ص89)."
+      "غلط: مذكور."
     ]
   },
   {
     "id": "cog-flexibility-new-48",
     "difficulty": "hard",
-    "q": "Which of the following is NOT something the Wisconsin Card Sorting Test measures?",
+    "q": "All of the following is measured by the Wisconsin Card Sorting Test except ...",
     "options": [
+      "How quickly a person figures out the new rule",
+      "How a person adapts the sorting strategy",
       "How a person responds when the rule changes without warning",
-      "How many words a person can list in a category within a time limit",
-      "How quickly a person figures out the new sorting rule",
-      "How a person adapts the sorting strategy"
+      "How many words a person lists within a time limit"
     ],
-    "answer": 1,
-    "why_ar": "ص89-90: الـ WCST بيقيس سرعة اكتشاف القاعدة الجديدة وتعديل استراتيجية الترتيب لما القاعدة تتغير من غير تحذير. عدد الكلمات في فئة محددة ده اختبار الطلاقة اللفظية.",
-    "why_en": "Word listing in a category is the verbal fluency test, not the WCST.",
+    "answer": 3,
+    "why_ar": "الكتاب ص89-90 بيقول: \"The test measures how quickly a person can figure out the new rule and adapt their sorting strategy\" — أما عدد الكلمات في وقت محدد فهو اختبار الطلاقة اللفظية.",
+    "why_en": "Word listing belongs to the verbal fluency test.",
     "page": 90,
     "x_ar": [
       "غلط: ده اللي بيقيسه.",
-      "صح: ده اختبار الطلاقة اللفظية (ص90).",
       "غلط: ده اللي بيقيسه.",
-      "غلط: ده اللي بيقيسه."
+      "غلط: ده اللي بيقيسه.",
+      "صح: ده اختبار الطلاقة اللفظية (ص90)."
     ]
   },
   {
     "id": "cog-flexibility-new-49",
     "difficulty": "hard",
-    "q": "Which of the following correctly pairs a type of flexibility with its example?",
+    "q": "Which of the following is the book's example of behavioral flexibility?",
     "options": [
-      "Behavioral flexibility: switching from a logic puzzle to brainstorming creative ideas",
-      "Emotional flexibility: remaining calm during a disagreement",
-      "Physical flexibility: adapting to market and technological change",
-      "Cognitive flexibility: changing your route to work during a traffic jam"
+      "Remaining calm during a disagreement",
+      "Regular stretching and yoga",
+      "Changing your route to work when you encounter an unexpected traffic jam",
+      "Switching from a logic puzzle to brainstorming creative ideas"
     ],
-    "answer": 1,
-    "why_ar": "ص85-86: المرونة المعرفية مثالها التنقل بين حل لغز والتخيل الإبداعي، والسلوكية مثالها تغيير الطريق مع الزحمة، والعاطفية مثالها الحفاظ على الهدوء في خلاف، والبدنية عن مدى حركة المفاصل. والاستجابة لتغيرات السوق والتقنية دي مرونة تنظيمية.",
-    "why_en": "Staying calm during a disagreement is the book's emotional flexibility example.",
+    "answer": 2,
+    "why_ar": "الكتاب ص86 بيقول: \"An example would be changing your route to work when you encounter an unexpected traffic jam\" — وده تحت الـ behavioral flexibility.",
+    "why_en": "Changing your route during a traffic jam is behavioral flexibility.",
     "page": 86,
     "x_ar": [
-      "غلط: التنقل بين اللغز والتخيل مثال معرفي.",
-      "صح: الحفاظ على الهدوء في الخلاف (ص86).",
-      "غلط: ده مثال المرونة التنظيمية.",
-      "غلط: تغيير الطريق مثال سلوكي."
+      "غلط: ده مثال المرونة العاطفية.",
+      "غلط: ده مثال المرونة البدنية.",
+      "صح: مثال المرونة السلوكية (ص86).",
+      "غلط: ده مثال المرونة المعرفية في ص85."
     ]
   },
   {
     "id": "cog-flexibility-new-50",
     "difficulty": "hard",
-    "q": "Which of the following is NOT listed among the challenges of flexibility?",
+    "q": "What of the following is not one of the steps of the three-step mental loop of flexibility?",
     "options": [
-      "Cognitive rigidity",
-      "Fear of the unknown",
-      "Perfectionism and all-or-nothing thinking",
-      "Exposure to novelty"
+      "Adapting and responding",
+      "Evaluating alternative responses",
+      "Detecting a change",
+      "Shifting your mindset"
     ],
-    "answer": 3,
-    "why_ar": "تحديات المرونة في ص88-89: cognitive rigidity، وfear of the unknown، وperfectionism and all-or-nothing thinking، وoverwhelm. أما exposure to novelty فهي طريقة لتنمية المرونة في ص89، مش تحدي.",
-    "why_en": "Exposure to novelty develops flexibility; it is not a challenge to it.",
-    "page": 88,
+    "answer": 1,
+    "why_ar": "الكتاب ص86-87 بيرقم الحلقة بثلاث خطوات: \"1. Detecting a Change، 2. Shifting Your Mindset، 3. Adapting and Responding\" — أما تقييم البدائل فهو خطوة الـ assessment في وصف العملية الخمس خطوات.",
+    "why_en": "Evaluating alternative responses is the assessment step of the five-step process.",
+    "page": 86,
     "x_ar": [
-      "غلط: تحدٍ مذكور.",
-      "غلط: تحدٍ مذكور.",
-      "غلط: تحدٍ مذكور.",
-      "صح: دي طريقة تنمية في ص89."
+      "غلط: دي الخطوة التالتة.",
+      "صح: دي من العملية الخمس خطوات (ص86).",
+      "غلط: دي الخطوة الأولى.",
+      "غلط: دي الخطوة التانية."
     ]
   }
 ];
