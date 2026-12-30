@@ -315,7 +315,7 @@ window.QBANK_INDEX = {
           "name_ar": "التفكير المجرد",
           "name_en": "Abstract thinking",
           "pages": "121-132",
-          "count": 9
+          "count": 50
         },
         {
           "id": "cognitive-bank",
