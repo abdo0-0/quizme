@@ -648,7 +648,7 @@ window.QBANK_INDEX = {
           "name_ar": "العدوى البكتيرية",
           "name_en": "Bacterial infection",
           "pages": "47-53",
-          "count": 46
+          "count": 50
         },
         {
           "id": "path-granuloma-tb",
