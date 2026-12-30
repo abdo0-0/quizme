@@ -301,7 +301,7 @@ window.QBANK_INDEX = {
           "name_ar": "حل المشكلات",
           "name_en": "Problem solving",
           "pages": "101-108",
-          "count": 11
+          "count": 50
         },
         {
           "id": "cog-critical-thinking",
