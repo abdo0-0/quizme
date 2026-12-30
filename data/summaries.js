@@ -45,7 +45,8 @@ window.QBANK_SUMMARIES = {
     "subject": { "title": "Cognitive Skills: the whole subject", "file": "cognitive/00-whole-subject.pdf" },
     "extras": [
       { "title": "Essay question bank: complete, scientific term, list", "meta": "22 pages \u00b7 112 questions \u00b7 the written paper", "file": "cognitive/10-essay-paper.pdf" },
-      { "title": "Measuring tools and brain areas", "meta": "5 pages \u00b7 13 tools \u00b7 17 brain regions", "file": "cognitive/11-tools-and-brain-areas.pdf" }
+      { "title": "Measuring tools and brain areas", "meta": "5 pages \u00b7 13 tools \u00b7 17 brain regions", "file": "cognitive/11-tools-and-brain-areas.pdf" },
+      { "title": "Definitions: every term the book defines", "meta": "6 pages \u00b7 109 definitions", "file": "cognitive/12-definitions.pdf" }
     ]
   },
   "nutrition": {
