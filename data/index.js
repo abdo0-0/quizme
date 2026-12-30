@@ -528,7 +528,7 @@ window.QBANK_INDEX = {
           "name_ar": "التيفويد والبروسيلا",
           "name_en": "Typhoid & brucellosis",
           "pages": "75-79",
-          "count": 17
+          "count": 50
         },
         {
           "id": "med-diabetes",
@@ -662,7 +662,7 @@ window.QBANK_INDEX = {
           "name_ar": "البلهارسيا",
           "name_en": "Bilharziasis",
           "pages": "61-69",
-          "count": 60
+          "count": 50
         },
         {
           "id": "pathology-bank",
