@@ -344,7 +344,7 @@ window.QBANK_INDEX = {
           "name_ar": "الطاقة",
           "name_en": "Energy",
           "pages": "3-5",
-          "count": 10
+          "count": 50
         },
         {
           "id": "nut-macronutrients",
