@@ -386,7 +386,7 @@ window.QBANK_INDEX = {
           "name_ar": "تقييم الحالة الغذائية",
           "name_en": "Assessment of nutritional status",
           "pages": "58-64",
-          "count": 19
+          "count": 50
         },
         {
           "id": "nut-enteral-parenteral",
