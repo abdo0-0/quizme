@@ -108,90 +108,6 @@ window.QBANK["path-repair"] = [
   {
     "id": "path-repair-new-06",
     "difficulty": "medium",
-    "q": "Fibrosis occurs anywhere except the ...",
-    "options": [
-      "CNS",
-      "dermis",
-      "liver",
-      "kidney"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص11: fibrosis (scarring) anywhere except the CNS, or gliosis in the CNS.",
-    "why_en": "Fibrosis occurs anywhere except the CNS, where the result is gliosis.",
-    "page": 11,
-    "x_ar": [
-      "صح: CNS (ص11).",
-      "غلط: dermis بيحصل فيها تليف في شفاء الجروح.",
-      "غلط: liver تليف عادي.",
-      "غلط: kidney تليف عادي."
-    ]
-  },
-  {
-    "id": "path-repair-new-07",
-    "difficulty": "medium",
-    "q": "Labile cells continue to divide throughout life under ... conditions.",
-    "options": [
-      "normal physiological",
-      "pathological",
-      "stress",
-      "post-traumatic"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص12: Continue to divide throughout life under normal physiological conditions, to replace aging or lost cells.",
-    "why_en": "Labile cells divide under normal physiological conditions.",
-    "page": 12,
-    "x_ar": [
-      "صح: normal physiological (ص12).",
-      "غلط: pathological مش الشرط.",
-      "غلط: stress مش مذكور.",
-      "غلط: post-traumatic مش مذكور."
-    ]
-  },
-  {
-    "id": "path-repair-new-08",
-    "difficulty": "medium",
-    "q": "Stable cells have low ability to proliferate after ...",
-    "options": [
-      "adolescence",
-      "birth",
-      "injury",
-      "infancy"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص12: Low ability to proliferate after adolescence, but retain the capacity to multiply in response to a variety of stimuli.",
-    "why_en": "Stable cells proliferate poorly after adolescence.",
-    "page": 12,
-    "x_ar": [
-      "صح: adolescence (ص12).",
-      "غلط: birth وصف الخلايا الدائمة.",
-      "غلط: injury هي المؤثر اللي بيرجع القدرة.",
-      "غلط: infancy مش مذكور."
-    ]
-  },
-  {
-    "id": "path-repair-new-09",
-    "difficulty": "medium",
-    "q": "Permanent cells lose the ability to proliferate after ...",
-    "options": [
-      "birth",
-      "adolescence",
-      "injury",
-      "differentiation"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص12: Cannot proliferate at all; lose the ability to proliferate after birth.",
-    "why_en": "Permanent cells lose the ability to proliferate after birth.",
-    "page": 12,
-    "x_ar": [
-      "صح: birth (ص12).",
-      "غلط: adolescence للخلايا المستقرة.",
-      "غلط: injury مش مذكور للدائمة.",
-      "غلط: differentiation مش مذكور."
-    ]
-  },
-  {
-    "id": "path-repair-new-10",
-    "difficulty": "medium",
     "q": "All of the following is an example of labile cells except ...",
     "options": [
       "Epidermis",
@@ -211,7 +127,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-11",
+    "id": "path-repair-new-07",
     "difficulty": "medium",
     "q": "All of the following is an example of permanent cells except ...",
     "options": [
@@ -232,7 +148,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-12",
+    "id": "path-repair-new-08",
     "difficulty": "medium",
     "q": "All of the following is an example of stable cells except ...",
     "options": [
@@ -253,7 +169,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-13",
+    "id": "path-repair-new-09",
     "difficulty": "medium",
     "q": "Labile cells have a ... G0 (resting) phase.",
     "options": [
@@ -274,7 +190,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-14",
+    "id": "path-repair-new-10",
     "difficulty": "medium",
     "q": "Stable cells remain in the resting phase (G0) for ... times but retain the capacity to proliferate.",
     "options": [
@@ -295,7 +211,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-15",
+    "id": "path-repair-new-11",
     "difficulty": "medium",
     "q": "Which of the following means replacement of damaged tissue by granulation tissue, which matures into fibrous tissue?",
     "options": [
@@ -316,28 +232,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-16",
-    "difficulty": "medium",
-    "q": "Regeneration is done by proliferation of the ... living cells.",
-    "options": [
-      "surrounding",
-      "distant",
-      "circulating",
-      "necrotic"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص13: done by proliferation of the surrounding living cells; usually results in complete restoration of the original tissue.",
-    "why_en": "Regeneration happens by proliferation of the surrounding living cells.",
-    "page": 13,
-    "x_ar": [
-      "صح: surrounding (ص13).",
-      "غلط: distant مش مذكور.",
-      "غلط: circulating مش مذكور.",
-      "غلط: necrotic خلايا ميتة لا تتكاثر."
-    ]
-  },
-  {
-    "id": "path-repair-new-17",
+    "id": "path-repair-new-12",
     "difficulty": "medium",
     "q": "All of the following is an example of repair by regeneration except ...",
     "options": [
@@ -358,7 +253,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-18",
+    "id": "path-repair-new-13",
     "difficulty": "medium",
     "q": "All of the following is a commonest example of healing by fibrosis except ...",
     "options": [
@@ -379,7 +274,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-19",
+    "id": "path-repair-new-14",
     "difficulty": "medium",
     "q": "Healing by first intention occurs in a ... incision.",
     "options": [
@@ -400,7 +295,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-20",
+    "id": "path-repair-new-15",
     "difficulty": "medium",
     "q": "In healing by first intention, on day 3 ... replace neutrophils.",
     "options": [
@@ -421,7 +316,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-21",
+    "id": "path-repair-new-16",
     "difficulty": "medium",
     "q": "In first intention, epidermal cells proliferate from both edges and the remnant of the clot on the surface is the ...",
     "options": [
@@ -442,28 +337,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-22",
-    "difficulty": "medium",
-    "q": "In first intention, collagen fibres begin to appear on days ...",
-    "options": [
-      "4-5",
-      "1-2",
-      "3",
-      "14"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص14: Days 4-5: the gap under the epidermis fills with granulation tissue; collagen fibres begin to appear.",
-    "why_en": "Collagen fibres begin to appear on days 4-5.",
-    "page": 14,
-    "x_ar": [
-      "صح: 4-5 (ص14).",
-      "غلط: 1-2 تكاثر البشرة.",
-      "غلط: 3 البلاعم.",
-      "غلط: 14 نهاية انقباض الجرح الثانوي."
-    ]
-  },
-  {
-    "id": "path-repair-new-23",
+    "id": "path-repair-new-17",
     "difficulty": "medium",
     "q": "In first intention, the scab loosens and separates within ... weeks.",
     "options": [
@@ -484,7 +358,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-24",
+    "id": "path-repair-new-18",
     "difficulty": "medium",
     "q": "Dermal adnexa do not regenerate, so healing is by ...",
     "options": [
@@ -505,7 +379,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-25",
+    "id": "path-repair-new-19",
     "difficulty": "medium",
     "q": "In second intention, the wound contracts by the action of ... at the edges.",
     "options": [
@@ -526,7 +400,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-26",
+    "id": "path-repair-new-20",
     "difficulty": "medium",
     "q": "In second intention, contraction starts and is completed by the end of the ... day.",
     "options": [
@@ -547,7 +421,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-27",
+    "id": "path-repair-new-21",
     "difficulty": "medium",
     "q": "Which of the following means altered fibroblasts with ultrastructural characteristics of smooth muscle cells?",
     "options": [
@@ -568,7 +442,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-28",
+    "id": "path-repair-new-22",
     "difficulty": "medium",
     "q": "What of the following is not a mechanism of wound contraction?",
     "options": [
@@ -589,7 +463,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-29",
+    "id": "path-repair-new-23",
     "difficulty": "medium",
     "q": "Which of the following means a cyst lined by stratified squamous epithelium and filled with keratin from trapping of epidermal cells in the depth of the wound?",
     "options": [
@@ -610,7 +484,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-30",
+    "id": "path-repair-new-24",
     "difficulty": "medium",
     "q": "Which of the following means a persistent double-ended tract of infected granulation tissue between two surfaces or two hollow organs?",
     "options": [
@@ -631,7 +505,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-31",
+    "id": "path-repair-new-25",
     "difficulty": "medium",
     "q": "Which of the following means a persistent blind-ended tract of infected granulation tissue opening on the surface by one opening?",
     "options": [
@@ -652,7 +526,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-32",
+    "id": "path-repair-new-26",
     "difficulty": "medium",
     "q": "Chronic ulcer is a persistent discontinuity of the ... epithelium.",
     "options": [
@@ -673,7 +547,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-33",
+    "id": "path-repair-new-27",
     "difficulty": "medium",
     "q": "All of the following is a complication of wound healing except ...",
     "options": [
@@ -694,28 +568,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-34",
-    "difficulty": "medium",
-    "q": "Keloid recurs after surgical removal but shrinks by ...",
-    "options": [
-      "irradiation",
-      "excision",
-      "contraction",
-      "infection"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص17: It recurs after surgical removal but shrinks by irradiation.",
-    "why_en": "A keloid recurs after removal but shrinks with irradiation.",
-    "page": 17,
-    "x_ar": [
-      "صح: irradiation (ص17).",
-      "غلط: excision بيرجع بعدها.",
-      "غلط: contraction مش علاج.",
-      "غلط: infection مش علاج."
-    ]
-  },
-  {
-    "id": "path-repair-new-35",
+    "id": "path-repair-new-28",
     "difficulty": "medium",
     "q": "Dark skin is more susceptible to keloid and there is a ... tendency.",
     "options": [
@@ -733,6 +586,153 @@ window.QBANK["path-repair"] = [
       "غلط: seasonal مش مذكور.",
       "غلط: dietary مش مذكور.",
       "غلط: age-related مش مذكور."
+    ]
+  },
+  {
+    "id": "path-repair-new-29",
+    "difficulty": "medium",
+    "q": "Which of the following means cells that continue to divide throughout life under normal physiological conditions to replace aging or lost cells?",
+    "options": [
+      "Labile cells",
+      "Stable cells",
+      "Permanent cells",
+      "Endothelial cells"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص12: Continue to divide throughout life under normal physiological conditions, to replace aging or lost cells.",
+    "why_en": "Labile cells divide throughout life to replace aging or lost cells.",
+    "page": 12,
+    "x_ar": [
+      "صح: Labile cells (ص12).",
+      "غلط: Stable قدرتها ضعيفة بعد البلوغ.",
+      "غلط: Permanent لا تنقسم بعد الولادة.",
+      "غلط: Endothelial من الخلايا المستقرة."
+    ]
+  },
+  {
+    "id": "path-repair-new-30",
+    "difficulty": "medium",
+    "q": "Which of the following means cells with low ability to proliferate after adolescence but which retain the capacity to multiply in response to stimuli?",
+    "options": [
+      "Stable cells",
+      "Labile cells",
+      "Permanent cells",
+      "Haematopoietic cells"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص12: Low ability to proliferate after adolescence, but retain the capacity to multiply in response to a variety of stimuli.",
+    "why_en": "Stable cells proliferate poorly after adolescence but can multiply when stimulated.",
+    "page": 12,
+    "x_ar": [
+      "صح: Stable cells (ص12).",
+      "غلط: Labile تنقسم باستمرار.",
+      "غلط: Permanent لا تنقسم إطلاقًا.",
+      "غلط: Haematopoietic من الخلايا labile."
+    ]
+  },
+  {
+    "id": "path-repair-new-31",
+    "difficulty": "medium",
+    "q": "Which of the following means cells that cannot proliferate at all and lose the ability to proliferate after birth?",
+    "options": [
+      "Permanent cells",
+      "Stable cells",
+      "Labile cells",
+      "Mesenchymal cells"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص12: Cannot proliferate at all; lose the ability to proliferate after birth.",
+    "why_en": "Permanent cells cannot proliferate at all after birth.",
+    "page": 12,
+    "x_ar": [
+      "صح: Permanent cells (ص12).",
+      "غلط: Stable بتحتفظ بالقدرة.",
+      "غلط: Labile بتنقسم دايمًا.",
+      "غلط: Mesenchymal من الخلايا المستقرة."
+    ]
+  },
+  {
+    "id": "path-repair-new-32",
+    "difficulty": "medium",
+    "q": "Which of the following means replacement by connective tissue — fibrosis anywhere except the CNS, or gliosis in the CNS?",
+    "options": [
+      "Healing by connective tissue",
+      "Regeneration",
+      "Organisation",
+      "Encapsulation"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص11: Healing by connective tissue: replacement by connective tissue — fibrosis (scarring) anywhere except the CNS, or gliosis in the CNS.",
+    "why_en": "Healing by connective tissue is fibrosis, or gliosis in the CNS.",
+    "page": 11,
+    "x_ar": [
+      "صح: Healing by connective tissue (ص11).",
+      "غلط: Regeneration بنفس نوع النسيج.",
+      "غلط: Organisation تنظيم الخثرة.",
+      "غلط: Encapsulation تغليف الآفة."
+    ]
+  },
+  {
+    "id": "path-repair-new-33",
+    "difficulty": "medium",
+    "q": "All of the following is a type of repair except ...",
+    "options": [
+      "Regeneration",
+      "Healing by connective tissue",
+      "Fibrosis",
+      "Necrosis"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص11: Types of repair — 1. Regeneration · 2. Healing by connective tissue (fibrosis or gliosis).",
+    "why_en": "Necrosis is cell death, not a type of repair.",
+    "page": 11,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور كصورة للشفاء بالنسيج الضام.",
+      "صح: Necrosis مش نوع إصلاح (ص11)."
+    ]
+  },
+  {
+    "id": "path-repair-new-34",
+    "difficulty": "medium",
+    "q": "All of the following is true about labile cells except ...",
+    "options": [
+      "Continue to divide throughout life",
+      "Have a short G0 phase",
+      "Examples include the epidermis",
+      "Cannot proliferate after birth"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص12: Continue to divide throughout life under normal physiological conditions · Short G0 (resting) phase · أمثلتها بشرة الجلد — وعدم القدرة على الانقسام بعد الولادة وصف الخلايا الدائمة.",
+    "why_en": "Inability to proliferate after birth describes permanent cells, not labile cells.",
+    "page": 12,
+    "x_ar": [
+      "غلط: صحيح.",
+      "غلط: صحيح.",
+      "غلط: صحيح.",
+      "صح: وصف الخلايا الدائمة (ص12)."
+    ]
+  },
+  {
+    "id": "path-repair-new-35",
+    "difficulty": "medium",
+    "q": "Which of the following means a persistent discontinuity of the surface epithelium after wound healing?",
+    "options": [
+      "Chronic ulcer",
+      "Chronic sinus",
+      "Chronic fistula",
+      "Epidermoid cyst"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص16: Chronic ulcer: persistent discontinuity of the surface epithelium — from persistent infection destroying granulation tissue.",
+    "why_en": "A chronic ulcer is a persistent discontinuity of the surface epithelium.",
+    "page": 16,
+    "x_ar": [
+      "صح: Chronic ulcer (ص16).",
+      "غلط: Chronic sinus مسار أعمى.",
+      "غلط: Chronic fistula مسار مزدوج النهاية.",
+      "غلط: Epidermoid cyst كيسة."
     ]
   },
   {
@@ -843,48 +843,6 @@ window.QBANK["path-repair"] = [
   {
     "id": "path-repair-new-41",
     "difficulty": "hard",
-    "q": "In second intention, the wide gap fills ... with a large amount of granulation tissue.",
-    "options": [
-      "from below upwards and from the sides",
-      "from above downwards",
-      "from the centre outwards",
-      "from the edges inwards only"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص15: The wide gap fills from below upwards and from the sides with a large amount of granulation tissue.",
-    "why_en": "The wide gap fills from below upwards and from the sides.",
-    "page": 15,
-    "x_ar": [
-      "صح: من الأسفل للأعلى ومن الجوانب (ص15).",
-      "غلط: مش من فوق لتحت.",
-      "غلط: مش من المركز للخارج.",
-      "غلط: مش من الحواف للداخل بس."
-    ]
-  },
-  {
-    "id": "path-repair-new-42",
-    "difficulty": "hard",
-    "q": "In second intention, a large, thick, contracted scar is formed after ...",
-    "options": [
-      "a few months",
-      "two weeks",
-      "the 14th day",
-      "the second month"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص15: A few months later a large, thick, contracted scar is formed, covered by regenerated epithelium.",
-    "why_en": "The large contracted scar of second intention forms a few months later.",
-    "page": 15,
-    "x_ar": [
-      "صح: a few months (ص15).",
-      "غلط: two weeks انفصال الجلبة في الأولي.",
-      "غلط: 14th day نهاية الانقباض.",
-      "غلط: second month تغطية الندبة بالبشرة في الأولي."
-    ]
-  },
-  {
-    "id": "path-repair-new-43",
-    "difficulty": "hard",
     "q": "In first intention, the amount of granulation tissue is ...",
     "options": [
       "small",
@@ -904,7 +862,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-44",
+    "id": "path-repair-new-42",
     "difficulty": "hard",
     "q": "In second intention, the scar size is large and ... may occur.",
     "options": [
@@ -925,70 +883,7 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-45",
-    "difficulty": "hard",
-    "q": "The type of repair in labile cells is ...",
-    "options": [
-      "regeneration",
-      "fibrosis",
-      "gliosis",
-      "organisation"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص13 في جدول أنواع الخلايا: Type of repair after injury — Regeneration للخلايا labile.",
-    "why_en": "Labile cells repair by regeneration.",
-    "page": 13,
-    "x_ar": [
-      "صح: regeneration (ص13).",
-      "غلط: fibrosis للدائمة أو للضرر الكبير في المستقرة.",
-      "غلط: gliosis في الدماغ والحبل الشوكي.",
-      "غلط: organisation مش نوع إصلاح خلوي."
-    ]
-  },
-  {
-    "id": "path-repair-new-46",
-    "difficulty": "hard",
-    "q": "Stable cells repair by regeneration if the damage is small, and by fibrosis if the damage is ...",
-    "options": [
-      "large",
-      "mild",
-      "superficial",
-      "chronic"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص13: Regeneration if damage is small; fibrosis if damage is large.",
-    "why_en": "Stable cells give fibrosis when the damage is large.",
-    "page": 13,
-    "x_ar": [
-      "صح: large (ص13).",
-      "غلط: mild حالة التجديد.",
-      "غلط: superficial مش مذكور.",
-      "غلط: chronic مش مذكور هنا."
-    ]
-  },
-  {
-    "id": "path-repair-new-47",
-    "difficulty": "hard",
-    "q": "Permanent cells repair by fibrosis — or gliosis in the ...",
-    "options": [
-      "brain and spinal cord",
-      "peripheral nerves",
-      "liver",
-      "skin"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص13: Permanent cells — Fibrosis — or gliosis in brain and spinal cord.",
-    "why_en": "In permanent cells the repair is fibrosis, or gliosis in the brain and spinal cord.",
-    "page": 13,
-    "x_ar": [
-      "صح: brain and spinal cord (ص13).",
-      "غلط: peripheral nerves بتتجدد.",
-      "غلط: liver خلايا مستقرة.",
-      "غلط: skin بشرة labile."
-    ]
-  },
-  {
-    "id": "path-repair-new-48",
+    "id": "path-repair-new-43",
     "difficulty": "hard",
     "q": "All of the following is capable of regeneration except ...",
     "options": [
@@ -1009,45 +904,150 @@ window.QBANK["path-repair"] = [
     ]
   },
   {
-    "id": "path-repair-new-49",
+    "id": "path-repair-new-44",
     "difficulty": "hard",
-    "q": "Organisation of a thrombus means invasion by ... tissue.",
+    "q": "All of the following is a difference between first and second intention except ...",
     "options": [
-      "granulation",
-      "necrotic",
-      "adipose",
-      "epithelial"
+      "Type of wound",
+      "Tissue destruction",
+      "Rate of healing",
+      "Age of the patient"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص15-16: جدول المقارنة بين الالتئام الأولي والثانوي: نوع الجرح، تدمير الأنسجة، الحواف، سرعة الشفاء، كمية النسيج الحبيبي، حجم الندبة — والعمر مش من الفروق.",
+    "why_en": "Patient age is not one of the listed differences between the two intentions.",
+    "page": 15,
+    "x_ar": [
+      "غلط: من الفروق.",
+      "غلط: من الفروق.",
+      "غلط: من الفروق.",
+      "صح: العمر مش من الفروق (ص15-16)."
+    ]
+  },
+  {
+    "id": "path-repair-new-45",
+    "difficulty": "hard",
+    "q": "All of the following is a feature of a chronic fistula except ...",
+    "options": [
+      "Persistent double-ended tract",
+      "Infected granulation tissue",
+      "Between two surfaces or two hollow organs",
+      "A single opening on the surface"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص16: Chronic fistula: persistent double-ended tract of infected granulation tissue between two surfaces or two hollow organs — والفتحة الواحدة وصف الناسور الأعمى المزمن.",
+    "why_en": "A single opening describes a chronic sinus, not a fistula.",
+    "page": 16,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: فتحة واحدة للناسور الأعمى (ص16)."
+    ]
+  },
+  {
+    "id": "path-repair-new-46",
+    "difficulty": "hard",
+    "q": "All of the following may complicate a scar except ...",
+    "options": [
+      "Keloid",
+      "Incisional hernia",
+      "Pigmentation",
+      "Regeneration"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص16-17: من مضاعفات شفاء الجروح التصبغ والفتق الجراحي والجدرة — والتجديد عملية شفاء طبيعية مش مضاعفة.",
+    "why_en": "Regeneration is a normal healing process, not a scar complication.",
+    "page": 16,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Regeneration مش مضاعفة (ص16-17)."
+    ]
+  },
+  {
+    "id": "path-repair-new-47",
+    "difficulty": "hard",
+    "q": "All of the following is a permanent cell except ...",
+    "options": [
+      "Neurons",
+      "Skeletal muscle cells",
+      "Cardiac muscle cells",
+      "Smooth muscle cells"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص12: Permanent cells أمثلتها neurons of the nervous system، skeletal muscle cells، cardiac muscle cells — والعضلات الملساء من الخلايا المتوسطة المستقرة.",
+    "why_en": "Smooth muscle cells are stable cells, not permanent cells.",
+    "page": 12,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Smooth muscle خلايا مستقرة (ص12)."
+    ]
+  },
+  {
+    "id": "path-repair-new-48",
+    "difficulty": "hard",
+    "q": "Which of the following means the removal of fluid as a mechanism of wound contraction?",
+    "options": [
+      "Dehydration",
+      "Contraction of collagen",
+      "Myofibroblasts",
+      "Organisation"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص13: organisation of a thrombus (invasion by granulation tissue).",
-    "why_en": "Organisation of a thrombus is its invasion by granulation tissue.",
-    "page": 13,
+    "why_ar": "الكتاب ص15: 1. Dehydration as a result of removal of fluid. 2. Contraction of collagen. 3. Presence of myofibroblasts.",
+    "why_en": "Dehydration from removal of fluid is the first mechanism of wound contraction.",
+    "page": 15,
     "x_ar": [
-      "صح: granulation (ص13).",
-      "غلط: necrotic مش ده المعنى.",
-      "غلط: adipose مش مذكور.",
-      "غلط: epithelial مش مذكور."
+      "صح: Dehydration (ص15).",
+      "غلط: Contraction of collagen آلية تانية.",
+      "غلط: Myofibroblasts آلية تالتة.",
+      "غلط: Organisation تنظيم الخثرة."
+    ]
+  },
+  {
+    "id": "path-repair-new-49",
+    "difficulty": "hard",
+    "q": "Which of the following means the deformity produced by excessive scarring?",
+    "options": [
+      "Cosmetic deformity",
+      "Functional trouble",
+      "Incisional hernia",
+      "Pigmentation"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص17: Cosmetic deformities from excessive scarring.",
+    "why_en": "Cosmetic deformity results from excessive scarring.",
+    "page": 17,
+    "x_ar": [
+      "صح: Cosmetic deformity (ص17).",
+      "غلط: Functional trouble من الانقباض المفرط.",
+      "غلط: Incisional hernia من ندبة ضعيفة.",
+      "غلط: Pigmentation تصبغ."
     ]
   },
   {
     "id": "path-repair-new-50",
     "difficulty": "hard",
-    "q": "Healing of skin wounds is the classic example of regeneration of the epidermis plus repair by fibrosis of the ...",
+    "q": "All of the following occurs in the first 24 hours of healing by first intention except ...",
     "options": [
-      "dermis",
-      "hypodermis",
-      "fascia",
-      "epidermis"
+      "Blood clots and debris fill the gap",
+      "Mild hyperaemia",
+      "A few neutrophils accumulate around the edge",
+      "Macrophages replace the neutrophils"
     ],
-    "answer": 0,
-    "why_ar": "الكتاب ص14: Healing of skin wounds is the classic example of regeneration of the epidermis plus repair by fibrosis of the dermis.",
-    "why_en": "Skin wound healing combines epidermal regeneration with fibrosis of the dermis.",
+    "answer": 3,
+    "why_ar": "الكتاب ص14: مباشرة تمتلئ الفجوة بالخثرات والبقايا، واليوم الأول (3-24 ساعة) احتقان خفيف وتتراكم عدلات قليلة — والبلاعم تحل محل العدلات في اليوم الثالث.",
+    "why_en": "Macrophages replace neutrophils on day 3, not in the first 24 hours.",
     "page": 14,
     "x_ar": [
-      "صح: dermis (ص14).",
-      "غلط: hypodermis مش مذكور.",
-      "غلط: fascia مش مذكور.",
-      "غلط: epidermis بتتجدد مش بتتليف."
+      "غلط: يحدث مباشرة.",
+      "غلط: في اليوم الأول.",
+      "غلط: في اليوم الأول.",
+      "صح: البلاعم يوم 3 (ص14)."
     ]
   }
 ];
