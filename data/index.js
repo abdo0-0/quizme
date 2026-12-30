@@ -259,7 +259,7 @@ window.QBANK_INDEX = {
           "name_ar": "مقدمة المهارات المعرفية",
           "name_en": "Introduction",
           "pages": "4-10",
-          "count": 11
+          "count": 10
         },
         {
           "id": "cog-memory",

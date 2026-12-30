@@ -3423,27 +3423,7 @@ window.QBANK["cognitive-bank"] = [
       "غلط، ده للمبتدئ."
     ]
   },
-  {
-    "id": "cog-196",
-    "difficulty": "easy",
-    "q": "According to the course description, the total mark of the Cognitive Skills course is:",
-    "options": [
-      "200 marks: 40 for coursework and 160 for the written exam",
-      "150 marks: 30 for coursework and 120 for the written exam",
-      "100 marks: 20 for coursework and 80 for the written exam",
-      "100 marks: 50 for coursework and 50 for the written exam"
-    ],
-    "answer": 2,
-    "why_ar": "صفحة وصف المقرر بتقول إن مجموع الدرجات 100، منها 20 درجة أعمال سنة و80 درجة امتحان نظري.",
-    "why_en": "The course description gives a total of 100 marks: 20 for coursework and 80 for the theoretical exam.",
-    "page": 2,
-    "x_ar": [
-      "غلط، لأن المجموع الكلي للمادة 100 درجة مش 200.",
-      "غلط، لأن التوزيعة في المادة مش من 150 درجة.",
-      "صح، لأن مجموع درجات المقرر 100 (20 لأعمال السنة و80 للنظري).",
-      "غلط، لأن درجات أعمال السنة 20 مش 50."
-    ]
-  },
+  
   {
     "id": "cog-198",
     "difficulty": "hard",
