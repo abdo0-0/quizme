@@ -641,7 +641,7 @@ window.QBANK_INDEX = {
           "name_ar": "اضطرابات الدورة الدموية",
           "name_en": "Circulatory disturbances",
           "pages": "36-46",
-          "count": 61
+          "count": 50
         },
         {
           "id": "path-bacterial",
