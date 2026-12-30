@@ -464,7 +464,7 @@ window.QBANK_INDEX = {
           "name_ar": "الضغط",
           "name_en": "Stress",
           "pages": "104-108",
-          "count": 19
+          "count": 50
         },
         {
           "id": "communication-bank",
