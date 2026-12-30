@@ -3,7 +3,7 @@ window.QBANK["cog-reasoning"] = [
   {
     "id": "cog-reasoning-new-01",
     "difficulty": "easy",
-    "q": "Which type of reasoning moves from general to specific, so that if the premises are true the conclusion must also be true?",
+    "q": "Which of the following means reasoning from general to specific?",
     "options": [
       "Inductive reasoning",
       "Abductive reasoning",
@@ -11,524 +11,524 @@ window.QBANK["cog-reasoning"] = [
       "Deductive reasoning"
     ],
     "answer": 3,
-    "why_ar": "ص92: Deductive Reasoning → From general to specific، ولو المقدمات صحيحة فالنتيجة لازم تكون صحيحة، ومثاله سقراط.",
-    "why_en": "Deductive reasoning goes from general to specific with certainty.",
+    "why_ar": "الكتاب ص92 بيقول: \"Deductive Reasoning: From general → to specific\" — فالاتجاه من العام للخاص هو الاستدلال الاستنباطي.",
+    "why_en": "Deductive reasoning goes from general to specific.",
     "page": 92,
     "x_ar": [
-      "غلط: الـ Inductive من الخاص للعام وباحتمال مش يقين.",
-      "غلط: الـ Abductive بيدور على أفضل تفسير.",
-      "غلط: الـ Analogical مقارنة بين حالات متشابهة.",
-      "صح: من العام للخاص مع ضمان النتيجة (ص92)."
+      "غلط: Inductive من الخاص للعام.",
+      "غلط: Abductive أفضل تفسير.",
+      "غلط: Analogical مقارنة حالات.",
+      "صح: Deductive Reasoning (ص92)."
     ]
   },
   {
     "id": "cog-reasoning-new-02",
     "difficulty": "easy",
-    "q": "Which type of reasoning moves from specific observations to a general conclusion and is based on probability rather than certainty?",
+    "q": "Which of the following means reasoning from specific to general?",
     "options": [
       "Moral reasoning",
-      "Deductive reasoning",
       "Inductive reasoning",
+      "Deductive reasoning",
       "Abductive reasoning"
     ],
-    "answer": 2,
-    "why_ar": "ص92: Inductive Reasoning → From specific to general، وBased on observations and probability, not certainty، ومثاله مرضى الإنفلونزا اللي كلهم كان عندهم سخونية.",
-    "why_en": "Inductive reasoning generalises from observations with probability.",
+    "answer": 1,
+    "why_ar": "الكتاب ص92 بيقول: \"Inductive Reasoning: From specific → to general\" — فالاتجاه من الخاص للعام هو الاستدلال الاستقرائي.",
+    "why_en": "Inductive reasoning goes from specific to general.",
     "page": 92,
     "x_ar": [
-      "غلط: الـ Moral عن المبادئ الأخلاقية.",
-      "غلط: الـ Deductive من العام للخاص وبيضمن النتيجة.",
-      "صح: من الخاص للعام وبناءً على الاحتمال (ص92).",
-      "غلط: الـ Abductive عن أفضل تفسير لمعلومات ناقصة."
+      "غلط: Moral مبادئ أخلاقية.",
+      "صح: Inductive Reasoning (ص92).",
+      "غلط: Deductive من العام للخاص.",
+      "غلط: Abductive أفضل تفسير."
     ]
   },
   {
     "id": "cog-reasoning-new-03",
     "difficulty": "easy",
-    "q": "Which type of reasoning looks for the best possible explanation for incomplete information and is often used in medicine and diagnostics?",
+    "q": "Which of the following means the best possible explanation for incomplete information?",
     "options": [
-      "Deductive reasoning",
-      "Inductive reasoning",
+      "Analogical reasoning",
       "Abductive reasoning",
-      "Analogical reasoning"
+      "Deductive reasoning",
+      "Inductive reasoning"
     ],
-    "answer": 2,
-    "why_ar": "ص92: Abductive Reasoning → Best possible explanation for incomplete information، وOften used in medicine and diagnostics، ومثاله الكحة والسخونية والإجهاد → الإنفلونزا.",
+    "answer": 1,
+    "why_ar": "الكتاب ص92 بيقول: \"Abductive Reasoning: Best possible explanation for incomplete information\" — فالتعريف ده للاستدلال الاستقرائي الاستثنائي.",
     "why_en": "Abductive reasoning finds the best explanation for incomplete information.",
     "page": 92,
     "x_ar": [
-      "غلط: الـ Deductive محتاج مقدمات صحيحة ونتيجة مؤكدة.",
-      "غلط: الـ Inductive من الخاص للعام.",
+      "غلط: Analogical مقارنة بين حالات.",
       "صح: Abductive Reasoning (ص92).",
-      "غلط: الـ Analogical مقارنة بين حالتين متشابهتين."
+      "غلط: Deductive من العام للخاص.",
+      "غلط: Inductive من الخاص للعام."
     ]
   },
   {
     "id": "cog-reasoning-new-04",
     "difficulty": "easy",
-    "q": "Analogical reasoning means drawing ... between similar cases, so a treatment that worked for one patient may work for another with a similar condition.",
+    "q": "Reasoning skills are the cognitive abilities that allow individuals to process information, draw conclusions, solve problems, and make decisions using ... and evidence.",
     "options": [
-      "priorities",
-      "comparisons",
-      "conclusions",
-      "boundaries"
+      "intuition",
+      "emotion",
+      "habit",
+      "logic"
     ],
-    "answer": 1,
-    "why_ar": "ص93: Analogical Reasoning → Drawing comparisons between similar cases، ومثاله إن علاج A نجح مع مريض X بحالة Y فممكن ينجح مع مريض Z بحالة مشابهة.",
-    "why_en": "Analogical reasoning draws comparisons between similar cases.",
-    "page": 93,
+    "answer": 3,
+    "why_ar": "الكتاب ص92 بيقول: \"Reasoning skills are the cognitive abilities that allow individuals to process information, draw conclusions, solve problems, and make decisions using logic and evidence\" — فالأساس هو المنطق والأدلة.",
+    "why_en": "Reasoning uses logic and evidence.",
+    "page": 92,
     "x_ar": [
-      "غلط: مش ده اللي مكتوب.",
-      "صح: drawing comparisons (ص93).",
-      "غلط: استخلاص النتائج ده في الاستدلال نفسه مش تعريفه.",
-      "غلط: مش ده اللي مكتوب."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: العاطفة عائق في ص97.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: logic and evidence (ص92)."
     ]
   },
   {
     "id": "cog-reasoning-new-05",
     "difficulty": "easy",
-    "q": "Which type of reasoning applies ethical principles to make decisions, such as balancing patient autonomy with medical best practice?",
+    "q": "Which of the following means drawing comparisons between similar cases?",
     "options": [
-      "Abductive reasoning",
+      "Deductive reasoning",
       "Analogical reasoning",
-      "Inductive reasoning",
-      "Moral or ethical reasoning"
+      "Abductive reasoning",
+      "Inductive reasoning"
     ],
-    "answer": 3,
-    "why_ar": "ص93: Moral/Ethical Reasoning → Applying ethical principles to make decisions، ومثاله الموازنة بين استقلالية المريض وأفضل ممارسة طبية.",
-    "why_en": "Moral reasoning applies ethical principles to decisions.",
+    "answer": 1,
+    "why_ar": "الكتاب ص93 بيقول: \"Analogical Reasoning: Drawing comparisons between similar cases\" — فالتعريف ده للاستدلال التمثيلي.",
+    "why_en": "Analogical reasoning draws comparisons between similar cases.",
     "page": 93,
     "x_ar": [
-      "غلط: الـ Abductive عن أفضل تفسير تشخيصي.",
-      "غلط: الـ Analogical مقارنة حالات.",
-      "غلط: الـ Inductive تعميم من ملاحظات.",
-      "صح: Moral/Ethical Reasoning (ص93)."
+      "غلط: Deductive من العام للخاص.",
+      "صح: Analogical Reasoning (ص93).",
+      "غلط: Abductive أفضل تفسير.",
+      "غلط: Inductive من الخاص للعام."
     ]
   },
   {
     "id": "cog-reasoning-new-06",
     "difficulty": "medium",
-    "q": "Reasoning skills are the cognitive abilities that let individuals process information, draw conclusions, solve problems and make decisions using ... and evidence.",
+    "q": "In deductive reasoning, if the premises are true, the conclusion ... also be true.",
     "options": [
-      "emotion",
-      "habit",
-      "logic",
-      "intuition"
+      "might",
+      "cannot",
+      "rarely",
+      "must"
     ],
-    "answer": 2,
-    "why_ar": "ص92: Reasoning skills are the cognitive abilities that allow individuals to process information, draw conclusions, solve problems, and make decisions using logic and evidence.",
-    "why_en": "Reasoning uses logic and evidence.",
+    "answer": 3,
+    "why_ar": "الكتاب ص92 بيقول: \"If premises are true, the conclusion must also be true\" — فالنتيجة لازم تكون صحيحة.",
+    "why_en": "True premises in deduction make the conclusion necessarily true.",
     "page": 92,
     "x_ar": [
-      "غلط: العاطفة مذكورة كعائق في ص97.",
-      "غلط: مش ده التعريف.",
-      "صح: using logic and evidence (ص92).",
-      "غلط: الحدس مذكور كخاصية عند الممارس، مش كأساس للاستدلال في التعريف."
+      "غلط: الاحتمال في الـ inductive.",
+      "غلط: عكس طبيعة الـ deduction.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: must (ص92)."
     ]
   },
   {
     "id": "cog-reasoning-new-07",
     "difficulty": "medium",
-    "q": "In deductive reasoning, if the premises are true, the conclusion ... also be true.",
+    "q": "Inductive reasoning is based on observations and ..., not certainty.",
     "options": [
-      "usually",
-      "must",
-      "might",
-      "cannot"
+      "tradition",
+      "memory",
+      "probability",
+      "authority"
     ],
-    "answer": 1,
-    "why_ar": "ص92: Deductive Reasoning → If premises are true, the conclusion must also be true، وده اللي بيفرقه عن الـ inductive اللي بيشتغل بالاحتمال.",
-    "why_en": "True premises in deduction guarantee a true conclusion.",
+    "answer": 2,
+    "why_ar": "الكتاب ص92 بيقول: \"Based on observations and probability, not certainty\" — فالأساس هو الاحتمال.",
+    "why_en": "Inductive reasoning rests on observations and probability.",
     "page": 92,
     "x_ar": [
-      "غلط: usually كلمة احتمال، والـ deduction بيضمن.",
-      "صح: must also be true (ص92).",
-      "غلط: الاحتمال ده في الـ inductive.",
-      "غلط: عكس طبيعة الـ deduction."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: probability (ص92).",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-reasoning-new-08",
     "difficulty": "medium",
-    "q": "Inductive reasoning is based on observations and ... , not certainty.",
+    "q": "Abductive reasoning is often used in ... and diagnostics.",
     "options": [
-      "intuition",
-      "probability",
-      "authority",
-      "tradition"
+      "poetry",
+      "accounting",
+      "architecture",
+      "medicine"
     ],
-    "answer": 1,
-    "why_ar": "ص92: Inductive Reasoning → Based on observations and probability, not certainty.",
-    "why_en": "Inductive reasoning rests on observations and probability.",
+    "answer": 3,
+    "why_ar": "الكتاب ص92 بيقول: \"Often used in medicine and diagnostics\" — فالاستدلال الاستثنائي بيستخدم في الطب والتشخيص.",
+    "why_en": "Abductive reasoning is often used in medicine and diagnostics.",
     "page": 92,
     "x_ar": [
-      "غلط: الحدس خاصية ممارس في ص98.",
-      "صح: probability (ص92).",
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: مش ده اللي مكتوب."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: medicine (ص92)."
     ]
   },
   {
     "id": "cog-reasoning-new-09",
     "difficulty": "medium",
-    "q": "If treatment A worked for patient X with condition Y, it may work for patient Z with a similar condition. This is an example of ... reasoning.",
+    "q": "Analogical reasoning means drawing ... between similar cases.",
     "options": [
-      "abductive",
-      "moral",
-      "analogical",
-      "deductive"
+      "boundaries",
+      "priorities",
+      "comparisons",
+      "conclusions"
     ],
     "answer": 2,
-    "why_ar": "ص93: ده مثال الـ Analogical Reasoning بالحرف، لأنه بيعقد مقارنة بين حالتين متشابهتين وينقل الاستنتاج من واحدة للتانية.",
-    "why_en": "Transferring a treatment between similar cases is analogical reasoning.",
+    "why_ar": "الكتاب ص93 بيقول: \"Analogical Reasoning: Drawing comparisons between similar cases\" — فالمصطلح قايم على المقارنة.",
+    "why_en": "Analogical reasoning draws comparisons between similar cases.",
     "page": 93,
     "x_ar": [
-      "غلط: الـ Abductive عن أفضل تفسير.",
-      "غلط: الـ Moral عن المبادئ الأخلاقية.",
-      "صح: analogical reasoning (ص93).",
-      "غلط: الـ Deductive محتاج مقدمات عامة صحيحة."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: comparisons (ص93).",
+      "غلط: الاستنتاج خطوة تانية."
     ]
   },
   {
     "id": "cog-reasoning-new-10",
     "difficulty": "medium",
-    "q": "The process of reasoning starts with problem identification and ends with ... , the most logical or evidence-based answer.",
+    "q": "Moral or ethical reasoning means applying ... principles to make decisions.",
     "options": [
-      "evaluation",
-      "decision or conclusion",
-      "information gathering",
-      "inference"
+      "physical",
+      "chemical",
+      "ethical",
+      "mathematical"
     ],
-    "answer": 1,
-    "why_ar": "ص93: خطوات العملية: Problem Identification ثم Information Gathering ثم Analysis ثم Inference ثم Evaluation ثم Decision/Conclusion، والأخيرة هي اختيار الإجابة الأكثر منطقية أو مدعومة بالأدلة.",
-    "why_en": "The reasoning process ends with a decision or conclusion.",
+    "answer": 2,
+    "why_ar": "الكتاب ص93 بيقول: \"Moral/Ethical Reasoning: Applying ethical principles to make decisions\" — فالأساس مبادئ أخلاقية.",
+    "why_en": "Moral reasoning applies ethical principles to decisions.",
     "page": 93,
     "x_ar": [
-      "غلط: دي الخطوة الخامسة.",
-      "صح: Decision/Conclusion (ص93).",
-      "غلط: دي الخطوة التانية.",
-      "غلط: دي الخطوة الرابعة."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: ethical principles (ص93).",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-reasoning-new-11",
     "difficulty": "medium",
-    "q": "The novice learner is concrete and good with facts, relates to what they can see and hear, and does not always consider ...",
+    "q": "The process of reasoning begins with problem ...",
     "options": [
-      "procedures",
-      "outcomes",
-      "context",
-      "evidence"
+      "identification",
+      "analysis",
+      "evaluation",
+      "conclusion"
     ],
-    "answer": 2,
-    "why_ar": "ص94: عن الـ novice: Relates to what they can see and hear; does not always consider context، وبيكمل إنه مش بيعمل روابط وبيحب يتبع الإجراءات والـ flowcharts.",
-    "why_en": "The novice does not always consider context.",
-    "page": 94,
+    "answer": 0,
+    "why_ar": "الكتاب ص93 بيقول: \"1. Problem Identification → Recognizing the need for reasoning\" — فالخطوة الأولى تحديد المشكلة.",
+    "why_en": "The reasoning process begins with problem identification.",
+    "page": 93,
     "x_ar": [
-      "غلط: العكس، بيحب الإجراءات.",
-      "غلط: ده وصف الـ advanced في ص95.",
-      "صح: does not always consider context (ص94).",
-      "غلط: الكتاب بيقول إنه بيشتغل بالحقائق."
+      "صح: problem identification (ص93).",
+      "غلط: التحليل خطوة تالتة.",
+      "غلط: التقييم خطوة خامسة.",
+      "غلط: الاستنتاج خطوة رابعة."
     ]
   },
   {
     "id": "cog-reasoning-new-12",
     "difficulty": "medium",
-    "q": "The intermediate learner sees the patient as a person rather than a ...",
+    "q": "The process of reasoning ends with ... or conclusion, choosing the most logical or evidence-based answer.",
     "options": [
-      "task",
-      "problem",
-      "case number",
-      "diagnosis"
+      "attention",
+      "encoding",
+      "storage",
+      "decision"
     ],
-    "answer": 1,
-    "why_ar": "ص94: عن الـ intermediate: Sees patient as a person rather than a problem، وبيبدأ ينتبه لإشارات البيئة والناس حوالين المريض.",
-    "why_en": "The intermediate learner sees the patient as a person, not a problem.",
-    "page": 94,
+    "answer": 3,
+    "why_ar": "الكتاب ص93 بيقول: \"6. Decision / Conclusion → Choosing the most logical or evidence-based answer\" — فالخطوة الأخيرة قرار أو استنتاج.",
+    "why_en": "The reasoning process ends with a decision or conclusion.",
+    "page": 93,
     "x_ar": [
-      "غلط: مش ده التعبير المستخدم.",
-      "صح: rather than a problem (ص94).",
-      "غلط: مش ده التعبير المستخدم.",
-      "غلط: مش ده التعبير المستخدم."
+      "غلط: مش من خطوات الاستدلال.",
+      "غلط: مش من خطوات الاستدلال.",
+      "غلط: مش من خطوات الاستدلال.",
+      "صح: Decision (ص93)."
     ]
   },
   {
     "id": "cog-reasoning-new-13",
     "difficulty": "medium",
-    "q": "The advanced learner perceives a situation as a whole rather than as ... parts.",
+    "q": "The scientific method approach to reasoning is hypothesize, test, evaluate, and ... conclusions.",
     "options": [
-      "minor",
-      "hidden",
-      "technical",
-      "isolated"
+      "memorize",
+      "copy",
+      "revise",
+      "ignore"
     ],
-    "answer": 3,
-    "why_ar": "ص95: عن الـ advanced: Perceives a situation as a whole rather than as isolated parts، وكمان بيقدر يتعامل مع المواقف غير المألوفة ويعدّل فرضيته الأولى.",
-    "why_en": "The advanced learner sees the whole, not isolated parts.",
-    "page": 95,
+    "answer": 2,
+    "why_ar": "الكتاب ص96 بيقول: \"Scientific Method Approach: Hypothesize → Test → Evaluate → Revise conclusions\" — فالخطوة الأخيرة تعديل الاستنتاجات.",
+    "why_en": "The scientific method approach revises conclusions.",
+    "page": 96,
     "x_ar": [
-      "غلط: مش ده التعبير المستخدم.",
-      "غلط: مش ده التعبير المستخدم.",
-      "غلط: مش ده التعبير المستخدم.",
-      "صح: isolated parts (ص95)."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: Revise conclusions (ص96).",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-reasoning-new-14",
     "difficulty": "medium",
-    "q": "The scientific method approach to reasoning runs hypothesize, test, evaluate and ... conclusions.",
+    "q": "Overgeneralization means drawing broad conclusions from ... evidence.",
     "options": [
-      "ignore",
-      "publish",
-      "memorize",
-      "revise"
+      "limited",
+      "abundant",
+      "visual",
+      "written"
     ],
-    "answer": 3,
-    "why_ar": "ص96: Scientific Method Approach → Hypothesize → Test → Evaluate → Revise conclusions.",
-    "why_en": "The scientific method approach revises conclusions after testing.",
-    "page": 96,
+    "answer": 0,
+    "why_ar": "الكتاب ص97 بيقول: \"Overgeneralization: Drawing broad conclusions from limited evidence\" — فالتعميم بيحصل من دليل محدود.",
+    "why_en": "Overgeneralization draws broad conclusions from limited evidence.",
+    "page": 97,
     "x_ar": [
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: مش ده اللي مكتوب.",
-      "صح: Revise conclusions (ص96)."
+      "صح: limited evidence (ص97).",
+      "غلط: العكس هو المشكلة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-reasoning-new-15",
     "difficulty": "medium",
-    "q": "Reflective practice means reviewing the reasoning process after decisions and asking what evidence was used and whether the conclusion was ...",
+    "q": "Emotional interference means strong emotions may ... logical analysis.",
     "options": [
-      "justified",
-      "popular",
-      "quick",
-      "memorable"
+      "override",
+      "support",
+      "repeat",
+      "measure"
     ],
     "answer": 0,
-    "why_ar": "ص96: Reflective Practice → After decisions, review the reasoning process: What evidence did I use? Was the conclusion justified?",
-    "why_en": "Reflective practice asks whether the conclusion was justified.",
-    "page": 96,
+    "why_ar": "الكتاب ص97 بيقول: \"Emotional Interference: Strong emotions may override logical analysis\" — فالعاطفة القوية بتغلب التحليل المنطقي.",
+    "why_en": "Strong emotions can override logical analysis.",
+    "page": 97,
     "x_ar": [
-      "صح: was the conclusion justified (ص96).",
-      "غلط: مش ده السؤال المطروح.",
-      "غلط: مش ده السؤال المطروح.",
-      "غلط: مش ده السؤال المطروح."
+      "صح: override (ص97).",
+      "غلط: العكس هو المشكلة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-reasoning-new-16",
     "difficulty": "medium",
-    "q": "Strong reasoning skills help avoid errors that come from stereotypes or emotional reasoning, a benefit the book calls reduced cognitive ...",
+    "q": "Intellectual integrity is seeking the truth through sincere, honest processes, even if the results are contrary to one's ...",
     "options": [
-      "load",
-      "fatigue",
-      "rigidity",
-      "biases"
+      "colleagues",
+      "patients",
+      "textbooks",
+      "assumptions"
     ],
     "answer": 3,
-    "why_ar": "ص96: Reduced Cognitive Biases → Helps avoid errors from stereotypes or emotional reasoning.",
-    "why_en": "Reasoning reduces cognitive biases from stereotypes and emotional reasoning.",
-    "page": 96,
+    "why_ar": "الكتاب ص98 بيقول: \"Intellectual integrity: Seeking the truth through sincere, honest processes, even if the results are contrary to ones assumptions or beliefs\" — فحتى لو النتايج خالفت افتراضاتك.",
+    "why_en": "Intellectual integrity seeks truth even against your own assumptions.",
+    "page": 98,
     "x_ar": [
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: الجمود موضوع محاضرة المرونة.",
-      "صح: reduced cognitive biases (ص96)."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: assumptions (ص98)."
     ]
   },
   {
     "id": "cog-reasoning-new-17",
     "difficulty": "medium",
-    "q": "A patient presents with chest pain, shortness of breath and radiating arm pain, and the reasoning concludes that the most likely cause is myocardial infarction. Which type of reasoning is this?",
+    "q": "Which of the following means applying ethical principles to make decisions?",
     "options": [
-      "Abductive reasoning",
-      "Inductive reasoning",
       "Moral reasoning",
-      "Deductive reasoning"
+      "Abductive reasoning",
+      "Analogical reasoning",
+      "Inductive reasoning"
     ],
     "answer": 0,
-    "why_ar": "ص93: ده مثال الـ Abductive في ص93 (medical example)، لأنك بتختار أفضل تفسير ممكن لمعلومات ناقصة، وده اللي بيستخدم في التشخيص.",
-    "why_en": "Choosing the most likely diagnosis from incomplete signs is abductive reasoning.",
+    "why_ar": "الكتاب ص93 بيقول: \"Moral/Ethical Reasoning: Applying ethical principles to make decisions\" — فالمصطلح هو moral/ethical reasoning.",
+    "why_en": "Moral reasoning applies ethical principles.",
     "page": 93,
     "x_ar": [
-      "صح: abductive reasoning (ص93).",
-      "غلط: الـ Inductive بيعمّم من حالات كتير.",
-      "غلط: الـ Moral عن المبادئ الأخلاقية.",
-      "غلط: الـ Deductive محتاج مقدمات عامة تنتج النتيجة."
+      "صح: Moral reasoning (ص93).",
+      "غلط: Abductive أفضل تفسير.",
+      "غلط: Analogical مقارنة حالات.",
+      "غلط: Inductive من الخاص للعام."
     ]
   },
   {
     "id": "cog-reasoning-new-18",
     "difficulty": "medium",
-    "q": "Which stage of clinical reasoning describes a learner who is concrete and good with facts, likes to follow procedures and flowcharts, and does not always consider context?",
+    "q": "Which of the following means a learner who is concrete and good with facts and likes to follow procedures, pathways and flowcharts?",
     "options": [
-      "The intermediate stage",
-      "The advanced stage",
       "The expert stage",
-      "The novice stage"
+      "The novice stage",
+      "The intermediate stage",
+      "The advanced stage"
     ],
-    "answer": 3,
-    "why_ar": "ص94: The Novice Stage → concrete and good with facts، وبيحب يتبع procedures وpathways وflowcharts، ومش دايماً بيعتبر الـ context.",
-    "why_en": "The novice is concrete, fact-focused and procedure-driven.",
+    "answer": 1,
+    "why_ar": "الكتاب ص94 بيقول: \"The novice learner: Is concrete and good with facts ... Does not create links; likes to follow procedures, pathways and flowcharts\" — فالمصطلح هو المرحلة المبتدئة.",
+    "why_en": "The novice is concrete, fact-based and procedure-driven.",
     "page": 94,
     "x_ar": [
-      "غلط: الـ Intermediate بيبدأ ينتبه لإشارات البيئة.",
-      "غلط: الـ Advanced بيتعامل مع المواقف غير المألوفة.",
       "غلط: مفيش مرحلة بالاسم ده في الكتاب.",
-      "صح: The Novice Stage (ص94)."
+      "صح: The Novice Stage (ص94).",
+      "غلط: Intermediate بينتبه لإشارات البيئة.",
+      "غلط: Advanced بيتعامل مع المواقف غير المألوفة."
     ]
   },
   {
     "id": "cog-reasoning-new-19",
     "difficulty": "medium",
-    "q": "Which stage of clinical reasoning describes a learner who can recognize unfamiliar situations, perceives the situation as a whole, and can modify an initial hypothesis?",
+    "q": "Which of the following means a learner who perceives a situation as a whole rather than as isolated parts?",
     "options": [
-      "The advanced stage",
-      "The preceptor stage",
       "The novice stage",
-      "The intermediate stage"
+      "The intermediate stage",
+      "The preceptor stage",
+      "The advanced stage"
     ],
-    "answer": 0,
-    "why_ar": "ص95: The Advanced Stage → can recognize and deal with unfamiliar situations، وperceives a situation as a whole، وis able to be flexible and modify initial hypothesis.",
-    "why_en": "The advanced learner handles unfamiliar situations and modifies hypotheses.",
+    "answer": 3,
+    "why_ar": "الكتاب ص95 بيقول: \"The advanced learner: ... Perceives a situation as a whole rather than as isolated parts\" — فالمصطلح هو المرحلة المتقدمة.",
+    "why_en": "The advanced learner sees the situation as a whole.",
     "page": 95,
     "x_ar": [
-      "صح: The Advanced Stage (ص95).",
-      "غلط: الـ Preceptor هو المدرّب مش مرحلة تعلّم.",
-      "غلط: الـ Novice بيعتمد على الحقائق والإجراءات.",
-      "غلط: الـ Intermediate لسه بيبحث عن أنماط مألوفة."
+      "غلط: Novice بيركز على الحقائق.",
+      "غلط: Intermediate لسه بيدور على أنماط مألوفة.",
+      "غلط: Preceptor هو المدرّب.",
+      "صح: The Advanced Stage (ص95)."
     ]
   },
   {
     "id": "cog-reasoning-new-20",
     "difficulty": "medium",
-    "q": "Which pitfall of reasoning is drawing broad conclusions from limited evidence?",
+    "q": "Which of the following means too much data can overwhelm and reduce reasoning accuracy?",
     "options": [
-      "Emotional interference",
-      "Faulty logic",
       "Overgeneralization",
+      "Faulty logic",
+      "Time pressure",
       "Information overload"
     ],
-    "answer": 2,
-    "why_ar": "ص97: Overgeneralization → Drawing broad conclusions from limited evidence.",
-    "why_en": "Overgeneralization draws broad conclusions from limited evidence.",
+    "answer": 3,
+    "why_ar": "الكتاب ص97 بيقول: \"Information Overload: Too much data can overwhelm and reduce reasoning accuracy\" — فالمصطلح هو information overload.",
+    "why_en": "Information overload reduces reasoning accuracy.",
     "page": 97,
     "x_ar": [
-      "غلط: ده تأثير العواطف على التحليل.",
-      "غلط: الـ Faulty logic سوء استخدام الاستدلال.",
-      "صح: Overgeneralization (ص97).",
-      "غلط: ده تدفق معلومات زيادة."
+      "غلط: Overgeneralization تعميم من دليل محدود.",
+      "غلط: Faulty logic سوء استخدام الاستدلال.",
+      "غلط: Time pressure ضغط الوقت.",
+      "صح: Information Overload (ص97)."
     ]
   },
   {
     "id": "cog-reasoning-new-21",
     "difficulty": "medium",
-    "q": "Which pitfall of reasoning happens when too much data overwhelms the reasoner and reduces accuracy?",
+    "q": "Which of the following means different backgrounds influence how reasoning patterns develop?",
     "options": [
-      "Time pressure",
+      "Cultural and educational limitations",
+      "Emotional interference",
       "Information overload",
-      "Cultural limitations",
-      "Anchoring"
+      "Faulty logic"
     ],
-    "answer": 1,
-    "why_ar": "ص97: Information Overload → Too much data can overwhelm and reduce reasoning accuracy.",
-    "why_en": "Information overload reduces accuracy when data is too much.",
+    "answer": 0,
+    "why_ar": "الكتاب ص97 بيقول: \"Cultural/Educational Limitations: Different backgrounds influence how reasoning patterns develop\" — فالمصطلح هو cultural/educational limitations.",
+    "why_en": "Cultural and educational limitations shape reasoning patterns.",
     "page": 97,
     "x_ar": [
-      "غلط: ضغط الوقت عائق تاني مذكور بشكل منفصل.",
-      "صح: Information Overload (ص97).",
-      "غلط: القيود الثقافية والتعليمية عائق مختلف.",
-      "غلط: الـ Anchoring خطأ في الاستدلال السريري مش في قايمة العوائق."
+      "صح: Cultural/Educational Limitations (ص97).",
+      "غلط: Emotional interference تأثير العواطف.",
+      "غلط: Information overload زيادة البيانات.",
+      "غلط: Faulty logic منطق معيب."
     ]
   },
   {
     "id": "cog-reasoning-new-22",
     "difficulty": "medium",
-    "q": "Which characteristic of a clinical reasoning practitioner means seeking the truth through sincere, honest processes, even if the results contradict one's assumptions or beliefs?",
+    "q": "Which of the following means the tendency to look for confirming evidence rather than disconfirming evidence?",
     "options": [
-      "Open-mindedness",
-      "Intellectual integrity",
-      "Inquisitiveness",
-      "Confidence"
+      "Premature closure",
+      "Confirmation bias",
+      "Anchoring",
+      "Diagnostic momentum"
     ],
     "answer": 1,
-    "why_ar": "ص98: Intellectual integrity → Seeking the truth through sincere, honest processes, even if the results are contrary to one's assumptions or beliefs.",
-    "why_en": "Intellectual integrity seeks the truth even against your own beliefs.",
-    "page": 98,
+    "why_ar": "الكتاب ص99 بيقول: \"Confirmation bias: The tendency to look for confirming evidence to support a nursing diagnosis rather than look for disconfirming evidence to refute it\" — فالمصطلح هو confirmation bias.",
+    "why_en": "Confirmation bias seeks confirming evidence and skips disconfirming evidence.",
+    "page": 99,
     "x_ar": [
-      "غلط: الـ Open-mindedness تقبّل الآراء المختلفة.",
-      "صح: Intellectual integrity (ص98).",
-      "غلط: الـ Inquisitiveness الشغف بالتعلم والسؤال.",
-      "غلط: الـ Confidence الثقة في قدرات الاستدلال."
+      "غلط: Premature closure قبول التشخيص قبل التحقق.",
+      "صح: Confirmation bias (ص99).",
+      "غلط: Anchoring التثبيت على أول انطباع.",
+      "غلط: Diagnostic momentum استمرار التسمية."
     ]
   },
   {
     "id": "cog-reasoning-new-23",
     "difficulty": "medium",
-    "q": "Which characteristic of a clinical reasoning practitioner is described as insightful patterns of knowing brought about by previous experience and pattern recognition?",
+    "q": "Which of the following means a tendency to believe we know more than we do?",
     "options": [
-      "Intuition",
-      "Contextual perspective",
-      "Creativity",
-      "Perseverance"
+      "Anchoring",
+      "Ascertainment bias",
+      "Fundamental attribution error",
+      "Overconfidence bias"
     ],
-    "answer": 0,
-    "why_ar": "ص98: Intuition → Insightful patterns of knowing brought about by previous experience and pattern recognition.",
-    "why_en": "Intuition is insight from experience and pattern recognition.",
-    "page": 98,
+    "answer": 3,
+    "why_ar": "الكتاب ص99 بيقول: \"Overconfidence bias: A tendency to believe we know more than we do\" — فالمصطلح هو overconfidence bias.",
+    "why_en": "Overconfidence bias is believing we know more than we do.",
+    "page": 99,
     "x_ar": [
-      "صح: Intuition (ص98).",
-      "غلط: الـ Contextual perspective مراعاة الموقف كله.",
-      "غلط: الـ Creativity توليد الأفكار والبدائل.",
-      "غلط: الـ Perseverance المثابرة على تجاوز العقبات."
+      "غلط: Anchoring التثبيت على سمات بارزة.",
+      "غلط: Ascertainment bias تأثر بافتراضات مسبقة.",
+      "غلط: Fundamental attribution error لوم المريض.",
+      "صح: Overconfidence bias (ص99)."
     ]
   },
   {
     "id": "cog-reasoning-new-24",
     "difficulty": "medium",
-    "q": "Which clinical reasoning error is the tendency to look for confirming evidence to support a diagnosis rather than look for disconfirming evidence?",
+    "q": "Which of the following means accepting a diagnosis before it has been fully verified?",
     "options": [
+      "Anchoring",
       "Confirmation bias",
       "Diagnostic momentum",
-      "Premature closure",
-      "Anchoring"
+      "Premature closure"
     ],
-    "answer": 0,
-    "why_ar": "ص99: Confirmation bias → The tendency to look for confirming evidence to support a nursing diagnosis rather than look for disconfirming evidence to refute it.",
-    "why_en": "Confirmation bias seeks confirming evidence and skips disconfirming evidence.",
+    "answer": 3,
+    "why_ar": "الكتاب ص99 بيقول: \"Premature closure: The tendency to apply premature closure to the decision making process, accepting a diagnosis before it has been fully verified\" — فالمصطلح هو premature closure.",
+    "why_en": "Premature closure accepts a diagnosis before full verification.",
     "page": 99,
     "x_ar": [
-      "صح: Confirmation bias (ص99).",
-      "غلط: الـ Diagnostic momentum استمرار التسمية لحد ما تبقى مؤكدة.",
-      "غلط: الـ Premature closure قبول التشخيص قبل التحقق الكامل.",
-      "غلط: الـ Anchoring التثبيت على أول انطباع."
+      "غلط: Anchoring التثبيت على أول انطباع.",
+      "غلط: Confirmation bias البحث عن أدلة مؤيدة.",
+      "غلط: Diagnostic momentum استمرار التسمية.",
+      "صح: Premature closure (ص99)."
     ]
   },
   {
     "id": "cog-reasoning-new-25",
     "difficulty": "medium",
-    "q": "The book lists five types of reasoning. Which of the following is NOT one of them?",
+    "q": "What of the following is not a type of reasoning?",
     "options": [
       "Abductive reasoning",
-      "Analogical reasoning",
       "Statistical reasoning",
-      "Deductive reasoning"
+      "Deductive reasoning",
+      "Inductive reasoning"
     ],
-    "answer": 2,
-    "why_ar": "الأنواع الخمسة في ص92-93: deductive، وinductive، وabductive، وanalogical، وmoral/ethical. مفيش نوع اسمه statistical reasoning.",
-    "why_en": "Statistical reasoning is not one of the five listed types.",
+    "answer": 1,
+    "why_ar": "الكتاب ص92-93 بيرقم: \"1. Deductive Reasoning، 2. Inductive Reasoning، 3. Abductive Reasoning، 4. Analogical Reasoning، 5. Moral/Ethical Reasoning\" — مفيش نوع اسمه statistical reasoning.",
+    "why_en": "Statistical reasoning is not one of the five types.",
     "page": 93,
     "x_ar": [
       "غلط: Abductive مذكور.",
-      "غلط: Analogical مذكور.",
-      "صح: مش من الأنواع المذكورة في ص92-93.",
-      "غلط: Deductive مذكور."
+      "صح: مش من الأنواع المذكورة (ص92-93).",
+      "غلط: Deductive مذكور.",
+      "غلط: Inductive مذكور."
     ]
   },
   {
     "id": "cog-reasoning-new-26",
     "difficulty": "medium",
-    "q": "Which of the following gives the process of reasoning in the book's order?",
+    "q": "What is the correct configuration of the process of reasoning?",
     "options": [
       "Problem identification, information gathering, analysis, inference, evaluation, decision",
       "Problem identification, analysis, information gathering, inference, evaluation, decision",
@@ -536,20 +536,20 @@ window.QBANK["cog-reasoning"] = [
       "Problem identification, information gathering, inference, analysis, evaluation, decision"
     ],
     "answer": 0,
-    "why_ar": "الترتيب في ص93: 1 Problem Identification، 2 Information Gathering، 3 Analysis، 4 Inference، 5 Evaluation، 6 Decision/Conclusion.",
-    "why_en": "The process runs problem identification, gathering, analysis, inference, evaluation, decision.",
+    "why_ar": "الكتاب ص93 بيرقم: \"1. Problem Identification، 2. Information Gathering، 3. Analysis، 4. Inference، 5. Evaluation، 6. Decision / Conclusion\" — فده الترتيب الصح.",
+    "why_en": "The process runs identification, gathering, analysis, inference, evaluation, decision.",
     "page": 93,
     "x_ar": [
       "صح: نفس ترتيب ص93.",
-      "غلط: جمع المعلومات بيجي قبل التحليل.",
+      "غلط: جمع المعلومات قبل التحليل.",
       "غلط: تحديد المشكلة أول خطوة.",
-      "غلط: الاستدلال بيجي بعد التحليل."
+      "غلط: الاستدلال بعد التحليل."
     ]
   },
   {
     "id": "cog-reasoning-new-27",
     "difficulty": "medium",
-    "q": "Which of the following gives the stages of clinical reasoning in the book's order?",
+    "q": "What is the correct configuration of the stages of clinical reasoning?",
     "options": [
       "Novice, intermediate, advanced",
       "Intermediate, novice, advanced",
@@ -557,54 +557,54 @@ window.QBANK["cog-reasoning"] = [
       "Novice, advanced, intermediate"
     ],
     "answer": 0,
-    "why_ar": "ص94-95: المراحل بالترتيب هي The Novice Stage ثم The Intermediate Stage ثم The Advanced Stage، ودور الـ preceptor إنه يساعد المتعلم يعدّي المراحل دي.",
+    "why_ar": "الكتاب ص94-95 بيرقم: \"1. The Novice Stage، 2. The Intermediate Stage، 3. The Advanced Stage\" — فده الترتيب الصح.",
     "why_en": "The stages run novice, intermediate, advanced.",
     "page": 94,
     "x_ar": [
       "صح: نفس ترتيب ص94-95.",
       "غلط: الـ Novice الأول.",
-      "غلط: العكس تمامًا.",
+      "غلط: العكس.",
       "غلط: الـ Advanced آخر مرحلة."
     ]
   },
   {
     "id": "cog-reasoning-new-28",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a way to develop reasoning skills?",
+    "q": "All of the following is a way to develop reasoning skills except ...",
     "options": [
       "Practice critical thinking",
       "Learn formal logic",
       "Collaborative discussion",
-      "Memorizing other people's conclusions"
+      "Memorizing conclusions"
     ],
     "answer": 3,
-    "why_ar": "طرق تنمية الاستدلال في ص95-96: practice critical thinking، وengage in problem-solving tasks، وlearn formal logic، وreflective practice، وexposure to diverse perspectives، وmind mapping، وscientific method approach، وcollaborative discussion. حفظ استنتاجات الآخرين مش منها.",
-    "why_en": "Memorizing others' conclusions is not a listed way to develop reasoning.",
+    "why_ar": "الكتاب ص95-96 بيسرد: \"Practice Critical Thinking، Engage in Problem-Solving Tasks، Learn Formal Logic، Reflective Practice، Exposure to Diverse Perspectives، Mind Mapping and Visualization، Scientific Method Approach، Collaborative Discussion\" — وحفظ الاستنتاجات مش منها.",
+    "why_en": "Memorizing conclusions is not a listed way to develop reasoning.",
     "page": 96,
     "x_ar": [
       "غلط: مذكور.",
       "غلط: مذكور.",
       "غلط: مذكور.",
-      "صح: مش من الطرق المذكورة في ص95-96."
+      "صح: مش من الطرق المذكورة (ص95-96)."
     ]
   },
   {
     "id": "cog-reasoning-new-29",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a benefit of strong reasoning skills?",
+    "q": "All of the following is a benefit of strong reasoning skills except ...",
     "options": [
-      "Ethical judgement",
       "Faster physical recovery",
       "Improved decision-making",
-      "Reduced cognitive biases"
+      "Reduced cognitive biases",
+      "Ethical judgement"
     ],
-    "answer": 1,
-    "why_ar": "فوائد الاستدلال في ص96-97: تحسين اتخاذ القرار، وكفاءة حل المشكلات، وتقليل التحيزات المعرفية، والنجاح الأكاديمي والمهني، والإبداع والابتكار، والحكم الأخلاقي. سرعة الشفاء الجسدي مش من الفوائد المذكورة.",
+    "answer": 0,
+    "why_ar": "الكتاب ص96-97 بيسرد: \"Improved Decision-Making، Problem-Solving Efficiency، Reduced Cognitive Biases، Academic and Professional Success، Creativity and Innovation، Ethical Judgement\" — سرعة الشفاء الجسدي مش منهم.",
     "why_en": "Faster physical recovery is not a listed benefit.",
     "page": 96,
     "x_ar": [
-      "غلط: مذكور.",
       "صح: مش من الفوائد المذكورة.",
+      "غلط: مذكور.",
       "غلط: مذكور.",
       "غلط: مذكور."
     ]
@@ -612,22 +612,22 @@ window.QBANK["cog-reasoning"] = [
   {
     "id": "cog-reasoning-new-30",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a pitfall of reasoning?",
+    "q": "What of the following is not a pitfall of reasoning?",
     "options": [
+      "Increased working memory",
       "Overgeneralization",
       "Faulty logic",
-      "Emotional interference",
-      "Increased working memory"
+      "Emotional interference"
     ],
-    "answer": 3,
-    "why_ar": "عوائق الاستدلال في ص97: cognitive biases، وovergeneralization، وfaulty logic، وinformation overload، وemotional interference، وcultural/educational limitations، وtime pressure. زيادة الذاكرة العاملة مش عائق مذكور.",
+    "answer": 0,
+    "why_ar": "الكتاب ص97 بيسرد: \"Cognitive Biases، Overgeneralization، Faulty Logic، Information Overload، Emotional Interference، Cultural/Educational Limitations، Time Pressure\" — وزيادة الذاكرة العاملة مش عائق مذكور.",
     "why_en": "Increased working memory is not a listed pitfall.",
     "page": 97,
     "x_ar": [
+      "صح: مش من العوائق المذكورة (ص97).",
       "غلط: مذكور.",
       "غلط: مذكور.",
-      "غلط: مذكور.",
-      "صح: مش من العوائق المذكورة في ص97."
+      "غلط: مذكور."
     ]
   },
   {
@@ -641,8 +641,8 @@ window.QBANK["cog-reasoning"] = [
       "Eleven"
     ],
     "answer": 2,
-    "why_ar": "القايمة في ص97-98 فيها عشر خصائص: confidence، وcontextual perspective، وcreativity، وflexibility، وinquisitiveness، وintellectual integrity، وintuition، وopen-mindedness، وperseverance، وreflective.",
-    "why_en": "The book lists ten characteristics of a clinical reasoning practitioner.",
+    "why_ar": "الكتاب ص97-98 بيسرد عشر خصائص: \"Confidence، Contextual perspective، Creativity، Flexibility، Inquisitiveness، Intellectual integrity، Intuition، Open-mindedness، Perseverance، Reflective\" — فهما عشرة.",
+    "why_en": "The book lists ten characteristics.",
     "page": 98,
     "x_ar": [
       "غلط: العدد أكبر.",
@@ -654,343 +654,70 @@ window.QBANK["cog-reasoning"] = [
   {
     "id": "cog-reasoning-new-32",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed in the book's table of clinical reasoning errors?",
+    "q": "All of the following is a clinical reasoning error except ...",
     "options": [
+      "Overgeneralization",
       "Anchoring",
       "Ascertainment bias",
-      "Diagnostic momentum",
-      "Overgeneralization"
+      "Diagnostic momentum"
     ],
-    "answer": 3,
-    "why_ar": "جدول أخطاء الاستدلال السريري في ص98-99 فيه: anchoring، وascertainment bias، وconfirmation bias، وdiagnostic momentum، وfundamental attribution error، وoverconfidence bias، وpremature closure. الـ Overgeneralization مذكور كعائق عام في ص97، مش في الجدول.",
-    "why_en": "Overgeneralization is a general pitfall, not one of the table's clinical errors.",
+    "answer": 0,
+    "why_ar": "الكتاب ص98-99 بيسرد في الجدول: \"Anchoring، Ascertainment bias، Confirmation bias، Diagnostic momentum، Fundamental attribution error، Overconfidence bias، Premature closure\" — والـ overgeneralization عائق عام في ص97 مش من الجدول.",
+    "why_en": "Overgeneralization is a general pitfall, not in the error table.",
     "page": 99,
     "x_ar": [
+      "صح: ده عائق عام (ص97).",
       "غلط: Anchoring في الجدول.",
       "غلط: Ascertainment bias في الجدول.",
-      "غلط: Diagnostic momentum في الجدول.",
-      "صح: ده عائق عام في ص97 مش من الجدول."
+      "غلط: Diagnostic momentum في الجدول."
     ]
   },
   {
     "id": "cog-reasoning-new-33",
     "difficulty": "medium",
-    "q": "Which of the following is a preceptor action at the advanced stage of clinical reasoning?",
+    "q": "Which of the following is the book's medical example of deductive reasoning?",
     "options": [
-      "Using story sharing to give a reference point for reflection",
-      "Asking the learner to think about a hypothetical scenario",
-      "Using high-level questioning and asking the learner to propose multiple alternatives",
-      "Encouraging the learner to heed environmental cues"
+      "Chest pain and radiating arm pain, so the most likely cause is myocardial infarction",
+      "Students who study daily perform better, so studying daily increases academic performance",
+      "A diet improved energy levels, so a similar diet may have the same effect",
+      "All bacterial infections respond to antibiotics, and patient X has a bacterial infection, so prescribe antibiotics"
     ],
-    "answer": 2,
-    "why_ar": "ص95: دور الـ preceptor في الـ advanced: Use high level questioning، وAsk the learner to propose multiple alternatives، وMake learners answer their own \"what if\" questions. الـ story sharing للـ novice، والـ hypothetical scenario والـ environmental cues لمراحل تانية.",
-    "why_en": "High-level questioning and multiple alternatives belong to the advanced stage.",
-    "page": 95,
+    "answer": 3,
+    "why_ar": "الكتاب ص93 بيقول تحت Medical Example (Deductive): \"All bacterial infections respond to antibiotics. Patient X has a bacterial infection → prescribe antibiotics\" — فده مثال الـ deductive الطبي.",
+    "why_en": "The antibiotic example is the medical example of deduction.",
+    "page": 93,
     "x_ar": [
-      "غلط: الـ Story sharing من دور الـ preceptor مع الـ novice في ص94.",
-      "غلط: الـ Hypothetical scenario من دور الـ preceptor مع الـ intermediate.",
-      "صح: advanced stage (ص95).",
-      "غلط: ده مع الـ novice في ص94."
+      "غلط: ده مثال abductive.",
+      "غلط: ده مثال inductive أكاديمي.",
+      "غلط: ده مثال analogical.",
+      "صح: مثال الـ deductive الطبي (ص93)."
     ]
   },
   {
     "id": "cog-reasoning-new-34",
     "difficulty": "medium",
-    "q": "Which of the following is the book's medical example of deductive reasoning?",
+    "q": "Which of the following is the book's academic example of inductive reasoning?",
     "options": [
-      "All bacterial infections respond to antibiotics, and this patient has a bacterial infection, so prescribe antibiotics",
-      "Chest pain, shortness of breath and radiating arm pain, so the most likely cause is myocardial infarction",
-      "Students who study daily perform better, so studying daily increases academic performance",
-      "A diet improved energy levels, so a similar diet may have the same effect"
+      "Balancing patient autonomy with medical best practice",
+      "Students who study daily perform better in exams, so studying daily increases academic performance",
+      "All humans are mortal; Socrates is a human; therefore Socrates is mortal",
+      "Chest pain and radiating arm pain, so the most likely cause is myocardial infarction"
     ],
-    "answer": 0,
-    "why_ar": "ص93: المثال الطبي للـ deductive هو: كل العدوى البكتيرية بتستجيب للمضادات الحيوية، والمريض عنده عدوى بكتيرية → يبقى نكتب مضاد حيوي. أما ألم الصدر مع ضيق النفس فهو abductive، وأداء الطلبة اللي بيذاكروا يوميًا inductive، ومثال النظام الغذائي analogical.",
-    "why_en": "The antibiotic example is the book's medical example of deduction.",
-    "page": 93,
+    "answer": 1,
+    "why_ar": "الكتاب ص93-94 بيقول تحت Academic Example (Inductive): \"Students who study daily perform better in exams → studying daily increases academic performance\" — فده مثال الـ inductive الأكاديمي.",
+    "why_en": "The study-daily example is the academic example of induction.",
+    "page": 94,
     "x_ar": [
-      "صح: مثال الـ deductive الطبي (ص93).",
-      "غلط: ده مثال abductive.",
-      "غلط: ده مثال inductive أكاديمي.",
-      "غلط: ده مثال analogical يومي."
+      "غلط: ده مثال moral/ethical.",
+      "صح: مثال الـ inductive الأكاديمي (ص93-94).",
+      "غلط: ده مثال deductive.",
+      "غلط: ده مثال abductive."
     ]
   },
   {
     "id": "cog-reasoning-new-35",
     "difficulty": "medium",
-    "q": "Which of the following is the book's academic example of inductive reasoning?",
-    "options": [
-      "All humans are mortal; Socrates is a human; therefore Socrates is mortal",
-      "Students who study daily perform better in exams, so studying daily increases academic performance",
-      "Chest pain and radiating arm pain, so the most likely cause is myocardial infarction",
-      "Balancing patient autonomy with medical best practice"
-    ],
-    "answer": 1,
-    "why_ar": "ص93-94: المثال الأكاديمي للـ inductive هو إن الطلبة اللي بيذاكروا كل يوم بيجيبوا درجات أحسن، فبالتالي المذاكرة اليومية بتحسن الأداء الأكاديمي.",
-    "why_en": "Generalizing from students' exam results is the academic inductive example.",
-    "page": 94,
-    "x_ar": [
-      "غلط: ده مثال deductive (سقراط).",
-      "صح: مثال inductive أكاديمي (ص93-94).",
-      "غلط: ده مثال abductive.",
-      "غلط: ده مثال moral/ethical."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-36",
-    "difficulty": "hard",
-    "q": "The novice learner does not create links and likes to follow procedures, pathways and ...",
-    "options": [
-      "flowcharts",
-      "hypotheses",
-      "priorities",
-      "outcomes"
-    ],
-    "answer": 0,
-    "why_ar": "ص94: عن الـ novice: Does not create links; likes to follow procedures, pathways and flowcharts.",
-    "why_en": "The novice prefers procedures, pathways and flowcharts.",
-    "page": 94,
-    "x_ar": [
-      "صح: flowcharts (ص94).",
-      "غلط: الفرضيات مرتبطة بالمراحل الأعلى.",
-      "غلط: تحديد الأولويات صعب على الـ intermediate حسب ص95.",
-      "غلط: النتائج بعيدة المدى انتباه الـ advanced."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-37",
-    "difficulty": "hard",
-    "q": "The advanced learner has a sense of ... for patients and is more attentive to long-term outcomes.",
-    "options": [
-      "competition",
-      "authority",
-      "direction",
-      "urgency"
-    ],
-    "answer": 2,
-    "why_ar": "ص95: عن الـ advanced: Has a sense of direction for patients، وIs more attentive to long term outcomes for patients.",
-    "why_en": "The advanced learner has a sense of direction for patients.",
-    "page": 95,
-    "x_ar": [
-      "غلط: مش ده التعبير المستخدم.",
-      "غلط: مش ده التعبير المستخدم.",
-      "صح: a sense of direction (ص95).",
-      "غلط: مش ده التعبير المستخدم."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-38",
-    "difficulty": "hard",
-    "q": "Diagnostic momentum means that once labels are attached to patients they become stickier and stickier, gathering momentum until the diagnosis becomes definite and other possibilities are ...",
-    "options": [
-      "tested",
-      "documented",
-      "shared",
-      "excluded"
-    ],
-    "answer": 3,
-    "why_ar": "ص99: Diagnostic momentum → What started as a possibility gathers increasing momentum until it become definite and other possibilities are excluded.",
-    "why_en": "Diagnostic momentum ends by excluding other possibilities.",
-    "page": 99,
-    "x_ar": [
-      "غلط: العكس، الاحتمالات التانية بتتشال.",
-      "غلط: التوثيق مش النتيجة المذكورة.",
-      "غلط: مش ده اللي مكتوب.",
-      "صح: other possibilities are excluded (ص99)."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-39",
-    "difficulty": "hard",
-    "q": "The fundamental attribution error is the tendency to blame patients for their illnesses rather than examine the ... factors that may have been responsible.",
-    "options": [
-      "situational",
-      "genetic",
-      "financial",
-      "emotional"
-    ],
-    "answer": 0,
-    "why_ar": "ص99: Fundamental attribution error → blaming patients for their illnesses (dispositional causes) rather than examine the circumstances (situational factors) that may have been responsible.",
-    "why_en": "The fundamental attribution error ignores situational factors.",
-    "page": 99,
-    "x_ar": [
-      "صح: situational factors (ص99).",
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: مش ده اللي مكتوب.",
-      "غلط: مش ده اللي مكتوب."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-40",
-    "difficulty": "hard",
-    "q": "Anchoring, locking onto salient features too early, is said to be compounded by ...",
-    "options": [
-      "information overload",
-      "time pressure",
-      "cultural limitations",
-      "confirmation bias"
-    ],
-    "answer": 3,
-    "why_ar": "ص98: Anchoring → The tendency to lock onto salient features in the patient's presentation too early and failing to adjust this initial impression in the light of later information. Compounded by confirmation bias.",
-    "why_en": "Anchoring is compounded by confirmation bias.",
-    "page": 98,
-    "x_ar": [
-      "غلط: تدفق المعلومات عائق منفصل في ص97.",
-      "غلط: ضغط الوقت عائق منفصل.",
-      "غلط: القيود الثقافية عائق منفصل.",
-      "صح: Compounded by confirmation bias (ص98)."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-41",
-    "difficulty": "hard",
-    "q": "Which clinical reasoning error is locking onto salient features of a patient's presentation too early and failing to adjust that impression in the light of later information?",
-    "options": [
-      "Diagnostic momentum",
-      "Ascertainment bias",
-      "Premature closure",
-      "Anchoring"
-    ],
-    "answer": 3,
-    "why_ar": "ص98: Anchoring → التثبيت على سمات بارزة في عرض المريض في وقت مبكر جدًا، والفشل في تعديل الانطباع الأول في ضوء المعلومات اللي بتظهر بعدين.",
-    "why_en": "Anchoring is locking onto early salient features and not adjusting.",
-    "page": 98,
-    "x_ar": [
-      "غلط: الـ Diagnostic momentum استمرار التسمية لحد ما تبقى مؤكدة.",
-      "غلط: الـ Ascertainment bias تأثر التفكير بافتراضات مسبقة.",
-      "غلط: الـ Premature closure قبول التشخيص قبل التحقق.",
-      "صح: Anchoring (ص98)."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-42",
-    "difficulty": "hard",
-    "q": "Which clinical reasoning error is when a nurse's thinking is shaped by prior assumptions and preconceptions, for example ageism, stigmatism and stereotyping?",
-    "options": [
-      "Anchoring",
-      "Confirmation bias",
-      "Ascertainment bias",
-      "Overconfidence bias"
-    ],
-    "answer": 2,
-    "why_ar": "ص99: Ascertainment bias → When a nurse's thinking is shaped by prior assumptions and preconceptions, for example ageism, stigmatism and stereotyping.",
-    "why_en": "Ascertainment bias is thinking shaped by prior assumptions such as ageism.",
-    "page": 99,
-    "x_ar": [
-      "غلط: الـ Anchoring التثبيت على أول انطباع.",
-      "غلط: الـ Confirmation bias البحث عن أدلة مؤيدة.",
-      "صح: Ascertainment bias (ص99).",
-      "غلط: الـ Overconfidence bias الثقة الزائدة في المعرفة."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-43",
-    "difficulty": "hard",
-    "q": "Which clinical reasoning error is the tendency to believe we know more than we do and to act on incomplete information, intuition or hunches?",
-    "options": [
-      "Premature closure",
-      "Overconfidence bias",
-      "Fundamental attribution error",
-      "Diagnostic momentum"
-    ],
-    "answer": 1,
-    "why_ar": "ص99: Overconfidence bias → A tendency to believe we know more than we do. Overconfidence reflects a tendency to act on incomplete information, intuition or hunches، والكتاب بيقول إن الـ anchoring بيزيدها.",
-    "why_en": "Overconfidence bias means acting on incomplete information and hunches.",
-    "page": 99,
-    "x_ar": [
-      "غلط: الـ Premature closure قبول التشخيص قبل التحقق.",
-      "صح: Overconfidence bias (ص99).",
-      "غلط: الـ Fundamental attribution error لوم المريض.",
-      "غلط: الـ Diagnostic momentum استمرار التسمية."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-44",
-    "difficulty": "hard",
-    "q": "Which pitfall of reasoning is misusing deductive or inductive reasoning, as in logical fallacies?",
-    "options": [
-      "Faulty logic",
-      "Emotional interference",
-      "Information overload",
-      "Overgeneralization"
-    ],
-    "answer": 0,
-    "why_ar": "ص97: Faulty Logic → Misusing deductive or inductive reasoning (e.g., logical fallacies).",
-    "why_en": "Faulty logic is misusing deduction or induction, as in fallacies.",
-    "page": 97,
-    "x_ar": [
-      "صح: Faulty logic (ص97).",
-      "غلط: ده تأثير المشاعر على التحليل.",
-      "غلط: ده زيادة كمية البيانات.",
-      "غلط: الـ Overgeneralization تعميم من دليل محدود."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-45",
-    "difficulty": "hard",
-    "q": "Which characteristic of a clinical reasoning practitioner means receptiveness to divergent views and sensitivity to one's own biases, preconceptions, assumptions and stereotypes?",
-    "options": [
-      "Open-mindedness",
-      "Flexibility",
-      "Intellectual integrity",
-      "Inquisitiveness"
-    ],
-    "answer": 0,
-    "why_ar": "ص98: Open-mindedness → Receptiveness to divergent views and sensitivity to one's biases, preconceptions, assumptions and stereotypes.",
-    "why_en": "Open-mindedness is receptiveness to divergent views and awareness of your own biases.",
-    "page": 98,
-    "x_ar": [
-      "صح: Open-mindedness (ص98).",
-      "غلط: الـ Flexibility القدرة على التعديل والتغيير.",
-      "غلط: الـ Intellectual integrity البحث عن الحقيقة بصدق.",
-      "غلط: الـ Inquisitiveness الشغف بالتعلم والسؤال."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-46",
-    "difficulty": "hard",
-    "q": "Which of the following is NOT a preceptor action at the novice stage?",
-    "options": [
-      "Using story sharing to give a reference point for reflection",
-      "Asking the learner to propose multiple alternatives to achieve patient outcomes",
-      "Moving the learner to the next level using questioning skills",
-      "Encouraging the learner to heed environmental cues"
-    ],
-    "answer": 1,
-    "why_ar": "ص94: دور الـ preceptor مع الـ novice: نقل المتعلم للمستوى التالي بالأسئلة، وتشجيعه على الانتباه لإشارات البيئة، واستخدام story sharing. اقتراح بدائل متعددة للمريض ده دور الـ preceptor مع الـ advanced في ص95.",
-    "why_en": "Proposing multiple alternatives belongs to the advanced stage.",
-    "page": 94,
-    "x_ar": [
-      "غلط: ده من دوره مع الـ novice.",
-      "صح: ده من دوره مع الـ advanced (ص95).",
-      "غلط: ده من دور الـ preceptor مع الـ novice.",
-      "غلط: ده من دوره مع الـ novice."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-47",
-    "difficulty": "hard",
-    "q": "Which of the following is NOT a characteristic of the intermediate learner?",
-    "options": [
-      "Perceives a situation as a whole rather than as isolated parts",
-      "Learns to pay attention to cues like the environment or people around the patient",
-      "Sees the patient as a person rather than a problem",
-      "Has difficulty setting priorities"
-    ],
-    "answer": 0,
-    "why_ar": "ص94-95: الـ intermediate بينتبه لإشارات البيئة، وبيشوف المريض كشخص مش كمشكلة، وعنده صعوبة في تحديد الأولويات، ولسه بيتحدى إنه يبقى مرن ومبدع. أما إدراك الموقف ككل بدل أجزاء منفصلة فدي خاصية الـ advanced في ص95.",
-    "why_en": "Seeing the whole rather than isolated parts is an advanced-stage trait.",
-    "page": 95,
-    "x_ar": [
-      "صح: دي خاصية الـ advanced (ص95).",
-      "غلط: دي خاصية الـ intermediate.",
-      "غلط: دي خاصية الـ intermediate.",
-      "غلط: دي خاصية الـ intermediate."
-    ]
-  },
-  {
-    "id": "cog-reasoning-new-48",
-    "difficulty": "hard",
-    "q": "Which of the following is NOT listed among the cognitive biases in the book's pitfalls of reasoning?",
+    "q": "All of the following is a cognitive bias listed under the pitfalls of reasoning except ...",
     "options": [
       "Availability heuristic",
       "Diagnostic momentum",
@@ -998,56 +725,329 @@ window.QBANK["cog-reasoning"] = [
       "Anchoring"
     ],
     "answer": 1,
-    "why_ar": "ص97: الـ cognitive biases في قايمة العوائق هي confirmation bias وanchoring وavailability heuristic. الـ diagnostic momentum مذكور في جدول أخطاء الاستدلال السريري في ص99، مش ضمن العوائق العامة.",
-    "why_en": "Diagnostic momentum is a clinical reasoning error, not one of the general pitfalls' biases.",
+    "why_ar": "الكتاب ص97 بيقول: \"Cognitive Biases: Confirmation bias, anchoring, availability heuristic → distort conclusions\" — والـ diagnostic momentum في جدول أخطاء الاستدلال السريري في ص99.",
+    "why_en": "Diagnostic momentum is a clinical reasoning error, not one of the listed biases.",
     "page": 97,
     "x_ar": [
       "غلط: Availability heuristic مذكور.",
-      "صح: ده في جدول ص99 مش في عوائق ص97.",
+      "صح: ده في جدول ص99.",
       "غلط: Confirmation bias مذكور.",
       "غلط: Anchoring مذكور."
     ]
   },
   {
-    "id": "cog-reasoning-new-49",
+    "id": "cog-reasoning-new-36",
     "difficulty": "hard",
-    "q": "Which of the following correctly matches an example with its type of reasoning?",
+    "q": "Anchoring is compounded by ...",
     "options": [
-      "If treatment A worked for patient X, it may work for patient Z: moral",
-      "Every patient with influenza has had a fever, therefore influenza usually causes fever: deductive",
-      "All humans are mortal; Socrates is a human; therefore Socrates is mortal: inductive",
-      "Chest pain, shortness of breath and radiating arm pain, so the most likely cause is myocardial infarction: abductive"
+      "confirmation bias",
+      "information overload",
+      "time pressure",
+      "cultural limitations"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص98 بيقول تحت Anchoring: \"Compounded by confirmation bias\" — فالخطأ ده بيتفاقم مع التحيز التأكيدي.",
+    "why_en": "Anchoring is compounded by confirmation bias.",
+    "page": 98,
+    "x_ar": [
+      "صح: confirmation bias (ص98).",
+      "غلط: عائق منفصل في ص97.",
+      "غلط: عائق منفصل في ص97.",
+      "غلط: عائق منفصل في ص97."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-37",
+    "difficulty": "hard",
+    "q": "In diagnostic momentum, what started as a possibility gathers increasing momentum until it become definite and other possibilities are ...",
+    "options": [
+      "shared",
+      "excluded",
+      "tested",
+      "documented"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص99 بيقول: \"What started as a possibility gathers increasing momentum until it become definite and other possibilities are excluded\" — فباقي الاحتمالات بتتشال.",
+    "why_en": "Diagnostic momentum ends with other possibilities excluded.",
+    "page": 99,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: excluded (ص99).",
+      "غلط: العكس هو اللي بيحصل.",
+      "غلط: مش الكلمة المستخدمة."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-38",
+    "difficulty": "hard",
+    "q": "The fundamental attribution error is blaming patients for their illnesses rather than examining the ... factors that may have been responsible.",
+    "options": [
+      "emotional",
+      "situational",
+      "genetic",
+      "financial"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص99 بيقول: \"The tendency to be judgmental and blame patients for their illnesses (dispositional causes) rather than examine the circumstances (situational factors) that may have been responsible\" — فالعوامل الموقفية هي اللي بتتجاهل.",
+    "why_en": "The fundamental attribution error ignores situational factors.",
+    "page": 99,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: situational factors (ص99).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-39",
+    "difficulty": "hard",
+    "q": "Intuition is described as insightful patterns of knowing brought about by previous experience and ...",
+    "options": [
+      "written records",
+      "formal testing",
+      "pattern recognition",
+      "logical proof"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص98 بيقول: \"Intuition: Insightful patterns of knowing brought about by previous experience and pattern recognition\" — فالتعرف على الأنماط جزء من التعريف.",
+    "why_en": "Intuition comes from experience and pattern recognition.",
+    "page": 98,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: pattern recognition (ص98).",
+      "غلط: مش الكلمة المستخدمة."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-40",
+    "difficulty": "hard",
+    "q": "Premature closure accounts for a high proportion of ... diagnosis.",
+    "options": [
+      "written",
+      "missed",
+      "delayed",
+      "shared"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص99 بيقول: \"This error accounts for a high proportion of missed diagnosis\" — فبيسبب نسبة كبيرة من التشخيصات المفقودة.",
+    "why_en": "Premature closure accounts for many missed diagnoses.",
+    "page": 99,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: missed diagnosis (ص99).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-41",
+    "difficulty": "hard",
+    "q": "Which of the following means locking onto salient features in the patient's presentation too early and failing to adjust the initial impression?",
+    "options": [
+      "Anchoring",
+      "Premature closure",
+      "Diagnostic momentum",
+      "Ascertainment bias"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص98 بيقول: \"Anchoring: The tendency to lock onto salient features in the patient's presentation too early in the clinical reasoning process, and failing to adjust this initial impression\" — فالمصطلح هو anchoring.",
+    "why_en": "Anchoring locks onto early salient features and does not adjust.",
+    "page": 98,
+    "x_ar": [
+      "صح: Anchoring (ص98).",
+      "غلط: Premature closure قبول التشخيص قبل التحقق.",
+      "غلط: Diagnostic momentum استمرار التسمية.",
+      "غلط: Ascertainment bias تأثر بافتراضات مسبقة."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-42",
+    "difficulty": "hard",
+    "q": "Which of the following means a nurse's thinking is shaped by prior assumptions and preconceptions, such as ageism and stereotyping?",
+    "options": [
+      "Ascertainment bias",
+      "Confirmation bias",
+      "Overconfidence bias",
+      "Anchoring"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص99 بيقول: \"Ascertainment bias: When a nurse's thinking is shaped by prior assumptions and preconceptions, for example ageism, stigmatism and stereotyping\" — فالمصطلح هو ascertainment bias.",
+    "why_en": "Ascertainment bias is thinking shaped by prior assumptions.",
+    "page": 99,
+    "x_ar": [
+      "صح: Ascertainment bias (ص99).",
+      "غلط: Confirmation bias البحث عن أدلة مؤيدة.",
+      "غلط: Overconfidence bias الثقة الزائدة.",
+      "غلط: Anchoring التثبيت على أول انطباع."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-43",
+    "difficulty": "hard",
+    "q": "Which of the following means a learner who has difficulty setting priorities and is still challenged to be flexible and creative?",
+    "options": [
+      "The advanced stage",
+      "The preceptor stage",
+      "The intermediate stage",
+      "The novice stage"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص95 بيقول: \"The intermediate learner: ... Has difficulty setting priorities ... Is still challenged to be flexible and creative\" — فالمصطلح هو المرحلة المتوسطة.",
+    "why_en": "The intermediate learner struggles with priorities and flexibility.",
+    "page": 95,
+    "x_ar": [
+      "غلط: Advanced بيمتلك المرونة ويعدّل فرضيته.",
+      "غلط: Preceptor هو المدرّب.",
+      "صح: The Intermediate Stage (ص95).",
+      "غلط: Novice بيركز على الحقائق والإجراءات."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-44",
+    "difficulty": "hard",
+    "q": "Which of the following means misusing deductive or inductive reasoning, such as logical fallacies?",
+    "options": [
+      "Faulty logic",
+      "Overgeneralization",
+      "Information overload",
+      "Time pressure"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص97 بيقول: \"Faulty Logic: Misusing deductive or inductive reasoning (e.g., logical fallacies)\" — فالمصطلح هو faulty logic.",
+    "why_en": "Faulty logic misuses deduction or induction.",
+    "page": 97,
+    "x_ar": [
+      "صح: Faulty Logic (ص97).",
+      "غلط: Overgeneralization تعميم من دليل محدود.",
+      "غلط: Information overload زيادة البيانات.",
+      "غلط: Time pressure ضغط الوقت."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-45",
+    "difficulty": "hard",
+    "q": "Which of the following means receptiveness to divergent views and sensitivity to one's own biases, preconceptions and assumptions?",
+    "options": [
+      "Inquisitiveness",
+      "Flexibility",
+      "Open-mindedness",
+      "Intellectual integrity"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص98 بيقول: \"Open-mindedness: Receptiveness to divergent views and sensitivity to ones' biases, preconceptions, assumptions and stereotypes\" — فالمصطلح هو open-mindedness.",
+    "why_en": "Open-mindedness is receptiveness to divergent views.",
+    "page": 98,
+    "x_ar": [
+      "غلط: Inquisitiveness الشغف بالتعلم.",
+      "غلط: Flexibility القدرة على التعديل.",
+      "صح: Open-mindedness (ص98).",
+      "غلط: Intellectual integrity البحث عن الحقيقة بصدق."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-46",
+    "difficulty": "hard",
+    "q": "What of the following is not a preceptor action at the novice stage?",
+    "options": [
+      "Encourage the learner to heed the environmental cues",
+      "Use story sharing to give a reference point for reflection",
+      "Ask the learner to propose multiple alternatives to achieve patient outcomes",
+      "Move the novice learner to the next level using questioning skills"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص94 بيقول: \"The role of the preceptor is to: Move the novice learner to the next level using questioning skills. Encourage learner to heed the environmental cues. Use story sharing\" — أما اقتراح بدائل متعددة فده دور الـ preceptor مع الـ advanced في ص95.",
+    "why_en": "Proposing multiple alternatives is an advanced-stage preceptor action.",
+    "page": 94,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: ده للـ advanced (ص95).",
+      "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-47",
+    "difficulty": "hard",
+    "q": "All of the following is a characteristic of the advanced learner except ...",
+    "options": [
+      "Is able to be flexible and modify initial hypothesis",
+      "Has difficulty setting priorities",
+      "Can recognize and deal with unfamiliar situations",
+      "Perceives a situation as a whole rather than as isolated parts"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص95 بيقول عن الـ advanced: \"Can recognize and deal with unfamiliar situations ... Perceives a situation as a whole rather than as isolated parts ... Is able to be flexible and modify initial hypothesis\" — وصعوبة تحديد الأولويات دي من صفات الـ intermediate في ص95.",
+    "why_en": "Difficulty setting priorities is an intermediate-learner trait.",
+    "page": 95,
+    "x_ar": [
+      "غلط: دي صفة الـ advanced.",
+      "صح: دي صفة الـ intermediate (ص95).",
+      "غلط: دي صفة الـ advanced.",
+      "غلط: دي صفة الـ advanced."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-48",
+    "difficulty": "hard",
+    "q": "All of the following is a preceptor action at the intermediate stage except ...",
+    "options": [
+      "Have the learner think about a hypothetical scenario",
+      "Engage in discussion of several solutions to patient problems",
+      "Encourage the learner to begin to make decisions about the most viable course of action",
+      "Use high level questioning"
     ],
     "answer": 3,
-    "why_ar": "ص92-93: مثال الإنفلونزا مع السخونية inductive مش deductive، ومثال سقراط deductive مش inductive، ومثال النظام الغذائي الشبيه analogical مش moral. أما اختيار أفضل تفسير لأعراض ناقصة فهو abductive، وده مذكور في ص93 كمثال طبي.",
-    "why_en": "Choosing the most likely cause from incomplete signs is abductive reasoning.",
-    "page": 93,
+    "why_ar": "الكتاب ص95 بيقول تحت الـ intermediate: \"Have learner think about a hypothetical scenario، Engage in discussion of several solutions، Encourage learner to begin to make decisions about the most viable course of action\" — أما الـ high level questioning فمن دور الـ preceptor مع الـ advanced.",
+    "why_en": "High level questioning belongs to the advanced stage.",
+    "page": 95,
     "x_ar": [
-      "غلط: ده analogical لأنه مقارنة بين حالتين.",
-      "غلط: ده inductive لأنه بيعمّم من ملاحظات.",
-      "غلط: ده deductive لأنه من العام للخاص.",
-      "صح: abductive reasoning (ص93)."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: ده للـ advanced (ص95)."
+    ]
+  },
+  {
+    "id": "cog-reasoning-new-49",
+    "difficulty": "hard",
+    "q": "Which of the following is the book's example of deductive reasoning?",
+    "options": [
+      "A patient has cough, fever and fatigue, so the most likely diagnosis is influenza",
+      "If treatment A worked for patient X, it may work for patient Z",
+      "All humans are mortal. Socrates is a human. Therefore, Socrates is mortal",
+      "Every patient I've seen with influenza has had a fever, therefore influenza usually causes fever"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص92 بيقول تحت Deductive Reasoning: \"Example: All humans are mortal. Socrates is a human. Therefore, Socrates is mortal\" — فده مثال الاستنباط.",
+    "why_en": "The Socrates example is the book's deductive example.",
+    "page": 92,
+    "x_ar": [
+      "غلط: ده مثال abductive.",
+      "غلط: ده مثال analogical.",
+      "صح: مثال سقراط (ص92).",
+      "غلط: ده مثال inductive."
     ]
   },
   {
     "id": "cog-reasoning-new-50",
     "difficulty": "hard",
-    "q": "Which of the following correctly matches a clinical reasoning error with its definition?",
+    "q": "Which of the following is the book's example of inductive reasoning?",
     "options": [
-      "Fundamental attribution error: believing we know more than we do",
-      "Anchoring: looking only for confirming evidence",
-      "Premature closure: accepting a diagnosis before it has been fully verified",
-      "Confirmation bias: locking onto salient features too early"
+      "A patient has cough, fever and fatigue, so the most likely diagnosis is influenza",
+      "Balancing patient autonomy with medical best practice",
+      "Every patient I've seen with influenza has had a fever, therefore influenza usually causes fever",
+      "All humans are mortal. Socrates is a human. Therefore, Socrates is mortal"
     ],
     "answer": 2,
-    "why_ar": "ص98-99: الـ anchoring هو التثبيت على أول انطباع، والـ confirmation bias هو البحث عن أدلة مؤيدة، والـ fundamental attribution error هو لوم المريض بدل فحص الظروف، والـ premature closure هو قبول التشخيص قبل التحقق الكامل. اللي بيبدّل التعريفات بين الأخطاء غلط.",
-    "why_en": "Premature closure accepts a diagnosis before it is fully verified.",
-    "page": 99,
+    "why_ar": "الكتاب ص92 بيقول تحت Inductive Reasoning: \"Example: Every patient I've seen with influenza has had a fever. Therefore, influenza usually causes fever\" — فده مثال الاستقراء.",
+    "why_en": "The influenza example is the book's inductive example.",
+    "page": 92,
     "x_ar": [
-      "غلط: ده تعريف الـ overconfidence bias.",
-      "غلط: ده تعريف الـ confirmation bias.",
-      "صح: premature closure (ص99).",
-      "غلط: ده تعريف الـ anchoring."
+      "غلط: ده مثال abductive.",
+      "غلط: ده مثال moral/ethical.",
+      "صح: مثال الإنفلونزا (ص92).",
+      "غلط: ده مثال deductive."
     ]
   }
 ];
