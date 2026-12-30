@@ -1854,7 +1854,8 @@
     // or jump anywhere from the grid. going back only reads - nothing is stored.
     var last = index + 1 >= set.length;
     function at(i) {
-      return '#/q/' + esc(lectureId) + '/all?i=' + i + (query.from === 'result' ? '&from=result' : '');
+      return '#/q/' + esc(lectureId) + '/' + esc(mode) + '?i=' + i +
+        (query.from === 'result' ? '&from=result' : '');
     }
 
     html += '<div class="qfoot qfoot--nav">';
@@ -1864,7 +1865,7 @@
     html += '<button class="btn btn--ghost btn--jump" type="button" id="jumpBtn" aria-expanded="false" aria-controls="jumpSheet">' +
       (index + 1) + ' / ' + set.length + '</button>';
     html += last
-      ? '<a class="btn btn--primary" href="#/r/' + esc(lectureId) + '/all" id="nextBtn">See result</a>'
+      ? '<a class="btn btn--primary" href="#/r/' + esc(lectureId) + '/' + esc(mode) + '" id="nextBtn">See result</a>'
       : '<a class="btn btn--primary" href="' + at(index + 1) + '" id="nextBtn">Next</a>';
     html += '</div>';
 
