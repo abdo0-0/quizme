@@ -1,696 +1,1053 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["med-cirrhosis-portal-hypertension"] = [
   {
-    "id": "med-cirrhosis-portal-hypertension-001",
+    "id": "med-cirrhosis-portal-hypertension-new-01",
     "difficulty": "easy",
-    "q": "What happens to the liver in cirrhosis?",
+    "q": "Cirrhosis is impaired liver function caused by the formation of scar tissue known as ...",
     "options": [
-      "Scar tissue replaces normal hepatocytes, so liver function is impaired",
-      "The bile ducts dilate and bile flow stops",
-      "The liver becomes acutely inflamed and recovers in weeks",
-      "Fluid collects in the peritoneal cavity without liver damage"
+      "fibrosis",
+      "steatosis",
+      "necrosis",
+      "amyloid"
     ],
     "answer": 0,
-    "why_ar": "التليف الكبدي: ضعف في وظائف الكبد بسبب نسيج ليفي بيحل محل خلايا الكبد الطبيعية، وبيتطور على شهور أو سنين.",
-    "why_en": "Cirrhosis is impaired liver function caused by scar tissue replacing normal hepatocytes, developing over months or years.",
+    "why_ar": "ص110: «It is the impaired of the liver function caused by the formation of scar tissue known as fibrosis».",
+    "why_en": "The scar tissue of cirrhosis is called fibrosis.",
     "page": 110,
     "x_ar": [
-      "صح، التليف بيستبدل خلايا الكبد بنسيج ندبي وده بيضعف الوظيفة.",
-      "غلط، ده مش الوصف الأساسي للتليف.",
-      "غلط، التليف مرض مزمن مش حاد.",
-      "غلط، التليف هو السبب الأساسي لتجمع السوائل."
+      "صح: fibrosis (ص110).",
+      "غلط: التدهن مش التليف.",
+      "غلط: النخر مش الاسم.",
+      "غلط: النشواني مش مذكور."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-002",
-    "difficulty": "medium",
-    "q": "In alcoholic liver disease, which enzyme pattern is described?",
+    "id": "med-cirrhosis-portal-hypertension-new-02",
+    "difficulty": "easy",
+    "q": "The portal vein supplies ... of the blood to the liver.",
     "options": [
-      "AST and ALT above 1000 IU/L with ALT greater than AST",
-      "A normal AST with a high ALT",
-      "A raised alkaline phosphatase only",
-      "AST and ALT below 300 IU/L with an AST to ALT ratio above 2"
-    ],
-    "answer": 3,
-    "why_ar": "في مرض الكبد الكحولي: الإنزيمات أقل من 300 وحدة، ونسبة AST:ALT أكبر من 2، وده نادر في أمراض الكبد التانية.",
-    "why_en": "Alcoholic liver disease shows AST and ALT under 300 IU/L with an AST to ALT ratio above 2.",
-    "page": 110,
-    "x_ar": [
-      "غلط، ده بيحصل في التهاب الكبد الفيروسي الحاد.",
-      "غلط، ده مش نمط الكبد الكحولي.",
-      "غلط، ده بيحصل في انسداد القنوات المرارية.",
-      "صح، دي الأرقام والنسبة المميزة لمرض الكبد الكحولي."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-003",
-    "difficulty": "medium",
-    "q": "Which substance formed from alcohol is described as injurious to the liver?",
-    "options": [
-      "Bilirubin",
-      "Urea",
-      "Lactic acid",
-      "Acetaldehyde"
-    ],
-    "answer": 3,
-    "why_ar": "الكحول بيتحول لأسيتالدهيد اللي بيأذي الكبد، والكحول نفسه بيعطل تمثيل البروتين والدهون والكربوهيدرات.",
-    "why_en": "Injury comes from acetaldehyde formed from alcohol, which also blocks normal metabolism of protein, fats and carbohydrates.",
-    "page": 110,
-    "x_ar": [
-      "غلط، مش هو السبب.",
-      "غلط، مش هو السبب.",
-      "غلط، مش هو السبب.",
-      "صح، الأسيتالدهيد هو المادة السامة الناتجة عن الكحول."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-004",
-    "difficulty": "hard",
-    "q": "What proportion of patients with chronic hepatitis C develop cirrhosis?",
-    "options": [
-      "Less than 1%",
-      "All of them",
-      "70% to 80%",
-      "20% to 30%"
-    ],
-    "answer": 3,
-    "why_ar": "من 20 لـ 30% من مرضى الالتهاب الكبدي C المزمن بيتحولوا لتليف كبدي على مدى عقود.",
-    "why_en": "Among patients with chronic hepatitis C, 20-30% develop cirrhosis over several decades.",
-    "page": 111,
-    "x_ar": [
-      "غلط، النسبة أكبر.",
-      "غلط، مش كلهم.",
-      "غلط، النسبة أقل.",
-      "صح، دي النسبة المذكورة في الكتاب."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-005",
-    "difficulty": "hard",
-    "q": "Which antibody is typical of primary biliary cholangitis?",
-    "options": [
-      "Anti-mitochondrial antibody, with a prominent alkaline phosphatase rise",
-      "Anti-smooth muscle antibody with a high AST",
-      "Anti-mitochondrial antibody with a normal alkaline phosphatase",
-      "Anti-LKM1 with a low bilirubin"
-    ],
-    "answer": 0,
-    "why_ar": "في الـ primary biliary cholangitis: ارتفاع واضح في الـ alkaline phosphatase، ويرقان، وأجسام مضادة للميتوكوندريا.",
-    "why_en": "Primary biliary cholangitis shows prominent alkaline phosphatase elevation with positive anti-mitochondrial antibodies.",
-    "page": 111,
-    "x_ar": [
-      "صح، ده الوصف الكلاسيكي للـ PBC.",
-      "غلط، ده وصف التهاب الكبد المناعي.",
-      "غلط، الـ ALP بيكون عالي.",
-      "غلط، ده وصف تاني."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-006",
-    "difficulty": "medium",
-    "q": "Which bowel disease is strongly associated with primary sclerosing cholangitis?",
-    "options": [
-      "Diverticular disease",
-      "Crohn's disease of the terminal ileum",
-      "Ulcerative colitis",
-      "Coeliac disease"
+      "20%",
+      "50%",
+      "80%",
+      "100%"
     ],
     "answer": 2,
-    "why_ar": "الـ primary sclerosing cholangitis مرتبط بقوة بأمراض الأمعاء الالتهابية، خصوصاً ulcerative colitis.",
-    "why_en": "Primary sclerosing cholangitis is strongly associated with inflammatory bowel disease, especially ulcerative colitis.",
-    "page": 111,
+    "why_ar": "ص119: «Portal vein supplies 80% of the blood to the liver. The remaining 20% is supplied by the Hepatic artery».",
+    "why_en": "The portal vein carries 80% of hepatic blood flow.",
+    "page": 119,
     "x_ar": [
-      "غلط، ده مرض تاني.",
-      "غلط، ده مرتبط بكرون.",
-      "صح، الـ PSC مرتبط جداً بالتهاب القولون التقرحي.",
-      "غلط، ده مرض مناعي في الأمعاء."
+      "غلط: 20% للشريان الكبدي.",
+      "غلط: 50% مش المذكور.",
+      "صح: 80% (ص119).",
+      "غلط: 100% غلط."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-007",
-    "difficulty": "hard",
-    "q": "Which findings belong to type 1 autoimmune hepatitis?",
+    "id": "med-cirrhosis-portal-hypertension-new-03",
+    "difficulty": "easy",
+    "q": "The normal portal venous pressure is ... mm Hg.",
     "options": [
-      "Isolated bile duct damage",
-      "A low IgG with no autoantibodies",
-      "Iron overload of the liver",
-      "Elevated IgG with autoantibodies, interface hepatitis and a plasma cell infiltrate, mostly in young women"
-    ],
-    "answer": 3,
-    "why_ar": "الالتهاب الكبدي المناعي نوع 1: زيادة IgG وأجسام مضادة، و interface hepatitis وارتشاح خلايا بلازمية، وغالباً في الشابات مع أمراض مناعة ذاتية تانية.",
-    "why_en": "Type 1 autoimmune hepatitis shows elevated IgG, autoantibodies, interface hepatitis with plasma cells, and affects mostly young women.",
-    "page": 111,
-    "x_ar": [
-      "غلط، ده وصف الـ PBC.",
-      "غلط، ده مش وصف النوع ده.",
-      "غلط، ده وصف الهيموكروماتوزيس.",
-      "صح، ده الوصف الدقيق للالتهاب الكبدي المناعي نوع 1."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-008",
-    "difficulty": "hard",
-    "q": "Which gene mutation is described in hereditary haemochromatosis?",
-    "options": [
-      "A mutation of the alpha-1-antitrypsin gene",
-      "The homozygous C282Y mutation of the HFE gene on chromosome 6",
-      "A mutation of the cystic fibrosis gene",
-      "A mutation of the ATP7B gene"
+      "3",
+      "7",
+      "12",
+      "20"
     ],
     "answer": 1,
-    "why_ar": "الهيموكروماتوزيس نوع 1: طفرة C282Y متماثلة الزيجوت في جين HFE على كروموسوم 6، فبيزيد امتصاص الحديد من الأمعاء.",
-    "why_en": "Hereditary haemochromatosis type 1 is caused by the homozygous C282Y mutation of the HFE gene on chromosome 6.",
-    "page": 112,
+    "why_ar": "ص119: «The normal portal venous pressure is 7 mm Hg».",
+    "why_en": "Normal portal pressure is 7 mmHg.",
+    "page": 119,
     "x_ar": [
-      "غلط، ده بيسبب مرض في الرئة والكبد.",
-      "صح، دي الطفرة المسببة للهيموكروماتوزيس النوع الأول.",
-      "غلط، ده بيسبب التليف الكيسي.",
-      "غلط، ده بيسبب مرض ويلسون."
+      "غلط: 3 أقل.",
+      "صح: 7 mm Hg (ص119).",
+      "غلط: 12 حد النزيف.",
+      "غلط: 20 أعلى."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-009",
-    "difficulty": "medium",
-    "q": "Which eye finding is described in Wilson's disease?",
+    "id": "med-cirrhosis-portal-hypertension-new-04",
+    "difficulty": "easy",
+    "q": "An elevation of portal pressure above ... mmHg is called portal hypertension.",
     "options": [
-      "Xanthelasma",
-      "Arcus senilis",
-      "Kayser-Fleischer rings in the cornea",
-      "Roth spots"
+      "5",
+      "7",
+      "10",
+      "12"
     ],
     "answer": 2,
-    "why_ar": "مرض ويلسون: نحاس في الكبد والمخ، مع حلقات Kayser-Fleischer في القرنية وتغير في الوعي، وسيرولوبلازمين منخفض.",
-    "why_en": "Wilson's disease gives Kayser-Fleischer rings in the cornea with altered mental status and low ceruloplasmin.",
-    "page": 112,
+    "why_ar": "ص119: «An elevation of portal pressure >10 mmHg is called portal hypertension».",
+    "why_en": "Portal hypertension starts above 10 mmHg.",
+    "page": 119,
     "x_ar": [
-      "غلط، دي ترسبات دهنية.",
-      "غلط، دي علامة تقدم سن.",
-      "صح، حلقات Kayser-Fleischer في القرنية علامة لمرض ويلسون.",
-      "غلط، دي علامة لالتهاب شغاف القلب."
+      "غلط: 5 أقل.",
+      "غلط: 7 هو الطبيعي.",
+      "صح: >10 mmHg (ص119).",
+      "غلط: 12 حد النزيف."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-010",
+    "id": "med-cirrhosis-portal-hypertension-new-05",
     "difficulty": "easy",
-    "q": "Cardiac cirrhosis results from:",
+    "q": "Variceal bleeding only occurs when portal pressure rises above ... mmHg.",
     "options": [
-      "Chronic right-sided heart failure causing liver congestion",
-      "Constrictive pericarditis only",
-      "Chronic left-sided heart failure",
-      "Aortic stenosis"
+      "7",
+      "10",
+      "12",
+      "20"
+    ],
+    "answer": 2,
+    "why_ar": "ص119: «Variceal bleeding only occurs when pressure rises above 12 mmHg».",
+    "why_en": "Bleeding needs pressure above 12 mmHg.",
+    "page": 119,
+    "x_ar": [
+      "غلط: 7 هو الطبيعي.",
+      "غلط: 10 بداية ارتفاع الضغط.",
+      "صح: 12 mmHg (ص119).",
+      "غلط: 20 أعلى من الحد."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-06",
+    "difficulty": "medium",
+    "q": "Cirrhosis typically develops slowly over ... or years.",
+    "options": [
+      "days",
+      "weeks",
+      "months",
+      "hours"
+    ],
+    "answer": 2,
+    "why_ar": "ص110: «The disease typically develops slowly over months or years».",
+    "why_en": "Cirrhosis develops over months to years.",
+    "page": 110,
+    "x_ar": [
+      "غلط: أيام سريع.",
+      "غلط: أسابيع سريع.",
+      "صح: months or years (ص110).",
+      "غلط: ساعات غلط."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-07",
+    "difficulty": "medium",
+    "q": "Alcoholic liver disease develops in ... of individuals who drink heavily for a decade or more.",
+    "options": [
+      "10-20%",
+      "1-2%",
+      "50%",
+      "80%"
     ],
     "answer": 0,
-    "why_ar": "تليف الكبد القلبي سببه فشل القلب الأيمن المزمن اللي بيعمل احتقان في الكبد.",
-    "why_en": "Cardiac cirrhosis is due to chronic right-sided heart failure causing liver congestion.",
+    "why_ar": "ص110: «Alcoholic liver disease … develops for 10–20% of individuals who drink heavily for a decade or more».",
+    "why_en": "Ten to twenty per cent of heavy drinkers develop ALD.",
+    "page": 110,
+    "x_ar": [
+      "صح: 10-20% (ص110).",
+      "غلط: 1-2% أقل.",
+      "غلط: 50% أعلى.",
+      "غلط: 80% أعلى بكتير."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-08",
+    "difficulty": "medium",
+    "q": "Alcohol injures the liver mainly through the formation of ... from alcohol.",
+    "options": [
+      "acetaldehyde",
+      "ammonia",
+      "bilirubin",
+      "lactate"
+    ],
+    "answer": 0,
+    "why_ar": "ص110: «This injury due to formation of acetaldehyde from alcohol, which is injurious to the liver».",
+    "why_en": "Acetaldehyde is the toxic metabolite.",
+    "page": 110,
+    "x_ar": [
+      "صح: acetaldehyde (ص110).",
+      "غلط: الأمونيا في الاعتلال الدماغي.",
+      "غلط: البيليروبين نتيجة.",
+      "غلط: اللاكتات مش مذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-09",
+    "difficulty": "medium",
+    "q": "In alcoholic liver disease, AST and ALT are both elevated but at less than ... IU/liter.",
+    "options": [
+      "100",
+      "300",
+      "1000",
+      "2000"
+    ],
+    "answer": 1,
+    "why_ar": "ص110: «AST and ALT in Patients with ALD are both elevated, but at less than 300 IU/liter».",
+    "why_en": "The enzymes stay below 300 IU/L in ALD.",
+    "page": 110,
+    "x_ar": [
+      "غلط: 100 أقل.",
+      "صح: 300 IU/liter (ص110).",
+      "غلط: 1000 أعلى.",
+      "غلط: 2000 أعلى."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-10",
+    "difficulty": "medium",
+    "q": "In alcoholic liver disease the AST:ALT ratio is ...",
+    "options": [
+      ">2.0",
+      "1:1",
+      "<1.0",
+      ">1.5"
+    ],
+    "answer": 0,
+    "why_ar": "ص110: «with an AST:ALT ratio > 2.0, a value rarely seen in other liver diseases».",
+    "why_en": "ALD gives an AST:ALT above 2.0.",
+    "page": 110,
+    "x_ar": [
+      "صح: >2.0 (ص110).",
+      "غلط: 1:1 مش الكحولي.",
+      "غلط: أقل من 1 مش الكحولي.",
+      "غلط: 1.5 للـ NASH."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-11",
+    "difficulty": "medium",
+    "q": "Among patients with chronic hepatitis C, ... develop cirrhosis.",
+    "options": [
+      "20-30%",
+      "2-3%",
+      "60%",
+      "90%"
+    ],
+    "answer": 0,
+    "why_ar": "ص111: «Among patients with chronic hepatitis C, 20–30% develop cirrhosis».",
+    "why_en": "Twenty to thirty per cent of chronic HCV cases progress.",
+    "page": 111,
+    "x_ar": [
+      "صح: 20-30% (ص111).",
+      "غلط: 2-3% أقل.",
+      "غلط: 60% أعلى.",
+      "غلط: 90% أعلى بكتير."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-12",
+    "difficulty": "medium",
+    "q": "Hepatitis D is dependent on hepatitis B and ... cirrhosis in co-infection.",
+    "options": [
+      "accelerates",
+      "prevents",
+      "has no effect on",
+      "cures"
+    ],
+    "answer": 0,
+    "why_ar": "ص111: «Hepatitis D is dependent on the presence of hepatitis B and accelerates cirrhosis in co-infection».",
+    "why_en": "Hepatitis D speeds up cirrhosis.",
+    "page": 111,
+    "x_ar": [
+      "صح: accelerates (ص111).",
+      "غلط: مش بيوقفها.",
+      "غلط: ليه تأثير.",
+      "غلط: مش بيشفي."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-13",
+    "difficulty": "medium",
+    "q": "Primary biliary cholangitis shows prominent ... elevation.",
+    "options": [
+      "alkaline phosphatase",
+      "AST",
+      "ALT",
+      "creatinine"
+    ],
+    "answer": 0,
+    "why_ar": "ص111: «Prominent alkaline phosphatase elevation occurs, also elevation in bilirubin levels and usually positive anti-mitochondrial antibodies».",
+    "why_en": "ALP rises prominently in PBC.",
+    "page": 111,
+    "x_ar": [
+      "صح: alkaline phosphatase (ص111).",
+      "غلط: AST مش الوصف.",
+      "غلط: ALT مش الوصف.",
+      "غلط: الكرياتينين للكلى."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-14",
+    "difficulty": "medium",
+    "q": "Primary biliary cholangitis is usually positive for ... antibodies.",
+    "options": [
+      "anti-mitochondrial",
+      "anti-smooth muscle",
+      "anti-LKM1",
+      "anti-nuclear only"
+    ],
+    "answer": 0,
+    "why_ar": "ص111: «usually positive anti-mitochondrial antibodies».",
+    "why_en": "AMA marks primary biliary cholangitis.",
+    "page": 111,
+    "x_ar": [
+      "صح: anti-mitochondrial (ص111).",
+      "غلط: anti-SMA للالتهاب المناعي.",
+      "غلط: LKM1 للالتهاب المناعي.",
+      "غلط: ANA مش الأخص."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-15",
+    "difficulty": "medium",
+    "q": "Primary sclerosing cholangitis has a strong association with ... disease.",
+    "options": [
+      "inflammatory bowel",
+      "chronic kidney",
+      "coronary artery",
+      "thyroid"
+    ],
+    "answer": 0,
+    "why_ar": "ص111: «A strong association with inflammatory bowel disease is seen, especially ulcerative colitis».",
+    "why_en": "PSC is linked to inflammatory bowel disease.",
+    "page": 111,
+    "x_ar": [
+      "صح: inflammatory bowel (ص111).",
+      "غلط: الكلى مش مذكورة.",
+      "غلط: الشرايين مش مذكورة.",
+      "غلط: الدرقية مش مذكورة."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-16",
+    "difficulty": "medium",
+    "q": "Autoimmune hepatitis shows elevated serum globulin, autoantibodies, interface hepatitis and a ... rich infiltrate.",
+    "options": [
+      "plasma cell",
+      "neutrophil",
+      "eosinophil",
+      "mast cell"
+    ],
+    "answer": 0,
+    "why_ar": "ص111: «characterized by elevated serum globulin (IgG) levels, presence of circulating autoantibodies, interface hepatitis on histology and plasma cell rich infiltrate».",
+    "why_en": "The infiltrate is plasma-cell rich.",
+    "page": 111,
+    "x_ar": [
+      "صح: plasma cell (ص111).",
+      "غلط: العدلات مش الوصف.",
+      "غلط: الحمضات مش الوصف.",
+      "غلط: الخلايا البدينة مش الوصف."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-17",
+    "difficulty": "medium",
+    "q": "Type 1 autoimmune hepatitis mostly affects young ...",
+    "options": [
+      "women",
+      "men",
+      "children under 2",
+      "elderly men"
+    ],
+    "answer": 0,
+    "why_ar": "ص111: «Type 1, or classic, autoimmune hepatitis is the more common form. This is the form that mostly affects young women».",
+    "why_en": "Type 1 affects young women.",
+    "page": 111,
+    "x_ar": [
+      "صح: young women (ص111).",
+      "غلط: الرجال أقل.",
+      "غلط: تحت سنتين للنوع الثاني.",
+      "غلط: المسنون مش الوصف."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-18",
+    "difficulty": "medium",
+    "q": "Type 2 autoimmune hepatitis generally affects girls between the ages of ...",
+    "options": [
+      "2 and 14",
+      "15 and 30",
+      "30 and 50",
+      "50 and 70"
+    ],
+    "answer": 0,
+    "why_ar": "ص112: «Type 2 autoimmune hepatitis is less common and generally affects girls between the ages of 2 and 14».",
+    "why_en": "Type 2 affects girls aged 2 to 14.",
+    "page": 112,
+    "x_ar": [
+      "صح: 2 and 14 (ص112).",
+      "غلط: 15-30 أكبر.",
+      "غلط: 30-50 أكبر.",
+      "غلط: 50-70 أكبر."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-19",
+    "difficulty": "medium",
+    "q": "Hereditary hemochromatosis type 1 is due to a homozygous ... mutation of the HFE gene.",
+    "options": [
+      "C282Y",
+      "F508del",
+      "H63D only",
+      "G20210A"
+    ],
+    "answer": 0,
+    "why_ar": "ص112: «the homozygous C282Y mutation of the HFE gene on chromosome 6».",
+    "why_en": "C282Y homozygosity causes type 1 haemochromatosis.",
+    "page": 112,
+    "x_ar": [
+      "صح: C282Y (ص112).",
+      "غلط: F508del للتليف الكيسي.",
+      "غلط: H63D مش المذكور.",
+      "غلط: G20210A للتخثر."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-20",
+    "difficulty": "medium",
+    "q": "The HFE gene of hereditary hemochromatosis is on chromosome ...",
+    "options": [
+      "6",
+      "9",
+      "11",
+      "X"
+    ],
+    "answer": 0,
+    "why_ar": "ص112: «the homozygous C282Y mutation of the HFE gene on chromosome 6».",
+    "why_en": "HFE sits on chromosome 6.",
+    "page": 112,
+    "x_ar": [
+      "صح: chromosome 6 (ص112).",
+      "غلط: 9 مش المذكور.",
+      "غلط: 11 مش مذكور.",
+      "غلط: X مش مذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-21",
+    "difficulty": "medium",
+    "q": "Wilson's disease is characterized by low serum ...",
+    "options": [
+      "ceruloplasmin",
+      "ferritin",
+      "albumin",
+      "alpha 1-antitrypsin"
+    ],
+    "answer": 0,
+    "why_ar": "ص112: «Wilson's disease: is an autosomal recessive disorder characterized by low serum ceruloplasmin and increased hepatic copper content».",
+    "why_en": "Ceruloplasmin is low in Wilson's disease.",
+    "page": 112,
+    "x_ar": [
+      "صح: ceruloplasmin (ص112).",
+      "غلط: الفيريتين للحديد.",
+      "غلط: الألبومين مش المميز.",
+      "غلط: ده في نقص ألفا-1."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-22",
+    "difficulty": "medium",
+    "q": "Patients with Wilson's disease may have ... rings in the cornea.",
+    "options": [
+      "Kayser-Fleischer",
+      "Bitot",
+      "arcus senilis",
+      "ring of Zinn"
+    ],
+    "answer": 0,
+    "why_ar": "ص112: «Patients may also have Kayser-Fleischer rings in the cornea and altered mental status».",
+    "why_en": "Kayser-Fleischer rings are corneal copper deposits.",
+    "page": 112,
+    "x_ar": [
+      "صح: Kayser-Fleischer (ص112).",
+      "غلط: بيتوت لنقص فيتامين A.",
+      "غلط: القوس الشيخي للدهون.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-23",
+    "difficulty": "medium",
+    "q": "Cardiac cirrhosis is due to chronic ... heart failure, which leads to liver congestion.",
+    "options": [
+      "right-sided",
+      "left-sided",
+      "biventricular only",
+      "valvular"
+    ],
+    "answer": 0,
+    "why_ar": "ص113: «Cardiac cirrhosis: is due to chronic right-sided heart failure, which leads to liver congestion».",
+    "why_en": "Right heart failure congests the liver.",
     "page": 113,
     "x_ar": [
-      "صح، فشل القلب الأيمن بيحتقن الكبد ويعمل تليف.",
-      "غلط، ده سبب واحد بس مش كل الحالات.",
-      "غلط، فشل القلب الأيسر بيأثر على الرئة أكتر.",
-      "غلط، ده مرض في صمامات القلب."
+      "صح: right-sided (ص113).",
+      "غلط: الأيسر يسبب وذمة رئوية.",
+      "غلط: مش المذكور.",
+      "غلط: الصمامي مش المذكور."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-011",
+    "id": "med-cirrhosis-portal-hypertension-new-24",
     "difficulty": "medium",
-    "q": "Spider angiomata in cirrhosis are caused by:",
+    "q": "Spider angiomata occur due to an increase in ...",
     "options": [
-      "Portal vein thrombosis",
-      "An increase in estradiol, forming a central arteriole with smaller surrounding vessels",
-      "A rise in aldosterone",
-      "A fall in albumin"
+      "estradiol",
+      "testosterone",
+      "aldosterone",
+      "cortisol"
+    ],
+    "answer": 0,
+    "why_ar": "ص114: «occur due to an increase in estradiol».",
+    "why_en": "Raised estradiol produces spider naevi.",
+    "page": 114,
+    "x_ar": [
+      "صح: estradiol (ص114).",
+      "غلط: التستوستيرون بيقل.",
+      "غلط: الألدوستيرون للاستسقاء.",
+      "غلط: الكورتيزول مش مذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-25",
+    "difficulty": "medium",
+    "q": "Palmar erythema is seen in about ... of cirrhosis cases.",
+    "options": [
+      "5%",
+      "23%",
+      "50%",
+      "80%"
     ],
     "answer": 1,
-    "why_ar": "الأوعية العنكبوتية بتنتج من زيادة الإستراديول، وبتتكون من شريان مركزي وأوعية أصغر حواليه.",
-    "why_en": "Spider angiomata result from an increase in estradiol and consist of a central arteriole with smaller surrounding vessels.",
+    "why_ar": "ص114: «Palmar erythema … seen in about 23% of cirrhosis cases as a result of increased estrogen».",
+    "why_en": "Palmar erythema appears in about 23%.",
     "page": 114,
     "x_ar": [
-      "غلط، مش بسبب تجلط الوريد البابي.",
-      "صح، زيادة الإستراديول بتعمل توسع في الشريان المركزي.",
-      "غلط، الألدوستيرون ملوش علاقة مباشرة بالأنكيوما.",
-      "غلط، نقص الألبومين بيعمل استسقاء مش أوعية عنكبوتية."
+      "غلط: 5% أقل.",
+      "صح: 23% (ص114).",
+      "غلط: 50% أعلى.",
+      "غلط: 80% أعلى."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-012",
+    "id": "med-cirrhosis-portal-hypertension-new-26",
     "difficulty": "medium",
-    "q": "What causes palmar erythema in cirrhosis?",
+    "q": "Gynecomastia in cirrhosis can occur in up to ... of cases.",
     "options": [
-      "Increased estrogen",
-      "Reduced albumin synthesis",
-      "Portal vein thrombosis",
-      "Vitamin K deficiency"
+      "one-tenth",
+      "one-third",
+      "two-thirds",
+      "all"
     ],
-    "answer": 0,
-    "why_ar": "الاحمرار الراحي سببه زيادة الإستروجين، وبيظهر في thenar و hypothenar في حوالي 23% من حالات التليف.",
-    "why_en": "Palmar erythema is caused by increased estrogen, appearing at the thenar and hypothenar eminences in about 23% of cases.",
+    "answer": 2,
+    "why_ar": "ص114: «Gynecomastia … can occur in up to two-thirds of cases».",
+    "why_en": "Up to two thirds of patients develop gynaecomastia.",
     "page": 114,
     "x_ar": [
-      "صح، زيادة الإستروجين هي السبب في الاحمرار الراحي.",
-      "غلط، نقص الألبومين بيعمل تورم.",
-      "غلط، ده بيعمل ضغط بابي.",
-      "غلط، ده بيعمل سيولة."
+      "غلط: العُشر أقل.",
+      "غلط: الثلث أقل.",
+      "صح: two-thirds (ص114).",
+      "غلط: الكل مش مذكور."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-013",
-    "difficulty": "easy",
-    "q": "Which laboratory findings are typical of cirrhosis?",
-    "options": [
-      "A low bilirubin with a high albumin",
-      "A normal albumin with a low globulin",
-      "Falling albumin, rising prothrombin time and rising globulins",
-      "Rising albumin and falling prothrombin time"
-    ],
-    "answer": 2,
-    "why_ar": "مع تدهور التصنيع: الألبومين بيقل، ووقت البروثرومبين بيطول، والجلوبيولين بيزيد. والبيليروبين طبيعي في الحالة المعاوضة.",
-    "why_en": "Albumin falls as synthesis declines, prothrombin time increases, and globulins rise.",
-    "page": 117,
-    "x_ar": [
-      "غلط، ده مش وصف التليف.",
-      "غلط، ده مش وصف التليف.",
-      "صح، دي التغيرات اللي بتحصل في وظائف الكبد.",
-      "غلط، ده عكس اللي بيحصل."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-014",
-    "difficulty": "hard",
-    "q": "Why does thrombocytopenia occur in cirrhosis?",
-    "options": [
-      "Vitamin B12 deficiency only",
-      "Iron deficiency only",
-      "Marrow suppression, folate lack, splenic sequestration and reduced thrombopoietin",
-      "Increased platelet production by the liver"
-    ],
-    "answer": 2,
-    "why_ar": "نقص الصفائح متعدد الأسباب: كبت النخاع، نقص الفولات، احتجاز في الطحال، ونقص الثرومبوبويتين، ونادراً بيقل عن 50,000.",
-    "why_en": "Thrombocytopenia comes from marrow suppression, folate lack, splenic sequestration and decreased thrombopoietin.",
-    "page": 117,
-    "x_ar": [
-      "غلط، مش بسبب نقص B12 بس.",
-      "غلط، مش بسبب نقص الحديد بس.",
-      "صح، نقص الصفائح متعدد الأسباب: كبت النخاع، نقص الفولات، احتجاز في الطحال، ونقص الثرومبوبويتين.",
-      "غلط، الكبد مش بيزود إنتاج الصفائح."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-015",
+    "id": "med-cirrhosis-portal-hypertension-new-27",
     "difficulty": "medium",
-    "q": "Why does the spleen enlarge in cirrhosis?",
+    "q": "Caput medusae are dilated ... collateral veins due to portal hypertension.",
     "options": [
-      "Portal hypertension with splenic congestion, which also causes leukopenia from splenic margination",
-      "Iron deposition in the spleen",
-      "Direct infection of the spleen",
-      "Splenic artery aneurysm"
+      "paraumbilical",
+      "oesophageal",
+      "anorectal",
+      "splenic"
     ],
     "answer": 0,
-    "why_ar": "تضخم الطحال بسبب ارتفاع ضغط الوريد البابي، وبيعمل نقص كريات بيضاء من احتجازها في الطحال. الطحال الطبيعي أقل من 11-12 سم.",
-    "why_en": "Splenomegaly comes from portal hypertension, and splenic margination causes leukopenia and neutropenia.",
-    "page": 117,
+    "why_ar": "ص115: «Caput medusae are dilated paraumbilical collateral veins due to portal hypertension».",
+    "why_en": "Caput medusae are paraumbilical collaterals.",
+    "page": 115,
     "x_ar": [
-      "صح، تضخم الطحال بسبب ارتفاع ضغط الوريد البابي، وبيعمل نقص كريات بيضاء.",
-      "غلط، مش بسبب ترسب الحديد.",
-      "غلط، مش بسبب عدوى.",
-      "غلط، مش بسبب تمدد الشريان."
+      "صح: paraumbilical (ص115).",
+      "غلط: المريئية دوالي مريئية.",
+      "غلط: الشرجية بواسير.",
+      "غلط: الطحالية مش سطحية."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-016",
+    "id": "med-cirrhosis-portal-hypertension-new-28",
     "difficulty": "medium",
-    "q": "Which ultrasound findings suggest cirrhosis?",
+    "q": "Rupture of oesophageal varices often leads to haematemesis and ...",
     "options": [
-      "A small nodular liver with increased echogenicity, an enlarged caudate lobe, widened fissures and an enlarged spleen",
-      "A large smooth liver with a normal spleen",
-      "Multiple cysts in both kidneys",
-      "Dilated bile ducts only"
+      "melena",
+      "haematuria",
+      "haemoptysis",
+      "epistaxis"
     ],
     "answer": 0,
-    "why_ar": "السونار في التليف: كبد صغير متعقد وزيادة في الصدى، وكبد ذيلي متضخم، واتساع الشقوق، وطحال متضخم.",
-    "why_en": "Ultrasound shows a small nodular liver with increased echogenicity, an enlarged caudate lobe, widened fissures and splenomegaly.",
+    "why_ar": "ص115: «Variceal rupture often leads to hematemesis and melena».",
+    "why_en": "Variceal bleeding gives haematemesis and melaena.",
+    "page": 115,
+    "x_ar": [
+      "صح: melena (ص115).",
+      "غلط: الدم في البول مش هنا.",
+      "غلط: تقيؤ الدم مش نفث دم.",
+      "غلط: الرعاف مش مذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-29",
+    "difficulty": "medium",
+    "q": "The pathological hallmark of cirrhosis is scar tissue that replaces ...",
+    "options": [
+      "normal tissue",
+      "bile ducts",
+      "Kupffer cells only",
+      "portal veins only"
+    ],
+    "answer": 0,
+    "why_ar": "ص116: «The pathological hallmark of cirrhosis is the development of scar tissue that replaces normal tissue».",
+    "why_en": "Scar tissue replaces normal liver tissue.",
+    "page": 116,
+    "x_ar": [
+      "صح: normal tissue (ص116).",
+      "غلط: القنوات الصفراوية جزء.",
+      "غلط: خلايا كوبفر جزء.",
+      "غلط: الوريد البابي جزء."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-30",
+    "difficulty": "medium",
+    "q": "Hepatic stellate cells normally store vitamin ...",
+    "options": [
+      "A",
+      "D",
+      "K",
+      "B12"
+    ],
+    "answer": 0,
+    "why_ar": "ص116: «the pivotal role of the stellate cell, that normally stores vitamin A, in the development of cirrhosis».",
+    "why_en": "Stellate cells store vitamin A.",
+    "page": 116,
+    "x_ar": [
+      "صح: vitamin A (ص116).",
+      "غلط: D مش مذكور.",
+      "غلط: K للتخثر.",
+      "غلط: B12 مش مذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-31",
+    "difficulty": "medium",
+    "q": "Activated stellate cells secrete ... which leads to a fibrotic response.",
+    "options": [
+      "TGF beta 1",
+      "interferon gamma",
+      "IL-2",
+      "TNF alpha"
+    ],
+    "answer": 0,
+    "why_ar": "ص116: «Also stellate cells secrete TGF beta 1, which leads to a fibrotic response and proliferation of connective tissue».",
+    "why_en": "TGF-beta 1 drives the fibrotic response.",
+    "page": 116,
+    "x_ar": [
+      "صح: TGF beta 1 (ص116).",
+      "غلط: إنترفيرون جاما مضاد للتليف.",
+      "غلط: IL-2 مش مذكور.",
+      "غلط: TNF-alpha مش مذكور هنا."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-32",
+    "difficulty": "medium",
+    "q": "In cirrhosis the prothrombin time ... because the liver synthesizes clotting factors.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays normal",
+      "is unmeasurable"
+    ],
+    "answer": 0,
+    "why_ar": "ص117: «Prothrombin time increases since the liver synthesizes clotting factors».",
+    "why_en": "Prothrombin time lengthens as clotting factors fall.",
     "page": 117,
     "x_ar": [
-      "صح، دي علامات التليف بالسونار.",
-      "غلط، ده كبد سليم.",
-      "غلط، ده مرض كلى.",
-      "غلط، ده مرض قنوات مرارية."
+      "صح: increases (ص117).",
+      "غلط: بيقل عكس المطلوب.",
+      "غلط: بيتغير فعلاً.",
+      "غلط: قابل للقياس."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-017",
-    "difficulty": "hard",
-    "q": "How is cirrhosis caused by Wilson's disease treated?",
-    "options": [
-      "Corticosteroids alone",
-      "Deferoxamine to remove iron",
-      "Interferon alfa",
-      "Chelation with penicillamine to remove copper"
-    ],
-    "answer": 3,
-    "why_ar": "في مرض ويلسون بنشيل النحاس بالـ chelation زي penicillamine، أما زيادة الحديد فبتتعالج بـ deferoxamine.",
-    "why_en": "Wilson's disease is treated by copper chelation such as penicillamine, while iron overload uses deferoxamine.",
-    "page": 118,
-    "x_ar": [
-      "غلط، ده مش علاج ويلسون.",
-      "غلط، ده للحديد.",
-      "غلط، ده لفيروسات.",
-      "صح، البنيسيلامين بيشيل النحاس في ويلسون."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-018",
-    "difficulty": "easy",
-    "q": "What is the only curative treatment for advanced cirrhosis?",
-    "options": [
-      "Long-term lactulose",
-      "Beta blockers",
-      "Paracentesis",
-      "Liver transplantation"
-    ],
-    "answer": 3,
-    "why_ar": "زراعة الكبد هي العلاج الشافي الوحيد للتليف المتقدم، وباقي العلاجات بتوقف التدهور وتقلل المضاعفات.",
-    "why_en": "Liver transplantation is the only curative treatment of advanced cirrhosis.",
-    "page": 118,
-    "x_ar": [
-      "غلط، ده بيقلل الأمونيا بس.",
-      "غلط، ده بيقلل الضغط البابي.",
-      "غلط، ده بيسحب مية بس.",
-      "صح، زراعة الكبد هي الحل الوحيد اللي بيشفي التليف المتقدم."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-019",
+    "id": "med-cirrhosis-portal-hypertension-new-33",
     "difficulty": "medium",
-    "q": "The portal vein is formed by the union of which two veins?",
+    "q": "Thrombocytopenia in cirrhosis rarely results in a platelet count less than ... per mL.",
     "options": [
-      "The gastric and the oesophageal veins",
-      "The renal and the gonadal veins",
-      "The superior mesenteric vein and the splenic vein",
-      "The inferior mesenteric and the hepatic veins"
+      "10,000",
+      "50,000",
+      "100,000",
+      "150,000"
     ],
-    "answer": 2,
-    "why_ar": "الوريد البابي بيتكون من اتحاد الوريد المساريقي العلوي والوريد الطحالي، خلف رأس البنكرياس عند مستوى الفقرة القطنية التانية.",
-    "why_en": "The portal vein is formed by the union of the superior mesenteric and splenic veins behind the head of the pancreas.",
-    "page": 118,
+    "answer": 1,
+    "why_ar": "ص117: «However, this rarely results in less than 50 000/mL».",
+    "why_en": "The count rarely drops below 50,000.",
+    "page": 117,
     "x_ar": [
-      "غلط، ده مش تكوين الوريد البابي.",
-      "غلط، ده مش تكوين الوريد البابي.",
-      "صح، ده التكوين التشريحي للوريد البابي.",
-      "غلط، ده مش تكوين الوريد البابي."
+      "غلط: 10,000 أقل من المذكور.",
+      "صح: 50,000/mL (ص117).",
+      "غلط: 100,000 أعلى.",
+      "غلط: 150,000 أعلى."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-020",
-    "difficulty": "easy",
-    "q": "What percentage of the liver's blood supply comes from the portal vein?",
+    "id": "med-cirrhosis-portal-hypertension-new-34",
+    "difficulty": "medium",
+    "q": "A spleen larger than ... cm in adults may suggest underlying portal hypertension.",
     "options": [
+      "8-9",
+      "11-12",
+      "15-16",
+      "20"
+    ],
+    "answer": 1,
+    "why_ar": "ص117: «An enlarged spleen, which normally measures less than 11–12 cm in adults, may suggest underlying portal hypertension».",
+    "why_en": "A spleen over 11-12 cm suggests portal hypertension.",
+    "page": 117,
+    "x_ar": [
+      "غلط: 8-9 أقل من الطبيعي.",
+      "صح: 11-12 cm (ص117).",
+      "غلط: 15-16 متأخر.",
+      "غلط: 20 أكبر."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-35",
+    "difficulty": "medium",
+    "q": "Liver transplantation is the only ... treatment of advanced liver cirrhosis.",
+    "options": [
+      "curative",
+      "palliative",
+      "supportive",
+      "experimental"
+    ],
+    "answer": 0,
+    "why_ar": "ص118: «Liver transplantation is the only curative treatment of advanced liver cirrhosis».",
+    "why_en": "Transplant is the only curative option.",
+    "page": 118,
+    "x_ar": [
+      "صح: curative (ص118).",
+      "غلط: الملطفة للرعاية.",
+      "غلط: الداعمة مش شافية.",
+      "غلط: مش تجريبية."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-36",
+    "difficulty": "hard",
+    "q": "Cirrhosis caused by Wilson's disease is treated with chelation therapy such as ...",
+    "options": [
+      "penicillamine",
+      "deferoxamine",
+      "lactulose",
+      "rifaximin"
+    ],
+    "answer": 0,
+    "why_ar": "ص118: «This is carried out using chelation therapy such as penicillamine».",
+    "why_en": "Penicillamine chelates copper.",
+    "page": 118,
+    "x_ar": [
+      "صح: penicillamine (ص118).",
+      "غلط: ديفيروكسامين للحديد.",
+      "غلط: لاكتولوز للاعتلال الدماغي.",
+      "غلط: ريفاكسيمين مضاد حيوي."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-37",
+    "difficulty": "hard",
+    "q": "Iron overload in cirrhosis is treated with a chelation agent such as ...",
+    "options": [
+      "deferoxamine",
+      "penicillamine",
+      "spironolactone",
+      "octreotide"
+    ],
+    "answer": 0,
+    "why_ar": "ص118: «When the cause is an iron overload then the iron is removed using a chelation agent such as deferoxamine».",
+    "why_en": "Deferoxamine removes iron.",
+    "page": 118,
+    "x_ar": [
+      "صح: deferoxamine (ص118).",
+      "غلط: بنيسيلامين للنحاس.",
+      "غلط: سبيرونولاكتون للاستسقاء.",
+      "غلط: أوكتريوتيد للنزيف."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-38",
+    "difficulty": "hard",
+    "q": "In cirrhosis due to hepatitis B, oral antivirals such as entecavir and ... prevent progression.",
+    "options": [
+      "tenofovir",
+      "ribavirin",
+      "sofosbuvir",
+      "ledipasvir"
+    ],
+    "answer": 0,
+    "why_ar": "ص118: «giving oral antivirals such as entecavir and tenofovir where cirrhosis is due to hepatitis B prevents progression of cirrhosis».",
+    "why_en": "Entecavir and tenofovir slow HBV cirrhosis.",
+    "page": 118,
+    "x_ar": [
+      "صح: tenofovir (ص118).",
+      "غلط: ريبافيرين لـ C.",
+      "غلط: سوفوسبوفير لـ C.",
+      "غلط: ليديباسفير لـ C."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-39",
+    "difficulty": "hard",
+    "q": "The portal vein is formed by the union of the superior mesenteric vein and the ... vein.",
+    "options": [
+      "splenic",
+      "hepatic",
+      "inferior mesenteric",
+      "gastric"
+    ],
+    "answer": 0,
+    "why_ar": "ص118: «Portal vein is formed by the union of the superior mesenteric vein and the splenic vein just posterior to the head of the pancreas».",
+    "why_en": "Superior mesenteric plus splenic form the portal vein.",
+    "page": 118,
+    "x_ar": [
+      "صح: splenic (ص118).",
+      "غلط: الكبدي وريد تاني.",
+      "غلط: المساريقي السفلي مش المذكور.",
+      "غلط: المعدي مش المذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-40",
+    "difficulty": "hard",
+    "q": "The portal vein is formed at the level of the ... lumbar vertebra.",
+    "options": [
+      "first",
+      "second",
+      "third",
+      "fourth"
+    ],
+    "answer": 1,
+    "why_ar": "ص118: «at the level of second lumbar vertebra».",
+    "why_en": "Formation is at the second lumbar vertebra.",
+    "page": 118,
+    "x_ar": [
+      "غلط: الأول أعلى.",
+      "صح: second (ص118).",
+      "غلط: الثالث أسفل.",
+      "غلط: الرابع أسفل."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-41",
+    "difficulty": "hard",
+    "q": "Prehepatic causes of portal hypertension include all of the following except ...",
+    "options": [
+      "portal vein thrombosis",
+      "splenic vein thrombosis",
+      "arteriovenous fistula",
+      "Budd-Chiari syndrome"
+    ],
+    "answer": 3,
+    "why_ar": "ص120: «I-Prehepatic causes: Portal vein thrombosis — Splenic vein thrombosis — Arteriovenous fistula» — بود-كياري من الأسباب بعد الكبدية.",
+    "why_en": "Budd-Chiari is a posthepatic cause.",
+    "page": 120,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: posthepatic (ص120)."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-42",
+    "difficulty": "hard",
+    "q": "Posthepatic causes of portal hypertension include all of the following except ...",
+    "options": [
+      "inferior vena cava obstruction",
+      "right-sided heart failure",
+      "Budd-Chiari syndrome",
+      "schistosomiasis"
+    ],
+    "answer": 3,
+    "why_ar": "ص120: «III- Posthepatic causes: Inferior vena cava obstruction — Right-sided heart failure, e.g. from constrictive pericarditis — Budd–Chiari syndrome» — البلهارسيا سبب كبدي قبل الجيبي.",
+    "why_en": "Schistosomiasis is a presinusoidal hepatic cause.",
+    "page": 120,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: presinusoidal hepatic (ص120)."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-43",
+    "difficulty": "hard",
+    "q": "Budd-Chiari syndrome is also known as ... thrombosis.",
+    "options": [
+      "hepatic vein",
+      "portal vein",
+      "splenic vein",
+      "inferior vena cava"
+    ],
+    "answer": 0,
+    "why_ar": "ص120: «Budd–Chiari syndrome also known as hepatic vein thrombosis».",
+    "why_en": "Budd-Chiari is hepatic vein thrombosis.",
+    "page": 120,
+    "x_ar": [
+      "صح: hepatic vein (ص120).",
+      "غلط: الوريد البابي سبب قبل كبدي.",
+      "غلط: الطحالي سبب قبل كبدي.",
+      "غلط: الأجوف سبب منفصل."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-44",
+    "difficulty": "hard",
+    "q": "In cirrhosis only ... of the portal venous blood flow can be recovered from the hepatic veins.",
+    "options": [
+      "13%",
+      "50%",
       "80%",
-      "20%",
-      "100%",
-      "50%"
+      "100%"
     ],
     "answer": 0,
-    "why_ar": "الوريد البابي بيوفر 80% من دم الكبد، والشريان الكبدي 20%.",
-    "why_en": "The portal vein supplies 80% of the blood to the liver, and the hepatic artery the remaining 20%.",
-    "page": 119,
-    "x_ar": [
-      "صح، دي النسبة المذكورة في الكتاب.",
-      "غلط، دي نسبة الشريان الكبدي.",
-      "غلط، ده مش صحيح.",
-      "غلط، دي نسبة مش دقيقة."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-021",
-    "difficulty": "hard",
-    "q": "At what portal pressure does variceal bleeding occur?",
-    "options": [
-      "Above 20 mmHg",
-      "Above 10 mmHg",
-      "Above 12 mmHg",
-      "Above 7 mmHg"
-    ],
-    "answer": 2,
-    "why_ar": "الضغط الطبيعي 7 مم زئبق، وأعلى من 10 يعتبر ارتفاع ضغط بابي، لكن النزيف من الدوالي بيحصل لما يعدي 12.",
-    "why_en": "Normal portal pressure is 7 mmHg, above 10 is portal hypertension, and variceal bleeding occurs only above 12 mmHg.",
-    "page": 119,
-    "x_ar": [
-      "غلط، الضغط ده عالي جداً.",
-      "غلط، ده بداية ارتفاع الضغط البابي.",
-      "صح، نزيف الدوالي بيحصل لما الضغط يعدي 12 مم زئبق.",
-      "غلط، ده الضغط الطبيعي."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-022",
-    "difficulty": "hard",
-    "q": "Which cause of portal hypertension is prehepatic?",
-    "options": [
-      "Schistosomiasis",
-      "Cirrhosis of the liver",
-      "Budd-Chiari syndrome",
-      "Portal vein thrombosis"
-    ],
-    "answer": 3,
-    "why_ar": "الأسباب قبل الكبد: تخثر الوريد البابي أو الطحالي، والناسور الشرياني الوريدي. والتليف سبب داخل الكبد، وبود-كياري بعد الكبد.",
-    "why_en": "Prehepatic causes are portal or splenic vein thrombosis and arteriovenous fistula.",
-    "page": 120,
-    "x_ar": [
-      "غلط، ده داخل الكبد.",
-      "غلط، ده داخل الكبد.",
-      "غلط، ده بعد الكبد.",
-      "صح، ده السبب اللي بيحصل قبل دخول الوريد للكبد."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-023",
-    "difficulty": "hard",
-    "q": "Which condition is a presinusoidal intrahepatic cause of portal hypertension?",
-    "options": [
-      "Cirrhosis",
-      "Schistosomiasis",
-      "Budd-Chiari syndrome",
-      "Right-sided heart failure"
-    ],
-    "answer": 1,
-    "why_ar": "البلهارسيا سبب داخل الكبد قبل الجيوب (presinusoidal)، والتليف والالتهاب الكحولي sinusoidal، وبود-كياري بعد الكبد.",
-    "why_en": "Schistosomiasis is a presinusoidal intrahepatic cause, while cirrhosis is sinusoidal.",
-    "page": 120,
-    "x_ar": [
-      "غلط، التليف سبب داخل الكبد لكنه (sinusoidal).",
-      "صح، البلهارسيا بتعمل انسداد قبل الجيوب الكبدية.",
-      "غلط، بود-كياري سبب بعد الكبد.",
-      "غلط، فشل القلب سبب بعد الكبد."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-024",
-    "difficulty": "medium",
-    "q": "Budd-Chiari syndrome is caused by:",
-    "options": [
-      "Hepatic vein thrombosis",
-      "Constrictive pericarditis",
-      "Portal vein thrombosis",
-      "Splenic vein thrombosis"
-    ],
-    "answer": 0,
-    "why_ar": "متلازمة بود-كياري هي تخثر في الأوردة الكبدية، وبتعتبر سبب بعد الكبد.",
-    "why_en": "Budd-Chiari syndrome is hepatic vein thrombosis, a posthepatic cause.",
-    "page": 120,
-    "x_ar": [
-      "صح، بود-كياري هو انسداد الأوردة الكبدية.",
-      "غلط، ده سبب قلبي.",
-      "غلط، ده سبب بابي.",
-      "غلط، ده سبب طحالي."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-025",
-    "difficulty": "hard",
-    "q": "Which mediators are involved in the increased resistance to portal flow?",
-    "options": [
-      "Prostacyclin and TNF only",
-      "Endothelin-1, angiotensin and eicosanoids with reduced nitric oxide",
-      "Insulin and glucagon",
-      "Increased nitric oxide with reduced endothelin"
-    ],
-    "answer": 1,
-    "why_ar": "زيادة المقاومة بتحصل بزيادة ET-1 والأنجيوتنسين والإيكوسانويدات ونقص أكسيد النيتريك، فينقبض البطانة والعضلات الملساء.",
-    "why_en": "Increased resistance involves endothelin-1, angiotensin and eicosanoids with reduced nitric oxide.",
-    "page": 121,
-    "x_ar": [
-      "غلط، دي مش المسببات الرئيسية.",
-      "صح، دي الوسائط اللي بتزود المقاومة في الكبد.",
-      "غلط، دي هرمونات تانية.",
-      "غلط، ده عكس اللي بيحصل."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-026",
-    "difficulty": "medium",
-    "q": "Caput medusae in portal hypertension is:",
-    "options": [
-      "A hernia through the umbilicus",
-      "A pulsating mass at the umbilicus",
-      "A cluster of spider naevi on the chest",
-      "Dilated paraumbilical collateral veins on the abdominal wall"
-    ],
-    "answer": 3,
-    "why_ar": "الـ caput medusae: أوردة حول السرة متسعة على جدار البطن بسبب تحويل الدم عن الوريد البابي.",
-    "why_en": "Caput medusae are dilated paraumbilical collateral veins on the abdominal wall.",
-    "page": 123,
-    "x_ar": [
-      "غلط، ده مش فتق.",
-      "غلط، ده مش وصف للـ caput medusae.",
-      "غلط، الـ spider naevi حاجة تانية خالص.",
-      "صح، الـ caput medusae هي أوردة متسعة حول السرة."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-027",
-    "difficulty": "hard",
-    "q": "In cirrhosis, what proportion of the portal blood flow can be recovered from the hepatic veins?",
-    "options": [
-      "About 50%",
-      "All of it",
-      "About 80%",
-      "About 13%, compared with 100% normally"
-    ],
-    "answer": 3,
-    "why_ar": "في الطبيعي 100% من دم الوريد البابي بيرجع من الأوردة الكبدية، لكن في التليف 13% بس بسبب التحويل.",
-    "why_en": "Normally all of the portal flow can be recovered from the hepatic veins, but in cirrhosis only about 13% is.",
+    "why_ar": "ص124: «Normally 100 % of the portal venous blood flow can be recovered from the hepatic veins, whereas in cirrhosis only 13 % is obtained».",
+    "why_en": "Only 13% is recovered in cirrhosis.",
     "page": 124,
     "x_ar": [
-      "غلط، النسبة أقل بكتير في التليف.",
-      "غلط، ده بيحصل في الكبد السليم بس.",
-      "غلط، النسبة دي مش دقيقة.",
-      "صح، التليف بيخلي معظم الدم يهرب بعيد عن الكبد."
+      "صح: 13% (ص124).",
+      "غلط: 50% أعلى.",
+      "غلط: 80% دي حصة الوريد البابي.",
+      "غلط: 100% في الطبيعي."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-028",
-    "difficulty": "medium",
-    "q": "Which drug is used to prevent variceal bleeding?",
-    "options": [
-      "A beta blocker such as carvedilol, monitoring the heart rate",
-      "Vasopressin",
-      "Octreotide",
-      "Terlipressin"
-    ],
-    "answer": 0,
-    "why_ar": "الوقاية من نزيف الدوالي ببيتا بلوكر زي كارفيديلول مع مراقبة النبض. أما فازوبريسين وأوكتريوتيد وتيرليبريسين فللنزيف النشط.",
-    "why_en": "Prophylaxis uses a beta blocker such as carvedilol with heart rate monitoring.",
-    "page": 128,
-    "x_ar": [
-      "صح، ده العلاج الوقائي المعتمد.",
-      "غلط، مش للوقاية.",
-      "غلط، مش للوقاية.",
-      "غلط، مش للوقاية."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-029",
+    "id": "med-cirrhosis-portal-hypertension-new-45",
     "difficulty": "hard",
-    "q": "Which drug is given as a continuous infusion for acute variceal bleeding?",
+    "q": "Vasopressin in variceal bleeding is given as 20U IV over ... minutes.",
     "options": [
-      "Rifaximin by mouth",
-      "Octreotide, 1 microgram per kg up to 100 micrograms then 1 microgram per kg per hour",
-      "Carvedilol by mouth",
-      "Lactulose by mouth"
+      "5",
+      "15",
+      "30",
+      "60"
     ],
     "answer": 1,
-    "why_ar": "الأوكتريوتيد بيتعطى جرعة 1 ميكروجرام/كجم (بحد أقصى 100) وبعدها تسريب مستمر 1 ميكروجرام/كجم/ساعة.",
-    "why_en": "Octreotide is given as a bolus of 1 microgram per kg up to 100 micrograms, then 1 microgram per kg per hour as an infusion.",
+    "why_ar": "ص127: «vasopressin 20U IV over 15 min, glypressin and terlipressin».",
+    "why_en": "Vasopressin is infused over 15 minutes.",
     "page": 127,
     "x_ar": [
-      "غلط، الريفاكسيمين بيستخدم لعلاج الاعتلال الدماغي الكبدي مش للنزيف الحاد.",
-      "صح، الأوكتريوتيد هو العلاج المعتمد بجرعة تحميل ثم تسريب مستمر لتقليل ضغط الوريد البابي والسيطرة على النزيف.",
-      "غلط، الكارفيديلول بيستخدم للوقاية من النزيف مش لعلاج النزيف الحاد.",
-      "غلط، اللاكتولوز بيستخدم لعلاج الإمساك والاعتلال الدماغي الكبدي."
+      "غلط: 5 دقائق سريع.",
+      "صح: 15 min (ص127).",
+      "غلط: 30 أبطأ.",
+      "غلط: 60 أبطأ."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-030",
+    "id": "med-cirrhosis-portal-hypertension-new-46",
     "difficulty": "hard",
-    "q": "When is the Sengstaken-Blakemore tube used?",
+    "q": "Octreotide is given as 1 mcg/kg (max 100 mcg) followed by ... as a continuous IV infusion.",
     "options": [
-      "For prophylaxis of bleeding",
-      "As the first choice in every variceal bleed",
-      "For ascites that does not respond to diuretics",
-      "In active bleeding when endoscopy is not available"
-    ],
-    "answer": 3,
-    "why_ar": "استخدام أنبوب سنجستاكن-بليكيمور قلّ دلوقتي، وبيستخدم في النزيف النشط بس لما المنظار مش متاح.",
-    "why_en": "Its use has decreased and it is reserved for active bleeding when endoscopy is unavailable.",
-    "page": 128,
-    "x_ar": [
-      "غلط، الأنبوب مش للوقاية من النزيف.",
-      "غلط، المنظار هو الاختيار الأول دائماً.",
-      "غلط، الأنبوب مش لعلاج الاستسقاء.",
-      "صح، بيستخدم في النزيف النشط كحل مؤقت لما المنظار مش متاح."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-031",
-    "difficulty": "medium",
-    "q": "Which measures are included in the general management of variceal bleeding?",
-    "options": [
-      "Diuretics alone",
-      "Venous access with fluids or packed cells, vitamin K and plasma or platelets, gastric lavage through a nasogastric tube, and an intravenous PPI or H2 blocker",
-      "Beta blockers during the bleed",
-      "Immediate oral feeding"
-    ],
-    "answer": 1,
-    "why_ar": "الإجراءات العامة: خط وريدي ومحاليل أو دم، فيتامين K وبلازما وصفائح، غسيل معدة بأنبوب أنفي معدي، ومثبط مضخة أو H2 وريدياً، مع متابعة العلامات والبول.",
-    "why_en": "General measures are venous access with fluids or blood, vitamin K and plasma or platelets, gastric lavage, an IV proton pump inhibitor or H2 blocker, and monitoring.",
-    "page": 127,
-    "x_ar": [
-      "غلط، مدرات البول مش في وقت النزيف.",
-      "صح، الإجراءات العامة تشمل المحاليل وفيتامين K ومثبطات الحموضة.",
-      "غلط، بيتا بلوكرز مش في وقت النزيف.",
-      "غلط، الأكل ممنوع في وقت النزيف."
-    ]
-  },
-  {
-    "id": "med-cirrhosis-portal-hypertension-032",
-    "difficulty": "easy",
-    "q": "Why must ascites be treated gradually?",
-    "options": [
-      "Sudden changes in volume status can precipitate hepatic encephalopathy, kidney failure and death",
-      "Rapid treatment causes hyperkalaemia only",
-      "Rapid treatment causes bleeding varices",
-      "Diuretics stop working if given quickly"
+      "1 mcg/kg/hr",
+      "10 mcg/kg/hr",
+      "100 mcg/hr",
+      "1 mg/kg/hr"
     ],
     "answer": 0,
-    "why_ar": "علاج الاستسقاء لازم يكون تدريجي، لأن التغير المفاجئ في حجم السوائل ممكن يعمل اعتلال دماغي كبدي أو فشل كلوي.",
-    "why_en": "Ascites management must be gradual because sudden changes in volume status can precipitate hepatic encephalopathy, kidney failure and death.",
-    "page": 128,
+    "why_ar": "ص127: «octreotide – 1 mcg/kg body wt (max. 100 mcg), followed by 1mcg/kg/hr as a continuous IV infusion».",
+    "why_en": "The maintenance dose is 1 mcg/kg/hour.",
+    "page": 127,
     "x_ar": [
-      "صح، العلاج السريع بيعمل مضاعفات خطيرة.",
-      "غلط، ممكن يعمل مشاكل تانية كتير.",
-      "غلط، ده مش السبب الرئيسي.",
-      "غلط، ده مش السبب."
+      "صح: 1 mcg/kg/hr (ص127).",
+      "غلط: 10 أعلى عشر مرات.",
+      "غلط: 100 ميكروجرام مش بالكيلو.",
+      "غلط: المليجرام مش الميكروجرام."
     ]
   },
   {
-    "id": "med-cirrhosis-portal-hypertension-033",
-    "difficulty": "medium",
-    "q": "Which measures are used in hepatic encephalopathy?",
+    "id": "med-cirrhosis-portal-hypertension-new-47",
+    "difficulty": "hard",
+    "q": "Prophylaxis of variceal bleeding uses beta blockers such as ...",
     "options": [
-      "High protein diet with no lactulose",
-      "Lactulose, enemas, antibiotics such as rifaximin and dietary protein restriction",
-      "Diuretics and fluid restriction",
-      "Beta blockers and nitrates"
+      "carvedilol",
+      "propranolol only",
+      "atenolol",
+      "bisoprolol"
     ],
-    "answer": 1,
-    "why_ar": "اعتلال الدماغ الكبدي: لاكتولوز وحقن شرجية ومضادات حيوية زي ريفاكسيمين، مع تقييد البروتين في الأكل.",
-    "why_en": "Hepatic encephalopathy is managed with lactulose, enemas, antibiotics such as rifaximin, and protein restriction.",
+    "answer": 0,
+    "why_ar": "ص128: «Prophylaxis of variceal bleeding: Beta blocker (carvidolol) — Heart rate should be monitored».",
+    "why_en": "Carvedilol is the beta blocker named for prophylaxis.",
+    "page": 128,
+    "x_ar": [
+      "صح: carvedilol (ص128).",
+      "غلط: بروبرانولول مش المذكور هنا.",
+      "غلط: أتينولول ممنوع في الضغط حسب ص43.",
+      "غلط: بيسوبرولول مش المذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-48",
+    "difficulty": "hard",
+    "q": "The Sengstaken-Blakemore tube is used only in active bleeding when ... is not available.",
+    "options": [
+      "endoscopy",
+      "surgery",
+      "TIPS",
+      "blood transfusion"
+    ],
+    "answer": 0,
+    "why_ar": "ص128: «Use of Sengstaken-Blakemore tube has decreased now a days, unless in case of active bleeding and the endoscopy not available».",
+    "why_en": "It is a fallback when endoscopy is unavailable.",
+    "page": 128,
+    "x_ar": [
+      "صح: endoscopy (ص128).",
+      "غلط: الجراحة خيار تاني.",
+      "غلط: TIPS لتقليل النزيف المتكرر.",
+      "غلط: نقل الدم داعم مش بديل."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-49",
+    "difficulty": "hard",
+    "q": "Management of ascites includes salt restriction, diuretics such as ...",
+    "options": [
+      "spironolactone",
+      "furosemide only",
+      "acetazolamide",
+      "mannitol"
+    ],
+    "answer": 0,
+    "why_ar": "ص128: «The management includes salt restriction, diuretics (spironolactone), paracentesis, and transjugular intrahepatic portosystemic shunt (TIPS)».",
+    "why_en": "Spironolactone is the diuretic named.",
+    "page": 128,
+    "x_ar": [
+      "صح: spironolactone (ص128).",
+      "غلط: فيوروسيميد مش المذكور.",
+      "غلط: أسيتازولاميد مش مذكور.",
+      "غلط: مانيتول مش مذكور."
+    ]
+  },
+  {
+    "id": "med-cirrhosis-portal-hypertension-new-50",
+    "difficulty": "hard",
+    "q": "Hepatic encephalopathy treatment includes lactulose, enemas and antibiotics such as ...",
+    "options": [
+      "rifaximin",
+      "amoxicillin",
+      "ceftriaxone",
+      "metronidazole"
+    ],
+    "answer": 0,
+    "why_ar": "ص129: «A treatment plan may involve lactulose, enemas, and use of antibiotics such as rifaximin, neomycin, vancomycin, and the quinolones. Restriction of dietary protein is recommended».",
+    "why_en": "Rifaximin is the antibiotic named for encephalopathy.",
     "page": 129,
     "x_ar": [
-      "غلط، البروتين العالي بيزود الأمونيا.",
-      "صح، دي خطوات العلاج المذكورة.",
-      "غلط، مش العلاج الأساسي.",
-      "غلط، مش العلاج الأساسي."
+      "صح: rifaximin (ص129).",
+      "غلط: أموكسيسيلين مش مذكور.",
+      "غلط: سيقترياكسون مش مذكور.",
+      "غلط: ميترونيدازول مش مذكور."
     ]
   }
 ];
