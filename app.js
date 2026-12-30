@@ -2310,9 +2310,13 @@
         if (btn.disabled) return;
         var picked = parseInt(btn.getAttribute('data-opt'), 10);
         saveAnswer(lectureId, q.id, picked, picked === q.answer);
+        // rewrite the address without a navigation, so answering never scrolls
+        // the page back to the top or re-enters the router
         var target = hashAt(index);
-        if (location.hash === target) render(true);
-        else location.hash = target;
+        if (location.hash !== target && history.replaceState) {
+          history.replaceState(null, '', target);
+        }
+        render(true);
       });
     });
 
