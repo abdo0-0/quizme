@@ -1,1221 +1,1053 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["path-granuloma-tb"] = [
   {
-    "id": "path-granuloma-tb-001",
+    "id": "path-granuloma-tb-new-01",
     "difficulty": "easy",
-    "q": "Granulomatous inflammation is defined as:",
+    "q": "Which of the following means a chronic inflammatory reaction characterized by nodular aggregates of macrophages, lymphocytes, plasma cells and giant cells?",
     "options": [
-      "an acute suppurative inflammation with pus formation",
-      "an area of ischaemic necrosis",
-      "nodular aggregates of chronic inflammatory cells",
-      "accumulation of fluid in the interstitial spaces"
-    ],
-    "answer": 2,
-    "why_en": "It is a particular form of chronic inflammatory reaction with nodular aggregates of macrophages, lymphocytes, plasma cells, giant cells and sometimes neutrophils.",
-    "why_ar": "الالتهاب الحبيبي شكل خاص من الالتهاب المزمن بيكوّن تجمعات عقدية من الماكروفاجات والليمفاويات والبلازما خلايا والخلايا العملاقة.",
-    "page": 54,
-    "x_ar": [
-      "غلط، ده وصف للالتهاب الحاد الصديدي.",
-      "غلط، ده وصف لموت الأنسجة بسبب نقص الدم.",
-      "صح، الالتهاب الحبيبي هو تجمعات عقدية من خلايا الالتهاب المزمن.",
-      "غلط، ده تعريف للوذمة أو تجمع السوائل."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-002",
-    "difficulty": "medium",
-    "q": "The essential components of a granuloma are:",
-    "options": [
-      "epithelioid macrophages with lymphocytes",
-      "collections of neutrophils with fibrin",
-      "liquefied necrotic tissue with pus cells",
-      "red blood cells and platelets"
+      "Granulomatous inflammation",
+      "Suppurative inflammation",
+      "Catarrhal inflammation",
+      "Fibrinous inflammation"
     ],
     "answer": 0,
-    "why_en": "The essential components are collections of modified macrophages called epithelioid cells, usually surrounded by a zone of lymphocytes.",
-    "why_ar": "المكونات الأساسية للجرانيولوما هي تجمعات ماكروفاجات متحورة اسمها خلايا ظهارية مع منطقة ليمفاويات حوالينها.",
-    "page": 54,
+    "why_ar": "الكتاب ص52: A particular form of chronic inflammatory reaction characterized by formation of nodular aggregates of particular types of inflammatory cells: macrophages (or cells derived from them), lymphocytes, plasma cells, giant cells and sometimes neutrophils.",
+    "why_en": "Granulomatous inflammation forms nodular aggregates of these inflammatory cells.",
+    "page": 52,
     "x_ar": [
-      "صح، المكونات الأساسية هي خلايا ظهارية (ماكروفاجات متحورة) محاطة بليمفاويات.",
-      "غلط، النيوتروفيل بتبقى في الالتهاب الحاد.",
-      "غلط، ده وصف للخراج.",
-      "غلط، دي مكونات الدم الطبيعية."
+      "صح: Granulomatous inflammation (ص52).",
+      "غلط: Suppurative قيحي.",
+      "غلط: Catarrhal نزلي.",
+      "غلط: Fibrinous ليفي."
     ]
   },
   {
-    "id": "path-granuloma-tb-003",
-    "difficulty": "hard",
-    "q": "Granulomas may represent:",
+    "id": "path-granuloma-tb-new-02",
+    "difficulty": "easy",
+    "q": "Which of the following means collections of modified macrophages in a granuloma?",
     "options": [
-      "type I hypersensitivity reaction",
-      "an acute exudative reaction",
-      "an autoimmune haemolytic reaction",
-      "type IV hypersensitivity reaction"
-    ],
-    "answer": 3,
-    "why_en": "The book states granulomas may represent type IV hypersensitivity reaction.",
-    "why_ar": "الكتاب بيقول إن الجرانيولوما ممكن تمثل تفاعل فرط حساسية من النوع الرابع.",
-    "page": 54,
-    "x_ar": [
-      "غلط، النوع الأول حساسية فورية.",
-      "غلط، ده التهاب حاد.",
-      "غلط، ده تفاعل مناعي مختلف.",
-      "صح، الجرانيولوما بتمثل تفاعل فرط حساسية من النوع الرابع."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-004",
-    "difficulty": "medium",
-    "q": "Diffuse granulomatous reaction is seen in:",
-    "options": [
-      "tuberculosis",
-      "sarcoidosis",
-      "cat-scratch disease",
-      "lepromatous leprosy"
-    ],
-    "answer": 3,
-    "why_en": "Diffuse granulomatous reaction is seen in lepromatous leprosy; tuberculoid reactions include the non-caseating, caseating and suppurative variants.",
-    "why_ar": "التفاعل الحبيبي المنتشر بيحصل في الجذام الجذامي، أما التفاعلات الشبيهة بالسل فمنها غير المتجبن والمتجبن والقيحي.",
-    "page": 54,
-    "x_ar": [
-      "غلط، السل بيعمل تفاعلات شبيهة بالسل (تجبن أو غيره).",
-      "غلط، الساركويد نوع مختلف.",
-      "غلط، مرض خدش القطة بيعمل تفاعل قيحي.",
-      "صح، التفاعل الحبيبي المنتشر هو علامة مميزة للجذام الجذامي."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-005",
-    "difficulty": "medium",
-    "q": "Non-caseating tuberculoid granulomatous reaction is seen in:",
-    "options": [
-      "tuberculosis",
-      "cat-scratch disease",
-      "sarcoidosis, Crohn's",
-      "lepromatous leprosy"
-    ],
-    "answer": 2,
-    "why_en": "Non-caseating tuberculoid reaction occurs in sarcoidosis, Crohn's disease and tuberculoid leprosy.",
-    "why_ar": "التفاعل الحبيبي غير المتجبن بيحصل في الساركويد ومرض كرون والجذام الدرني.",
-    "page": 54,
-    "x_ar": [
-      "غلط، السل ممكن يكون متجبن.",
-      "غلط، مرض خدش القطة بيعمل تفاعل قيحي.",
-      "صح، الساركويد وكرون والجذام الدرني بيعملوا تفاعل غير متجبن.",
-      "غلط، الجذام الجذامي بيعمل تفاعل منتشر."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-006",
-    "difficulty": "medium",
-    "q": "Caseating tuberculoid granulomatous reaction is seen in:",
-    "options": [
-      "tuberculosis",
-      "sarcoidosis",
-      "cat-scratch disease",
-      "Crohn's disease"
+      "Epithelioid cells",
+      "Plasma cells",
+      "Lymphocytes",
+      "Neutrophils"
     ],
     "answer": 0,
-    "why_en": "Caseating tuberculoid reaction is seen in tuberculosis.",
-    "why_ar": "التفاعل الحبيبي المتجبن بيحصل في السل.",
-    "page": 54,
+    "why_ar": "الكتاب ص52: Essential components of a granuloma: collections of modified macrophages called epithelioid cells, usually with a surrounding zone of lymphocytes.",
+    "why_en": "Epithelioid cells are the modified macrophages of a granuloma.",
+    "page": 52,
     "x_ar": [
-      "صح، التفاعل المتجبن هو العلامة المميزة للسل.",
-      "غلط، الساركويد غير متجبن.",
-      "غلط، خدش القطة قيحي.",
-      "غلط، كرون غير متجبن."
+      "صح: Epithelioid cells (ص52).",
+      "غلط: Plasma cells بلازمية.",
+      "غلط: Lymphocytes لمفاوية.",
+      "غلط: Neutrophils عدلات."
     ]
   },
   {
-    "id": "path-granuloma-tb-007",
-    "difficulty": "hard",
-    "q": "Suppurative tuberculoid granulomatous reaction is seen in:",
+    "id": "path-granuloma-tb-new-03",
+    "difficulty": "easy",
+    "q": "Which of the following means the caseating tuberculoid granulomatous reaction?",
     "options": [
-      "tuberculosis",
-      "sarcoidosis",
-      "cat-scratch disease",
-      "lepromatous leprosy"
+      "Tuberculosis",
+      "Sarcoidosis",
+      "Crohn's disease",
+      "Cat-scratch disease"
     ],
-    "answer": 2,
-    "why_en": "Suppurative tuberculoid reaction is seen in cat-scratch disease.",
-    "why_ar": "التفاعل الحبيبي القيحي بيحصل في مرض خدش القطة.",
-    "page": 54,
+    "answer": 0,
+    "why_ar": "الكتاب ص52: Tuberculoid granulomatous reaction — b. Caseating: tuberculosis.",
+    "why_en": "Caseating tuberculoid reaction is tuberculosis.",
+    "page": 52,
     "x_ar": [
-      "غلط، السل بيعمل تجبن.",
-      "غلط، الساركويد غير متجبن.",
-      "صح، التفاعل القيحي بيحصل في مرض خدش القطة.",
-      "غلط، الجذام الجذامي منتشر."
+      "صح: Tuberculosis (ص52).",
+      "غلط: Sarcoidosis غير متجبن.",
+      "غلط: Crohn's disease غير متجبن.",
+      "غلط: Cat-scratch قيحي."
     ]
   },
   {
-    "id": "path-granuloma-tb-008",
-    "difficulty": "medium",
-    "q": "Which of the following is an endogenous foreign body that can cause granuloma?",
+    "id": "path-granuloma-tb-new-04",
+    "difficulty": "easy",
+    "q": "Which of the following means blood spread of tuberculosis with numerous granulomas of millet-seed size?",
     "options": [
-      "Uric acid crystals in gout",
-      "Silica dust",
+      "Miliary tuberculosis",
+      "Isolated organ tuberculosis",
+      "Primary tuberculosis",
+      "Secondary tuberculosis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص55: miliary tuberculosis, when large numbers reach the blood stream and seed lungs, spleen, liver, kidney and other organs with numerous granulomas of millet-seed size; it is rapidly fatal.",
+    "why_en": "Miliary tuberculosis is blood spread with millet-seed granulomas.",
+    "page": 55,
+    "x_ar": [
+      "صح: Miliary tuberculosis (ص55).",
+      "غلط: Isolated organ TB عضو واحد.",
+      "غلط: Primary عدوى أولى.",
+      "غلط: Secondary في متحسسين."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-05",
+    "difficulty": "easy",
+    "q": "Which of the following means tuberculous lymph nodes that become matted and soft due to caseation?",
+    "options": [
+      "Cold abscess",
+      "Empyema",
+      "Ghon's focus",
+      "Assmann focus"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص57: LNs are enlarged and discrete; later they become matted and soft (cold abscess) due to caseation.",
+    "why_en": "Matted soft caseating nodes form a cold abscess.",
+    "page": 57,
+    "x_ar": [
+      "صح: Cold abscess (ص57).",
+      "غلط: Empyema في الجنبة.",
+      "غلط: Ghon's focus بؤرة رئوية.",
+      "غلط: Assmann focus قمية."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-06",
+    "difficulty": "medium",
+    "q": "All of the following is a morphological type of granulomatous reaction except ...",
+    "options": [
+      "Diffuse granulomatous reaction",
+      "Caseating tuberculoid reaction",
+      "Suppurative tuberculoid reaction",
+      "Fibrinoid reaction"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص52: 1. Diffuse granulomatous reaction · 2. Tuberculoid granulomatous reaction — non-caseating، caseating، suppurative — والفبريني نوع تنخر مش نوع تفاعل حبيبي.",
+    "why_en": "Fibrinoid is a type of necrosis, not a granulomatous reaction.",
+    "page": 52,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Fibrinoid مش نوع حبيبي (ص52)."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-07",
+    "difficulty": "medium",
+    "q": "All of the following is a non-caseating granulomatous reaction except ...",
+    "options": [
+      "Sarcoidosis",
+      "Crohn's disease",
+      "Tuberculoid leprosy",
+      "Tuberculosis"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص52: Non-caseating: sarcoidosis, Crohn's disease, tuberculoid leprosy — والسل هو التفاعل المتجبن.",
+    "why_en": "Tuberculosis is the caseating reaction.",
+    "page": 52,
+    "x_ar": [
+      "غلط: غير متجبن.",
+      "غلط: غير متجبن.",
+      "غلط: غير متجبن.",
+      "صح: Tuberculosis متجبن (ص52)."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-08",
+    "difficulty": "medium",
+    "q": "Which of the following is an example of the suppurative granulomatous reaction?",
+    "options": [
+      "Cat-scratch disease",
+      "Sarcoidosis",
+      "Lepromatous leprosy",
+      "Tuberculosis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص52: Suppurative: cat-scratch disease.",
+    "why_en": "Cat-scratch disease is the suppurative granulomatous reaction.",
+    "page": 52,
+    "x_ar": [
+      "صح: Cat-scratch disease (ص52).",
+      "غلط: Sarcoidosis غير متجبن.",
+      "غلط: Lepromatous جبي منتشر.",
+      "غلط: Tuberculosis متجبن."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-09",
+    "difficulty": "medium",
+    "q": "Which of the following is an example of the diffuse granulomatous reaction?",
+    "options": [
+      "Lepromatous leprosy",
+      "Tuberculoid leprosy",
+      "Sarcoidosis",
+      "Cat-scratch disease"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص52: Diffuse granulomatous reaction: seen in lepromatous leprosy.",
+    "why_en": "Lepromatous leprosy shows the diffuse granulomatous reaction.",
+    "page": 52,
+    "x_ar": [
+      "صح: Lepromatous leprosy (ص52).",
+      "غلط: Tuberculoid درني غير متجبن.",
+      "غلط: Sarcoidosis درني غير متجبن.",
+      "غلط: Cat-scratch قيحي."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-10",
+    "difficulty": "medium",
+    "q": "All of the following is a cause of granuloma except ...",
+    "options": [
+      "Infectious agents",
+      "Foreign bodies",
+      "Unsettled etiology",
+      "Neoplastic proliferation"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص53: أنواع الأورام الحبيبية حسب السبب: 1. معدية · 2. أجسام غريبة · 3. سبب غير محدد — والنيوبلازيا مش من الأسباب.",
+    "why_en": "Neoplastic proliferation is not one of the causes of granuloma.",
+    "page": 53,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Neoplastic مش سبب (ص53)."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-11",
+    "difficulty": "medium",
+    "q": "All of the following is an exogenous foreign body causing granuloma except ...",
+    "options": [
+      "Silica",
+      "Asbestos dust",
       "Suture material",
-      "Asbestos dust"
+      "Uric acid crystals"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص53: Exogenous: silica, asbestos dust, suture material, and foreign bodies trapped in tissue such as pieces of glass, wood and metals — وبلورات حمض اليوريك داخلية المنشأ.",
+    "why_en": "Uric acid crystals are an endogenous foreign body.",
+    "page": 53,
+    "x_ar": [
+      "غلط: خارجي.",
+      "غلط: خارجي.",
+      "غلط: خارجي.",
+      "صح: Uric acid داخلي (ص53)."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-12",
+    "difficulty": "medium",
+    "q": "All of the following is an infectious cause of granuloma except ...",
+    "options": [
+      "Tuberculosis",
+      "Leprosy",
+      "Syphilis",
+      "Gout"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص53: Infectious — bacterial: mycobacteria (tuberculosis, leprosy), syphilis, brucellosis · fungi · parasites — والنقرس سببه بلورات حمض اليوريك وهي جسم غريب داخلي.",
+    "why_en": "Gout is caused by uric acid crystals, a foreign body.",
+    "page": 53,
+    "x_ar": [
+      "غلط: معدٍ.",
+      "غلط: معدٍ.",
+      "غلط: معدٍ.",
+      "صح: Gout جسم غريب (ص53)."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-13",
+    "difficulty": "medium",
+    "q": "Tuberculosis is common in communities with a low standard of nutrition and ...",
+    "options": [
+      "housing",
+      "hygiene",
+      "clothing",
+      "income"
     ],
     "answer": 0,
-    "why_en": "Endogenous foreign bodies include keratin and uric acid crystals in gout; silica, asbestos, suture material, glass, wood and metals are exogenous.",
-    "why_ar": "الأجسام الغريبة الداخلية زي الكيراتين وبلورات حمض اليوريك في النقرس، أما السيليكا والأسبستوس والخيوط الجراحية والزجاج والخشب والمعادن فخارجية.",
-    "page": 54,
+    "why_ar": "الكتاب ص53: A chronic infectious granulomatous disease; common in communities with a low standard of nutrition and housing.",
+    "why_en": "TB is common where nutrition and housing standards are low.",
+    "page": 53,
     "x_ar": [
-      "صح، بلورات حمض اليوريك أجسام داخلية.",
-      "غلط، السيليكا جسم خارجي.",
-      "غلط، الخيوط الجراحية جسم خارجي.",
-      "غلط، الأسبستوس جسم خارجي."
+      "صح: housing (ص53).",
+      "غلط: hygiene مش مذكور.",
+      "غلط: clothing مش مذكور.",
+      "غلط: income مش مذكور."
     ]
   },
   {
-    "id": "path-granuloma-tb-009",
-    "difficulty": "hard",
-    "q": "Granulomas of unsettled etiology are seen in:",
+    "id": "path-granuloma-tb-new-14",
+    "difficulty": "medium",
+    "q": "The most common sites of tuberculosis are the lungs and ...",
     "options": [
-      "sarcoidosis and Crohn's disease",
-      "tuberculosis and leprosy",
-      "gout and silicosis",
-      "cat-scratch disease and syphilis"
+      "lymph nodes",
+      "intestine",
+      "larynx",
+      "skin"
     ],
     "answer": 0,
-    "why_en": "Sarcoidosis and Crohn's disease are the granulomas of unsettled etiology.",
-    "why_ar": "الساركويد ومرض كرون هما الجرانيولوما غير محددة السبب.",
-    "page": 54,
+    "why_ar": "الكتاب ص53: Lesions may occur in almost any organ; the most common sites are the lungs and lymph nodes.",
+    "why_en": "The lungs and lymph nodes are the commonest sites of TB.",
+    "page": 53,
     "x_ar": [
-      "صح، الساركويد وكرون أسبابهم غير معروفة.",
-      "غلط، السل والجذام أسبابهم معروفة (بكتيريا).",
-      "غلط، النقرس والسيليكا أسبابهم معروفة.",
-      "غلط، خدش القطة والزهري أسبابهم معروفة."
+      "صح: lymph nodes (ص53).",
+      "غلط: intestine أقل شيوعًا.",
+      "غلط: larynx أقل شيوعًا.",
+      "غلط: skin أقل شيوعًا."
     ]
   },
   {
-    "id": "path-granuloma-tb-010",
-    "difficulty": "easy",
-    "q": "Tuberculosis is defined as:",
-    "options": [
-      "an acute suppurative disease",
-      "a chronic infectious granulomatous disease",
-      "a parasitic infestation of the urinary tract",
-      "an autoimmune disease of the lung"
-    ],
-    "answer": 1,
-    "why_en": "Tuberculosis is a chronic infectious granulomatous disease.",
-    "why_ar": "السل مرض معدٍ مزمن بياخد شكل التهاب حبيبي.",
-    "page": 55,
-    "x_ar": [
-      "غلط، السل مرض مزمن مش حاد.",
-      "صح، السل مرض معدٍ مزمن بيعمل التهاب حبيبي.",
-      "غلط، السل مش طفيليات.",
-      "غلط، السل مرض معدٍ مش مناعي ذاتي."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-011",
+    "id": "path-granuloma-tb-new-15",
     "difficulty": "medium",
-    "q": "The most common sites of tuberculous lesions are:",
+    "q": "In humans tuberculosis is caused by ...",
     "options": [
-      "the liver and spleen",
-      "the lungs and lymph nodes",
-      "the kidney and bladder",
-      "the brain and meninges"
-    ],
-    "answer": 1,
-    "why_en": "Tuberculous lesions may occur in almost any organ, but the most common sites are the lungs and lymph nodes.",
-    "why_ar": "السل ممكن يصيب أي عضو تقريبًا، لكن أكتر الأماكن الرئة والغدد الليمفاوية.",
-    "page": 55,
-    "x_ar": [
-      "غلط، ممكن يصيبهم بس مش الأكثر شيوعاً.",
-      "صح، الرئة والغدد الليمفاوية هما أكتر أماكن شائعة.",
-      "غلط، مش الأكثر شيوعاً.",
-      "غلط، مش الأكثر شيوعاً."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-012",
-    "difficulty": "medium",
-    "q": "Human tuberculosis is caused by:",
-    "options": [
-      "Mycobacterium bovis",
       "Mycobacterium tuberculosis",
-      "Mycobacterium leprae",
+      "Mycobacterium bovis",
+      "Clostridium welchii",
       "Streptococcus viridans"
     ],
-    "answer": 1,
-    "why_en": "Human tubercle bacilli, Mycobacterium tuberculosis, are the etiologic agent in humans; M. bovis affects cows and rarely humans.",
-    "why_ar": "عصية السل البشرية (M. tuberculosis) هي المسبب في الإنسان، أما M. bovis فبتصيب البقر ونادرًا الإنسان.",
-    "page": 55,
+    "answer": 0,
+    "why_ar": "الكتاب ص53: Human tubercle bacilli (Mycobacterium tuberculosis) are the cause in humans.",
+    "why_en": "Mycobacterium tuberculosis causes TB in humans.",
+    "page": 53,
     "x_ar": [
-      "غلط، ده بيصيب البقر.",
-      "صح، الميكروب البشري هو المسبب الرئيسي في الإنسان.",
-      "غلط، ده مسبب الجذام.",
-      "غلط، ده نوع بكتيريا تاني خالص."
+      "صح: M. tuberculosis (ص53).",
+      "غلط: M. bovis في الأبقار ونادرًا في الإنسان.",
+      "غلط: Cl. welchii مش مسبب للسل.",
+      "غلط: Str. viridans مش مسبب للسل."
     ]
   },
   {
-    "id": "path-granuloma-tb-013",
-    "difficulty": "hard",
-    "q": "Ingestion of dust contaminated with tubercle bacilli causes TB of the:",
-    "options": [
-      "lung and tonsils",
-      "skin only",
-      "kidney and bladder",
-      "intestine and tonsils"
-    ],
-    "answer": 3,
-    "why_en": "Inhalation of contaminated dust causes TB of lung and tonsils, while ingestion causes TB of intestine and tonsils; inoculation through skin is uncommon.",
-    "why_ar": "استنشاق التراب الملوث بيعمل سل في الرئة واللوزتين، أما البلع فبيعمل سل في الأمعاء واللوزتين، والعدوى عن طريق الجلد نادرة.",
-    "page": 55,
-    "x_ar": [
-      "غلط، الاستنشاق بيعمل سل رئة ولوزتين.",
-      "غلط، الجلد نادر.",
-      "غلط، ده بيعمل سل أمعاء.",
-      "صح، البلع بيوصل الميكروب للأمعاء واللوزتين."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-014",
+    "id": "path-granuloma-tb-new-16",
     "difficulty": "medium",
-    "q": "Humans can be infected with bovine tubercle bacilli by:",
+    "q": "Ingestion of contaminated dust causes tuberculosis of the intestine and ...",
     "options": [
-      "inhalation of contaminated dust",
-      "inoculation through the skin",
-      "consumption of unpasteurized milk",
-      "insect bites"
+      "tonsils",
+      "lungs",
+      "skin",
+      "larynx"
     ],
-    "answer": 2,
-    "why_en": "Humans can be infected by Mycobacterium bovis through consumption of unpasteurized milk; both cows and humans can serve as reservoirs.",
-    "why_ar": "الإنسان ممكن يتعدى بـ M. bovis من شرب لبن غير مبستر، والبقر والإنسان الاتنين ممكن يكونوا خزان للميكروب.",
-    "page": 55,
+    "answer": 0,
+    "why_ar": "الكتاب ص53: 2. Ingestion of contaminated dust → TB of intestine and tonsils.",
+    "why_en": "Ingested dust causes intestinal and tonsillar TB.",
+    "page": 53,
     "x_ar": [
-      "غلط، ده بيعمل سل رئة.",
-      "غلط، ده نادر.",
-      "صح، شرب اللبن غير المبستر هو طريق العدوى بـ M. bovis.",
-      "غلط، الحشرات مش ناقل للسل."
+      "صح: tonsils (ص53).",
+      "غلط: lungs من الاستنشاق.",
+      "غلط: skin من الدخول عبر الجلد.",
+      "غلط: larynx من الانتشار القصبي."
     ]
   },
   {
-    "id": "path-granuloma-tb-015",
-    "difficulty": "hard",
-    "q": "The course and progression of tuberculosis depend on:",
-    "options": [
-      "the patient's blood group only",
-      "the site of the lesion only",
-      "dose, virulence, host immunity",
-      "the season of the year"
-    ],
-    "answer": 2,
-    "why_en": "The course depends on the dose and virulence of the organism and on the host's immunity status, hypersensitivity, innate immunity, general health, acquired immunity and delayed hypersensitivity.",
-    "why_ar": "مسار المرض بيعتمد على جرعة الميكروب وشراسته، وحالة مناعة العائل وفرط الحساسية عنده، والمناعة الفطرية والصحة العامة والمناعة المكتسبة.",
-    "page": 55,
-    "x_ar": [
-      "غلط، فصيلة الدم مش عامل.",
-      "غلط، مكان الآفة مش العامل الأساسي.",
-      "صح، المسار بيعتمد على الجرعة والمناعة وشراسة الميكروب.",
-      "غلط، الموسم مش عامل."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-016",
+    "id": "path-granuloma-tb-new-17",
     "difficulty": "medium",
-    "q": "The diagnosis of tuberculosis requires detection of acid-fast bacilli in sputum using:",
+    "q": "Humans are infected with bovine tubercle bacilli by drinking ... milk.",
     "options": [
-      "Gram stain",
+      "unpasteurized",
+      "boiled",
+      "skimmed",
+      "condensed"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص53: humans are infected by drinking unpasteurized milk.",
+    "why_en": "Bovine TB reaches humans through unpasteurized milk.",
+    "page": 53,
+    "x_ar": [
+      "صح: unpasteurized (ص53).",
+      "غلط: boiled مش مذكور.",
+      "غلط: skimmed مش مذكور.",
+      "غلط: condensed مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-18",
+    "difficulty": "medium",
+    "q": "Which of the following is the stain used for detection of acid-fast bacilli in sputum?",
+    "options": [
       "Ziehl-Neelsen stain",
-      "Sudan III stain",
-      "osmic acid"
+      "Sudan III",
+      "Osmic acid",
+      "Haematoxylin and eosin"
     ],
-    "answer": 1,
-    "why_en": "Acid-fast bacilli in sputum are detected with the Ziehl-Neelsen stain and then cultured on Lowenstein-Jensen medium.",
-    "why_ar": "عصيات السل المقاومة للحمض بتتكشف في البلغم بصبغة زيل نيلسن، وبعدها بتتزرع على وسط لوفنشتاين-جنسن.",
-    "page": 55,
+    "answer": 0,
+    "why_ar": "الكتاب ص54: Ziehl-Neelsen stain: detection of acid-fast bacilli in sputum.",
+    "why_en": "Ziehl-Neelsen stain detects acid-fast bacilli in sputum.",
+    "page": 54,
     "x_ar": [
-      "غلط، صبغة جرام مش للسل.",
-      "صح، صبغة زيل نيلسن بتكشف العصيات المقاومة للحمض.",
-      "غلط، صبغة دهون.",
-      "غلط، مش صبغة تشخيصية."
+      "صح: Ziehl-Neelsen (ص54).",
+      "غلط: Sudan III للدهن.",
+      "غلط: Osmic acid للدهن.",
+      "غلط: H&E صبغة عامة."
     ]
   },
   {
-    "id": "path-granuloma-tb-017",
-    "difficulty": "hard",
-    "q": "Tubercle bacilli are cultured from sputum using:",
+    "id": "path-granuloma-tb-new-19",
+    "difficulty": "medium",
+    "q": "Which of the following is the conventional medium used for culture of tubercle bacilli?",
     "options": [
-      "blood agar",
-      "MacConkey agar",
-      "Lowenstein-Jensen medium",
+      "Löwenstein-Jensen medium",
+      "Blood agar",
+      "MacConkey medium",
       "Sabouraud medium"
     ],
-    "answer": 2,
-    "why_en": "Conventional culture of tubercle bacilli uses Lowenstein-Jensen medium.",
-    "why_ar": "الزرع التقليدي لعصيات السل بيستخدم وسط لوفنشتاين-جنسن.",
+    "answer": 0,
+    "why_ar": "الكتاب ص54: Culture: on conventional media such as Löwenstein-Jensen medium.",
+    "why_en": "Löwenstein-Jensen is the conventional TB culture medium.",
+    "page": 54,
+    "x_ar": [
+      "صح: Löwenstein-Jensen (ص54).",
+      "غلط: Blood agar مش مذكور.",
+      "غلط: MacConkey مش مذكور.",
+      "غلط: Sabouraud مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-20",
+    "difficulty": "medium",
+    "q": "Which of the following means the purified protein derivative used as the antigen in the tuberculin test?",
+    "options": [
+      "PPD",
+      "ZN",
+      "LJ",
+      "DIC"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص54: Skin test: tuberculin (Mantoux) test, using PPD (purified protein derivative) as the test antigen.",
+    "why_en": "PPD stands for purified protein derivative, the tuberculin test antigen.",
+    "page": 54,
+    "x_ar": [
+      "صح: PPD (ص54).",
+      "غلط: ZN صبغة.",
+      "غلط: LJ وسط زرع.",
+      "غلط: DIC تجلط منتشر."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-21",
+    "difficulty": "medium",
+    "q": "The tuberculin test is read within ... hours.",
+    "options": [
+      "48-72",
+      "12-24",
+      "6-12",
+      "5 days"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص54: injected intradermally in the forearm and read within 48-72 hours.",
+    "why_en": "The Mantoux test is read within 48-72 hours.",
+    "page": 54,
+    "x_ar": [
+      "صح: 48-72 (ص54).",
+      "غلط: 12-24 قصيرة.",
+      "غلط: 6-12 قصيرة.",
+      "غلط: 5 days طويلة."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-22",
+    "difficulty": "medium",
+    "q": "Grossly, tubercles are microscopic ... mm in size.",
+    "options": [
+      "1-2",
+      "5-10",
+      "10-20",
+      "0.1"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص54: tubercles are microscopic (1-2 mm); when they fuse they form small yellowish-greyish nodules.",
+    "why_en": "Tubercles measure 1-2 mm.",
+    "page": 54,
+    "x_ar": [
+      "صح: 1-2 mm (ص54).",
+      "غلط: 5-10 كبيرة.",
+      "غلط: 10-20 كبيرة.",
+      "غلط: 0.1 صغيرة جدًا."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-23",
+    "difficulty": "medium",
+    "q": "Microscopically the tubercle shows central caseation surrounded by epithelioid and ... cells.",
+    "options": [
+      "giant",
+      "plasma",
+      "mast",
+      "endothelial"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص54: Microscopic: central caseation surrounded by epithelioid and giant cells, enclosed in a wide zone of lymphocytes and fibroblasts.",
+    "why_en": "Central caseation is surrounded by epithelioid and giant cells.",
+    "page": 54,
+    "x_ar": [
+      "صح: giant (ص54).",
+      "غلط: plasma في النطاق المحيط مش حول التجبن.",
+      "غلط: mast مش مذكورة.",
+      "غلط: endothelial مش مذكورة."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-24",
+    "difficulty": "medium",
+    "q": "Which of the following means lesions with fibrin-rich exudate, numerous lymphocytes and scanty epithelioid and giant cells?",
+    "options": [
+      "Exudative lesions",
+      "Proliferative lesions",
+      "Caseating tubercles",
+      "Fibrocaseous lesions"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص54: Exudative lesions ... characterized by inflammatory exudate rich in fibrin, numerous lymphocytes and often polymorphs, while epithelioid and giant cells are scanty.",
+    "why_en": "Exudative lesions have fibrin-rich exudate and scanty epithelioid and giant cells.",
+    "page": 54,
+    "x_ar": [
+      "صح: Exudative lesions (ص54).",
+      "غلط: Proliferative فيها خلايا شبه ظهارية وعملاقة.",
+      "غلط: Caseating tubercles آفة تكاثرية.",
+      "غلط: Fibrocaseous في السل الثانوي."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-25",
+    "difficulty": "medium",
+    "q": "Which of the following is the hallmark of activity in a tuberculous lesion?",
+    "options": [
+      "Caseation and softening",
+      "Fibrosis",
+      "Encapsulation",
+      "Calcification"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص55: The hallmark of healing is fibrosis; the hallmark of activity is caseation and softening.",
+    "why_en": "Caseation and softening mark activity; fibrosis marks healing.",
     "page": 55,
     "x_ar": [
-      "غلط، مش وسط للسل.",
-      "غلط، مش وسط للسل.",
-      "صح، لوفنشتاين-جنسن هو الوسط التقليدي لزرع السل.",
-      "غلط، وسط للفطريات."
+      "صح: Caseation and softening (ص55).",
+      "غلط: Fibrosis علامة الشفاء.",
+      "غلط: Encapsulation تغليف.",
+      "غلط: Calcification مش مذكور."
     ]
   },
   {
-    "id": "path-granuloma-tb-018",
+    "id": "path-granuloma-tb-new-26",
     "difficulty": "medium",
-    "q": "The tuberculin (Mantoux) test uses PPD, which is:",
+    "q": "Which of the following means surrounding a large caseous lesion by fibrosis with dormant bacilli inside?",
     "options": [
-      "PPD read at 48-72 hours",
-      "a live vaccine given orally",
-      "a stain for acid-fast bacilli",
-      "a culture medium"
+      "Encapsulation",
+      "Resolution",
+      "Exudation",
+      "Cavitation"
     ],
     "answer": 0,
-    "why_en": "PPD is purified protein derivative, injected intradermally in the forearm, and the test is read within 48-72 hours.",
-    "why_ar": "الـ PPD هو مشتق بروتيني منقى بيتحقن داخل الجلد في الساعد، والنتيجة بتتقري خلال 48-72 ساعة.",
+    "why_ar": "الكتاب ص55: larger caseous lesions may be surrounded by fibrosis (encapsulation), and some bacilli may remain alive and dormant inside.",
+    "why_en": "Encapsulation walls off a caseous lesion with dormant bacilli inside.",
     "page": 55,
     "x_ar": [
-      "صح، الـ PPD بيتحقن والنتيجة بتتقري بعد 48-72 ساعة.",
-      "غلط، مش لقاح حي.",
-      "غلط، مش صبغة.",
-      "غلط، مش وسط زرع."
+      "صح: Encapsulation (ص55).",
+      "غلط: Resolution مش المصطلح هنا.",
+      "غلط: Exudation نوع آفة.",
+      "غلط: Cavitation تكوّن تجاويف."
     ]
   },
   {
-    "id": "path-granuloma-tb-019",
+    "id": "path-granuloma-tb-new-27",
     "difficulty": "medium",
-    "q": "Tubercles are described as:",
+    "q": "Miliary tuberculosis seeds the organs with granulomas of ... size.",
     "options": [
-      "large cystic lesions filled with pus",
-      "soft fatty masses",
-      "calcified stones",
-      "1-2 mm firm yellowish nodules"
-    ],
-    "answer": 3,
-    "why_en": "Tubercles are microscopic (1-2 mm), firm, and when they fuse form small yellowish grayish nodules; they may appear soft and cheesy due to caseation.",
-    "why_ar": "الدرنات حجمها ميكروسكوبي (1-2 مم) وصلبة، ولما تتحد بتكوّن عقيدات صفراء رمادية، وممكن تبان طرية وجبنية بسبب التجبن.",
-    "page": 56,
-    "x_ar": [
-      "غلط، الدرنات مش أكياس صديدية.",
-      "غلط، مش دهون.",
-      "غلط، مش حصوات.",
-      "صح، الدرنات عقيدات صغيرة صلبة (1-2 مم)."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-020",
-    "difficulty": "hard",
-    "q": "Microscopically, a tubercle consists of:",
-    "options": [
-      "a central abscess surrounded by neutrophils",
-      "a fibrous capsule with no central necrosis",
-      "central caseation with giant cells",
-      "fat vacuoles surrounded by macrophages"
-    ],
-    "answer": 2,
-    "why_en": "A tubercle shows central caseation surrounded by epithelioid and giant cells, enclosed in a wide zone of lymphocytes and fibroblasts.",
-    "why_ar": "الدرنة عبارة عن تجبن مركزي حواليه خلايا ظهارية وعملاقة، وبيحيط بيهم نطاق واسع من الليمفاويات والفيبروبلاستس.",
-    "page": 56,
-    "x_ar": [
-      "غلط، مش خراج.",
-      "غلط، الدرنة فيها تجبن.",
-      "صح، الدرنة فيها تجبن مركزي وخلايا عملاقة.",
-      "غلط، مش فجوات دهنية."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-021",
-    "difficulty": "hard",
-    "q": "Exudative tuberculous lesions occur with:",
-    "options": [
-      "a small dose of bacilli with high immunity",
-      "no hypersensitivity at all",
-      "a healed primary lesion",
-      "large dose with low immunity"
-    ],
-    "answer": 3,
-    "why_en": "Exudative lesions occur with a large dose of bacilli, low immunity and high hypersensitivity.",
-    "why_ar": "الآفات النضحية بتحصل مع جرعة كبيرة من العصيات ومناعة ضعيفة وفرط حساسية عالي.",
-    "page": 56,
-    "x_ar": [
-      "غلط، ده بيعمل تليف.",
-      "غلط، لازم يكون فيه حساسية.",
-      "غلط، ده شفاء.",
-      "صح، الجرعة الكبيرة والمناعة الضعيفة بتعمل آفات نضحية."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-022",
-    "difficulty": "hard",
-    "q": "Exudative tuberculous lesions are characterized by:",
-    "options": [
-      "a central caseation with many epithelioid and giant cells",
-      "fibrin-rich exudate, scanty epithelioid cells",
-      "dense fibrosis with calcification",
-      "fat necrosis with chalky deposits"
-    ],
-    "answer": 1,
-    "why_en": "The exudate is rich in fibrin with numerous lymphocytes and often polymorphs, while epithelioid and giant cells are scanty; these lesions are typical of TB of serous membranes.",
-    "why_ar": "الإفراز غني بالفيبرين وفيه ليمفاويات كتير وأحيانًا خلايا متعددة النوى، بينما الخلايا الظهارية والعملاقة قليلة، وده نموذجي في سل الأغشية المصلية.",
-    "page": 56,
-    "x_ar": [
-      "غلط، ده وصف الدرنة العادية.",
-      "صح، الإفراز غني بالفيبرين وخلايا قليلة.",
-      "غلط، ده وصف الشفاء.",
-      "غلط، ده وصف مختلف."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-023",
-    "difficulty": "medium",
-    "q": "Healing of a tuberculous lesion occurs by:",
-    "options": [
-      "resolution without fibrosis",
-      "caseation and softening",
-      "liquefactive necrosis",
-      "fibrosis of small lesions"
-    ],
-    "answer": 3,
-    "why_en": "Healing is produced by fibrosis; small lesions are totally replaced by fibrous tissue and larger caseous lesions are encapsulated.",
-    "why_ar": "الشفاء بيحصل بالتليف، فالآفات الصغيرة بتتحول لنسيج ليفي والكبيرة المتجبنة بتتحاط بمحفظة ليفية.",
-    "page": 56,
-    "x_ar": [
-      "غلط، التليف هو الأساس.",
-      "غلط، ده نشاط.",
-      "غلط، ده مش شفاء.",
-      "صح، الشفاء بيحصل بالتليف."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-024",
-    "difficulty": "hard",
-    "q": "Encapsulation of a large caseous tuberculous lesion is important because:",
-    "options": [
-      "it means the bacilli are all dead",
-      "dormant bacilli may reactivate",
-      "it prevents any future disease",
-      "it causes miliary tuberculosis immediately"
-    ],
-    "answer": 1,
-    "why_en": "Some bacilli may remain alive and dormant within capsulated lesions, and reactivation may occur if body resistance is lowered.",
-    "why_ar": "بعض العصيات ممكن تفضل حية وكامنة جوه الآفات المغلفة، ولو مقاومة الجسم قلت ممكن يحصل تنشيط تاني للمرض.",
-    "page": 56,
-    "x_ar": [
-      "غلط، ممكن يفضل فيه ميكروب حي.",
-      "صح، الميكروب ممكن يفضل كامن ويحصل تنشيط.",
-      "غلط، مش بيمنع المرض تماماً.",
-      "غلط، مش بيعمل سل دخني."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-025",
-    "difficulty": "medium",
-    "q": "The hallmark of healing of tuberculosis is:",
-    "options": [
-      "caseation",
-      "softening",
-      "cavitation",
-      "fibrosis"
-    ],
-    "answer": 3,
-    "why_en": "The hallmark of healing is fibrosis; the hallmark of activity is caseation and softening.",
-    "why_ar": "علامة الشفاء هي التليف، أما علامة النشاط فهي التجبن والطراوة.",
-    "page": 56,
-    "x_ar": [
-      "غلط، ده نشاط.",
-      "غلط، ده نشاط.",
-      "غلط، ده نشاط.",
-      "صح، التليف هو علامة الشفاء."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-026",
-    "difficulty": "medium",
-    "q": "The hallmark of activity of a tuberculous lesion is:",
-    "options": [
-      "fibrosis and calcification",
-      "encapsulation",
-      "caseation and softening",
-      "complete replacement by fibrous tissue"
-    ],
-    "answer": 2,
-    "why_en": "The hallmark of activity is caseation and softening.",
-    "why_ar": "علامة نشاط الآفة السلية هي التجبن والطراوة.",
-    "page": 56,
-    "x_ar": [
-      "غلط، ده شفاء.",
-      "غلط، ده شفاء.",
-      "صح، التجبن والطراوة علامة نشاط المرض.",
-      "غلط، ده شفاء."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-027",
-    "difficulty": "medium",
-    "q": "Local spread of tuberculosis to the surroundings occurs by:",
-    "options": [
-      "the bloodstream only",
-      "carried by macrophages",
-      "the bronchial tree only",
-      "lymphatic channels only"
-    ],
-    "answer": 1,
-    "why_en": "In local spread bacilli are carried by macrophages into the surrounding lymphatics and tissue spaces.",
-    "why_ar": "في الانتشار الموضعي الماكروفاجات بتحمل العصيات للأنسجة والمسافات الليمفاوية حوالين الآفة.",
-    "page": 57,
-    "x_ar": [
-      "غلط، مش الدم.",
-      "صح، الماكروفاجات بتنقل الميكروب للأنسجة المحيطة.",
-      "غلط، مش القصبات.",
-      "غلط، مش الليمف فقط."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-028",
-    "difficulty": "medium",
-    "q": "Lymphatic spread of tuberculosis results in:",
-    "options": [
-      "miliary tuberculosis",
-      "tuberculosis of the larynx",
-      "regional tuberculous lymphadenitis",
-      "tuberculous peritonitis only"
-    ],
-    "answer": 2,
-    "why_en": "Lymphatic spread produces a regional tuberculous lymphadenitis.",
-    "why_ar": "الانتشار الليمفاوي بيعمل التهاب غدد ليمفاوية سلي إقليمي.",
-    "page": 57,
-    "x_ar": [
-      "غلط، ده انتشار دموي.",
-      "غلط، ده انتشار قصبي.",
-      "صح، الانتشار الليمفاوي بيعمل التهاب غدد إقليمي.",
-      "غلط، ده انتشار موضعي."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-029",
-    "difficulty": "hard",
-    "q": "Miliary tuberculosis occurs when:",
-    "options": [
-      "a small dose of bacilli enters the blood and is destroyed",
-      "the organism settles in one organ only",
-      "bacilli spread along the bronchial tree",
-      "large numbers seed organs with miliary granulomas"
-    ],
-    "answer": 3,
-    "why_en": "Miliary TB follows a large number of organisms entering the blood, seeding organs with numerous millet seed sized granulomas; it is rapidly fatal.",
-    "why_ar": "السل الدخني بيحصل لما أعداد كبيرة من الميكروب تدخل الدم وتنشر حبيبات بحجم حبة الدخن في الأعضاء، وده سريع القتل.",
-    "page": 57,
-    "x_ar": [
-      "غلط، ده مش بيعمل سل دخني.",
-      "غلط، ده مش دخني.",
-      "غلط، ده انتشار قصبي.",
-      "صح، السل الدخني بيحصل لما أعداد كبيرة تنتشر في الدم."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-030",
-    "difficulty": "hard",
-    "q": "Intracanalicular spread of tuberculosis is illustrated by:",
-    "options": [
-      "spread through the bloodstream to the spleen",
-      "spread by macrophages to surrounding tissue",
-      "larynx via bronchus, kidney via ureter",
-      "spread through lymphatics to the hilar nodes"
-    ],
-    "answer": 2,
-    "why_en": "Intracanalicular spread is spread along epithelial lined surfaces, as from larynx through the bronchus or from kidney down the ureter to the trigone of the bladder.",
-    "why_ar": "الانتشار داخل القنوات معناه الانتشار على أسطح مبطنة بالظهارة، زي من الحنجرة عبر الشعب، أو من الكلى نازل بالحالب لمثلث المثانة.",
-    "page": 57,
-    "x_ar": [
-      "غلط، ده دموي.",
-      "غلط، ده موضعي.",
-      "صح، الانتشار داخل القنوات بيحصل على الأسطح المبطنة بظهارة.",
-      "غلط، ده ليمفاوي."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-031",
-    "difficulty": "easy",
-    "q": "Primary tuberculosis is:",
-    "options": [
-      "a reactivation of a previous infection in adults",
-      "an infection of sensitized individuals",
-      "always miliary",
-      "the initial infection, usually seen in children"
-    ],
-    "answer": 3,
-    "why_en": "Primary TB is the initial infection, usually in children; secondary TB is reactivation or reinfection, mostly in adults.",
-    "why_ar": "السل الأولي هو العدوى الأولى وعادة في الأطفال، أما الثانوي فهو تنشيط لعدوى قديمة أو عدوى جديدة وغالبًا في البالغين.",
-    "page": 57,
-    "x_ar": [
-      "غلط، ده ثانوي.",
-      "غلط، ده ثانوي.",
-      "غلط، مش دايماً.",
-      "صح، السل الأولي هو أول عدوى وغالباً في الأطفال."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-032",
-    "difficulty": "medium",
-    "q": "Secondary tuberculosis is defined as:",
-    "options": [
-      "the first infection with tubercle bacilli",
-      "tuberculous infection of sensitized individuals",
-      "infection confined to the intestine",
-      "infection of a newborn"
-    ],
-    "answer": 1,
-    "why_en": "Secondary TB is tuberculous infection of sensitized individuals, mostly adults, as reactivation or reinfection.",
-    "why_ar": "السل الثانوي هو عدوى السل في أفراد سبق تحسسهم، وغالبًا في البالغين، سواء تنشيط أو عدوى جديدة.",
-    "page": 57,
-    "x_ar": [
-      "غلط، ده أولي.",
-      "صح، السل الثانوي بيحصل في أفراد سبق تحسسهم.",
-      "غلط، مش محصور في الأمعاء.",
-      "غلط، مش محصور في حديثي الولادة."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-033",
-    "difficulty": "hard",
-    "q": "Tissue destruction in secondary tuberculosis is more marked than in primary because of:",
-    "options": [
-      "a lower dose of bacilli",
-      "the absence of immunity",
-      "the site of the lesion",
-      "hypersensitivity"
-    ],
-    "answer": 3,
-    "why_en": "The table states tissue destruction is more marked in secondary TB due to hypersensitivity.",
-    "why_ar": "الجدول بيقول إن تدمير الأنسجة أكتر في السل الثانوي بسبب فرط الحساسية.",
-    "page": 57,
-    "x_ar": [
-      "غلط، الجرعة مش السبب.",
-      "غلط، المناعة موجودة.",
-      "غلط، المكان مش السبب.",
-      "صح، فرط الحساسية هو السبب في زيادة تدمير الأنسجة."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-034",
-    "difficulty": "hard",
-    "q": "Regarding tissue reaction and spread, the table states that in primary tuberculosis:",
-    "options": [
-      "the tissue reaction is accelerated and spread is less common",
-      "the tissue reaction is slow and spread is more common",
-      "the reaction is accelerated and spread is more common",
-      "there is no tissue reaction at all"
-    ],
-    "answer": 1,
-    "why_en": "Primary TB shows a slow tissue reaction and more common spread; secondary TB shows an accelerated reaction and less common spread.",
-    "why_ar": "في السل الأولي التفاعل النسيجي بطيء والانتشار أكتر، أما الثانوي فالتفاعل متسارع والانتشار أقل.",
-    "page": 57,
-    "x_ar": [
-      "غلط، التفاعل في الأولي بطيء.",
-      "صح، في الأولي التفاعل بطيء والانتشار أكتر.",
-      "غلط، التفاعل مش متسارع في الأولي.",
-      "غلط، فيه تفاعل."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-035",
-    "difficulty": "hard",
-    "q": "In primary tuberculosis, the factors that affect the course of infection are:",
-    "options": [
-      "innate immunity",
-      "innate immunity, acquired immunity and hypersensitivity",
-      "hypersensitivity only",
-      "acquired immunity only"
+      "millet-seed",
+      "walnut",
+      "pea",
+      "orange"
     ],
     "answer": 0,
-    "why_en": "In primary TB the course depends on innate immunity; in secondary TB on innate immunity, acquired immunity and hypersensitivity.",
-    "why_ar": "في السل الأولي المسار بيعتمد على المناعة الفطرية، وفي الثانوي على المناعة الفطرية والمكتسبة وفرط الحساسية.",
-    "page": 57,
+    "why_ar": "الكتاب ص55: seed lungs, spleen, liver, kidney and other organs with numerous granulomas of millet-seed size; it is rapidly fatal.",
+    "why_en": "Miliary granulomas are of millet-seed size.",
+    "page": 55,
     "x_ar": [
-      "صح، في الأولي المناعة الفطرية هي الأساس.",
-      "غلط، ده في الثانوي.",
-      "غلط، مش الحساسية فقط.",
-      "غلط، مش المكتسبة فقط."
+      "صح: millet-seed (ص55).",
+      "غلط: walnut كبيرة.",
+      "غلط: pea مش مذكور.",
+      "غلط: orange كبيرة."
     ]
   },
   {
-    "id": "path-granuloma-tb-036",
+    "id": "path-granuloma-tb-new-28",
     "difficulty": "medium",
-    "q": "The primary complex of tuberculosis consists of:",
+    "q": "Intracanalicular spread of renal tuberculosis goes down the ureter to the ... of the bladder.",
     "options": [
-      "only the primary focus in the lung",
-      "the cavity and the pleura",
-      "focus, lymphangitis, nodes",
-      "the hilar nodes only"
+      "trigone",
+      "dome",
+      "neck",
+      "lateral wall"
     ],
-    "answer": 2,
-    "why_en": "In primary TB the bacilli are present in three sites: the infected organ, the draining lymphatics (TB lymphangitis) and the draining lymph nodes (TB lymphadenitis).",
-    "why_ar": "في السل الأولي الميكروب موجود في تلات أماكن: العضو المصاب، والأوعية الليمفاوية المصرفة، والغدد الليمفاوية المصرفة.",
+    "answer": 0,
+    "why_ar": "الكتاب ص55: TB of the kidney spreading down the ureter to the trigone of the bladder.",
+    "why_en": "Renal TB spreads down the ureter to the bladder trigone.",
+    "page": 55,
+    "x_ar": [
+      "صح: trigone (ص55).",
+      "غلط: dome مش مذكور.",
+      "غلط: neck مش مذكور.",
+      "غلط: lateral wall مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-29",
+    "difficulty": "medium",
+    "q": "Primary tuberculosis occurs in children, while secondary tuberculosis occurs in ...",
+    "options": [
+      "adults",
+      "neonates",
+      "the elderly only",
+      "infants"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص56: Age — Primary: Children. Secondary: Adults.",
+    "why_en": "Secondary TB occurs in adults.",
+    "page": 56,
+    "x_ar": [
+      "صح: adults (ص56).",
+      "غلط: neonates مش مذكور.",
+      "غلط: elderly only مش مذكور.",
+      "غلط: infants مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-30",
+    "difficulty": "medium",
+    "q": "Which of the following explains the more marked tissue destruction of secondary tuberculosis?",
+    "options": [
+      "Hypersensitivity",
+      "Innate immunity",
+      "Slow tissue reaction",
+      "Less spread"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص56: Tissue destruction — Primary: Less marked. Secondary: More marked, due to hypersensitivity.",
+    "why_en": "Secondary TB destroys more tissue because of hypersensitivity.",
+    "page": 56,
+    "x_ar": [
+      "صح: Hypersensitivity (ص56).",
+      "غلط: Innate immunity عامل في الأولي.",
+      "غلط: Tissue reaction متسارع مش بطيء.",
+      "غلط: Spread أقل شيوعًا."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-31",
+    "difficulty": "medium",
+    "q": "Which of the following means the peripheral parenchymal subpleural lesion of primary pulmonary tuberculosis?",
+    "options": [
+      "Ghon's focus",
+      "Assmann focus",
+      "Cold abscess",
+      "Empyema"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص56: A peripheral parenchymal subpleural lesion (Ghon's focus), usually just above or just below the interlobar fissure.",
+    "why_en": "Ghon's focus is the peripheral subpleural lesion of primary TB.",
+    "page": 56,
+    "x_ar": [
+      "صح: Ghon's focus (ص56).",
+      "غلط: Assmann focus قمية في الثانوي.",
+      "غلط: Cold abscess في العقد.",
+      "غلط: Empyema في الجنبة."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-32",
+    "difficulty": "medium",
+    "q": "Ghon's focus lies usually just above or just below the ... fissure.",
+    "options": [
+      "interlobar",
+      "oblique",
+      "horizontal",
+      "major"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص56: usually just above or just below the interlobar fissure.",
+    "why_en": "Ghon's focus lies near the interlobar fissure.",
+    "page": 56,
+    "x_ar": [
+      "صح: interlobar (ص56).",
+      "غلط: oblique نفس المعنى لكن النص interlobar.",
+      "غلط: horizontal مش النص.",
+      "غلط: major مش النص."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-33",
+    "difficulty": "medium",
+    "q": "In primary pulmonary tuberculosis the enlarged hilar lymph nodes show a ... tuberculous reaction.",
+    "options": [
+      "caseating",
+      "non-caseating",
+      "suppurative",
+      "fibrinoid"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص57: Enlarged hilar lymph nodes draining the parenchymal focus, showing caseating tuberculous reaction.",
+    "why_en": "The hilar nodes show caseating reaction.",
+    "page": 57,
+    "x_ar": [
+      "صح: caseating (ص57).",
+      "غلط: non-caseating للساركويد وكرون.",
+      "غلط: suppurative لخدش القطة.",
+      "غلط: fibrinoid نوع تنخر."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-34",
+    "difficulty": "medium",
+    "q": "Which of the following means the apical lesion of secondary tuberculosis at a site of high oxygen tension?",
+    "options": [
+      "Assmann focus",
+      "Ghon's focus",
+      "Cold abscess",
+      "Caseous focus"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص58: Apical lesions: the pulmonary focus is at sites of high oxygen tension, especially the apices (Assmann focus).",
+    "why_en": "The apical focus of secondary TB is the Assmann focus.",
     "page": 58,
     "x_ar": [
-      "غلط، ناقص.",
-      "غلط، ناقص.",
-      "صح، المركب الأولي بيشمل البؤرة والأوعية والغدد.",
-      "غلط، ناقص."
+      "صح: Assmann focus (ص58).",
+      "غلط: Ghon's focus في الأولي.",
+      "غلط: Cold abscess في العقد.",
+      "غلط: Caseous focus وصف عام."
     ]
   },
   {
-    "id": "path-granuloma-tb-037",
-    "difficulty": "hard",
-    "q": "Ghon's complex comprises:",
+    "id": "path-granuloma-tb-new-35",
+    "difficulty": "medium",
+    "q": "In tuberculosis of the tonsils the affected lymph nodes are the ... nodes.",
     "options": [
-      "Ghon focus, caseating hilar nodes",
-      "a cavity with a fibrous wall",
-      "an apical caseous lesion only",
-      "a pleural effusion with hilar nodes"
+      "cervical",
+      "hilar",
+      "mesenteric",
+      "inguinal"
     ],
     "answer": 0,
-    "why_en": "Ghon's complex is a peripheral subpleural parenchymal lesion (Ghon's focus), tuberculous lymphangitis, and enlarged hilar nodes with caseating reaction.",
-    "why_ar": "مركب جون بيتكوّن من آفة طرفية تحت الجنبة (بؤرة جون) والتهاب أوعية ليمفاوية سلي وغدد سرية متضخمة متجبنة.",
-    "page": 58,
-    "x_ar": [
-      "صح، مركب جون هو البؤرة والتهاب الأوعية والغدد.",
-      "غلط، ده ثانوي.",
-      "غلط، ناقص.",
-      "غلط، ناقص."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-038",
-    "difficulty": "hard",
-    "q": "The Ghon focus is usually situated:",
-    "options": [
-      "just above or just below the interlobar fissure",
-      "at the lung apex",
-      "in the hilar region",
-      "in the pleural cavity"
-    ],
-    "answer": 0,
-    "why_en": "The Ghon focus is a peripheral subpleural lesion usually just above or just below the interlobar fissure.",
-    "why_ar": "بؤرة جون آفة طرفية تحت الجنبة، وبتكون عادة فوق أو تحت الشق بين الفصوص مباشرة.",
-    "page": 58,
-    "x_ar": [
-      "صح، بؤرة جون طرفية تحت الجنبة.",
-      "غلط، ده ثانوي.",
-      "غلط، ده غدد.",
-      "غلط، ده تجويف."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-039",
-    "difficulty": "medium",
-    "q": "The fate of primary pulmonary tuberculosis includes:",
-    "options": [
-      "healing, reactivation or spread",
-      "always complete resolution without fibrosis",
-      "always miliary tuberculosis",
-      "always progression to carcinoma"
-    ],
-    "answer": 0,
-    "why_en": "The fate is localization and healing by fibrosis, reactivation of dormant bacilli, or spread if localization fails.",
-    "why_ar": "النهاية إما تحصر وشفاء بالتليف، أو تنشيط للعصيات الكامنة، أو انتشار لو التحصر فشل.",
-    "page": 58,
-    "x_ar": [
-      "صح، النهاية شفاء أو تنشيط أو انتشار.",
-      "غلط، مش دايماً.",
-      "غلط، مش دايماً.",
-      "غلط، مش سرطان."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-040",
-    "difficulty": "medium",
-    "q": "Direct spread of primary pulmonary tuberculosis leads to:",
-    "options": [
-      "tuberculosis of the larynx only",
-      "miliary tuberculosis",
-      "tuberculous pneumonia, pleurisy and pericarditis",
-      "renal tuberculosis"
-    ],
-    "answer": 2,
-    "why_en": "Direct spread leads to tuberculous pneumonia, pleurisy and pericarditis; bronchial spread leads to TB bronchopneumonia and laryngeal TB.",
-    "why_ar": "الانتشار المباشر بيعمل التهاب رئوي سلي وجنبة وتامور، أما الانتشار القصبي فبيعمل التهاب رئوي قصبي سلي وسل حنجرة.",
-    "page": 58,
-    "x_ar": [
-      "غلط، ده قصبي.",
-      "غلط، ده دموي.",
-      "صح، الانتشار المباشر بيعمل التهاب رئوي وجنبة وتامور.",
-      "غلط، ده دموي."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-041",
-    "difficulty": "medium",
-    "q": "In primary TB of the tonsils, the affected lymph nodes are:",
-    "options": [
-      "cervical lymph nodes",
-      "hilar lymph nodes",
-      "mesenteric lymph nodes",
-      "inguinal lymph nodes"
-    ],
-    "answer": 0,
-    "why_en": "Hilar nodes are involved in primary TB of the lung, cervical nodes in TB of the tonsils, and mesenteric nodes in TB of the intestine.",
-    "why_ar": "في سل الرئة بتتأثر الغدد السرية، وفي سل اللوزتين الغدد العنقية، وفي سل الأمعاء الغدد المساريقية.",
-    "page": 59,
-    "x_ar": [
-      "صح، اللوزتين بيأثروا على الغدد العنقية.",
-      "غلط، ده للرئة.",
-      "غلط، ده للأمعاء.",
-      "غلط، ده للفخذ."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-042",
-    "difficulty": "medium",
-    "q": "Grossly, tuberculous lymphadenitis shows lymph nodes that are:",
-    "options": [
-      "enlarged, later matted and soft",
-      "small and hard with no caseation",
-      "cystic and calcified from the start",
-      "normal in size but fibrotic"
-    ],
-    "answer": 0,
-    "why_en": "LNs are enlarged and discrete; later they become matted and soft, forming a cold abscess due to caseation.",
-    "why_ar": "الغدد بتكبر وتبقى منفصلة، وبعدين بتتلاصق وتطرى وتكوّن خراج بارد بسبب التجبن.",
-    "page": 59,
-    "x_ar": [
-      "صح، الغدد بتكبر وتتلاصق وتطرى.",
-      "غلط، فيه تجبن.",
-      "غلط، مش حصوات.",
-      "غلط، بتكبر."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-043",
-    "difficulty": "hard",
-    "q": "Direct spread from a cervical tuberculous lymph node may cause:",
-    "options": [
-      "tuberculous pericarditis",
-      "tuberculous peritonitis",
-      "a skin sinus",
-      "miliary tuberculosis"
-    ],
-    "answer": 2,
-    "why_en": "Cervical LN spread causes a skin sinus; hilar LN causes tuberculous pericarditis and mesenteric LN causes tuberculous peritonitis.",
-    "why_ar": "الغدة العنقية بتعمل ناسور جلدي، والسرية بتعمل التهاب تامور سلي، والمساريقية بتعمل التهاب بريتون سلي.",
-    "page": 59,
-    "x_ar": [
-      "غلط، ده للغدد السرية.",
-      "غلط، ده للغدد المساريقية.",
-      "صح، الغدة العنقية بتعمل ناسور جلدي.",
-      "غلط، ده دموي."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-044",
-    "difficulty": "hard",
-    "q": "Bronchial spread in tuberculous lymphadenitis occurs when:",
-    "options": [
-      "the node ruptures into the pleural cavity",
-      "a hilar lymph node erodes the bronchus",
-      "the node erodes a blood vessel",
-      "the node spreads along the lymphatics"
-    ],
-    "answer": 1,
-    "why_en": "A hilar lymph node may erode the bronchus and cause bronchial spread.",
-    "why_ar": "الغدة السرية ممكن تتآكل في القصبة وتسبب انتشار قصبي.",
-    "page": 59,
-    "x_ar": [
-      "غلط، ده للجنبة.",
-      "صح، الغدة السرية ممكن تتآكل في القصبة.",
-      "غلط، ده دموي.",
-      "غلط، ده ليمفاوي."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-045",
-    "difficulty": "medium",
-    "q": "Chronic fibrocaseous pulmonary tuberculosis occurs in patients with:",
-    "options": [
-      "no immunity at all, with a rapid course",
-      "high immunity and no hypersensitivity",
-      "primary infection in childhood",
-      "moderate immunity, slow chronic course"
-    ],
-    "answer": 3,
-    "why_en": "Secondary pulmonary TB, chronic fibrocaseous, occurs in patients with moderate immunity and hypersensitivity and has a slow chronic course.",
-    "why_ar": "السل الرئوي الثانوي الليفي المتجبن بيحصل في مرضى عندهم مناعة وفرط حساسية متوسطين، ومساره مزمن بطيء.",
-    "page": 59,
-    "x_ar": [
-      "غلط، ده أولي.",
-      "غلط، ده مش مزمن.",
-      "غلط، ده أولي.",
-      "صح، السل الثانوي بيحصل مع مناعة متوسطة ومسار مزمن."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-046",
-    "difficulty": "medium",
-    "q": "In secondary pulmonary tuberculosis, the pulmonary focus is present at sites of high oxygen tension, especially the:",
-    "options": [
-      "lung base",
-      "apices (Assmann focus)",
-      "hilar region",
-      "pleural cavity"
-    ],
-    "answer": 1,
-    "why_en": "Apical lesions occur at sites of high oxygen tension, especially the apices, and are called the Assmann focus.",
-    "why_ar": "الآفات القمية بتحصل في أماكن الأكسجين العالي وخصوصًا قمم الرئتين، وبتتسمى بؤرة أسمان.",
-    "page": 60,
-    "x_ar": [
-      "غلط، مش القاعدة.",
-      "صح، الآفات القمية (أسمان) بتحصل في أماكن الأكسجين العالي.",
-      "غلط، مش السرة.",
-      "غلط، مش الجنبة."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-047",
-    "difficulty": "hard",
-    "q": "Cavity formation in secondary pulmonary tuberculosis results from:",
-    "options": [
-      "fibrous encapsulation of a caseous focus",
-      "liquefactive necrosis of a pyogenic abscess",
-      "rupture of the pleura",
-      "caseation, bronchial erosion, cavitation"
-    ],
-    "answer": 3,
-    "why_en": "Bacteria cause progressive caseation, bronchial erosion and evacuation of caseous material in the eroded bronchus, forming cavities.",
-    "why_ar": "البكتيريا بتعمل تجبن متزايد وتآكل في القصبة وتفريغ المواد المتجبنة في القصبة المتآكلة، فبتتكوّن التجاويف.",
-    "page": 60,
-    "x_ar": [
-      "غلط، ده شفاء.",
-      "غلط، ده خراج.",
-      "غلط، ده استرواح.",
-      "صح، التجبن وتآكل القصبة بيعمل تجاويف."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-048",
-    "difficulty": "hard",
-    "q": "Basal lesions in secondary pulmonary tuberculosis are:",
-    "options": [
-      "large cavities",
-      "small caseous foci due to transbronchial spread",
-      "fibrotic scars only",
-      "miliary granulomas"
-    ],
-    "answer": 1,
-    "why_en": "Basal lesions are small caseous foci resulting from transbronchial spread.",
-    "why_ar": "الآفات القاعدية بؤر متجبنة صغيرة ناتجة عن انتشار عبر القصبات.",
-    "page": 60,
-    "x_ar": [
-      "غلط، مش تجاويف.",
-      "صح، الآفات القاعدية بؤر صغيرة ناتجة عن انتشار قصبي.",
-      "غلط، مش ندبات.",
-      "غلط، مش دخني."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-049",
-    "difficulty": "hard",
-    "q": "In secondary pulmonary tuberculosis, hilar lymph node lesions are insignificant and uncommon because of:",
-    "options": [
-      "acquired immunity",
-      "high oxygen tension at the hilum",
-      "the absence of lymphatics at the hilum",
-      "previous BCG vaccination"
-    ],
-    "answer": 0,
-    "why_en": "Lesions within hilar LNs are insignificant and uncommon due to acquired immunity.",
-    "why_ar": "آفات الغدد السرية بتبقى مهملة وغير شائعة بسبب المناعة المكتسبة.",
-    "page": 60,
-    "x_ar": [
-      "صح، المناعة المكتسبة بتقلل إصابة الغدد في الثانوي.",
-      "غلط، مش الأكسجين.",
-      "غلط، فيه ليمف.",
-      "غلط، مش اللقاح."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-050",
-    "difficulty": "medium",
-    "q": "Microscopically, secondary pulmonary tuberculosis shows:",
-    "options": [
-      "large caseous areas with fibrosis",
-      "small tubercles only with no caseation",
-      "an exudate rich in fibrin only",
-      "diffuse granulomatous reaction"
-    ],
-    "answer": 0,
-    "why_en": "Microscopically there are large areas of caseous necrosis surrounded by few tubercles and fibrosis.",
-    "why_ar": "ميكروسكوبيًا فيه مساحات كبيرة من التجبن حوالينها درنات قليلة وتليف.",
-    "page": 60,
-    "x_ar": [
-      "صح، مساحات تجبن كبيرة وتليف.",
-      "غلط، فيه تجبن.",
-      "غلط، ده نضحي.",
-      "غلط، ده جذام."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-051",
-    "difficulty": "medium",
-    "q": "Haemoptysis in secondary pulmonary tuberculosis is due to:",
-    "options": [
-      "rupture of the cavity into the pleural sac",
-      "erosion of vessels in the cavity",
-      "amyloid deposition in the lung",
-      "right-sided heart failure"
-    ],
-    "answer": 1,
-    "why_en": "Haemoptysis results from erosion of blood vessels traversing the tuberculous cavity.",
-    "why_ar": "نفث الدم سببه تآكل الأوعية الدموية اللي بتعدي في التجويف السلي.",
-    "page": 60,
-    "x_ar": [
-      "غلط، ده استرواح.",
-      "صح، تآكل الأوعية بيعمل نفث دم.",
-      "غلط، ده نشوانية.",
-      "غلط، ده قلب."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-052",
-    "difficulty": "hard",
-    "q": "Rupture of a tuberculous cavity into the pleural sac results in:",
-    "options": [
-      "pneumothorax",
-      "haemoptysis",
-      "miliary tuberculosis",
-      "amyloidosis"
-    ],
-    "answer": 0,
-    "why_en": "Rupture of the cavity in the pleural sac results in pneumothorax.",
-    "why_ar": "انفجار التجويف في الكيس الجنبي بيعمل استرواح صدري (pneumothorax).",
-    "page": 60,
-    "x_ar": [
-      "صح، انفجار التجويف بيعمل استرواح صدري.",
-      "غلط، ده تآكل أوعية.",
-      "غلط، ده دموي.",
-      "غلط، ده نشوانية."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-053",
-    "difficulty": "medium",
-    "q": "Bronchial spread with coughing of infected sputum in secondary TB may lead to tuberculosis of the:",
-    "options": [
-      "kidney and bladder",
-      "liver and spleen",
-      "bone and joints",
-      "larynx, tonsils and tongue"
-    ],
-    "answer": 3,
-    "why_en": "Coughing infected sputum leads to tuberculosis of the larynx, tonsils and tongue.",
-    "why_ar": "كحة البلغم الملوث بتعمل سل في الحنجرة واللوزتين واللسان.",
-    "page": 60,
-    "x_ar": [
-      "غلط، ده معوي.",
-      "غلط، ده كبد.",
-      "غلط، ده عظام.",
-      "صح، كحة البلغم بتنقل العدوى للحنجرة واللوزتين واللسان."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-054",
-    "difficulty": "hard",
-    "q": "If infected sputum is swallowed in secondary pulmonary tuberculosis, it causes:",
-    "options": [
-      "secondary intestinal tuberculosis",
-      "tuberculous peritonitis",
-      "tuberculous pericarditis",
-      "renal tuberculosis"
-    ],
-    "answer": 0,
-    "why_en": "Swallowed sputum causes secondary intestinal tuberculosis.",
-    "why_ar": "لو البلغم الملوث اتبلع بيعمل سل معوي ثانوي.",
-    "page": 60,
-    "x_ar": [
-      "صح، بلع البلغم بيعمل سل معوي.",
-      "غلط، ده انتشار مباشر.",
-      "غلط، ده انتشار مباشر.",
-      "غلط، ده دموي."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-055",
-    "difficulty": "hard",
-    "q": "Which type of amyloidosis is a complication of secondary pulmonary tuberculosis?",
-    "options": [
-      "Primary amyloidosis",
-      "Dialysis-related amyloidosis",
-      "Secondary (reactive) systemic amyloidosis",
-      "Hereditary amyloidosis"
-    ],
-    "answer": 2,
-    "why_en": "Secondary (reactive) systemic amyloidosis is listed as a complication of secondary pulmonary TB.",
-    "why_ar": "النشوانية الجهازية الثانوية (التفاعلية) من مضاعفات السل الرئوي الثانوي.",
-    "page": 60,
-    "x_ar": [
-      "غلط، مش أولية.",
-      "غلط، مش غسيل كلى.",
-      "صح، النشوانية الثانوية من مضاعفات السل المزمن.",
-      "غلط، مش وراثية."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-056",
-    "difficulty": "medium",
-    "q": "Right-sided heart failure may complicate secondary pulmonary tuberculosis because of:",
-    "options": [
-      "tuberculous pericarditis only",
-      "amyloidosis of the heart",
-      "miliary spread to the heart",
-      "lung fibrosis"
-    ],
-    "answer": 3,
-    "why_en": "Right-sided heart failure is due to lung fibrosis, which raises pulmonary vascular resistance.",
-    "why_ar": "فشل القلب الأيمن سببه تليف الرئة اللي بيرفع مقاومة الأوعية الرئوية.",
-    "page": 60,
-    "x_ar": [
-      "غلط، مش التامور.",
-      "غلط، مش النشوانية.",
-      "غلط، مش الدخني.",
-      "صح، تليف الرئة بيزود مقاومة الأوعية ويجهد القلب."
-    ]
-  },
-  {
-    "id": "path-granuloma-tb-057",
-    "difficulty": "medium",
-    "q": "In secondary tuberculosis, lesions may occur:",
-    "options": [
-      "only in the lungs and tonsils",
-      "at any site",
-      "only in the intestine and skin",
-      "only in the hilar lymph nodes"
-    ],
-    "answer": 1,
-    "why_en": "Primary TB develops in lungs, tonsils, intestine and skin, while secondary TB may affect any site.",
-    "why_ar": "السل الأولي بيحصل في الرئة واللوزتين والأمعاء والجلد، أما الثانوي فممكن يصيب أي مكان.",
+    "why_ar": "الكتاب ص57: hilar LNs in primary TB of the lung · cervical LNs in primary TB of tonsils · mesenteric LNs in primary TB of the intestine.",
+    "why_en": "Tonsillar TB drains to the cervical nodes.",
     "page": 57,
     "x_ar": [
-      "غلط، ده أولي.",
-      "صح، السل الثانوي ممكن يصيب أي مكان.",
-      "غلط، ده أولي.",
-      "غلط، ده أولي."
+      "صح: cervical (ص57).",
+      "غلط: hilar للرئة.",
+      "غلط: mesenteric للأمعاء.",
+      "غلط: inguinal مش مذكور."
     ]
   },
   {
-    "id": "path-granuloma-tb-058",
+    "id": "path-granuloma-tb-new-36",
     "difficulty": "hard",
-    "q": "Which structure is usually involved in secondary pulmonary tuberculosis, unlike the insignificant hilar node lesions?",
+    "q": "All of the following is a route of spread of primary pulmonary tuberculosis except ...",
     "options": [
-      "The trachea",
-      "The pleura",
-      "The diaphragm",
-      "The pericardium"
+      "Direct",
+      "Lymphatic",
+      "Blood",
+      "Transcoelomic"
     ],
-    "answer": 1,
-    "why_en": "The book states that in secondary pulmonary TB the pleura is usually involved.",
-    "why_ar": "الكتاب بيقول إن الغشاء الجنبي عادة بيتأثر في السل الرئوي الثانوي.",
-    "page": 60,
+    "answer": 3,
+    "why_ar": "الكتاب ص57: Routes of spread: direct → tuberculous pneumonia, pleurisy, pericarditis · lymphatic · blood · bronchial.",
+    "why_en": "Transcoelomic spread is not listed for primary pulmonary TB.",
+    "page": 57,
     "x_ar": [
-      "غلط، مش القصبة.",
-      "صح، الجنبة عادة بتتأثر في السل الثانوي.",
-      "غلط، مش الحجاب.",
-      "غلط، مش التامور."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Transcoelomic مش من الطرق (ص57)."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-37",
+    "difficulty": "hard",
+    "q": "The caseating tuberculoid reaction is seen in sarcoidosis. This statement is ...",
+    "options": [
+      "false, because sarcoidosis is a non-caseating reaction",
+      "true, as written in the book",
+      "true, because sarcoidosis is a tuberculoid reaction",
+      "false, because sarcoidosis is a suppurative reaction"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص52: Non-caseating: sarcoidosis, Crohn's disease, tuberculoid leprosy — وCaseating: tuberculosis.",
+    "why_en": "Sarcoidosis is non-caseating, so the statement is false.",
+    "page": 52,
+    "x_ar": [
+      "صح: sarcoidosis غير متجبن (ص52).",
+      "غلط: الجملة مش زي الكتاب.",
+      "غلط: هو درني لكن غير متجبن.",
+      "غلط: القيحي لخدش القطة."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-38",
+    "difficulty": "hard",
+    "q": "All of the following is a complication of secondary tuberculosis except ...",
+    "options": [
+      "Haemoptysis",
+      "Pneumothorax",
+      "Secondary amyloidosis",
+      "Left-sided heart failure"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص58: المضاعفات: نفث الدم، استرواح الصدر، الانتشار، الداء النشواني الجهازي الثانوي، وفشل القلب الأيمن بسبب تليف الرئة.",
+    "why_en": "The book lists right-sided, not left-sided, heart failure.",
+    "page": 58,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Left-sided غلط، والصحيح الأيمن (ص58)."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-39",
+    "difficulty": "hard",
+    "q": "Right-sided heart failure in secondary tuberculosis is due to lung ...",
+    "options": [
+      "fibrosis",
+      "emphysema",
+      "oedema",
+      "infarction"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص58: Right-sided heart failure due to lung fibrosis.",
+    "why_en": "Lung fibrosis causes right-sided heart failure in TB.",
+    "page": 58,
+    "x_ar": [
+      "صح: fibrosis (ص58).",
+      "غلط: emphysema مش مذكور هنا.",
+      "غلط: oedema مش مذكور.",
+      "غلط: infarction مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-40",
+    "difficulty": "hard",
+    "q": "Secondary tuberculosis lesions start at the apices because these sites have high ... tension.",
+    "options": [
+      "oxygen",
+      "carbon dioxide",
+      "tissue",
+      "surface"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص58: the pulmonary focus is at sites of high oxygen tension, especially the apices (Assmann focus).",
+    "why_en": "High oxygen tension at the apices favours the apical lesion.",
+    "page": 58,
+    "x_ar": [
+      "صح: oxygen (ص58).",
+      "غلط: carbon dioxide مش مذكور.",
+      "غلط: tissue مش مذكور.",
+      "غلط: surface مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-41",
+    "difficulty": "hard",
+    "q": "Cavities in secondary tuberculosis form when caseous material is evacuated into an eroded ...",
+    "options": [
+      "bronchus",
+      "vein",
+      "artery",
+      "lymphatic"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص58: bacteria cause progressive caseation, bronchial erosion and evacuation of caseous material into the eroded bronchus forming cavities.",
+    "why_en": "Caseous material evacuated into an eroded bronchus forms cavities.",
+    "page": 58,
+    "x_ar": [
+      "صح: bronchus (ص58).",
+      "غلط: vein مش مذكور.",
+      "غلط: artery مش مذكور.",
+      "غلط: lymphatic مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-42",
+    "difficulty": "hard",
+    "q": "All of the following affects the course of tuberculosis except ...",
+    "options": [
+      "Dose and virulence of the organism",
+      "Immunity status and hypersensitivity of the host",
+      "Innate immunity and general health",
+      "Blood group of the host"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص54: Dose and virulence of the organism · immunity status and hypersensitivity of the host · innate immunity and general health, acquired immunity and delayed hypersensitivity.",
+    "why_en": "Blood group is not one of the listed factors.",
+    "page": 54,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Blood group مش مذكور (ص54)."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-43",
+    "difficulty": "hard",
+    "q": "A cervical tuberculous lymph node may spread directly to form a skin ...",
+    "options": [
+      "sinus",
+      "fistula",
+      "ulcer",
+      "keloid"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص57: Direct: cervical LN → skin sinus · hilar LN → tuberculous pericarditis · mesenteric LN → tuberculous peritonitis.",
+    "why_en": "A cervical node spreads directly to a skin sinus.",
+    "page": 57,
+    "x_ar": [
+      "صح: sinus (ص57).",
+      "غلط: fistula فتحتان.",
+      "غلط: ulcer مش النص.",
+      "غلط: keloid ندبة."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-44",
+    "difficulty": "hard",
+    "q": "A hilar tuberculous lymph node may spread directly to cause tuberculous ...",
+    "options": [
+      "pericarditis",
+      "peritonitis",
+      "pleurisy",
+      "meningitis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص57: hilar LN → tuberculous pericarditis.",
+    "why_en": "Hilar node spread causes tuberculous pericarditis.",
+    "page": 57,
+    "x_ar": [
+      "صح: pericarditis (ص57).",
+      "غلط: peritonitis من العقدة المساريقية.",
+      "غلط: pleurisy من الانتشار المباشر للرئة.",
+      "غلط: meningitis مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-45",
+    "difficulty": "hard",
+    "q": "A mesenteric tuberculous lymph node may spread directly to cause tuberculous ...",
+    "options": [
+      "peritonitis",
+      "pericarditis",
+      "pleurisy",
+      "sinus"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص57: mesenteric LN → tuberculous peritonitis.",
+    "why_en": "Mesenteric node spread causes tuberculous peritonitis.",
+    "page": 57,
+    "x_ar": [
+      "صح: peritonitis (ص57).",
+      "غلط: pericarditis من العقدة السرية.",
+      "غلط: pleurisy من الرئة.",
+      "غلط: sinus من العقدة الرقبية."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-46",
+    "difficulty": "hard",
+    "q": "The hilar lymph node may erode the bronchus and cause ... spread.",
+    "options": [
+      "bronchial",
+      "haematogenous",
+      "lymphatic",
+      "transcoelomic"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص57: Bronchial: the hilar LN may erode the bronchus and cause bronchial spread.",
+    "why_en": "Erosion of the bronchus by a hilar node causes bronchial spread.",
+    "page": 57,
+    "x_ar": [
+      "صح: bronchial (ص57).",
+      "غلط: haematogenous مش النتيجة.",
+      "غلط: lymphatic مش النتيجة.",
+      "غلط: transcoelomic مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-47",
+    "difficulty": "hard",
+    "q": "What is the correct configuration of Ghon's complex?",
+    "options": [
+      "Peripheral parenchymal subpleural focus, tuberculous lymphangitis, enlarged caseating hilar lymph nodes",
+      "Enlarged caseating hilar lymph nodes, peripheral parenchymal subpleural focus, tuberculous lymphangitis",
+      "Tuberculous lymphangitis, enlarged caseating hilar lymph nodes, peripheral parenchymal subpleural focus",
+      "Peripheral parenchymal subpleural focus, enlarged caseating hilar lymph nodes, tuberculous lymphangitis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص56-57: 1. آفة حشوية محيطية تحت الجنبة (البؤرة الغونية) · 2. التهاب الأوعية اللمفاوية السلي · 3. تضخم العقد اللمفاوية السرية المتجبنة.",
+    "why_en": "Ghon's complex is the subpleural focus, then TB lymphangitis, then caseating hilar nodes.",
+    "page": 56,
+    "x_ar": [
+      "صح: نفس ترتيب ص56-57.",
+      "غلط: البؤرة الحشوية أولًا.",
+      "غلط: العقد في الآخر.",
+      "غلط: الالتهاب اللمفاوي قبل العقد."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-48",
+    "difficulty": "hard",
+    "q": "Chronic fibrocaseous pulmonary tuberculosis occurs in patients with a ... level of immunity and hypersensitivity.",
+    "options": [
+      "moderate",
+      "high",
+      "low",
+      "absent"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص57: occurs in patients with a moderate level of immunity and hypersensitivity, with a slow chronic course.",
+    "why_en": "Fibrocaseous TB occurs with moderate immunity and hypersensitivity.",
+    "page": 57,
+    "x_ar": [
+      "صح: moderate (ص57).",
+      "غلط: high مش مذكور.",
+      "غلط: low مش مذكور.",
+      "غلط: absent مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-49",
+    "difficulty": "hard",
+    "q": "Exudative lesions are typical of tuberculosis of ... membranes.",
+    "options": [
+      "serous",
+      "mucous",
+      "synovial",
+      "basement"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص54: Typical of tuberculosis of serous membranes.",
+    "why_en": "Exudative lesions are typical of TB of serous membranes.",
+    "page": 54,
+    "x_ar": [
+      "صح: serous (ص54).",
+      "غلط: mucous مش مذكور.",
+      "غلط: synovial مش مذكور.",
+      "غلط: basement مش مذكور."
+    ]
+  },
+  {
+    "id": "path-granuloma-tb-new-50",
+    "difficulty": "hard",
+    "q": "In secondary tuberculosis tissue destruction is less marked than in primary tuberculosis. This statement is ...",
+    "options": [
+      "false, because it is more marked due to hypersensitivity",
+      "true, as written in the book",
+      "true, because the tissue reaction is accelerated",
+      "false, because secondary TB has no tissue destruction"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص56: Tissue destruction — Primary: Less marked. Secondary: More marked, due to hypersensitivity.",
+    "why_en": "Secondary TB destroys more tissue, so the statement is false.",
+    "page": 56,
+    "x_ar": [
+      "صح: الثانوي أكثر تدميرًا (ص56).",
+      "غلط: الجملة مش زي الكتاب.",
+      "غلط: التفاعل المتسارع مش عكس التدمير.",
+      "غلط: الثانوي فيه تدمير أكبر."
     ]
   }
 ];

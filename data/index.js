@@ -655,7 +655,7 @@ window.QBANK_INDEX = {
           "name_ar": "الالتهاب الحبيبي والسل",
           "name_en": "Granuloma & TB",
           "pages": "54-60",
-          "count": 58
+          "count": 50
         },
         {
           "id": "path-bilharziasis",
