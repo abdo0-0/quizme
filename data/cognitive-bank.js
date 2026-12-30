@@ -398,27 +398,7 @@ window.QBANK["cognitive-bank"] = [
       "غلط، ده تكرار بسيط مش ترميز دلالي."
     ]
   },
-  {
-    "id": "cog-023",
-    "difficulty": "medium",
-    "q": "The hippocampus is critical for:",
-    "options": [
-      "Controlling balance during walking and running",
-      "Forming new long-term declarative memories",
-      "Producing speech and understanding language",
-      "Regulating body temperature and hunger signals"
-    ],
-    "answer": 1,
-    "why_ar": "الحُصين مذكور في الكتاب كمنطقة المخ الخاصة بالذاكرة التصريحية (Declarative memory)، وبتكوين ذكريات جديدة طويلة المدى.",
-    "why_en": "The book lists the hippocampus as the brain area for declarative memory, forming new long-term memories.",
-    "page": 14,
-    "x_ar": [
-      "غلط، المخيخ هو المسؤول عن التوازن.",
-      "صح، الحُصين مسؤول عن تكوين ذكريات تصريحية جديدة.",
-      "غلط، مناطق تانية في المخ هي المسؤولة عن الكلام.",
-      "غلط، الهيبوثالاموس هو المسؤول عن الحرارة والجوع."
-    ]
-  },
+  
   {
     "id": "cog-024",
     "difficulty": "medium",

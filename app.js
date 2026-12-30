@@ -1883,6 +1883,12 @@
   var askCache = {};
   var askBank = null;
 
+  function bookOf(id) {
+    if (!id) return '';
+    if (id.indexOf('cog-') === 0) return 'cognitive';
+    return '';
+  }
+
   function questionById(id) {
     if (!askBank) {
       askBank = {};
@@ -1927,7 +1933,14 @@
           'apikey': SUPABASE_KEY,
           'Authorization': 'Bearer ' + s.access_token
         },
-        body: JSON.stringify({ question: q.q, options: q.options, correct: q.answer, page: q.page })
+        body: JSON.stringify({
+          qid: q.id,
+          book: bookOf(q.id),
+          question: q.q,
+          options: q.options,
+          correct: q.answer,
+          page: q.page
+        })
       });
     }).then(function (r) {
       if (!r.ok) throw new Error('http');
