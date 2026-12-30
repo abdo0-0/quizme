@@ -3,1051 +3,1051 @@ window.QBANK["nut-introduction"] = [
   {
     "id": "nut-intro-new-01",
     "difficulty": "medium",
-    "q": "Nutrition is one of the major determinants of health. The book defines nutrition as the science of the nutrients in foods and their ...",
+    "q": "Nutrition means",
     "options": [
-      "actions within the body",
-      "calorie content only",
-      "chemical structure only",
-      "prices in the local market"
+      "the science of the nutrients in foods and their actions within the body",
+      "the science of food prices",
+      "the science of cooking methods",
+      "the science of food industry"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيعرّف Nutrition إنها علم العناصر الغذائية اللي في الأكل وتأثيرها جوه الجسم، والتعريف الأوسع بيضيف دراسة سلوك الإنسان المرتبط بالأكل والشرب. الاختيارات التانية أجزاء صغيرة أو مالهاش علاقة بالتعريف.",
+    "why_ar": "تعريف الكتاب: علم العناصر الغذائية اللي في الأكل وأفعالها جوه الجسم. | الكتاب: Nutrition is the science of the nutrients in foods and their actions within the body.",
     "why_en": "Nutrition is the science of the nutrients in foods and their actions within the body.",
     "page": 1,
     "x_ar": [
-      "صح: دي نهاية تعريف Nutrition بالحرف في الكتاب ص1.",
-      "غلط: السعرات جزء من الطاقة، مش تعريف التغذية.",
-      "غلط: التركيب الكيميائي تفصيلة، والتعريف بيتكلم عن أفعال العناصر جوه الجسم.",
-      "غلط: الأسعار مالهاش علاقة بتعريف التغذية."
+      "صح: نص التعريف ص1.",
+      "غلط: الأسعار مش تعريف.",
+      "غلط: الطهي مش تعريف.",
+      "غلط: الصناعة مش تعريف."
     ]
   },
   {
     "id": "nut-intro-new-02",
-    "difficulty": "medium",
-    "q": "Which term does the book define as a state of complete physical, mental, and social well-being, and not merely the absence of disease or infirmity?",
+    "difficulty": "easy",
+    "q": "Nutrition is one of the major ... of health",
     "options": [
-      "Optimal nutrition",
-      "Health",
-      "Food security",
-      "Balanced diet"
+      "complications",
+      "determinants",
+      "symptoms",
+      "treatments"
     ],
     "answer": 1,
-    "why_ar": "ده تعريف Health بالحرف: حالة كاملة من السلامة الجسمية والنفسية والاجتماعية، مش مجرد عدم وجود مرض أو عجز. باقي الاختيارات كلها مصطلحات تغذية مش صحة.",
-    "why_en": "Health is a state of complete physical, mental, and social well-being, not merely the absence of disease or infirmity.",
+    "why_ar": "أول جملة في المحاضرة: Nutrition is one of the major determinants of health. | الكتاب: Nutrition is one of the major determinants of health.",
+    "why_en": "Nutrition is one of the major determinants of health.",
     "page": 1,
     "x_ar": [
-      "غلط: Optimal nutrition تعريفها إنها وجبة متنوعة فيها كل العناصر بكميات أكبر من الحد الأدنى.",
-      "صح: نص تعريف Health في الكتاب ص1.",
-      "غلط: Food security عن توفر الأكل الآمن والمغذي لكل الناس في كل وقت.",
-      "غلط: Balanced diet عن الوجبة اللي فيها كل العناصر الأساسية لمنع أمراض النقص."
+      "غلط: المضاعفات نتيجة مرض.",
+      "صح: نص الكتاب ص1.",
+      "غلط: الأعراض مش محددات.",
+      "غلط: العلاج مش دوره هنا."
     ]
   },
   {
     "id": "nut-intro-new-03",
     "difficulty": "medium",
-    "q": "Nutrients are chemical substances obtained from food and used in the body to provide energy, structural materials, and ...",
+    "q": "Which of the following means a state of complete physical, mental, and social well-being and not merely the absence of disease or infirmity?",
     "options": [
-      "flavour and colour to foods",
-      "water and electrolytes only",
-      "regulating agents to support growth, maintenance and repair of body tissues",
-      "heat to maintain body temperature"
+      "Diet",
+      "Nutrition",
+      "Health",
+      "Food security"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن العناصر الغذائية بتدينا طاقة ومواد بنائية وعوامل تنظيمية (regulating agents) بتساعد على النمو وصيانة وإصلاح الأنسجة. الاختيار الثالث هو اللي بيكمّل الجملة زي ما هي.",
-    "why_en": "Nutrients provide energy, structural materials, and regulating agents that support growth, maintenance and repair of body tissues.",
+    "why_ar": "ده تعريف Health بالحرف في الكتاب. | الكتاب: Health is complete physical, mental and social well-being, not merely absence of disease.",
+    "why_en": "Health is complete physical, mental and social well-being, not merely absence of disease.",
     "page": 1,
     "x_ar": [
-      "غلط: الطعم واللون مش وظيفة العناصر الغذائية في التعريف.",
-      "غلط: المية والاملاح جزء صغير، والتعريف أوسع من كده.",
-      "صح: الكتاب بيذكر regulating agents اللي بتدعم النمو والصيانة والإصلاح (ص1).",
-      "غلط: تنظيم حرارة الجسم وظيفة من وظايف الطاقة، مش جزء من تعريف العناصر الغذائية."
+      "غلط: الوجبة هي الأكلات.",
+      "غلط: التغذية علم العناصر.",
+      "صح: نص تعريف Health ص1.",
+      "غلط: الأمن الغذائي عن توفر الأكل."
     ]
   },
   {
     "id": "nut-intro-new-04",
-    "difficulty": "easy",
-    "q": "Nutrients that the body cannot make, or makes in insufficient quantities, and therefore must be obtained from foods, are called ...",
+    "difficulty": "medium",
+    "q": "Nutrients mean",
     "options": [
-      "protective nutrients",
-      "macronutrients",
-      "optimal nutrients",
-      "essential nutrients"
+      "the calories burned in a day",
+      "substances added to food to improve colour",
+      "the different foods we eat",
+      "chemical substances obtained from food and used in the body to provide energy, structural materials and regulating agents"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيسميها Essential Nutrients: العناصر اللي الجسم مش قادر يصنعها أو بيصنعها بكميات قليلة، فلازم تتاخد من الأكل. وده معنى العبارة اللي بين قوسين needed from outside the body.",
-    "why_en": "Essential nutrients are those the body cannot make, or makes in insufficient quantities, so they must come from foods.",
+    "why_ar": "ده نص تعريف Nutrients في الكتاب. | الكتاب: Nutrients are chemical substances from food providing energy, structural materials and regulating agents.",
+    "why_en": "Nutrients are chemical substances from food providing energy, structural materials and regulating agents.",
     "page": 1,
     "x_ar": [
-      "غلط: Protective اسم لوظيفة الفيتامينات والمعادن، مش للعناصر الأساسية.",
-      "غلط: Macronutrients تصنيف بالكمية اللي بتتاخد، مش باللي الجسم يقدر يصنعه.",
-      "غلط: Optimal nutrients مصطلح مش موجود في الكتاب.",
-      "صح: ده تعريف Essential Nutrients بالحرف في الكتاب ص1."
+      "غلط: السعرات المحروقة مش تعريف.",
+      "غلط: الألوان مش تعريف.",
+      "غلط: ده تعريف الوجبة.",
+      "صح: نص التعريف ص1."
     ]
   },
   {
     "id": "nut-intro-new-05",
     "difficulty": "medium",
-    "q": "A balanced diet is the diet which provides a mixture of foods having all the essential nutrients for ...",
+    "q": "Essential nutrients mean",
     "options": [
-      "the prevention of deficiency disease",
-      "weight loss in obese patients",
-      "the treatment of chronic disease",
-      "increasing physical activity"
+      "nutrients the body cannot make or make in insufficient quantities and must obtain from foods",
+      "nutrients that give the most energy",
+      "nutrients stored in the liver only",
+      "nutrients needed in large amounts"
     ],
     "answer": 0,
-    "why_ar": "تعريف الكتاب للـ Balanced diet بيربطها بمنع أمراض النقص، مش بعلاج مرض أو تخسيس. الاختيار الأول هو اللي بيكمّل الجملة.",
-    "why_en": "A balanced diet provides a mixture of foods with all the essential nutrients for the prevention of deficiency disease.",
+    "why_ar": "العناصر الأساسية هي اللي الجسم مايقدرش يصنعها أو بيصنعها قليلة، فلازم تتاخد من الأكل. | الكتاب: Essential nutrients cannot be made, or are made in insufficient amounts, so must come from food.",
+    "why_en": "Essential nutrients cannot be made, or are made in insufficient amounts, so must come from food.",
     "page": 1,
     "x_ar": [
-      "صح: الكتاب بيقول for the prevention of deficiency disease (ص1).",
-      "غلط: التخسيس موضوع Obesity، مش تعريف الوجبة المتوازنة.",
-      "غلط: علاج الأمراض المزمنة في Dietetics، مش في تعريف الوجبة المتوازنة.",
-      "غلط: النشاط البدني بيزود الاحتياج للطاقة، ومش جزء من تعريف الوجبة المتوازنة."
+      "صح: نص التعريف ص1.",
+      "غلط: الطاقة مش المعيار.",
+      "غلط: التخزين مش المعيار.",
+      "غلط: الكمية الكبيرة مش المعيار."
     ]
   },
   {
     "id": "nut-intro-new-06",
-    "difficulty": "hard",
-    "q": "Which term describes the case in which all people, at all times, have physical, social and economic access to sufficient, safe and nutritious food that meets their dietary needs and food preferences?",
+    "difficulty": "medium",
+    "q": "Food means",
     "options": [
-      "optimal nutrition",
-      "food security",
-      "adequate diet planning",
-      "nutritional requirement"
+      "any substance sold in the market",
+      "something that we eat and provide nutrients and/or energy necessary for growth, maintenance, repair, proper functions and exercise",
+      "the nutrients absorbed into the blood",
+      "the diet eaten outside the home"
     ],
     "answer": 1,
-    "why_ar": "ده تعريف Food security: متاح لكل الناس وفي كل وقت، وبثلاث طرق هي الفيزيائي والاجتماعي والاقتصادي، وأكل كافي وآمن ومغذي وبيلبي الاحتياجات والتفضيلات.",
-    "why_en": "Food security means all people at all times have physical, social and economic access to sufficient, safe and nutritious food.",
+    "why_ar": "الكتاب بيعرّف الأكل بأنه حاجة بنأكلها وبتدينا عناصر و/أو طاقة للنمو والصيانة والإصلاح والوظايف والتمرين. | الكتاب: Food is what we eat and provides nutrients and/or energy for growth, maintenance, repair, functions and exercise.",
+    "why_en": "Food is what we eat and provides nutrients and/or energy for growth, maintenance, repair, functions and exercise.",
     "page": 1,
     "x_ar": [
-      "غلط: Optimal nutrition عن وجبة متنوعة فيها كل العناصر بكميات أكبر من الحد الأدنى.",
-      "صح: نص تعريف Food security في الكتاب ص1.",
-      "غلط: تخطيط الوجبة الكافية هو تطبيق عملي، مش المصطلح ده.",
-      "غلط: Nutritional requirement هو كمية العنصر اللي الجسم محتاجها، مش عن توفر الأكل."
+      "غلط: البيع مش تعريف.",
+      "صح: نص التعريف ص1.",
+      "غلط: العناصر الممتصة مش تعريف الأكل.",
+      "غلط: أكل بره البيت مش التعريف."
     ]
   },
   {
     "id": "nut-intro-new-07",
-    "difficulty": "hard",
-    "q": "Which term does the book use for a varied diet that contains all nutritional elements in amounts greater than a minimum requirement, so that it covers variations in health and disease and provides reserves?",
+    "difficulty": "easy",
+    "q": "Diet means",
     "options": [
-      "balanced diet",
-      "food security",
-      "optimal nutrition",
-      "adequate diet"
+      "the energy we spend",
+      "the nutrients in the body",
+      "the different foods we eat",
+      "the water in foods"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيفرّق بين الوجبة المتوازنة اللي هدفها منع النقص، والـ Optimal nutrition اللي بيدي كميات أكبر من الحد الأدنى عشان يغطي تغيرات الصحة والمرض ويوفّر مخزون.",
-    "why_en": "Optimal nutrition is a varied diet with all nutritional elements in amounts above the minimum requirement, providing reserves.",
+    "why_ar": "الوجبة هي الأكلات المختلفة اللي بنأكلها. | الكتاب: Diet is composed of the different foods we eat.",
+    "why_en": "Diet is composed of the different foods we eat.",
     "page": 1,
     "x_ar": [
-      "غلط: الوجبة المتوازنة هدفها منع أمراض النقص، من غير شرط المخزون.",
-      "غلط: Food security عن توفر الأكل للناس، مش عن محتوى الوجبة.",
-      "صح: ده تعريف Optimal nutrition ص1، وفيه شرط الزيادة عن الحد الأدنى والمخزون.",
-      "غلط: Adequate diet هو اللي بيغطي الاحتياجات، ومش شرط فيه الزيادة والمخزون."
+      "غلط: الطاقة المصروفة مش الوجبة.",
+      "غلط: العناصر مش الوجبة.",
+      "صح: نص التعريف ص1.",
+      "غلط: المية مش تعريف الوجبة."
     ]
   },
   {
     "id": "nut-intro-new-08",
     "difficulty": "medium",
-    "q": "Diet, as the book uses the term, is composed of ...",
+    "q": "Balanced diet means",
     "options": [
-      "the calories burned in a day",
-      "the nutrients absorbed daily",
-      "the meals eaten outside home",
-      "the different foods we eat"
+      "the diet with no fats",
+      "the diet which gives more than the minimum requirement and reserves",
+      "the diet eaten by athletes only",
+      "the diet which provides a mixture of foods having all the essential nutrients for the prevention of deficiency disease"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن الـ Diet بتتكوّن من الأكلات المختلفة اللي بنأكلها. الاختيار الأول هو النص، والباقي إما عناصر أو سعرات مش أكلات.",
-    "why_en": "Diet is composed of the different foods we eat.",
+    "why_ar": "تعريف الكتاب بيربط الوجبة المتوازنة بمنع أمراض النقص. | الكتاب: A balanced diet provides all essential nutrients for the prevention of deficiency disease.",
+    "why_en": "A balanced diet provides all essential nutrients for the prevention of deficiency disease.",
     "page": 1,
     "x_ar": [
-      "غلط: السعرات المحروقة عن الطاقة المستهلكة، مش عن مكونات الـ Diet.",
-      "غلط: العناصر الغذائية مكونات الأكل، والـ Diet نفسها الأكلات.",
-      "غلط: الكتاب مبيحصرش الـ Diet في أكل بره البيت.",
-      "صح: نص تعريف Diet في الكتاب ص1."
+      "غلط: مش منع الدهون.",
+      "غلط: ده تعريف Optimal nutrition.",
+      "غلط: مش خاص بالرياضيين.",
+      "صح: نص التعريف ص1."
     ]
   },
   {
     "id": "nut-intro-new-09",
-    "difficulty": "medium",
-    "q": "The book lists the aspects of nutrition as biological, socioeconomic and cultural, behavioral, emotional and psychological, and religious. Which of the following is NOT one of them?",
+    "difficulty": "hard",
+    "q": "Optimal nutrition means",
     "options": [
-      "legislative aspect",
-      "behavioral aspect",
-      "biological aspect",
-      "religious aspect"
+      "a diet that is varied and contained all nutritional elements in amounts greater than a minimum requirement to cover variations in health and disease and provide reserves",
+      "a diet that prevents deficiency disease only",
+      "a diet with the minimum requirement of each nutrient",
+      "a diet free from fat and sugar"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيذكر خمس نواحي: بيولوجية واجتماعية وثقافية وسلوكية وانفعالية/نفسية ودينية. مفيش ناحية تشريعية في القايمة.",
-    "why_en": "The aspects listed are biological, socioeconomic and cultural, behavioral, emotional/psychological, and religious; there is no legislative aspect.",
+    "why_ar": "الـ Optimal nutrition أوسع من المتوازنة: كميات أكبر من الحد الأدنى لتغطية تغيرات الصحة والمرض وتوفير مخزون. | الكتاب: Optimal nutrition provides all elements above the minimum requirement and gives reserves.",
+    "why_en": "Optimal nutrition provides all elements above the minimum requirement and gives reserves.",
     "page": 1,
     "x_ar": [
-      "صح: الناحية التشريعية مش من النواحي الخمسة في الكتاب ص1.",
-      "غلط: الناحية السلوكية موجودة ومثالها تأثير سلوك الأكل على الصحة زي السمنة.",
-      "غلط: الناحية البيولوجية موجودة وهي تفاعل العنصر مع الجين.",
-      "غلط: الناحية الدينية موجودة، ومثالها الطقوس والأكل الحلال والمحرم."
+      "صح: نص التعريف ص1.",
+      "غلط: ده تعريف الوجبة المتوازنة.",
+      "غلط: الحد الأدنى مش كفاية.",
+      "غلط: مش المقصود."
     ]
   },
   {
     "id": "nut-intro-new-10",
-    "difficulty": "medium",
-    "q": "In the book's function of food, the nutrient group responsible for body building is ...",
+    "difficulty": "hard",
+    "q": "Food security means",
     "options": [
-      "vitamins and minerals",
-      "protein",
-      "carbohydrate",
-      "fat"
+      "when a family stores enough food for a month",
+      "when all people, at all times, have physical, social and economic access to sufficient, safe and nutritious food to meet their dietary needs and food preferences",
+      "when food is available in the market at low price",
+      "when the government imports food"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقسم وظيفة الأكل لثلاث: طاقة من الكربوهيدرات والدهون والبروتين، بناء الجسم من البروتين، وحماية من الفيتامينات والمعادن. فالمسؤول عن البناء هو البروتين.",
-    "why_en": "Protein is the body-building nutrient in the book's function of food.",
-    "page": 2,
+    "why_ar": "التعريف فيه شرط all people و at all times وثلاث أنواع وصول. | الكتاب: Food security is access by all people at all times to sufficient, safe and nutritious food.",
+    "why_en": "Food security is access by all people at all times to sufficient, safe and nutritious food.",
+    "page": 1,
     "x_ar": [
-      "غلط: الفيتامينات والمعادن وظيفتهم حماية (Protective).",
-      "صح: الكتاب بيقول Body building = Protein ص2.",
-      "غلط: الكربوهيدرات مصدر طاقة (Energy yielding).",
-      "غلط: الدهون كذلك مصدر طاقة، مش بناء."
+      "غلط: التخزين مش التعريف.",
+      "صح: نص التعريف ص1.",
+      "غلط: السعر مش التعريف.",
+      "غلط: الاستيراد مش التعريف."
     ]
   },
   {
     "id": "nut-intro-new-11",
     "difficulty": "medium",
-    "q": "The book says food is essential for body building and repair of tissues as well as ...",
+    "q": "What of the following is not an aspect of nutrition?",
     "options": [
-      "energy production only",
-      "weight control",
-      "maintenance and regulation of tissue functions",
-      "protection from infection"
+      "biological aspect",
+      "behavioral aspect",
+      "legislative aspect",
+      "religious aspect"
     ],
     "answer": 2,
-    "why_ar": "جملة الكتاب: Food is essential for body building and repair of tissues as well as maintenance and regulation of tissue functions. الاختيار التاني هو اللي بيكمّل النص.",
-    "why_en": "Food is essential for body building and repair of tissues as well as maintenance and regulation of tissue functions.",
-    "page": 2,
+    "why_ar": "النواحي في الكتاب: بيولوجية، اجتماعية وثقافية، سلوكية، انفعالية ونفسية، دينية. مفيش ناحية تشريعية. | الكتاب: The aspects are biological, socioeconomic and cultural, behavioral, emotional and religious.",
+    "why_en": "The aspects are biological, socioeconomic and cultural, behavioral, emotional and religious.",
+    "page": 1,
     "x_ar": [
-      "غلط: الطاقة وظيفة من وظايف الأكل بس مش نهاية الجملة دي.",
-      "غلط: التحكم في الوزن مش مذكور في الجملة.",
-      "صح: ده نص الكتاب ص2 بالحرف.",
-      "غلط: الحماية وظيفة الفيتامينات والمعادن في تصنيف تاني، مش في الجملة دي."
+      "غلط: البيولوجية موجودة.",
+      "غلط: السلوكية موجودة.",
+      "صح: التشريعية مش موجودة ص1.",
+      "غلط: الدينية موجودة."
     ]
   },
   {
     "id": "nut-intro-new-12",
     "difficulty": "medium",
-    "q": "The book classifies the function of food into energy yielding, body building and protective. Which of the following is NOT one of these three?",
+    "q": "All of the following is an aspect of nutrition except",
     "options": [
-      "energy yielding",
-      "body building",
-      "protective",
-      "appetite stimulating"
+      "biological aspect",
+      "socioeconomic and cultural aspect",
+      "emotional and psychological aspect",
+      "political aspect"
     ],
     "answer": 3,
-    "why_ar": "وظايف الأكل في الكتاب تلات بس: إنتاج طاقة، بناء الجسم، والحماية. تنشيط الشهية مش واحدة منهم.",
-    "why_en": "The three functions of food are energy yielding, body building and protective; appetite stimulating is not one of them.",
-    "page": 2,
+    "why_ar": "الناحية السياسية مش من النواحي الخمسة في الكتاب. | الكتاب: The political aspect is not one of the aspects of nutrition in the book.",
+    "why_en": "The political aspect is not one of the aspects of nutrition in the book.",
+    "page": 1,
     "x_ar": [
-      "غلط: Energy yielding موجودة ومسؤول عنها الكربوهيدرات والدهون والبروتين.",
-      "غلط: Body building موجودة ومسؤول عنها البروتين.",
-      "غلط: Protective موجودة ومسؤول عنها الفيتامينات والمعادن.",
-      "صح: تنشيط الشهية مش من وظايف الأكل الثلاثة في الكتاب ص2."
+      "غلط: البيولوجية من النواحي.",
+      "غلط: الاجتماعية والثقافية من النواحي.",
+      "غلط: الانفعالية والنفسية من النواحي.",
+      "صح: السياسية مش منها ص1."
     ]
   },
   {
     "id": "nut-intro-new-13",
     "difficulty": "medium",
-    "q": "In the book's function of food, the energy-yielding nutrients are ...",
+    "q": "The biological aspect of nutrition means",
     "options": [
-      "carbohydrate, fat and protein",
-      "vitamins and minerals",
-      "protein and water",
-      "fat and vitamins"
+      "nutrient gene interaction",
+      "access and consumption of food",
+      "nutrition behavior and health",
+      "rituals and prohibited foods"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيحط تحت Energy yielding ثلاث عناصر: الكربوهيدرات والدهون والبروتين. الفيتامينات والمعادن تحت Protective، والمية ماكرو-نيوترينت بس مبتديش طاقة.",
-    "why_en": "Carbohydrate, fat and protein are the energy-yielding nutrients.",
-    "page": 2,
+    "why_ar": "الكتاب بيكتب Biological aspect: nutrient gene interaction. | الكتاب: The biological aspect is nutrient-gene interaction.",
+    "why_en": "The biological aspect is nutrient-gene interaction.",
+    "page": 1,
     "x_ar": [
-      "صح: الكتاب بيذكر الثلاثة تحت Energy yielding ص2.",
-      "غلط: الفيتامينات والمعادن مش بتدي طاقة، ودول Protective.",
-      "غلط: المية مش من مصادر الطاقة أصلاً.",
-      "غلط: الفيتامينات مش مصدر طاقة، والدهون لوحدها مش القايمة كلها."
+      "صح: نص الكتاب ص1.",
+      "غلط: ده الجانب الاجتماعي.",
+      "غلط: ده الجانب السلوكي.",
+      "غلط: ده الجانب الديني."
     ]
   },
   {
     "id": "nut-intro-new-14",
-    "difficulty": "easy",
-    "q": "In the book's function of food, vitamins and minerals are classified as ...",
+    "difficulty": "medium",
+    "q": "The socioeconomic and cultural aspects of nutrition can influence",
     "options": [
-      "energy yielding",
-      "protective",
-      "body building",
-      "heat producing"
+      "the genes of the person",
+      "access and consumption of appropriate types and quantities of food",
+      "the clotting factors",
+      "the basal metabolic rate"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيحط الفيتامينات والمعادن تحت Protective، يعني وظيفتهم حماية الجسم. الطاقة والبناء لعناصر تانية.",
-    "why_en": "Vitamins and minerals are the protective nutrients in the book's function of food.",
-    "page": 2,
+    "why_ar": "الكتاب بيقول إن الجانب الاجتماعي والثقافي بيأثر على الوصول لكميات وأنواع الأكل واستهلاكها. | الكتاب: Socioeconomic and cultural aspects influence access to and consumption of appropriate food.",
+    "why_en": "Socioeconomic and cultural aspects influence access to and consumption of appropriate food.",
+    "page": 1,
     "x_ar": [
-      "غلط: الطاقة من الكربوهيدرات والدهون والبروتين.",
-      "صح: Protective = Vitamins & minerals ص2.",
-      "غلط: البناء من البروتين.",
-      "غلط: إنتاج الحرارة وظيفة من وظايف الطاقة، مش تصنيف للفيتامينات."
+      "غلط: الجينات تخص الجانب البيولوجي.",
+      "صح: نص الكتاب ص1.",
+      "غلط: التجلط مش علاقة.",
+      "غلط: الـ BMR في محاضرة الطاقة."
     ]
   },
   {
     "id": "nut-intro-new-15",
     "difficulty": "medium",
-    "q": "The book's answer to what a healthy diet is has two parts: it fulfills energy needs through macronutrients, and it provides sufficient amounts of essential nutrients through ...",
+    "q": "The behavioral aspect of nutrition means",
     "options": [
-      "alcohol",
-      "water only",
-      "micronutrients",
-      "fibre supplements"
+      "comfort and happiness",
+      "food availability in the community",
+      "nutrition behavior influence health status e.g. obesity",
+      "sacred and prohibited foods"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن الوجبة الصحية بتغطي الطاقة بالماكرونيوترينت وبتوفر العناصر الأساسية بالمايكرونيوترينت. الاختيار الأول هو اللي بيكمّل الجملة.",
-    "why_en": "A healthy diet fulfills energy needs through macronutrients and provides essential nutrients through micronutrients.",
-    "page": 2,
+    "why_ar": "الكتاب بيكتب Behavioral aspect: nutrition behavior influence health status e.g. obesity. | الكتاب: The behavioral aspect is nutrition behaviour influencing health, such as obesity.",
+    "why_en": "The behavioral aspect is nutrition behaviour influencing health, such as obesity.",
+    "page": 1,
     "x_ar": [
-      "غلط: الكحول مصدر طاقة بس ومش عنصر غذائي في الكتاب.",
-      "غلط: المية ماكرو-نيوترينت ومبتديش العناصر الأساسية كلها.",
-      "صح: الكتاب بيقابل الـ macronutrients بالطاقة والـ micronutrients بالعناصر الأساسية ص2.",
-      "غلط: مكملات الألياف مش جزء من إجابة الكتاب."
+      "غلط: الراحة والسعادة نفسي.",
+      "غلط: التوفر في المجتمع مبدأ تخطيط.",
+      "صح: نص الكتاب ص1.",
+      "غلط: الأكل المقدس ديني."
     ]
   },
   {
     "id": "nut-intro-new-16",
     "difficulty": "medium",
-    "q": "Which of the following is NOT one of the principles in planning an adequate diet listed in the book?",
+    "q": "Emotional and psychological needs in nutrition include",
     "options": [
-      "the nutritional requirements",
-      "local feeding habits",
-      "the season and climate",
-      "the lecturer's favourite foods"
+      "income and education",
+      "growth and lactation",
+      "heat and cold",
+      "comfort and happiness"
     ],
     "answer": 3,
-    "why_ar": "مبادئ تخطيط الوجبة الكافية في الكتاب سبعة: الاحتياجات الغذائية، عادات الأكل المحلية، توفر الأكل في المجتمع، المستوى الاقتصادي، الموسم والمناخ، الاحتياجات الفسيولوجية، وتوفير بدائل لتجنب الملل. أكلات المدرّس المفضلة مش واحد منهم.",
-    "why_en": "The principles are nutritional requirements, local feeding habits, food availability, economic standards, season and climate, physiological needs, and providing alternatives.",
-    "page": 3,
+    "why_ar": "الجانب النفسي في الكتاب مكتوب جنبه comfort و happiness. | الكتاب: Emotional and psychological needs include comfort and happiness.",
+    "why_en": "Emotional and psychological needs include comfort and happiness.",
+    "page": 1,
     "x_ar": [
-      "غلط: الاحتياجات الغذائية أول مبدأ في القايمة.",
-      "غلط: عادات الأكل المحلية المبدأ التاني.",
-      "غلط: الموسم والمناخ المبدأ الخامس في القايمة.",
-      "صح: مفيش مبدأ اسمه كده في الكتاب ص2."
+      "غلط: الدخل والتعليم اجتماعي.",
+      "غلط: النمو والرضاعة فسيولوجي.",
+      "غلط: الحر والبرد عوامل BMR.",
+      "صح: نص الكتاب ص1."
     ]
   },
   {
     "id": "nut-intro-new-17",
-    "difficulty": "medium",
-    "q": "The book says the most important application of studying the different nutrients is ...",
+    "difficulty": "easy",
+    "q": "Religion as an aspect of nutrition includes",
     "options": [
-      "properly selecting the variety of foods that supply our nutritional requirements",
-      "counting the calories of every meal",
-      "memorizing food prices",
-      "avoiding all fats"
+      "rituals, sacred and prohibited foods",
+      "food prices and inflation",
+      "comfort and happiness",
+      "nutrient gene interaction"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن أهم تطبيق لدراسة العناصر هو استخدام المعرفة في اختيار تشكيلة الأكل اللي توفر الاحتياجات الغذائية، وده اللي بيسموه الوجبة الكافية.",
-    "why_en": "The most important application is selecting the variety of foods that supply nutritional requirements.",
-    "page": 3,
+    "why_ar": "الكتاب بيكتب Religion (rituals, sacred and prohibited foods). | الكتاب: The religious aspect covers rituals, sacred and prohibited foods.",
+    "why_en": "The religious aspect covers rituals, sacred and prohibited foods.",
+    "page": 1,
     "x_ar": [
-      "صح: ده نص الكتاب عن الـ adequate diet ص2.",
-      "غلط: عد السعرات أداة، مش التطبيق اللي الكتاب بيسميه الأهم.",
-      "غلط: الأسعار مش من التطبيقات العلمية للعناصر.",
-      "غلط: الكتاب بيتكلم عن اختيار متنوع، مش منع الدهون خالص."
+      "صح: نص الكتاب ص1.",
+      "غلط: الأسعار اقتصادي.",
+      "غلط: الراحة نفسي.",
+      "غلط: الجين بيولوجي."
     ]
   },
   {
     "id": "nut-intro-new-18",
-    "difficulty": "hard",
-    "q": "Food security does not only require food that is sufficient, safe and nutritious; the book adds that people must have access to it ...",
+    "difficulty": "medium",
+    "q": "How many aspects of nutrition does the book list?",
     "options": [
-      "only in seasons of plenty",
-      "at all times",
-      "only for people with high income",
-      "only through food aid programmes"
+      "three",
+      "five",
+      "four",
+      "seven"
     ],
     "answer": 1,
-    "why_ar": "تعريف الـ Food security فيه شرط الزمن: at all times، بالإضافة للوصول الفيزيائي والاجتماعي والاقتصادي. أي حصر لوقت أو فئة يخالف التعريف.",
-    "why_en": "Food security requires physical, social and economic access to sufficient, safe and nutritious food at all times.",
+    "why_ar": "خمس نواحي: بيولوجية، اجتماعية وثقافية، سلوكية، نفسية، دينية. | الكتاب: The book lists five aspects of nutrition.",
+    "why_en": "The book lists five aspects of nutrition.",
     "page": 1,
     "x_ar": [
-      "غلط: حصرها في مواسم الوفرة يخالف شرط at all times.",
-      "صح: at all times شرط أساسي في التعريف ص1.",
-      "غلط: التعريف بيقول all people، مش أصحاب الدخل العالي.",
-      "غلط: التعريف عن وصول طبيعي، مش عن المعونات."
+      "غلط: تلاتة أقل.",
+      "صح: خمسة ص1.",
+      "غلط: أربعة أقل.",
+      "غلط: سبعة دي مبادئ الوجبة."
     ]
   },
   {
     "id": "nut-intro-new-19",
     "difficulty": "medium",
-    "q": "Which term does the book define as something we eat that provides nutrients and/or energy necessary for growth, maintenance, repair, proper functions and exercise?",
+    "q": "Food is essential for body building and repair of tissues as well as",
     "options": [
-      "Nutrient",
-      "Diet",
-      "Food",
-      "Balanced diet"
+      "weight loss",
+      "energy production only",
+      "maintenance and regulation of tissue functions",
+      "protection from all diseases"
     ],
     "answer": 2,
-    "why_ar": "ده تعريف Food في الكتاب: حاجة بنأكلها وبتدينا عناصر و/أو طاقة لازمة للنمو والصيانة والإصلاح والوظايف والتمرين.",
-    "why_en": "Food is what we eat and provides nutrients and/or energy for growth, maintenance, repair, proper functions and exercise.",
-    "page": 1,
+    "why_ar": "نص الكتاب: body building and repair of tissues as well as maintenance and regulation of tissue functions. | الكتاب: Food is needed for body building, repair, maintenance and regulation of tissue functions.",
+    "why_en": "Food is needed for body building, repair, maintenance and regulation of tissue functions.",
+    "page": 2,
     "x_ar": [
-      "غلط: العنصر الغذائي مادة كيميائية جوه الأكل، والأكل هو اللي بنأكله.",
-      "غلط: الـ Diet مجموعة الأكلات، مش تعريف الأكل نفسه.",
-      "صح: نص تعريف Food في الكتاب ص1.",
-      "غلط: الوجبة المتوازنة نوع من التخطيط، مش تعريف الأكل."
+      "غلط: فقد الوزن مش في الجملة.",
+      "غلط: الطاقة وظيفة تانية.",
+      "صح: نص الكتاب ص2.",
+      "غلط: الحماية وظيفة الفيتامينات."
     ]
   },
   {
     "id": "nut-intro-new-20",
-    "difficulty": "hard",
-    "q": "The book says food provides nutrients and/or energy necessary for growth, maintenance, repair, proper functions and exercise. Which of the following is NOT one of these?",
+    "difficulty": "medium",
+    "q": "Energy yielding nutrients include",
     "options": [
-      "growth",
-      "maintenance and repair",
-      "proper functions and exercise",
-      "immunization against infectious disease"
+      "vitamins and water",
+      "vitamins and minerals",
+      "water and minerals",
+      "carbohydrate, fat and proteins"
     ],
     "answer": 3,
-    "why_ar": "قايمة الكتاب في تعريف الأكل خمس حاجات: النمو، الصيانة، الإصلاح، الوظايف الطبيعية، والتمرين. التحصين ضد الأمراض المعدية مش منهم.",
-    "why_en": "Food is needed for growth, maintenance, repair, proper functions and exercise; immunization is not part of the definition.",
-    "page": 1,
+    "why_ar": "الكتاب بيحط تحت Energy yielding: كربوهيدرات ودهون وبروتين. | الكتاب: Carbohydrate, fat and protein are the energy yielding nutrients.",
+    "why_en": "Carbohydrate, fat and protein are the energy yielding nutrients.",
+    "page": 2,
     "x_ar": [
-      "غلط: النمو مذكور في التعريف.",
-      "غلط: الصيانة والإصلاح مذكورين.",
-      "غلط: الوظايف الطبيعية والتمرين مذكورين.",
-      "صح: التحصين مش من قايمة تعريف الأكل في الكتاب ص1."
+      "غلط: مش مصادر طاقة.",
+      "غلط: الفيتامينات والمعادن حماية.",
+      "غلط: المية مش مصدر طاقة.",
+      "صح: نص الكتاب ص2."
     ]
   },
   {
     "id": "nut-intro-new-21",
     "difficulty": "medium",
-    "q": "Which term does the book use for the diet that provides a mixture of foods having all the essential nutrients for the prevention of deficiency disease?",
+    "q": "Body building in the function of food means",
     "options": [
-      "Balanced diet",
-      "Optimal nutrition",
-      "Food security",
-      "Adequate diet"
+      "protein",
+      "carbohydrate",
+      "fat",
+      "vitamins and minerals"
     ],
     "answer": 0,
-    "why_ar": "الـ Balanced diet في الكتاب هدفها منع أمراض النقص، وبتتكوّن من خليط أكلات فيه كل العناصر الأساسية. الـ Optimal nutrition أعلى منها لأنها بتشترط كميات أكبر من الحد الأدنى ومخزون.",
-    "why_en": "A balanced diet provides a mixture of foods with all essential nutrients for the prevention of deficiency disease.",
-    "page": 1,
+    "why_ar": "الكتاب بيقول Body building = Protein. | الكتاب: Body building is the function of protein.",
+    "why_en": "Body building is the function of protein.",
+    "page": 2,
     "x_ar": [
-      "صح: نص تعريف Balanced diet ص1.",
-      "غلط: Optimal nutrition بتشترط كميات أكبر من الحد الأدنى ومخزون، وده مش شرط الوجبة المتوازنة.",
-      "غلط: Food security عن توفر الأكل لكل الناس في كل وقت.",
-      "غلط: الوجبة الكافية مصطلح تخطيط، والتعريف ده للوجبة المتوازنة."
+      "صح: نص الكتاب ص2.",
+      "غلط: الكربوهيدرات طاقة.",
+      "غلط: الدهون طاقة.",
+      "غلط: الفيتامينات والمعادن حماية."
     ]
   },
   {
     "id": "nut-intro-new-22",
-    "difficulty": "hard",
-    "q": "Which aspect of nutrition does the book describe as nutrient-gene interaction?",
+    "difficulty": "easy",
+    "q": "Protective in the function of food means",
     "options": [
-      "socioeconomic and cultural aspect",
-      "biological aspect",
-      "behavioral aspect",
-      "religious aspect"
+      "protein",
+      "vitamins and minerals",
+      "carbohydrate",
+      "fat"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيشرح الناحية البيولوجية بكلمتين: nutrient gene interaction. باقي النواحي اجتماعية وسلوكية ودينية ونفسية.",
-    "why_en": "The biological aspect of nutrition is nutrient-gene interaction.",
-    "page": 1,
+    "why_ar": "الكتاب بيقول Protective = Vitamins & minerals. | الكتاب: The protective nutrients are vitamins and minerals.",
+    "why_en": "The protective nutrients are vitamins and minerals.",
+    "page": 2,
     "x_ar": [
-      "غلط: الناحية الاجتماعية والثقافية عن الوصول للأكل واستهلاكه.",
-      "صح: الكتاب بيقول Biological aspect: nutrient gene interaction ص1.",
-      "غلط: الناحية السلوكية عن تأثير سلوك الأكل على الصحة.",
-      "غلط: الناحية الدينية عن الطقوس والأكل الحلال والمحرم."
+      "غلط: البروتين بناء.",
+      "صح: نص الكتاب ص2.",
+      "غلط: الكربوهيدرات طاقة.",
+      "غلط: الدهون طاقة."
     ]
   },
   {
     "id": "nut-intro-new-23",
-    "difficulty": "hard",
-    "q": "A patient refuses certain foods because his religion considers them prohibited. Which aspect of nutrition does this illustrate?",
+    "difficulty": "medium",
+    "q": "What of the following is not a function of food?",
     "options": [
-      "biological aspect",
-      "emotional and psychological aspect",
-      "religious aspect",
-      "behavioral aspect"
+      "energy yielding",
+      "body building",
+      "appetite stimulating",
+      "protective"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيذكر الناحية الدينية ومعاها الطقوس والأكل المقدس والمحرم. رفض أكل معين لأنه محرم دينياً مثال مباشر على الناحية دي.",
-    "why_en": "Religion, with its rituals and sacred and prohibited foods, is the aspect illustrated here.",
-    "page": 1,
+    "why_ar": "وظايف الأكل تلاتة بس، وتنشيط الشهية مش منهم. | الكتاب: The three functions of food are energy yielding, body building and protective.",
+    "why_en": "The three functions of food are energy yielding, body building and protective.",
+    "page": 2,
     "x_ar": [
-      "غلط: البيولوجي عن تفاعل العنصر مع الجين.",
-      "غلط: النفسي عن الراحة والسعادة.",
-      "صح: الناحية الدينية بتغطي الأكل المحرم ص1.",
-      "غلط: السلوكي عن تأثير سلوك الأكل على الصحة زي السمنة."
+      "غلط: إنتاج الطاقة وظيفة.",
+      "غلط: بناء الجسم وظيفة.",
+      "صح: تنشيط الشهية مش وظيفة ص2.",
+      "غلط: الحماية وظيفة."
     ]
   },
   {
     "id": "nut-intro-new-24",
     "difficulty": "medium",
-    "q": "Which aspect of nutrition does the book cover with the words comfort and happiness?",
+    "q": "How many functions of food does the book list?",
     "options": [
-      "biological aspect",
-      "religious aspect",
-      "socioeconomic and cultural aspect",
-      "emotional and psychological aspect"
+      "five",
+      "two",
+      "four",
+      "three"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيحط comfort و happiness تحت Emotional/psychological needs، يعني الأكل وسيلة للراحة النفسية والسعادة، وده غير الجانب الاجتماعي والاقتصادي.",
-    "why_en": "Comfort and happiness fall under the emotional and psychological needs aspect of nutrition.",
-    "page": 1,
+    "why_ar": "تلاتة: إنتاج طاقة، بناء الجسم، الحماية. | الكتاب: The book lists three functions of food.",
+    "why_en": "The book lists three functions of food.",
+    "page": 2,
     "x_ar": [
-      "غلط: البيولوجي تفاعل العنصر مع الجين.",
-      "غلط: الديني عن الطقوس والأكل المحرم.",
-      "غلط: الاجتماعي والثقافي عن الوصول والاستهلاك.",
-      "صح: الكتاب بيذكر comfort و happiness تحت Emotional/psychological needs ص1."
+      "غلط: خمسة أكتر.",
+      "غلط: اتنين أقل.",
+      "غلط: أربعة أكتر.",
+      "صح: تلاتة ص2."
     ]
   },
   {
     "id": "nut-intro-new-25",
     "difficulty": "medium",
-    "q": "The book lists religion as one of the aspects of nutrition, and the examples it gives for it are ...",
+    "q": "A healthy diet fulfills energy needs through",
     "options": [
-      "rituals, sacred and prohibited foods",
-      "income and education",
-      "comfort and happiness",
-      "nutrient-gene interaction"
+      "macronutrients",
+      "micronutrients",
+      "water only",
+      "vitamins only"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيكتب Religion (rituals, sacred and prohibited foods). الاختيار التاني هو النص بالحرف.",
-    "why_en": "The religious aspect covers rituals, sacred foods and prohibited foods.",
-    "page": 1,
+    "why_ar": "الكتاب بيقابل الطاقة بالماكرونيوترينت والعناصر الأساسية بالمايكرونيوترينت. | الكتاب: A healthy diet fulfills energy needs through macronutrients.",
+    "why_en": "A healthy diet fulfills energy needs through macronutrients.",
+    "page": 2,
     "x_ar": [
-      "صح: ده نص الكتاب ص1.",
-      "غلط: الدخل والتعليم يخصوا الجانب الاجتماعي والاقتصادي.",
-      "غلط: الراحة والسعادة تحت الجانب النفسي.",
-      "غلط: تفاعل العنصر مع الجين هو الجانب البيولوجي."
+      "صح: نص الكتاب ص2.",
+      "غلط: المايكرو للعناصر الأساسية.",
+      "غلط: المية مش مصدر طاقة.",
+      "غلط: الفيتامينات مايكرو."
     ]
   },
   {
     "id": "nut-intro-new-26",
-    "difficulty": "easy",
-    "q": "The biological aspect of nutrition, as the book describes it, is ...",
+    "difficulty": "hard",
+    "q": "A healthy diet provides sufficient amounts of essential nutrients through",
     "options": [
-      "access to food in the community",
-      "nutrient gene interaction",
-      "eating for comfort",
-      "religious fasting rules"
+      "macronutrients",
+      "micronutrients",
+      "water",
+      "alcohol"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول Biological aspect: nutrient gene interaction. باقي الاختيارات تخص نواحي تانية: اجتماعية أو نفسية أو دينية.",
-    "why_en": "The biological aspect is nutrient-gene interaction.",
-    "page": 1,
+    "why_ar": "الوجبة الصحية بتوفر العناصر الأساسية بالمايكرونيوترينت. | الكتاب: A healthy diet provides sufficient amounts of essential nutrients (micronutrients).",
+    "why_en": "A healthy diet provides sufficient amounts of essential nutrients (micronutrients).",
+    "page": 2,
     "x_ar": [
-      "غلط: توفر الأكل في المجتمع من مبادئ تخطيط الوجبة، ومش الجانب البيولوجي.",
-      "صح: نص الكتاب ص1.",
-      "غلط: الأكل للراحة من الجانب النفسي.",
-      "غلط: قواعد الصيام من الجانب الديني."
+      "غلط: الماكرو للطاقة.",
+      "صح: نص الكتاب ص2.",
+      "غلط: المية ماكرو مش عناصر.",
+      "غلط: الكحول مش عنصر."
     ]
   },
   {
     "id": "nut-intro-new-27",
     "difficulty": "medium",
-    "q": "The book lists emotional and psychological needs among the aspects of nutrition, and gives as examples ...",
+    "q": "The most important application of studying the different nutrients is",
     "options": [
-      "income and local habits",
-      "growth and lactation",
-      "comfort and happiness",
-      "heat and cold"
+      "how to treat all diseases",
+      "how to calculate food prices",
+      "how to utilize this knowledge in properly selecting the variety of foods that would supply us with our nutritional requirements",
+      "how to stop eating fats"
     ],
     "answer": 2,
-    "why_ar": "الجانب النفسي في الكتاب مكتوب جنبه comfort و happiness. الدخل والعادات من الجانب الاجتماعي، والنمو والرضاعة من الاحتياجات الفسيولوجية، والحرارة والبرودة عوامل بتأثر على الـ BMR.",
-    "why_en": "Emotional and psychological needs are illustrated by comfort and happiness.",
-    "page": 1,
+    "why_ar": "ده نص الكتاب عن تطبيق دراسة العناصر. | الكتاب: The most important application is properly selecting the variety of foods that supply our nutritional requirements.",
+    "why_en": "The most important application is properly selecting the variety of foods that supply our nutritional requirements.",
+    "page": 3,
     "x_ar": [
-      "غلط: دي عناصر من الجانب الاجتماعي والاقتصادي.",
-      "غلط: النمو والرضاعة من الاحتياجات الفسيولوجية في تخطيط الوجبة.",
-      "صح: الكتاب بيذكر comfort و happiness ص1.",
-      "غلط: الحرارة والبرودة عوامل مؤثرة على معدل الأيض الأساسي في محاضرة الطاقة."
+      "غلط: علاج الأمراض مش التطبيق.",
+      "غلط: الأسعار مش التطبيق.",
+      "صح: نص الكتاب ص2.",
+      "غلط: منع الدهون مش التطبيق."
     ]
   },
   {
     "id": "nut-intro-new-28",
-    "difficulty": "medium",
-    "q": "How many aspects of nutrition does the book list?",
+    "difficulty": "hard",
+    "q": "What of the following is not a principle in planning an adequate diet?",
     "options": [
-      "three",
-      "four",
-      "six",
-      "five"
+      "the nutritional requirements",
+      "local feeding habits",
+      "the season and climate",
+      "the patient's blood group"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيعدد خمس نواحي: بيولوجية، اجتماعية وثقافية، سلوكية، انفعالية ونفسية، ودينية.",
-    "why_en": "The book lists five aspects of nutrition.",
-    "page": 1,
+    "why_ar": "المبادئ سبعة ومفيش مبدأ عن فصيلة الدم. | الكتاب: The principles are the nutritional requirements, local feeding habits, food availability, economic standards, season and climate, physiological needs and alternatives.",
+    "why_en": "The principles are the nutritional requirements, local feeding habits, food availability, economic standards, season and climate, physiological needs and alternatives.",
+    "page": 3,
     "x_ar": [
-      "غلط: تلاتة أقل من العدد المذكور.",
-      "غلط: أربعة أقل من العدد المذكور.",
-      "غلط: ستة أكتر من العدد المذكور.",
-      "صح: خمس نواحي في الكتاب ص1."
+      "غلط: الاحتياجات أول مبدأ.",
+      "غلط: العادات المحلية مبدأ.",
+      "غلط: الموسم والمناخ مبدأ.",
+      "صح: فصيلة الدم مش مبدأ ص2."
     ]
   },
   {
     "id": "nut-intro-new-29",
     "difficulty": "hard",
-    "q": "How many principles does the book give for planning an adequate diet?",
+    "q": "All of the following is a principle in planning an adequate diet except",
     "options": [
-      "seven",
-      "six",
-      "five",
-      "eight"
+      "the lecturer's favourite foods",
+      "the economic standards of people",
+      "food availability in the community",
+      "providing alternatives to avoid monotony"
     ],
     "answer": 0,
-    "why_ar": "القايمة في الكتاب سبعة مبادئ، آخرها توفير بدائل لتجنب الملل.",
-    "why_en": "The book lists seven principles for planning an adequate diet.",
+    "why_ar": "أكلات المدرّس المفضلة مش من مبادئ الكتاب. | الكتاب: The principles include food availability, economic standards and providing alternatives to avoid monotony.",
+    "why_en": "The principles include food availability, economic standards and providing alternatives to avoid monotony.",
     "page": 3,
     "x_ar": [
-      "صح: سبعة مبادئ في الكتاب ص2.",
-      "غلط: ستة أقل من العدد الصحيح.",
-      "غلط: خمسة أقل من العدد الصحيح.",
-      "غلط: تمانية أكتر من العدد المذكور."
+      "صح: أكلات المدرّس مش مبدأ ص2.",
+      "غلط: المستوى الاقتصادي مبدأ.",
+      "غلط: التوفر في المجتمع مبدأ.",
+      "غلط: البدائل مبدأ."
     ]
   },
   {
     "id": "nut-intro-new-30",
-    "difficulty": "hard",
-    "q": "Food security requires physical, social and economic access to sufficient, safe and nutritious food. Which of the following is NOT one of the three kinds of access named?",
+    "difficulty": "medium",
+    "q": "Principles in planning an adequate diet include",
     "options": [
-      "physical access",
-      "political access",
-      "economic access",
-      "social access"
+      "the patient's blood pressure",
+      "local feeding habits",
+      "the doctor's experience",
+      "the hospital budget"
     ],
     "answer": 1,
-    "why_ar": "الأنواع الثلاثة في التعريف هي الفيزيائي والاجتماعي والاقتصادي. الوصول السياسي مش مذكور.",
-    "why_en": "The three kinds of access are physical, social and economic; political access is not named.",
-    "page": 1,
+    "why_ar": "عادات الأكل المحلية المبدأ التاني في الكتاب. | الكتاب: Local feeding habits is one of the principles in planning an adequate diet.",
+    "why_en": "Local feeding habits is one of the principles in planning an adequate diet.",
+    "page": 3,
     "x_ar": [
-      "غلط: الوصول الفيزيائي مذكور.",
-      "صح: الوصول السياسي مش من الثلاثة في التعريف ص1.",
-      "غلط: الوصول الاقتصادي مذكور.",
-      "غلط: الوصول الاجتماعي مذكور."
+      "غلط: الضغط مش مبدأ.",
+      "صح: نص الكتاب ص2.",
+      "غلط: خبرة الطبيب مش مبدأ.",
+      "غلط: ميزانية المستشفى مش مبدأ."
     ]
   },
   {
     "id": "nut-intro-new-31",
     "difficulty": "medium",
-    "q": "Which aspect of nutrition does the book illustrate with obesity, saying that nutrition behaviour influences health status?",
+    "q": "How many principles in planning an adequate diet does the book list?",
     "options": [
-      "socioeconomic and cultural aspect",
-      "biological aspect",
-      "behavioral aspect",
-      "religious aspect"
+      "three",
+      "five",
+      "seven",
+      "ten"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول Behavioral aspect: nutrition behavior influence health status e.g. obesity. يعني السلوك الغذائي نفسه بيأثر على الصحة.",
-    "why_en": "The behavioral aspect covers nutrition behaviour influencing health status, with obesity as the example.",
-    "page": 1,
+    "why_ar": "المبادئ سبعة في الكتاب. | الكتاب: The book gives seven principles in planning an adequate diet.",
+    "why_en": "The book gives seven principles in planning an adequate diet.",
+    "page": 3,
     "x_ar": [
-      "غلط: الاجتماعي والثقافي عن الوصول والاستهلاك.",
-      "غلط: البيولوجي عن تفاعل العنصر مع الجين.",
-      "صح: الكتاب بيذكر السمنة كمثال على الجانب السلوكي ص1.",
-      "غلط: الديني عن الطقوس والأكل المحرم."
+      "غلط: تلاتة دي وظايف الأكل.",
+      "غلط: خمسة دي النواحي.",
+      "صح: سبعة ص2.",
+      "غلط: عشرة أكتر من العدد."
     ]
   },
   {
     "id": "nut-intro-new-32",
-    "difficulty": "hard",
-    "q": "Which aspect of nutrition does the book say can influence access to and consumption of appropriate types and quantities of food?",
+    "difficulty": "medium",
+    "q": "The first principle in planning an adequate diet is",
     "options": [
-      "biological aspect",
-      "behavioral aspect",
-      "emotional and psychological aspect",
-      "socioeconomic and cultural aspect"
+      "providing alternatives",
+      "local feeding habits",
+      "the season and climate",
+      "the nutritional requirements"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن الناحية الاجتماعية والثقافية بتأثر على الوصول لكميات وأنواع الأكل المناسبة واستهلاكها. الجانب السلوكي بيتكلم عن تأثير السلوك على الصحة، والبيولوجي عن الجين.",
-    "why_en": "The socioeconomic and cultural aspects influence access to and consumption of appropriate types and quantities of food.",
-    "page": 1,
+    "why_ar": "المبدأ الأول هو الاحتياجات الغذائية. | الكتاب: The first principle is the nutritional requirements.",
+    "why_en": "The first principle is the nutritional requirements.",
+    "page": 3,
     "x_ar": [
-      "غلط: البيولوجي تفاعل العنصر مع الجين.",
-      "غلط: السلوكي عن تأثير سلوك الأكل على الصحة زي السمنة.",
-      "غلط: النفسي عن الراحة والسعادة.",
-      "صح: ده نص الكتاب ص1."
+      "غلط: البدائل سابع.",
+      "غلط: العادات المحلية تاني.",
+      "غلط: الموسم والمناخ خامس.",
+      "صح: المبدأ الأول ص2."
     ]
   },
   {
     "id": "nut-intro-new-33",
     "difficulty": "hard",
-    "q": "Which term does the book use for the diet that is reached by selecting a variety of foods that supply our nutritional requirements?",
+    "q": "The principle which comes last in planning an adequate diet is",
     "options": [
-      "adequate diet",
-      "food security",
-      "optimal nutrition",
-      "balanced diet"
+      "providing alternatives to avoid monotony",
+      "the nutritional requirements",
+      "the economic standards of people",
+      "local feeding habits"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيسمي التطبيق العملي لدراسة العناصر اختيار تشكيلة أكلات توفر الاحتياجات، والنتيجة هي الـ adequate diet.",
-    "why_en": "An adequate diet is the one planned by selecting foods that supply nutritional requirements.",
+    "why_ar": "المبدأ السابع والأخير هو توفير بدائل لتجنب الملل. | الكتاب: The last principle is providing alternatives to avoid monotony.",
+    "why_en": "The last principle is providing alternatives to avoid monotony.",
     "page": 3,
     "x_ar": [
-      "صح: الكتاب بيربط adequate diet بتخطيط الوجبة ص2.",
-      "غلط: Food security عن توفر الأكل لكل الناس.",
-      "غلط: Optimal nutrition بتشترط كميات أكبر من الحد الأدنى ومخزون.",
-      "غلط: الوجبة المتوازنة تعريفها مربوط بمنع أمراض النقص."
+      "صح: المبدأ السابع ص2.",
+      "غلط: الاحتياجات أول مبدأ.",
+      "غلط: الاقتصادي رابع.",
+      "غلط: العادات المحلية تاني."
     ]
   },
   {
     "id": "nut-intro-new-34",
-    "difficulty": "medium",
-    "q": "Which name does the book give to the nutrient group that includes vitamins and minerals because it protects the body?",
+    "difficulty": "hard",
+    "q": "The broader definition of nutrition includes the study of",
     "options": [
-      "energy-yielding nutrients",
-      "protective nutrients",
-      "body-building nutrients",
-      "essential nutrients"
+      "food prices in the market",
+      "human behaviors related to food and eating",
+      "hospital kitchen work",
+      "food industry profits"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيصنّف الفيتامينات والمعادن تحت Protective، يعني عناصر حماية. Essential nutrients تصنيف تاني خالص بمعيار الجسم يقدر يصنعه أو لأ.",
-    "why_en": "Vitamins and minerals are the protective nutrients.",
-    "page": 2,
+    "why_ar": "التعريف الأوسع بيضيف دراسة سلوك الإنسان المرتبط بالأكل. | الكتاب: The broader definition includes the study of human behaviors related to food and eating.",
+    "why_en": "The broader definition includes the study of human behaviors related to food and eating.",
+    "page": 1,
     "x_ar": [
-      "غلط: دي الكربوهيدرات والدهون والبروتين.",
-      "صح: Protective = Vitamins & minerals ص2.",
-      "غلط: ده البروتين.",
-      "غلط: Essential nutrients تصنيف بمعيار آخر وهو أن الجسم مايقدرش يصنعها."
+      "غلط: الأسعار مش في التعريف.",
+      "صح: نص الكتاب ص1.",
+      "غلط: المطابخ مش في التعريف.",
+      "غلط: الأرباح مش في التعريف."
     ]
   },
   {
     "id": "nut-intro-new-35",
-    "difficulty": "medium",
-    "q": "The book gives rituals, sacred foods and prohibited foods as examples under one aspect of nutrition. Which of the following is NOT one of these examples?",
+    "difficulty": "hard",
+    "q": "Food security requires access to food that is",
     "options": [
-      "rituals",
-      "sacred foods",
-      "comfort eating",
-      "prohibited foods"
+      "cooked and hot",
+      "cheap and available",
+      "sufficient, safe and nutritious",
+      "imported and stored"
     ],
     "answer": 2,
-    "why_ar": "التلاتة الأولى تحت الجانب الديني، أما الأكل للراحة فتحت الجانب النفسي comfort و happiness.",
-    "why_en": "Rituals, sacred and prohibited foods belong to the religious aspect; comfort eating belongs to the emotional aspect.",
+    "why_ar": "التعريف بيقول sufficient, safe, and nutritious food. | الكتاب: Food security is access to sufficient, safe and nutritious food.",
+    "why_en": "Food security is access to sufficient, safe and nutritious food.",
     "page": 1,
     "x_ar": [
-      "غلط: الطقوس مذكورة تحت الدين.",
-      "غلط: الأكل المقدس مذكور.",
-      "صح: الأكل للراحة من الجانب النفسي، مش الديني ص1.",
-      "غلط: الأكل المحرم مذكور."
+      "غلط: الطهي مش شرط.",
+      "غلط: الرخص مش شرط.",
+      "صح: نص التعريف ص1.",
+      "غلط: الاستيراد مش شرط."
     ]
   },
   {
     "id": "nut-intro-new-36",
     "difficulty": "hard",
-    "q": "Which principle comes last in the book's numbered list of principles for planning an adequate diet?",
+    "q": "What of the following is not a type of access in food security?",
     "options": [
-      "the nutritional requirements",
-      "the season and climate",
-      "the economic standards of people",
-      "providing alternatives to avoid monotony"
+      "physical access",
+      "social access",
+      "economic access",
+      "political access"
     ],
     "answer": 3,
-    "why_ar": "القايمة سبعة، والسابع والأخير هو توفير بدائل لتجنب الملل. الاحتياجات الغذائية أول واحدة، والموسم والمناخ الخامس، والمستوى الاقتصادي الرابع.",
-    "why_en": "The seventh and last principle is providing alternatives to avoid monotony.",
-    "page": 3,
+    "why_ar": "الأنواع الثلاثة: فيزيائي واجتماعي واقتصادي. | الكتاب: Food security requires physical, social and economic access.",
+    "why_en": "Food security requires physical, social and economic access.",
+    "page": 1,
     "x_ar": [
-      "غلط: الاحتياجات الغذائية أول مبدأ.",
-      "غلط: الموسم والمناخ المبدأ الخامس.",
-      "غلط: المستوى الاقتصادي المبدأ الرابع.",
-      "صح: المبدأ السابع والأخير ص2."
+      "غلط: الفيزيائي مذكور.",
+      "غلط: الاجتماعي مذكور.",
+      "غلط: الاقتصادي مذكور.",
+      "صح: السياسي مش من الأنواع ص1."
     ]
   },
   {
     "id": "nut-intro-new-37",
-    "difficulty": "medium",
-    "q": "The book says a healthy diet does two things. Which of the following is NOT one of them?",
+    "difficulty": "hard",
+    "q": "Optimal nutrition contains all nutritional elements in amounts ... than a minimum requirement",
     "options": [
-      "supplies alcohol as an energy source",
-      "provides sufficient amounts of essential nutrients through micronutrients",
-      "fulfills energy needs through macronutrients",
-      "covers the need for essential nutrients"
+      "greater",
+      "less",
+      "equal",
+      "lower"
     ],
     "answer": 0,
-    "why_ar": "الوجبة الصحية في الكتاب حاجتين بس: تغطية الطاقة بالماكرونيوترينت، وتوفير العناصر الأساسية بالمايكرونيوترينت. الكحول مصدر طاقة في محاضرة الطاقة بس مش من مكونات الوجبة الصحية.",
-    "why_en": "A healthy diet fulfills energy needs and provides sufficient essential nutrients; alcohol is not part of it.",
-    "page": 2,
+    "why_ar": "الـ Optimal nutrition بتشترط كميات أكبر من الحد الأدنى. | الكتاب: Optimal nutrition contains all nutritional elements in amounts greater than a minimum requirement.",
+    "why_en": "Optimal nutrition contains all nutritional elements in amounts greater than a minimum requirement.",
+    "page": 1,
     "x_ar": [
-      "صح: الكتاب مبيعتبرش الكحول جزء من الوجبة الصحية ص2.",
-      "غلط: العناصر الأساسية الجزء التاني.",
-      "غلط: تغطية الطاقة أول جزء من الإجابة.",
-      "غلط: تغطية العناصر الأساسية هي نفسها الجزء التاني بصيغة تانية."
+      "صح: نص الكتاب ص1.",
+      "غلط: أقل عكس التعريف.",
+      "غلط: المساواة مش الشرط.",
+      "غلط: أقل مش الشرط."
     ]
   },
   {
     "id": "nut-intro-new-38",
     "difficulty": "hard",
-    "q": "In the book's numbered principles of planning an adequate diet, which principle is number six?",
+    "q": "What of the following is not included in the definition of food?",
     "options": [
-      "the nutritional requirements",
-      "the physiological needs of growth, pregnancy and lactation",
-      "local feeding habits",
-      "food availability in the community"
+      "growth",
+      "immunization against infectious disease",
+      "proper functions and exercise",
+      "maintenance and repair"
     ],
     "answer": 1,
-    "why_ar": "الترتيب في الكتاب: 1 الاحتياجات، 2 عادات الأكل المحلية، 3 توفر الأكل في المجتمع، 4 المستوى الاقتصادي، 5 الموسم والمناخ، 6 الاحتياجات الفسيولوجية للنمو والحمل والرضاعة، 7 البدائل.",
-    "why_en": "Principle six is the physiological needs of growth, pregnancy and lactation.",
-    "page": 3,
+    "why_ar": "تعريف الأكل فيه النمو والصيانة والإصلاح والوظايف والتمرين، مش التحصين. | الكتاب: Food provides nutrients for growth, maintenance, repair, proper functions and exercise.",
+    "why_en": "Food provides nutrients for growth, maintenance, repair, proper functions and exercise.",
+    "page": 1,
     "x_ar": [
-      "غلط: الاحتياجات الغذائية رقم واحد.",
-      "صح: المبدأ السادس ص2.",
-      "غلط: العادات المحلية رقم اتنين.",
-      "غلط: توفر الأكل في المجتمع رقم تلاتة."
+      "غلط: النمو مذكور.",
+      "صح: التحصين مش في التعريف ص1.",
+      "غلط: الوظايف والتمرين مذكورين.",
+      "غلط: الصيانة والإصلاح مذكورين."
     ]
   },
   {
     "id": "nut-intro-new-39",
     "difficulty": "medium",
-    "q": "The book defines health as complete physical, mental and social well-being. Which of the following is NOT part of that definition?",
+    "q": "Food is needed for",
     "options": [
-      "physical well-being",
-      "mental well-being",
-      "economic well-being",
-      "social well-being"
+      "energy only",
+      "growth only",
+      "growth, maintenance, repair, proper functions and exercise",
+      "protection only"
     ],
     "answer": 2,
-    "why_ar": "التعريف فيه ثلاث نواحي: جسمية ونفسية واجتماعية، بالإضافة لجملة not merely the absence of disease or infirmity. السلامة الاقتصادية مش جزء من تعريف الصحة.",
-    "why_en": "Health is complete physical, mental and social well-being; economic well-being is not part of it.",
+    "why_ar": "قايمة تعريف الأكل في الكتاب. | الكتاب: Food provides nutrients necessary for growth, maintenance, repair, proper functions and exercise.",
+    "why_en": "Food provides nutrients necessary for growth, maintenance, repair, proper functions and exercise.",
     "page": 1,
     "x_ar": [
-      "غلط: السلامة الجسمية مذكورة.",
-      "غلط: السلامة النفسية مذكورة.",
-      "صح: السلامة الاقتصادية مش من تعريف الصحة ص1.",
-      "غلط: السلامة الاجتماعية مذكورة."
+      "غلط: الطاقة جزء واحد.",
+      "غلط: النمو جزء واحد.",
+      "صح: نص التعريف ص1.",
+      "غلط: الحماية وظيفة الفيتامينات."
     ]
   },
   {
     "id": "nut-intro-new-40",
-    "difficulty": "medium",
-    "q": "The book gives a broad definition of nutrition that includes the science of nutrients in foods and their actions within the body, plus ...",
+    "difficulty": "easy",
+    "q": "A balanced diet provides a mixture of foods having all the essential nutrients for",
     "options": [
-      "the study of drug interactions",
-      "the study of food prices",
-      "the study of hospital diets only",
-      "the study of human behaviours related to food and eating"
+      "increasing height",
+      "weight loss",
+      "treatment of cancer",
+      "the prevention of deficiency disease"
     ],
     "answer": 3,
-    "why_ar": "التعريف الأوسع في الكتاب بيضيف دراسة سلوك الإنسان المرتبط بالأكل. باقي الاختيارات مالهاش ذكر في التعريف.",
-    "why_en": "The broader definition adds the study of human behaviours related to food and eating.",
+    "why_ar": "نص تعريف الوجبة المتوازنة. | الكتاب: A balanced diet provides all essential nutrients for the prevention of deficiency disease.",
+    "why_en": "A balanced diet provides all essential nutrients for the prevention of deficiency disease.",
     "page": 1,
     "x_ar": [
-      "غلط: تفاعلات الأدوية مش في التعريف.",
-      "غلط: الأسعار مش جزء من التعريف.",
-      "غلط: التعريف عام، مش مقصور على وجبات المستشفى.",
-      "صح: ده نص الكتاب في التعريف الأوسع ص1."
+      "غلط: الطول مش الهدف.",
+      "غلط: التخسيس مش الهدف.",
+      "غلط: علاج السرطان مش الهدف.",
+      "صح: نص التعريف ص1."
     ]
   },
   {
     "id": "nut-intro-new-41",
-    "difficulty": "medium",
-    "q": "Which principle of planning an adequate diet is about building the plan on the eating patterns people already have in their area?",
+    "difficulty": "hard",
+    "q": "The following pairs are correct except",
     "options": [
-      "local feeding habits",
-      "the nutritional requirements",
-      "the season and climate",
-      "providing alternatives to avoid monotony"
+      "religious aspect - comfort and happiness",
+      "behavioral aspect - obesity",
+      "biological aspect - nutrient gene interaction",
+      "socioeconomic aspect - access and consumption"
     ],
     "answer": 0,
-    "why_ar": "المبدأ التاني في الكتاب هو Local feeding habits، يعني عادات الأكل المحلية، وده اللي بيمنع إن الخطة تتصادم مع اللي الناس متعودة عليه.",
-    "why_en": "Local feeding habits is the principle that builds the plan on the eating patterns of the community.",
-    "page": 3,
+    "why_ar": "الراحة والسعادة تحت الجانب النفسي، والدين للطقوس والأكل المحرم. | الكتاب: Religion covers rituals, sacred and prohibited foods, while comfort and happiness belong to emotional needs.",
+    "why_en": "Religion covers rituals, sacred and prohibited foods, while comfort and happiness belong to emotional needs.",
+    "page": 1,
     "x_ar": [
-      "صح: Local feeding habits هي المبدأ التاني ص2.",
-      "غلط: الاحتياجات الغذائية عن كميات العناصر المطلوبة.",
-      "غلط: الموسم والمناخ المبدأ الخامس.",
-      "غلط: البدائل المبدأ السابع والأخير."
+      "صح: الراحة والسعادة نفسي مش ديني ص1.",
+      "غلط: السلوكي فعلاً السمنة.",
+      "غلط: البيولوجي فعلاً تفاعل الجين.",
+      "غلط: الاجتماعي فعلاً الوصول والاستهلاك."
     ]
   },
   {
     "id": "nut-intro-new-42",
-    "difficulty": "hard",
-    "q": "Which principle of planning an adequate diet takes into account what people can afford?",
+    "difficulty": "medium",
+    "q": "Which of the following means nutrient gene interaction?",
     "options": [
-      "food availability in the community",
-      "the economic standards of people",
-      "the physiological needs of growth",
-      "the nutritional requirements"
+      "the behavioral aspect",
+      "the biological aspect",
+      "the religious aspect",
+      "the socioeconomic aspect"
     ],
     "answer": 1,
-    "why_ar": "المبدأ الرابع في الكتاب هو The economic standards of people، يعني المستوى الاقتصادي للناس، وده اللي بيحدد إيه اللي يتوفر لهم من أكل.",
-    "why_en": "The economic standards of people is the principle concerned with what people can afford.",
-    "page": 3,
+    "why_ar": "الجانب البيولوجي هو تفاعل العنصر مع الجين. | الكتاب: The biological aspect is nutrient-gene interaction.",
+    "why_en": "The biological aspect is nutrient-gene interaction.",
+    "page": 1,
     "x_ar": [
-      "غلط: توفر الأكل في المجتمع عن وجود الأكل نفسه، مش عن القدرة المالية.",
-      "صح: المبدأ الرابع ص2.",
-      "غلط: الاحتياجات الفسيولوجية للنمو والحمل والرضاعة.",
-      "غلط: الاحتياجات الغذائية عن الكميات المطلوبة من العناصر."
+      "غلط: السلوكي عن السمنة.",
+      "صح: نص الكتاب ص1.",
+      "غلط: الديني عن الطقوس.",
+      "غلط: الاجتماعي عن الوصول."
     ]
   },
   {
     "id": "nut-intro-new-43",
-    "difficulty": "hard",
-    "q": "Which principle of planning an adequate diet deals with the effect of the time of year and the weather on food choice?",
+    "difficulty": "medium",
+    "q": "Which of the following means the aspect that can influence access and consumption of appropriate types and quantities of food?",
     "options": [
-      "local feeding habits",
-      "food availability in the community",
-      "the season and climate",
-      "providing alternatives to avoid monotony"
+      "the emotional aspect",
+      "the biological aspect",
+      "the socioeconomic and cultural aspects",
+      "the religious aspect"
     ],
     "answer": 2,
-    "why_ar": "المبدأ الخامس في الكتاب هو The season and climate، يعني الموسم والمناخ.",
-    "why_en": "The season and climate is the principle that deals with the time of year and the weather.",
-    "page": 3,
+    "why_ar": "الجانب الاجتماعي والثقافي هو اللي بيأثر على الوصول والاستهلاك. | الكتاب: The socioeconomic and cultural aspects influence access to and consumption of appropriate food.",
+    "why_en": "The socioeconomic and cultural aspects influence access to and consumption of appropriate food.",
+    "page": 1,
     "x_ar": [
-      "غلط: العادات المحلية عن سلوك الأكل السائد.",
-      "غلط: التوفر في المجتمع عن وجود الأكل في السوق.",
-      "صح: المبدأ الخامس ص2.",
-      "غلط: البدائل عن منع الملل من نفس الأكل."
+      "غلط: النفسي راحة وسعادة.",
+      "غلط: البيولوجي تفاعل الجين.",
+      "صح: نص الكتاب ص1.",
+      "غلط: الديني طقوس وأكل محرم."
     ]
   },
   {
     "id": "nut-intro-new-44",
-    "difficulty": "easy",
-    "q": "The book opens the introduction by saying that nutrition is one of the major ... of health.",
+    "difficulty": "medium",
+    "q": "Nutrients provide the body with",
     "options": [
-      "symptoms",
-      "complications",
-      "treatments",
-      "determinants"
+      "vitamins only",
+      "energy only",
+      "water and salt only",
+      "energy, structural materials and regulating agents"
     ],
     "answer": 3,
-    "why_ar": "الجملة الأولى في المحاضرة: Nutrition is one of the major determinants of health. يعني من المحددات الأساسية للصحة.",
-    "why_en": "Nutrition is one of the major determinants of health.",
+    "why_ar": "العناصر بتدينا طاقة ومواد بنائية وعوامل تنظيمية. | الكتاب: Nutrients provide energy, structural materials and regulating agents.",
+    "why_en": "Nutrients provide energy, structural materials and regulating agents.",
     "page": 1,
     "x_ar": [
-      "غلط: الأعراض مش بتتوصف بإن التغذية من محدداتها.",
-      "غلط: المضاعفات نتيجة مرض، مش دور التغذية.",
-      "غلط: التغذية مش علاج في الجملة دي.",
-      "صح: نص الكتاب في أول سطر ص1."
+      "غلط: الفيتامينات جزء واحد.",
+      "غلط: الطاقة جزء واحد.",
+      "غلط: المية والملح جزء صغير.",
+      "صح: نص الكتاب ص1."
     ]
   },
   {
     "id": "nut-intro-new-45",
     "difficulty": "medium",
-    "q": "The first principle in planning an adequate diet, according to the book, is ...",
+    "q": "Which of the following is an aspect of nutrition?",
     "options": [
-      "the nutritional requirements",
-      "local feeding habits",
-      "the season and climate",
-      "providing alternatives to avoid monotony"
+      "the emotional and psychological aspect",
+      "the political aspect",
+      "the commercial aspect",
+      "the military aspect"
     ],
     "answer": 0,
-    "why_ar": "ترتيب الكتاب: أول مبدأ هو The nutritional requirements، وبعده عادات الأكل المحلية.",
-    "why_en": "The first principle is the nutritional requirements.",
-    "page": 3,
+    "why_ar": "الانفعالية والنفسية من النواحي الخمسة. | الكتاب: Emotional and psychological needs are one of the aspects of nutrition.",
+    "why_en": "Emotional and psychological needs are one of the aspects of nutrition.",
+    "page": 1,
     "x_ar": [
-      "صح: المبدأ الأول ص2.",
-      "غلط: العادات المحلية المبدأ التاني.",
-      "غلط: الموسم والمناخ المبدأ الخامس.",
-      "غلط: البدائل المبدأ السابع."
+      "صح: من النواحي ص1.",
+      "غلط: السياسية مش منها.",
+      "غلط: التجارية مش منها.",
+      "غلط: العسكرية مش منها."
     ]
   },
   {
     "id": "nut-intro-new-46",
-    "difficulty": "easy",
-    "q": "How many functions of food does the book list?",
+    "difficulty": "hard",
+    "q": "The following pairs are correct except",
     "options": [
-      "two",
-      "three",
-      "four",
-      "five"
+      "diet - the different foods we eat",
+      "health - the absence of disease only",
+      "food security - access at all times",
+      "nutrients - energy, structural materials and regulating agents"
     ],
     "answer": 1,
-    "why_ar": "وظايف الأكل في الكتاب تلاتة: إنتاج طاقة، بناء الجسم، والحماية.",
-    "why_en": "The book lists three functions of food: energy yielding, body building and protective.",
-    "page": 2,
+    "why_ar": "الصحة مش مجرد عدم وجود مرض، التعريف بيقول not merely. | الكتاب: Health is a state of complete physical, mental and social well-being, and not merely the absence of disease.",
+    "why_en": "Health is a state of complete physical, mental and social well-being, and not merely the absence of disease.",
+    "page": 1,
     "x_ar": [
-      "غلط: اتنين أقل من العدد.",
-      "صح: تلاتة وظايف ص2.",
-      "غلط: أربعة أكتر من العدد.",
-      "غلط: خمسة أكتر من العدد."
+      "غلط: الوجبة فعلاً الأكلات.",
+      "صح: الصحة أكتر من غياب المرض ص1.",
+      "غلط: الأمن الغذائي فعلاً في كل وقت.",
+      "غلط: العناصر فعلاً كده."
     ]
   },
   {
     "id": "nut-intro-new-47",
     "difficulty": "medium",
-    "q": "Which of the following is NOT one of the principles in planning an adequate diet listed in the book?",
+    "q": "Nutrition is the science of the nutrients in foods and their ... within the body",
     "options": [
-      "food availability in the community",
-      "the economic standards of people",
-      "the patient's blood group",
-      "the season and climate"
+      "cooking",
+      "storage",
+      "actions",
+      "prices"
     ],
     "answer": 2,
-    "why_ar": "المبادئ السبعة بتتكلم عن الاحتياجات والعادات والتوفر والاقتصاد والموسم والفسيولوجي والبدائل. فصيلة دم المريض مش من المبادئ.",
-    "why_en": "Blood group is not among the principles of planning an adequate diet.",
-    "page": 3,
+    "why_ar": "نص التعريف بيقول their actions within the body. | الكتاب: Nutrition is the science of the nutrients in foods and their actions within the body.",
+    "why_en": "Nutrition is the science of the nutrients in foods and their actions within the body.",
+    "page": 1,
     "x_ar": [
-      "غلط: توفر الأكل في المجتمع المبدأ التالت.",
-      "غلط: المستوى الاقتصادي المبدأ الرابع.",
-      "صح: مفيش مبدأ عن فصيلة الدم في الكتاب ص2.",
-      "غلط: الموسم والمناخ المبدأ الخامس."
+      "غلط: الطهي مش في التعريف.",
+      "غلط: التخزين جزء من الأيض مش التعريف.",
+      "صح: نص التعريف ص1.",
+      "غلط: الأسعار مش في التعريف."
     ]
   },
   {
     "id": "nut-intro-new-48",
     "difficulty": "hard",
-    "q": "The book's definition of nutrition covers the nutrients in foods, their actions within the body and human behaviours related to food and eating. Which of the following is NOT part of that definition?",
+    "q": "Optimal nutrition is a diet that is",
     "options": [
-      "the nutrients in foods",
-      "their actions within the body",
-      "human behaviours related to food and eating",
-      "the industrial production of food additives"
+      "free from fats",
+      "fixed",
+      "low in calories",
+      "varied"
     ],
     "answer": 3,
-    "why_ar": "التعريف الأوسع فيه تلات حاجات بس: العناصر اللي في الأكل، أفعالها جوه الجسم، وسلوك الإنسان المرتبط بالأكل. إنتاج الإضافات صناعياً مش جزء من التعريف.",
-    "why_en": "The definition covers nutrients in foods, their actions in the body and food-related behaviours, not industrial additive production.",
+    "why_ar": "التعريف بيقول diet that is varied. | الكتاب: Optimal nutrition is a diet that is varied and contains all nutritional elements above the minimum requirement.",
+    "why_en": "Optimal nutrition is a diet that is varied and contains all nutritional elements above the minimum requirement.",
     "page": 1,
     "x_ar": [
-      "غلط: العناصر جزء أساسي في التعريف.",
-      "غلط: الأفعال جوه الجسم جزء من التعريف.",
-      "غلط: السلوك الغذائي جزء من التعريف الأوسع.",
-      "صح: إنتاج الإضافات مش في التعريف ص1."
+      "غلط: خالي الدهون مش الشرط.",
+      "غلط: ثابت مش في التعريف.",
+      "غلط: قليل السعرات مش الشرط.",
+      "صح: نص التعريف ص1."
     ]
   },
   {
     "id": "nut-intro-new-49",
     "difficulty": "medium",
-    "q": "Which principle of planning an adequate diet looks at whether the needed foods actually exist in the community?",
+    "q": "Planning an adequate diet considers",
     "options": [
-      "food availability in the community",
-      "the economic standards of people",
-      "the nutritional requirements",
-      "local feeding habits"
+      "the physiological needs of growth, pregnancy and lactation",
+      "the patient's blood group",
+      "the number of hospital beds",
+      "the food industry profits"
     ],
     "answer": 0,
-    "why_ar": "المبدأ التالت هو Food availability in the community، يعني وجود الأكل نفسه في المجتمع قبل ما نخطط.",
-    "why_en": "Food availability in the community is the principle about whether the needed foods exist locally.",
+    "why_ar": "الاحتياجات الفسيولوجية للنمو والحمل والرضاعة مبدأ سادس. | الكتاب: The physiological needs of growth, pregnancy and lactation are one of the principles.",
+    "why_en": "The physiological needs of growth, pregnancy and lactation are one of the principles.",
     "page": 3,
     "x_ar": [
-      "صح: المبدأ التالت ص2.",
-      "غلط: المستوى الاقتصادي عن القدرة على الشراء.",
-      "غلط: الاحتياجات الغذائية عن الكميات المطلوبة.",
-      "غلط: العادات المحلية عن سلوك الأكل السائد."
+      "صح: المبدأ السادس ص2.",
+      "غلط: فصيلة الدم مش مبدأ.",
+      "غلط: عدد الأسرّة مش مبدأ.",
+      "غلط: الأرباح مش مبدأ."
     ]
   },
   {
     "id": "nut-intro-new-50",
-    "difficulty": "medium",
-    "q": "Which of the following is one of the aspects of nutrition listed in the book?",
+    "difficulty": "hard",
+    "q": "Providing alternatives in planning an adequate diet is done to",
     "options": [
-      "legislative aspect",
-      "biological aspect",
-      "commercial aspect",
-      "military aspect"
+      "increase cost",
+      "avoid monotony",
+      "reduce protein",
+      "stop cooking"
     ],
     "answer": 1,
-    "why_ar": "النواحي الخمسة هي بيولوجية واجتماعية وثقافية وسلوكية وانفعالية ونفسية ودينية. الجانب البيولوجي هو الوحيد الموجود من الاختيارات.",
-    "why_en": "The biological aspect is one of the five aspects of nutrition listed.",
-    "page": 1,
+    "why_ar": "المبدأ السابع: providing alternatives to avoid monotony. | الكتاب: Providing alternatives is the principle to avoid monotony.",
+    "why_en": "Providing alternatives is the principle to avoid monotony.",
+    "page": 3,
     "x_ar": [
-      "غلط: مفيش جانب تشريعي في القايمة.",
-      "صح: الجانب البيولوجي أول ناحية في الكتاب ص1.",
-      "غلط: مفيش جانب تجاري في القايمة.",
-      "غلط: مفيش جانب عسكري في القايمة."
+      "غلط: التكلفة مش الهدف.",
+      "صح: نص الكتاب ص2.",
+      "غلط: تقليل البروتين مش الهدف.",
+      "غلط: إيقاف الطبخ مش الهدف."
     ]
   }
 ];
