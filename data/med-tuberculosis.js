@@ -1,486 +1,1053 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["med-tuberculosis"] = [
   {
-    "id": "med-tuberculosis-001",
-    "difficulty": "medium",
-    "q": "Why is the tubercle bacillus called an acid-fast bacillus?",
+    "id": "med-tuberculosis-new-01",
+    "difficulty": "easy",
+    "q": "Tuberculosis is caused by organisms of ...",
     "options": [
-      "Once stained it cannot be decolorised by acid alcohol",
-      "It is destroyed by acid",
-      "It grows only in acid media",
-      "It stains only with acid dyes"
+      "Mycobacterium tuberculosis",
+      "Neisseria meningitis",
+      "Streptococcus pneumoniae",
+      "Brucella melitensis"
     ],
     "answer": 0,
-    "why_ar": "الميكوباكتيريا جرام محايدة، لكن بعد الصبغ مش بتتشال بالكحول الحمضي، فبتتسمى acid fast bacilli.",
-    "why_en": "Mycobacteria are neutral on Gram stain but once stained cannot be decolorised by acid alcohol, hence acid-fast bacilli.",
+    "why_ar": "ص70: «Tuberculosis is caused by organisms of mycobacterium tuberculosis» — المتفطرة السلية.",
+    "why_en": "TB is caused by Mycobacterium tuberculosis.",
     "page": 70,
     "x_ar": [
-      "صح، ده سبب التسمية.",
-      "غلط، ده مش سبب.",
-      "غلط، ده مش سبب.",
-      "غلط، ده مش سبب."
+      "صح: Mycobacterium tuberculosis (ص70).",
+      "غلط: ده المكور السحائي.",
+      "غلط: ده المكور الرئوي.",
+      "غلط: ده البروسيلا."
     ]
   },
   {
-    "id": "med-tuberculosis-002",
+    "id": "med-tuberculosis-new-02",
     "difficulty": "easy",
-    "q": "How is Mycobacterium bovis acquired according to the book?",
+    "q": "The mycobacterium most frequently acquired through ingestion of unpasteurized milk is ...",
     "options": [
-      "By sexual contact",
-      "By a tick bite",
-      "By ingestion of unpasteurised milk",
-      "By inhalation of dust from soil"
+      "M. bovis",
+      "M. tuberculosis",
+      "M. leprae",
+      "M. avium"
     ],
-    "answer": 2,
-    "why_ar": "الـ M. bovis بيتاخد عن طريق شرب لبن غير مبستر.",
-    "why_en": "M. bovis is acquired through ingestion of unpasteurised milk.",
+    "answer": 0,
+    "why_ar": "ص70: «Most frequent is M. bovis which is acquired through ingestion of unpasteurized milk» — العصية السلية البقرية.",
+    "why_en": "M. bovis comes from unpasteurized milk.",
     "page": 70,
     "x_ar": [
-      "غلط، مش بتنتقل جنسياً.",
-      "غلط، مش بتنتقل بالقراد.",
-      "صح، دي الطريقة المذكورة في الكتاب.",
-      "غلط، مش بتنتقل بالتراب."
+      "صح: M. bovis (ص70).",
+      "غلط: ده التنفسي أساساً.",
+      "غلط: ده الجذام.",
+      "غلط: ده في نقص المناعة."
     ]
   },
   {
-    "id": "med-tuberculosis-003",
-    "difficulty": "medium",
-    "q": "What happens to tubercle bacilli when they first reach the alveoli?",
+    "id": "med-tuberculosis-new-03",
+    "difficulty": "easy",
+    "q": "Mycobacteria are called acid fast bacilli because once stained they cannot be decolorized by ...",
     "options": [
-      "They are coughed out without entering cells",
-      "They are destroyed immediately by neutrophils",
-      "They remain dormant on the alveolar surface",
-      "They are ingested by macrophages, multiply inside them and lyse them"
+      "acid alcohol",
+      "saline",
+      "water",
+      "formalin"
     ],
-    "answer": 3,
-    "why_ar": "العصيات اللي بتوصل للحويصلات بتبلعها الماكروفاجات، وبتتكاثر جواها، وبتفجرها، وبعدين تنتشر للغدد الليمفاوية والجسم.",
-    "why_en": "AFB reaching the alveoli are ingested by macrophages, multiply, lyse the macrophages, and spread to regional lymph nodes and the body.",
+    "answer": 0,
+    "why_ar": "ص70: «once stained it can't be decolorized by acid alcohol, so it is called acid fast bacilli» — كحول حمضي.",
+    "why_en": "Acid alcohol cannot decolorize them, hence acid fast.",
+    "page": 70,
+    "x_ar": [
+      "صح: acid alcohol (ص70).",
+      "غلط: المحلول الملحي مش الصبغة.",
+      "غلط: الماية مش الصبغة.",
+      "غلط: الفورمالين مثبت مش مزيل لون."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-04",
+    "difficulty": "easy",
+    "q": "The tuberculin skin test is based on ...",
+    "options": [
+      "delayed type hypersensitivity",
+      "immediate hypersensitivity",
+      "complement activation",
+      "antibody titre"
+    ],
+    "answer": 0,
+    "why_ar": "ص71: «DTH is the basis for tuberculin skin test» — فرط الحساسية المتأخر.",
+    "why_en": "The tuberculin test rests on delayed type hypersensitivity.",
     "page": 71,
     "x_ar": [
-      "غلط، البكتيريا بتدخل الخلايا.",
-      "غلط، الماكروفاج بتبلعها مش بتموتها فوراً.",
-      "غلط، البكتيريا بتتكاثر.",
-      "صح، دي دورة حياة البكتيريا داخل الماكروفاج."
+      "صح: DTH (ص71).",
+      "غلط: الفوري للأنافيلاكسي.",
+      "غلط: مش أساس الاختبار.",
+      "غلط: الأجسام المضادة مش الأساس."
     ]
   },
   {
-    "id": "med-tuberculosis-004",
-    "difficulty": "hard",
-    "q": "How long after infection does delayed type hypersensitivity develop in tuberculosis?",
+    "id": "med-tuberculosis-new-05",
+    "difficulty": "easy",
+    "q": "BCG vaccination protects infants and young adults from ... forms of TB.",
     "options": [
-      "24 to 48 hours",
-      "Immediately",
-      "6 months",
-      "About 2 to 4 weeks"
+      "serious",
+      "all",
+      "drug-resistant",
+      "extrapulmonary only"
     ],
-    "answer": 3,
-    "why_ar": "الحساسية المتأخرة بتتكون بعد 2-4 أسابيع من العدوى، وعليها بيعتمد اختبار الجلد (tuberculin skin test).",
-    "why_en": "Delayed type hypersensitivity develops about 2-4 weeks after infection and is the basis of the tuberculin skin test.",
+    "answer": 0,
+    "why_ar": "ص74: «Vaccination with (BCG), protects infants and young adults from serious forms of TB» — الأشكال الخطيرة.",
+    "why_en": "BCG protects against serious forms of TB.",
+    "page": 74,
+    "x_ar": [
+      "صح: serious forms (ص74).",
+      "غلط: مش كل الأشكال.",
+      "غلط: المقاومة مش مذكورة.",
+      "غلط: مش خارج الرئة بس."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-06",
+    "difficulty": "medium",
+    "q": "Mycobacterium is a thin ... bacterium that is neutral in gram stain.",
+    "options": [
+      "aerobic",
+      "anaerobic",
+      "microaerophilic",
+      "facultative"
+    ],
+    "answer": 0,
+    "why_ar": "ص70: «Mycobacterium is a thin aerobic bacterium that is neutral in gram stain» — هوائي.",
+    "why_en": "Mycobacteria are thin aerobic rods.",
+    "page": 70,
+    "x_ar": [
+      "صح: aerobic (ص70).",
+      "غلط: اللاهوائي مش الوصف.",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-07",
+    "difficulty": "medium",
+    "q": "AFB that reach the alveoli are ingested by ...",
+    "options": [
+      "macrophages",
+      "neutrophils",
+      "platelets",
+      "red cells"
+    ],
+    "answer": 0,
+    "why_ar": "ص71: «AFB that reaches alveoli are ingested by macrophages. They multiply, lyse macrophages, and spread to regional lymph nodes» — البلاعم.",
+    "why_en": "Alveolar macrophages ingest the bacilli.",
     "page": 71,
     "x_ar": [
-      "غلط، دي فترة قصيرة جداً.",
-      "غلط، الحساسية مش بتحصل فوراً.",
-      "غلط، دي فترة طويلة جداً.",
-      "صح، الحساسية المتأخرة بتاخد من أسبوعين لأربعة أسابيع عشان تظهر."
+      "صح: macrophages (ص71).",
+      "غلط: العدلات مش المذكورة.",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور."
     ]
   },
   {
-    "id": "med-tuberculosis-005",
-    "difficulty": "easy",
-    "q": "Where is the primary lesion of pulmonary tuberculosis usually located?",
+    "id": "med-tuberculosis-new-08",
+    "difficulty": "medium",
+    "q": "About 2-4 weeks after infection, ... destroys non-activated macrophages that contain multiplying bacilli.",
     "options": [
-      "In the middle and lower lobe",
-      "In the apex of the upper lobe",
-      "In the posterior segment of the upper lobe",
-      "In the pleural space"
+      "delayed type hypersensitivity",
+      "antibody-mediated lysis",
+      "complement fixation",
+      "neutrophil burst"
     ],
     "answer": 0,
-    "why_ar": "العدوى الأولية غالباً في الفص الأوسط والسفلي، وبتلتئم لوحدها وتسيب عقيدة متكلسة.",
-    "why_en": "The initial infection is frequently located in the middle and lower lobe and usually heals with a calcified nodule.",
-    "page": 72,
+    "why_ar": "ص71: «About 2- 4 weeks after infection, delayed type hypersensitivity destroys non-activated macrophages that contain multiplying bacilli».",
+    "why_en": "Delayed type hypersensitivity destroys the infected macrophages.",
+    "page": 71,
     "x_ar": [
-      "صح، العدوى الأولية غالباً في الفص الأوسط والسفلي.",
-      "غلط، ده مكان السل الثانوي.",
-      "غلط، ده مكان السل الثانوي.",
-      "غلط، ده مش مكان الإصابة الأولية."
+      "صح: DTH (ص71).",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور."
     ]
   },
   {
-    "id": "med-tuberculosis-006",
+    "id": "med-tuberculosis-new-09",
     "difficulty": "medium",
-    "q": "Where is post-primary (secondary) pulmonary tuberculosis usually located?",
+    "q": "A ... forms at the site of primary lesions and sites of dissemination in TB.",
     "options": [
-      "In the middle lobe only",
-      "In the hilar lymph nodes only",
-      "In the apical lobe, the posterior segment of the upper lobes and the superior segment of the lower lobes",
-      "At the lung bases"
-    ],
-    "answer": 2,
-    "why_ar": "المرض الثانوي غالباً في القمة والجزء الخلفي من الفصوص العلوية والجزء العلوي من الفصوص السفلية.",
-    "why_en": "Secondary disease is usually in the apical lobe, the posterior segment of the upper lobes and the superior segment of the lower lobes.",
-    "page": 72,
-    "x_ar": [
-      "غلط، مش المكان الأساسي.",
-      "غلط، مش المكان الأساسي.",
-      "صح، دي الأماكن اللي بيظهر فيها السل الثانوي.",
-      "غلط، مش في القواعد."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-007",
-    "difficulty": "medium",
-    "q": "Which early symptoms of post-primary pulmonary tuberculosis are listed?",
-    "options": [
-      "Chest pain on breathing only",
-      "Ankle edema and jaundice",
-      "Fever, night sweating, weight loss, anorexia, malaise and weakness",
-      "Sudden massive hemoptysis with no other symptoms"
-    ],
-    "answer": 2,
-    "why_ar": "الأعراض المبكرة: حرارة، عرق ليلي، نقص وزن، فقدان شهية، وهن وضعف، ومعاها كحة وبلغم مخاطي صديدي مع خطوط دم.",
-    "why_en": "Early symptoms are fever, night sweating, weight loss, anorexia, malaise and weakness.",
-    "page": 72,
-    "x_ar": [
-      "غلط، دي مش الأعراض المبكرة.",
-      "غلط، دي مش الأعراض المبكرة.",
-      "صح، الأعراض المبكرة: حرارة، عرق ليلي، نقص وزن، فقدان شهية، وهن وضعف.",
-      "غلط، ده عرض متأخر."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-008",
-    "difficulty": "hard",
-    "q": "What causes massive haemoptysis in pulmonary tuberculosis?",
-    "options": [
-      "A bleeding peptic ulcer",
-      "Pulmonary embolism",
-      "Erosion of a vessel in the wall of a cavity",
-      "Rupture of a bulla"
-    ],
-    "answer": 2,
-    "why_ar": "الـ hemoptysis الغزير بيحصل من تآكل وعاء دموي في جدار الكهف (cavity).",
-    "why_en": "Massive haemoptysis follows erosion of a vessel in the wall of the cavity.",
-    "page": 72,
-    "x_ar": [
-      "غلط، مش بسبب قرحة.",
-      "غلط، مش بسبب جلطة.",
-      "صح، الـ hemoptysis الغزير بيحصل من تآكل وعاء دموي في جدار الكهف.",
-      "غلط، مش بسبب انفجار فقاعة."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-009",
-    "difficulty": "medium",
-    "q": "Which site accounts for about 40% of extrapulmonary tuberculosis?",
-    "options": [
-      "Pleural effusion",
-      "Tuberculous meningitis",
-      "Spinal disease",
-      "Lymphadenitis, with painless cervical and supraclavicular nodes"
-    ],
-    "answer": 3,
-    "why_ar": "الالتهاب الليمفاوي الدرني بيمثل 40% من حالات السل خارج الرئة، وبيبان كتورم غير مؤلم في الرقبة وفوق الترقوة.",
-    "why_en": "Lymphadenitis occurs in 40% of extrapulmonary tuberculosis, with painless cervical and supraclavicular swelling.",
-    "page": 72,
-    "x_ar": [
-      "غلط، مش ده الموقع.",
-      "غلط، مش ده الموقع.",
-      "غلط، مش ده الموقع.",
-      "صح، الالتهاب الليمفاوي الدرني بيمثل 40% من حالات السل خارج الرئة."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-010",
-    "difficulty": "hard",
-    "q": "What does biopsy of a tuberculous lymph node show?",
-    "options": [
-      "AFB smear positive in about 50% and culture positive in 70-80%",
-      "Only non-specific inflammation",
-      "AFB smear positive in 100%",
-      "Culture negative in every case"
+      "granuloma",
+      "abscess",
+      "ulcer",
+      "pseudocyst"
     ],
     "answer": 0,
-    "why_ar": "الخزعة بتظهر AFB في حوالي 50%، والمزرعة إيجابية في 70-80%.",
-    "why_en": "Biopsy shows AFB in about 50% of cases and culture is positive in 70-80%.",
-    "page": 72,
+    "why_ar": "ص71: «A granuloma forms at the site of primary lesions and sites of dissemination» — الورم الحبيبي.",
+    "why_en": "A granuloma forms at the primary site and sites of spread.",
+    "page": 71,
     "x_ar": [
-      "صح، الخزعة بتظهر الـ AFB في نص الحالات والمزرعة إيجابية في أغلب الحالات.",
-      "غلط، الخزعة بتظهر علامات محددة للسل مش مجرد التهاب عام.",
-      "غلط، الـ AFB مش بيظهر في كل الحالات، نسبته حوالي 50%.",
-      "غلط، المزرعة غالباً بتطلع إيجابية مش سلبية."
+      "صح: granuloma (ص71).",
+      "غلط: الخراج مش الوصف.",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور."
     ]
   },
   {
-    "id": "med-tuberculosis-011",
+    "id": "med-tuberculosis-new-10",
     "difficulty": "medium",
-    "q": "Which description fits tuberculous pleural effusion?",
+    "q": "The TB lesion can heal by ...",
     "options": [
-      "Purulent fluid with a very low pH",
-      "A straw coloured exudate with protein over half the serum level and normal to low glucose",
-      "A clear transudate with very low protein",
-      "Blood-stained fluid with a high glucose"
-    ],
-    "answer": 1,
-    "why_ar": "الانصباب البلوري الدرني: سائل أصفر قشي، exudate، بروتينه أكثر من نص بروتين الدم، سكر طبيعي أو واطي، وخلايا 500-6000.",
-    "why_en": "The fluid is straw coloured and exudative, with protein over 50% of serum and normal to low glucose.",
-    "page": 72,
-    "x_ar": [
-      "غلط، ده وصف الـ empyema.",
-      "صح، السائل بيكون أصفر قشي و exudate.",
-      "غلط، ده وصف الـ transudate.",
-      "غلط، السكر مش بيكون عالي في السل."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-012",
-    "difficulty": "medium",
-    "q": "Which finding suggests genitourinary tuberculosis?",
-    "options": [
-      "Pyuria and haematuria with negative urine cultures",
-      "Glycosuria with a normal blood glucose",
-      "Proteinuria with a low serum albumin",
-      "Pyuria with a positive urine culture for E. coli"
+      "fibrosis",
+      "calcification only",
+      "liquefaction",
+      "ossification"
     ],
     "answer": 0,
-    "why_ar": "في السل البولي التناسلي: صديد ودم في البول مع مزرعة سلبية، والتشخيص بمزرعة 3 عينات بول صباحية.",
-    "why_en": "Urine analysis shows pyuria and haematuria with negative cultures, and three morning samples are diagnostic.",
-    "page": 73,
+    "why_ar": "ص71: «The lesion can heal by fibrosis or undergo further evolution» — الالتئام بالتليف.",
+    "why_en": "The lesion can heal by fibrosis.",
+    "page": 71,
     "x_ar": [
-      "صح، ده العرض المميز للسل البولي التناسلي.",
-      "غلط، ده مش مرتبط بالسل.",
-      "غلط، ده عرض لمشاكل في الكلى مش السل.",
-      "غلط، وجود بكتيريا زي E. coli يعني عدوى بكتيرية عادية مش سل."
+      "صح: fibrosis (ص71).",
+      "غلط: التكلس بيحصل للعقدة الأولية بس (ص72).",
+      "غلط: التميع تطور مش التئام.",
+      "غلط: مش مذكور."
     ]
   },
   {
-    "id": "med-tuberculosis-013",
-    "difficulty": "hard",
-    "q": "What is characteristic of spinal tuberculosis (Pott's disease)?",
-    "options": [
-      "A single vertebral body with a normal disc",
-      "Isolated sacral disease with no abscess",
-      "Two or more adjacent vertebral bodies involved, later the disc collapses, often lower thoracic and upper lumbar",
-      "Only the cervical spine with no collapse"
-    ],
-    "answer": 2,
-    "why_ar": "السل الفقري بيصيب فقرتين متجاورتين أو أكتر، وبعدين ينتشر للقرص فينهار، وغالباً الفقرات الصدرية السفلية والقطنية العليا، وممكن يحصل cold abscess بجوار الفقرات.",
-    "why_en": "Pott's disease involves two or more adjacent vertebral bodies, spreads to the disc causing collapse, and affects the lower thoracic and upper lumbar spine.",
-    "page": 73,
-    "x_ar": [
-      "غلط، مش فقرة واحدة.",
-      "غلط، مش في العجز.",
-      "صح، السل الفقري بيصيب فقرتين متجاورتين أو أكتر، وبعدين ينتشر للقرص فينهار.",
-      "غلط، مش في الرقبة بس."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-014",
+    "id": "med-tuberculosis-new-11",
     "difficulty": "medium",
-    "q": "Which cranial nerve involvement is emphasised in tuberculous meningitis?",
+    "q": "Cytokines secreted by alveolar macrophages contribute to disease manifestations, granuloma formation and ...",
     "options": [
-      "The accessory nerve",
-      "The facial nerve only",
-      "The ocular nerve",
-      "The hypoglossal nerve"
-    ],
-    "answer": 2,
-    "why_ar": "السل السحائي بيلحق العصب البصري خصوصاً، والسائل النخاعي بيبان فيه ارتفاع الخلايا الليمفاوية.",
-    "why_en": "Cranial nerve involvement in tuberculous meningitis particularly affects the ocular nerve.",
-    "page": 73,
-    "x_ar": [
-      "غلط، مش العصب ده.",
-      "غلط، مش العصب ده.",
-      "صح، السل السحائي بيلحق العصب البصري خصوصاً.",
-      "غلط، مش العصب ده."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-015",
-    "difficulty": "hard",
-    "q": "Which gastrointestinal site is affected by tuberculosis, and which disease does it resemble?",
-    "options": [
-      "The oesophagus, resembling reflux",
-      "The terminal ileum and cecum, resembling Crohn's disease",
-      "The stomach, resembling a peptic ulcer",
-      "The rectum, resembling ulcerative colitis"
-    ],
-    "answer": 1,
-    "why_ar": "السل المعوي بيصيب اللفائفي الطرفي والأعور، وبيشبه مرض كرون، وبيسبب ألم بطني وإسهال.",
-    "why_en": "Gastrointestinal tuberculosis affects the terminal ileum and cecum and resembles Crohn's disease.",
-    "page": 73,
-    "x_ar": [
-      "غلط، ده مش مكانه.",
-      "صح، السل المعوي بيشبه مرض كرون.",
-      "غلط، ده مش مكانه.",
-      "غلط، ده مش مكانه."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-016",
-    "difficulty": "hard",
-    "q": "Which complication of tuberculous pericarditis is described as common and fatal?",
-    "options": [
-      "Pulmonary embolism",
-      "Cardiac tamponade in the first day",
-      "Aortic dissection",
-      "Chronic constrictive pericarditis"
-    ],
-    "answer": 3,
-    "why_ar": "الالتهاب التاموري الدرني بيسبب انصباب، ومضاعفته الشائعة والخطيرة هي الـ chronic constrictive pericarditis، والستيرويدات المساعدة ممكن تفيد.",
-    "why_en": "Chronic constrictive pericarditis is the common fatal complication, and adjunctive steroids may help the acute disease.",
-    "page": 73,
-    "x_ar": [
-      "غلط، دي مش مضاعفة شائعة للسل.",
-      "غلط، ده مش وصف للسل.",
-      "غلط، دي مش مضاعفة للسل.",
-      "صح، الـ chronic constrictive pericarditis مضاعفة خطيرة للسل."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-017",
-    "difficulty": "medium",
-    "q": "Why is the tuberculin skin test of limited value in active tuberculosis?",
-    "options": [
-      "It requires a biopsy",
-      "It is positive only after treatment",
-      "It has low sensitivity and specificity, though it remains the most widely used screening test",
-      "It cannot be performed in adults"
-    ],
-    "answer": 2,
-    "why_ar": "اختبار الجلد حساسيته وخصوصيته ضعيفة في المرض النشط، لكنه لسه أكثر اختبار فحص استخداماً.",
-    "why_en": "The tuberculin skin test has low sensitivity and specificity in active disease but is still the most widely used screening test.",
-    "page": 74,
-    "x_ar": [
-      "غلط، مش محتاج خزعة.",
-      "غلط، مش بيظهر بعد العلاج.",
-      "صح، اختبار الجلد حساسيته وخصوصيته ضعيفة في المرض النشط، لكنه لسه أكثر اختبار فحص استخداماً.",
-      "غلط، ممكن يتعمل في الكبار."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-018",
-    "difficulty": "medium",
-    "q": "Which stain is used to examine a specimen for acid-fast bacilli?",
-    "options": [
-      "Periodic acid-Schiff stain",
-      "Gram stain",
-      "Giemsa stain",
-      "Auramine-rhodamine stain"
-    ],
-    "answer": 3,
-    "why_ar": "صبغة الـ auramine-rhodamine بتستخدم لفحص العينات للـ AFB، ومعاها المزرعة والـ PCR والـ BACTEC.",
-    "why_en": "Auramine-rhodamine stain is used to examine specimens for AFB.",
-    "page": 74,
-    "x_ar": [
-      "غلط، الـ Periodic acid-Schiff بتستخدم لصبغ الفطريات والسكريات.",
-      "غلط، الـ Gram stain مش بتصبغ الـ AFB بسبب جدارهم الدهني.",
-      "غلط، الـ Giemsa بتستخدم في عينات الدم والباراسيتولوجي.",
-      "صح، صبغة الـ auramine-rhodamine هي اللي بتستخدم لفحص العينات للـ AFB."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-019",
-    "difficulty": "easy",
-    "q": "Which anti-tuberculous drug is described as the most important and potent agent?",
-    "options": [
-      "Pyrazinamide",
-      "Rifampicin, at 600 mg a day",
-      "Ethambutol",
-      "Isoniazid, at 300 mg a day"
-    ],
-    "answer": 1,
-    "why_ar": "الريفامبيسين أقوى وأهم دواء، بجرعة 600 مجم يومياً، وبيصبغ سوائل الجسم برتقالي محمر.",
-    "why_en": "Rifampicin is the most important and potent agent at 600 mg a day and turns body fluids orange-red.",
-    "page": 74,
-    "x_ar": [
-      "غلط، ده دواء مساعد.",
-      "صح، الريفامبيسين هو أقوى دواء للسل.",
-      "غلط، ده دواء مساعد.",
-      "غلط، ده دواء مهم بس مش الأقوى."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-020",
-    "difficulty": "medium",
-    "q": "Why is pyridoxine given with isoniazid?",
-    "options": [
-      "To increase the absorption of isoniazid",
-      "To prevent optic neuritis",
-      "To protect the liver from isoniazid hepatitis",
-      "To prevent the peripheral neuropathy caused by isoniazid"
-    ],
-    "answer": 3,
-    "why_ar": "الـ INH بيسبب التهاب أعصاب طرفي، فبنعطي معاه بيريدوكسين (فيتامين B6) للوقاية.",
-    "why_en": "Pyridoxine is given with isoniazid to prevent its peripheral neuropathy.",
-    "page": 74,
-    "x_ar": [
-      "غلط، ده مش وظيفته.",
-      "غلط، ده مش بيمنع التهاب العصب البصري.",
-      "غلط، ده مش بيحمي الكبد.",
-      "صح، البيريدوكسين بيمنع التهاب الأعصاب الطرفي اللي بيسببه الـ INH."
-    ]
-  },
-  {
-    "id": "med-tuberculosis-021",
-    "difficulty": "easy",
-    "q": "Which side effect is specific to ethambutol?",
-    "options": [
-      "Optic neuritis",
-      "Orange-red body fluids",
-      "Hyperuricaemia",
-      "Peripheral neuropathy"
+      "mycobacterial killing",
+      "fibrosis only",
+      "caseation only",
+      "antibody production"
     ],
     "answer": 0,
-    "why_ar": "الإيثامبوتول بجرعة 15-20 مجم/كجم بيسبب التهاب العصب البصري. أما البيرازيناميد فبيسمو الكبد ويرفع اليوريك.",
-    "why_en": "Ethambutol at 15-20 mg/kg daily causes optic neuritis.",
-    "page": 74,
+    "why_ar": "ص71: «Cytokines secreted by alveolar macrophages contributes to disease manifestations, granuloma formation and mycobacterial killing».",
+    "why_en": "Macrophage cytokines drive manifestations, granuloma formation and killing of the bacilli.",
+    "page": 71,
     "x_ar": [
-      "صح، ده العرض الجانبي المميز للإيثامبوتول.",
-      "غلط، ده للريفامبين.",
-      "غلط، ده للبيرازيناميد.",
-      "غلط، ده للإيزونيازيد."
+      "صح: mycobacterial killing (ص71).",
+      "غلط: التليف جزء من الالتئام.",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور."
     ]
   },
   {
-    "id": "med-tuberculosis-022",
+    "id": "med-tuberculosis-new-12",
     "difficulty": "medium",
-    "q": "Which side effects are listed for pyrazinamide?",
+    "q": "The initial infection of primary pulmonary TB is frequently located in the ... lobe.",
     "options": [
-      "Optic neuritis and rash",
-      "Deafness and vertigo",
-      "Hepatotoxicity and hyperuricaemia",
-      "Orange-red urine and thrombocytopenia"
+      "middle and lower",
+      "apical",
+      "posterior upper",
+      "superior lower"
     ],
-    "answer": 2,
-    "why_ar": "البيرازيناميد بجرعة 15-30 مجم/كجم بيسمو الكبد ويرفع حمض اليوريك.",
-    "why_en": "Pyrazinamide at 15-30 mg/kg daily is hepatotoxic and raises uric acid.",
-    "page": 74,
+    "answer": 0,
+    "why_ar": "ص72: «The initial infection is frequently located in middle and lower lobe» — الفص الأوسط والسفلي.",
+    "why_en": "Primary TB sits in the middle and lower lobes.",
+    "page": 72,
     "x_ar": [
-      "غلط، ده مش من آثار البيرازيناميد.",
-      "غلط، ده مش من آثار البيرازيناميد.",
-      "صح، البيرازيناميد بيسمم الكبد وبيرفع حمض اليوريك.",
-      "غلط، ده من آثار الريفامبيسين."
+      "صح: middle and lower (ص72).",
+      "غلط: القمي للمرحلة الثانوية.",
+      "غلط: ده للمرحلة الثانوية.",
+      "غلط: ده للمرحلة الثانوية."
     ]
   },
   {
-    "id": "med-tuberculosis-023",
+    "id": "med-tuberculosis-new-13",
     "difficulty": "medium",
-    "q": "What does BCG vaccination protect against?",
+    "q": "The primary lesion of TB usually heals spontaneously and leaves a ... nodule.",
     "options": [
-      "Relapse after treatment",
-      "Tuberculous lymphadenitis only",
-      "Serious forms of tuberculosis in infants and young adults",
-      "Infection with any mycobacterium at any age"
+      "calcified",
+      "cavitated",
+      "purulent",
+      "fibrotic only"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «The primary lesion usually heals spontaneously, and calcified nodule remains» — عقدة متكلسة.",
+    "why_en": "A calcified nodule is what remains of the primary lesion.",
+    "page": 72,
+    "x_ar": [
+      "صح: calcified (ص72).",
+      "غلط: التجويف في المرحلة الثانوية.",
+      "غلط: القيح مش الوصف.",
+      "غلط: التكلس هو المذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-14",
+    "difficulty": "medium",
+    "q": "In primary TB, ... lymphadenopathy is common.",
+    "options": [
+      "hilar and paratracheal",
+      "axillary",
+      "inguinal",
+      "popliteal"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «Hilar and Para tracheal lymphadenopathy are common» — العقد النقيرية ومحيط القصبة.",
+    "why_en": "Hilar and paratracheal nodes enlarge in primary TB.",
+    "page": 72,
+    "x_ar": [
+      "صح: hilar and paratracheal (ص72).",
+      "غلط: مش مذكورة.",
+      "غلط: مش مذكورة.",
+      "غلط: مش مذكورة."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-15",
+    "difficulty": "medium",
+    "q": "In immunosuppressed patients, primary TB lesions may progress with cavitation, pleural effusions and ... spread.",
+    "options": [
+      "hematogenous",
+      "lymphatic only",
+      "bronchial only",
+      "perineural"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «In immunosuppressed patients primary lesions may progress to clinical disease, with cavitation, pleural effusions and hematogenous spread».",
+    "why_en": "Immunosuppression lets primary TB spread haematogenously.",
+    "page": 72,
+    "x_ar": [
+      "صح: hematogenous (ص72).",
+      "غلط: مش الوحيد المذكور.",
+      "غلط: مش المذكور.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-16",
+    "difficulty": "medium",
+    "q": "Post primary (secondary) TB is usually located in the ... lobe.",
+    "options": [
+      "apical",
+      "middle",
+      "lower",
+      "lingula"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «Usually located in apical lobe and posterior segment of upper lobes and superior segment of lower lobes» — القمي.",
+    "why_en": "Secondary TB favours the apical lobe.",
+    "page": 72,
+    "x_ar": [
+      "صح: apical (ص72).",
+      "غلط: الأوسط للأولي.",
+      "غلط: السفلي للأولي.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-17",
+    "difficulty": "medium",
+    "q": "Early symptoms of post primary TB include all of the following except ...",
+    "options": [
+      "fever",
+      "night sweating",
+      "weight loss",
+      "haematuria"
+    ],
+    "answer": 3,
+    "why_ar": "ص72: «Early symptoms are fever, night sweating weight loss, anorexia, malaise and weakness» — الدم في البول من أعراض الجهاز البولي (ص73).",
+    "why_en": "Haematuria is a genitourinary feature, not an early general symptom.",
+    "page": 72,
+    "x_ar": [
+      "غلط: fever مذكورة.",
+      "غلط: night sweating مذكور.",
+      "غلط: weight loss مذكور.",
+      "صح: haematuria مش من الأعراض العامة (ص72)."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-18",
+    "difficulty": "medium",
+    "q": "Massive haemoptysis in TB follows erosion of a ... located in the wall of the cavity.",
+    "options": [
+      "vessel",
+      "bronchus",
+      "pleura",
+      "lymph node"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «Massive hemoptysis follows erosion of a vessel located in the wall of the cavity» — وعاء دموي في جدار التجويف.",
+    "why_en": "Erosion of a vessel in the cavity wall causes massive haemoptysis.",
+    "page": 72,
+    "x_ar": [
+      "صح: vessel (ص72).",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-19",
+    "difficulty": "medium",
+    "q": "TB lymphadenitis occurs in ... of extrapulmonary TB patients.",
+    "options": [
+      "10%",
+      "25%",
+      "40%",
+      "70%"
     ],
     "answer": 2,
-    "why_ar": "الـ BCG بيحمي الرضع والشباب من الأشكال الخطيرة للسل.",
-    "why_en": "BCG protects infants and young adults from serious forms of tuberculosis.",
+    "why_ar": "ص72: «occurs in 40 % of extra pulmonary TB pts» — 40%.",
+    "why_en": "Lymphadenitis accounts for 40% of extrapulmonary TB.",
+    "page": 72,
+    "x_ar": [
+      "غلط: 10% أقل.",
+      "غلط: 25% أقل.",
+      "صح: 40% (ص72).",
+      "غلط: 70% دي نسبة الزرع الموجب."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-20",
+    "difficulty": "medium",
+    "q": "In TB lymphadenitis, ... swelling of cervical and supraclavicular nodes is typical.",
+    "options": [
+      "painless",
+      "painful",
+      "tender",
+      "erythematous"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «Painless swelling of cervical and supraclavicular nodes is typical» — تورم غير مؤلم.",
+    "why_en": "The nodal swelling is painless.",
+    "page": 72,
+    "x_ar": [
+      "صح: painless (ص72).",
+      "غلط: الألم مش الصفة.",
+      "غلط: الإيلام مش الصفة.",
+      "غلط: الاحمرار مش الوصف الأساسي."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-21",
+    "difficulty": "medium",
+    "q": "In TB lymphadenitis, AFB smear is positive in ... of cases.",
+    "options": [
+      "20%",
+      "35%",
+      "50%",
+      "80%"
+    ],
+    "answer": 2,
+    "why_ar": "ص72: «Biopsy is required for diagnosis with AFB smear positive in 50% of cases and cultures are positive in 70- 80 % of cases».",
+    "why_en": "The AFB smear is positive in half of the cases.",
+    "page": 72,
+    "x_ar": [
+      "غلط: 20% أقل.",
+      "غلط: 35% أقل.",
+      "صح: 50% (ص72).",
+      "غلط: 80% دي نسبة الزرع."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-22",
+    "difficulty": "medium",
+    "q": "In TB lymphadenitis, cultures are positive in ... of cases.",
+    "options": [
+      "30-40%",
+      "50%",
+      "70-80%",
+      "95%"
+    ],
+    "answer": 2,
+    "why_ar": "ص72: «cultures are positive in 70- 80 % of cases» — من 70 لـ 80%.",
+    "why_en": "Cultures are positive in 70-80%.",
+    "page": 72,
+    "x_ar": [
+      "غلط: 30-40% أقل.",
+      "غلط: 50% دي نسبة الصبغة.",
+      "صح: 70-80% (ص72).",
+      "غلط: 95% أعلى."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-23",
+    "difficulty": "medium",
+    "q": "TB pleural involvement is common in ... TB.",
+    "options": [
+      "primary",
+      "post primary",
+      "miliary",
+      "skeletal"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «2- pleural involvement: Common in primary TB» — شائع في السل الأولي.",
+    "why_en": "Pleural involvement is common in primary TB.",
+    "page": 72,
+    "x_ar": [
+      "صح: primary (ص72).",
+      "غلط: مش المذكور.",
+      "غلط: الميلياري منتشر بالدم.",
+      "غلط: الهيكلي في العظام."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-24",
+    "difficulty": "medium",
+    "q": "The pleural fluid of TB is straw coloured and ...",
+    "options": [
+      "exudative",
+      "transudative",
+      "purulent",
+      "chylous"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «fluid is straw colored and exudative with protien levels > 50 % of those of the serum normal to low glucose levels».",
+    "why_en": "The fluid is a straw-coloured exudate.",
+    "page": 72,
+    "x_ar": [
+      "صح: exudative (ص72).",
+      "غلط: النضحي في فشل القلب.",
+      "غلط: القيحي في الإمبيما.",
+      "غلط: الكيلوسي مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-25",
+    "difficulty": "medium",
+    "q": "Genitourinary TB presents with frequency and ...",
+    "options": [
+      "dysuria",
+      "haemoptysis",
+      "night sweats only",
+      "jaundice"
+    ],
+    "answer": 0,
+    "why_ar": "ص72: «3- genitourinary: Symptoms are frequency and dysuria» — التبول المتكرر والألم.",
+    "why_en": "Frequency and dysuria are the urinary symptoms.",
+    "page": 72,
+    "x_ar": [
+      "صح: dysuria (ص72).",
+      "غلط: ده تنفسي.",
+      "غلط: التعرق الليلي عام مش هنا.",
+      "غلط: اليرقان كبدي."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-26",
+    "difficulty": "medium",
+    "q": "Urine analysis in genitourinary TB shows pyuria and haematuria but with ... cultures.",
+    "options": [
+      "negative",
+      "positive",
+      "contaminated",
+      "sterile pyuria only"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Urine analysis show pyuria and hematuria but with negative cultures» — مزارع سلبية، وده الـ sterile pyuria.",
+    "why_en": "Routine urine cultures stay negative despite pyuria.",
+    "page": 73,
+    "x_ar": [
+      "صح: negative cultures (ص73).",
+      "غلط: الموجب مش الوصف.",
+      "غلط: التلوث مش المذكور.",
+      "غلط: دي نتيجة مش تفسير."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-27",
+    "difficulty": "medium",
+    "q": "Cultures of ... morning urine samples are diagnostic in genitourinary TB.",
+    "options": [
+      "3",
+      "1",
+      "5",
+      "7"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Cultures of 3 morning samples is diagnostic» — تلات عينات صباحية.",
+    "why_en": "Three morning urine samples are cultured.",
+    "page": 73,
+    "x_ar": [
+      "صح: 3 samples (ص73).",
+      "غلط: عينة واحدة مش كافية.",
+      "غلط: 5 مش المذكور.",
+      "غلط: 7 مش المذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-28",
+    "difficulty": "medium",
+    "q": "The most common sites of skeletal TB are the spine, hip and ...",
+    "options": [
+      "knees",
+      "shoulders",
+      "ankles",
+      "wrists"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «4- skeletal disease: The spine, hip and knees are most common sites» — الركبة هي الثالث.",
+    "why_en": "Spine, hip and knee are the commonest skeletal sites.",
+    "page": 73,
+    "x_ar": [
+      "صح: knees (ص73).",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-29",
+    "difficulty": "medium",
+    "q": "Which of the following means tuberculosis of the spine?",
+    "options": [
+      "Pott's disease",
+      "Podagra",
+      "Cerebritis",
+      "Tophus"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Spinal TB (potts disease) often involve s two or more adjacent vertebral bodies» — الاسم Pott's disease.",
+    "why_en": "Spinal TB is called Pott's disease.",
+    "page": 73,
+    "x_ar": [
+      "صح: Pott's disease (ص73).",
+      "غلط: ده نقرس إصبع القدم.",
+      "غلط: ده خراج مخي غير محفظ.",
+      "غلط: ده ترسب يورات."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-30",
+    "difficulty": "medium",
+    "q": "In spinal TB, the ... thoracic and upper lumbar vertebrae are the usual sites.",
+    "options": [
+      "lower",
+      "upper",
+      "cervical",
+      "sacral"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Lower thoracic and upper lumbar are usual sites» — الصدري السفلي والقطني العلوي.",
+    "why_en": "Lower thoracic and upper lumbar vertebrae are the usual sites.",
+    "page": 73,
+    "x_ar": [
+      "صح: lower thoracic (ص73).",
+      "غلط: الصدري العلوي مش المذكور.",
+      "غلط: العنقي مش المذكور.",
+      "غلط: العجزي مش المذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-31",
+    "difficulty": "medium",
+    "q": "TB meningitis occurs most often in the young and in ... patients.",
+    "options": [
+      "HIV seropositive",
+      "diabetic",
+      "hypertensive",
+      "asthmatic"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «5- meningitis: Most often in young and in HIV seropositive pts» — الشباب ومصابي HIV.",
+    "why_en": "TB meningitis favours the young and HIV-positive patients.",
+    "page": 73,
+    "x_ar": [
+      "صح: HIV seropositive (ص73).",
+      "غلط: السكري مش المذكور هنا.",
+      "غلط: الضغط مش مذكور.",
+      "غلط: الربو مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-32",
+    "difficulty": "medium",
+    "q": "The CSF in TB meningitis shows a high ... count.",
+    "options": [
+      "lymphocyte",
+      "neutrophil",
+      "eosinophil",
+      "platelet"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «CSF show high lymphocyte count» — ارتفاع اللمفاويات.",
+    "why_en": "TB meningitis gives a lymphocytic CSF.",
+    "page": 73,
+    "x_ar": [
+      "صح: lymphocyte (ص73).",
+      "غلط: العدلات للبكتيري الحاد.",
+      "غلط: الحمضات مش مذكورة.",
+      "غلط: الصفائح مش في السائل."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-33",
+    "difficulty": "medium",
+    "q": "In TB meningitis, culture is positive in ... of cases.",
+    "options": [
+      "40%",
+      "60%",
+      "80%",
+      "95%"
+    ],
+    "answer": 2,
+    "why_ar": "ص73: «Culture positive in80 % of cases. PCR (polymerase chain reaction) is positive in 80 % of cases».",
+    "why_en": "Culture and PCR are each positive in 80%.",
+    "page": 73,
+    "x_ar": [
+      "غلط: 40% أقل.",
+      "غلط: 60% أقل.",
+      "صح: 80% (ص73).",
+      "غلط: 95% أعلى."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-34",
+    "difficulty": "medium",
+    "q": "Gastrointestinal TB affects the terminal ileum and ...",
+    "options": [
+      "caecum",
+      "rectum",
+      "stomach",
+      "oesophagus"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Gastrointestinal: Affects terminal ileum and cecum» — اللفائفي النهائي والأعور.",
+    "why_en": "GI TB affects the terminal ileum and caecum.",
+    "page": 73,
+    "x_ar": [
+      "صح: caecum (ص73).",
+      "غلط: المستقيم مش مذكور.",
+      "غلط: المعدة مش مذكورة.",
+      "غلط: المريء مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-35",
+    "difficulty": "medium",
+    "q": "Gastrointestinal TB is similar to ...",
+    "options": [
+      "Crohn's disease",
+      "ulcerative colitis",
+      "coeliac disease",
+      "irritable bowel syndrome"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Similar to Crohn's disease» — بيشبه داء كرون.",
+    "why_en": "GI TB mimics Crohn's disease.",
+    "page": 73,
+    "x_ar": [
+      "صح: Crohn's disease (ص73).",
+      "غلط: التهاب القولون التقرحي مش المذكور.",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-36",
+    "difficulty": "hard",
+    "q": "TB peritonitis causes fever, abdominal pain and ascites which is an exudate with high protein and ...",
+    "options": [
+      "lymphocytosis",
+      "neutrophilia",
+      "low protein",
+      "high glucose"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «TB peritonitis cause fever abdominal pain and ascites which is exudate with high protein and lymphocytosis».",
+    "why_en": "The ascitic fluid is a high-protein exudate with lymphocytosis.",
+    "page": 73,
+    "x_ar": [
+      "صح: lymphocytosis (ص73).",
+      "غلط: العدلات للبكتيري الحاد.",
+      "غلط: الكتاب بيقول high protein.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-37",
+    "difficulty": "hard",
+    "q": "TB pericarditis presents with a dull retrosternal pain and a ...",
+    "options": [
+      "friction rub",
+      "murmur",
+      "gallop",
+      "knock"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Acute or sub-acute onset of fever Dull retrosternal pain with friction rub» — احتكاك تاموري.",
+    "why_en": "A pericardial friction rub accompanies the retrosternal pain.",
+    "page": 73,
+    "x_ar": [
+      "صح: friction rub (ص73).",
+      "غلط: اللغط مش المذكور.",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-38",
+    "difficulty": "hard",
+    "q": "A common fatal complication of TB pericarditis is chronic ... pericarditis.",
+    "options": [
+      "constrictive",
+      "effusive",
+      "purulent",
+      "adhesive only"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Chronic constrictive pericarditis is common fatal complication» — التليف الضاغط المزمن.",
+    "why_en": "Chronic constrictive pericarditis is the fatal complication.",
+    "page": 73,
+    "x_ar": [
+      "صح: constrictive (ص73).",
+      "غلط: الانصباب مش المضاعفة المذكورة.",
+      "غلط: القيحي مش المذكور.",
+      "غلط: مش المذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-39",
+    "difficulty": "hard",
+    "q": "In acute TB pericarditis, ... may help management.",
+    "options": [
+      "adjunctive steroids",
+      "thrombolysis",
+      "anticoagulation",
+      "pericardiectomy at once"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «Adjunctive steroids may help managing acute disease» — الستيرويدات المساعدة.",
+    "why_en": "Adjunctive steroids may help in the acute phase.",
+    "page": 73,
+    "x_ar": [
+      "صح: adjunctive steroids (ص73).",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور.",
+      "غلط: الجراحة مش للمرحلة الحادة."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-40",
+    "difficulty": "hard",
+    "q": "Miliary TB arises from ... spread.",
+    "options": [
+      "hematogenous",
+      "lymphatic",
+      "bronchogenic",
+      "direct"
+    ],
+    "answer": 0,
+    "why_ar": "ص73: «8- miliary type: Arise from hematogenous spread. Hepatomegaly, splenomegaly, and lymphadenopathy».",
+    "why_en": "Miliary TB comes from haematogenous spread.",
+    "page": 73,
+    "x_ar": [
+      "صح: hematogenous (ص73).",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-41",
+    "difficulty": "hard",
+    "q": "TST is of limited value in active disease because of low sensitivity and specificity, but it is ...",
+    "options": [
+      "the most widely used screening test",
+      "the most specific test",
+      "the test of cure",
+      "the only diagnostic test"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «TST is of limited value in active disease because of low sensitivity and specificity but is the most widely used screening test».",
+    "why_en": "TST remains the most widely used screening test despite its limits.",
     "page": 74,
     "x_ar": [
-      "غلط، مش بيمنع الارتجاع.",
-      "غلط، بيحمي من أشكال أخطر من مجرد الغدد.",
-      "صح، بيحمي الأطفال والشباب من الأنواع الخطيرة زي السل الدماغي.",
-      "غلط، مش بيحمي من كل أنواع الميكروبات."
+      "صح: most widely used screening test (ص74).",
+      "غلط: التخصص منخفض.",
+      "غلط: مش اختبار شفاء.",
+      "غلط: فيه زرع وPCR."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-42",
+    "difficulty": "hard",
+    "q": "AFB in diagnostic specimens are examined by ... stain.",
+    "options": [
+      "auramine-rhodamine",
+      "Gram",
+      "Ziehl only",
+      "Giemsa"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «Examination of diagnostic specimen for AFB by auramine-rhodamine stain» — صبغة الأورامين-رودامين.",
+    "why_en": "Auramine-rhodamine staining is used for AFB.",
+    "page": 74,
+    "x_ar": [
+      "صح: auramine-rhodamine (ص74).",
+      "غلط: جرام للبكتيريا العادية.",
+      "غلط: مش المذكور في الكتاب.",
+      "غلط: جيمزا للطفيليات والدم."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-43",
+    "difficulty": "hard",
+    "q": "The dose of rifampin in the treatment of TB is ...",
+    "options": [
+      "600 mg/day",
+      "300 mg/day",
+      "150 mg/day",
+      "15-20 mg/kg/day"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «Rifampin. Most important and potent agent. Dose 600mg./d.» — 600 مجم يومياً.",
+    "why_en": "Rifampin is given as 600 mg daily.",
+    "page": 74,
+    "x_ar": [
+      "صح: 600 mg/day (ص74).",
+      "غلط: 300 دي جرعة INH.",
+      "غلط: 150 مش المذكور.",
+      "غلط: دي جرعة الإيثامبوتول."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-44",
+    "difficulty": "hard",
+    "q": "Rifampin turns body fluids ...",
+    "options": [
+      "orange red",
+      "dark brown",
+      "blue green",
+      "colourless"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «It turns body fluids to orange red» — برتقالي محمر.",
+    "why_en": "Rifampin colours body fluids orange-red.",
+    "page": 74,
+    "x_ar": [
+      "صح: orange red (ص74).",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-45",
+    "difficulty": "hard",
+    "q": "The dose of isoniazid in the treatment of TB is ...",
+    "options": [
+      "300 mg/day",
+      "600 mg/day",
+      "15-20 mg/kg/day",
+      "15-30 mg/kg/day"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «Isoniazid (INH): Best agent after rifampin. Dose 300 mg/d.» — 300 مجم يومياً.",
+    "why_en": "Isoniazid is given as 300 mg daily.",
+    "page": 74,
+    "x_ar": [
+      "صح: 300 mg/day (ص74).",
+      "غلط: 600 دي جرعة الريفامبين.",
+      "غلط: دي جرعة الإيثامبوتول.",
+      "غلط: دي جرعة البيرازيناميد."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-46",
+    "difficulty": "hard",
+    "q": "... should be given with isoniazid.",
+    "options": [
+      "Pyridoxine",
+      "Folic acid",
+      "Vitamin B12",
+      "Vitamin C"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «Pyridoxine should be given with INH» — البيريدوكسين (فيتامين ب6) لمنع الاعتلال العصبي.",
+    "why_en": "Pyridoxine is given alongside isoniazid.",
+    "page": 74,
+    "x_ar": [
+      "صح: Pyridoxine (ص74).",
+      "غلط: حمض الفوليك مش المذكور.",
+      "غلط: ب12 مش المذكور.",
+      "غلط: فيتامين سي مش المذكور."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-47",
+    "difficulty": "hard",
+    "q": "INH hepatitis is ... and increases with age, alcohol abuse or pregnancy.",
+    "options": [
+      "idiosyncratic",
+      "dose-dependent",
+      "predictable",
+      "allergic"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «INH hepatitis is idiosyncratic and increase with age , alcohol abuse or pregnancy» — غير متوقعة (idiosyncratic).",
+    "why_en": "INH hepatitis is idiosyncratic.",
+    "page": 74,
+    "x_ar": [
+      "صح: idiosyncratic (ص74).",
+      "غلط: مش معتمدة على الجرعة.",
+      "غلط: غير متوقعة.",
+      "غلط: مش وصف الكتاب."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-48",
+    "difficulty": "hard",
+    "q": "The side effect of ethambutol is ...",
+    "options": [
+      "optic neuritis",
+      "peripheral neuropathy",
+      "orange body fluids",
+      "hyperuricemia"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «Ethambutol: Dose 15- 20 mg/ kg daily. Side efects : optic neuritis» — التهاب العصب البصري.",
+    "why_en": "Ethambutol causes optic neuritis.",
+    "page": 74,
+    "x_ar": [
+      "صح: optic neuritis (ص74).",
+      "غلط: ده في INH.",
+      "غلط: ده في الريفامبين.",
+      "غلط: ده في البيرازيناميد."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-49",
+    "difficulty": "hard",
+    "q": "The side effects of pyrazinamide are hepatotoxicity and ...",
+    "options": [
+      "hyperuricemia",
+      "optic neuritis",
+      "orange urine",
+      "peripheral neuropathy"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «Pyrazinzmide: Dose 15-30 mg/kg daily. Side effects: hepatortoxic and hyperuricemia» — سمية كبدية وزيادة اليوريك.",
+    "why_en": "Pyrazinamide is hepatotoxic and raises uric acid.",
+    "page": 74,
+    "x_ar": [
+      "صح: hyperuricemia (ص74).",
+      "غلط: ده في الإيثامبوتول.",
+      "غلط: ده في الريفامبين.",
+      "غلط: ده في INH."
+    ]
+  },
+  {
+    "id": "med-tuberculosis-new-50",
+    "difficulty": "hard",
+    "q": "What is the correct configuration of the first line antituberculous drugs in the book?",
+    "options": [
+      "Rifampin, isoniazid, ethambutol, pyrazinamide",
+      "Rifampin, streptomycin, ethambutol, pyrazinamide",
+      "Isoniazid, rifapentine, ethambutol, pyrazinamide",
+      "Rifampin, isoniazid, streptomycin, rifapentine"
+    ],
+    "answer": 0,
+    "why_ar": "ص74: «First line: Rifampin … Isoniazid (INH) … Ethambutol … Pyrazinzmide» — أما الستربتوميسين والريفابنتين فتحت «Other drugs».",
+    "why_en": "Rifampin, isoniazid, ethambutol and pyrazinamide are first line; streptomycin and rifapentine are listed as other drugs.",
+    "page": 74,
+    "x_ar": [
+      "صح: نفس ترتيب الكتاب (ص74).",
+      "غلط: الستربتوميسين من other drugs.",
+      "غلط: الريفابنتين من other drugs.",
+      "غلط: الاتنين مش أول خط."
     ]
   }
 ];

@@ -521,7 +521,7 @@ window.QBANK_INDEX = {
           "name_ar": "الدرن",
           "name_en": "Tuberculosis",
           "pages": "70-74",
-          "count": 23
+          "count": 50
         },
         {
           "id": "med-typhoid-brucellosis",
