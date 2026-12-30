@@ -358,7 +358,7 @@ window.QBANK_INDEX = {
           "name_ar": "المغذيات الصغرى",
           "name_en": "Micronutrients",
           "pages": "18-36",
-          "count": 61
+          "count": 50
         },
         {
           "id": "nut-vulnerable",
