@@ -400,7 +400,7 @@ window.QBANK_INDEX = {
           "name_ar": "الحميات العلاجية",
           "name_en": "Dietetics",
           "pages": "68-82",
-          "count": 41
+          "count": 50
         },
         {
           "id": "nutrition-bank",
