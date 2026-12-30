@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><body>
+<pre id="out">starting</pre>
+<iframe id="f" src="/index.html#/q/cog-attention/tag:Sustained?i=0" style="width:420px;height:800px"></iframe>
+<script>
+var out=document.getElementById('out'), f=document.getElementById('f');
+function log(s){ out.textContent += "\n"+s; }
+setTimeout(function(){
+  try{
+    var w=f.contentWindow, d=f.contentDocument;
+    log('hash0 '+w.location.hash);
+    log('q0 '+ (d.querySelector('.qcard__question')||{}).textContent);
+    var opts=d.querySelectorAll('.option--btn');
+    log('opts '+opts.length);
+    if(opts.length){ opts[0].click(); }
+    setTimeout(function(){
+      log('hash1 '+w.location.hash);
+      log('q1 '+ (d.querySelector('.qcard__question')||{}).textContent);
+      log('answered '+ d.querySelectorAll('.option--btn.is-correct').length);
+      var next=[].slice.call(d.querySelectorAll('a')).filter(function(a){return /Next/.test(a.textContent)});
+      log('nextlinks '+next.length+(next[0]?' '+next[0].getAttribute('href'):''));
+      if(next[0]){ next[0].click(); }
+      setTimeout(function(){
+        log('hash2 '+w.location.hash);
+        log('q2 '+ (d.querySelector('.qcard__question')||{}).textContent);
+      },1200);
+    },1500);
+  }catch(e){ log('ERR '+e.message); }
+},4000);
+</script></body>

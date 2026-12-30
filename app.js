@@ -958,6 +958,10 @@
     var route = parseRoute();
     var authed = signedIn();
 
+    // any sheet that was open belongs to the page being replaced: drop its
+    // scroll lock here, or the next screen arrives frozen and cannot scroll
+    document.documentElement.classList.remove('is-locked');
+
     userChip.hidden = !authed;
     var pill = document.getElementById('mePill');
     if (pill) {
