@@ -266,7 +266,7 @@ window.QBANK_INDEX = {
           "name_ar": "الذاكرة",
           "name_en": "Memory & information processing",
           "pages": "11-26",
-          "count": 20
+          "count": 50
         },
         {
           "id": "cog-attention",
