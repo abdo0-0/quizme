@@ -422,7 +422,7 @@ window.QBANK_INDEX = {
           "name_ar": "التواصل الصحي",
           "name_en": "Health communication",
           "pages": "3-10",
-          "count": 29
+          "count": 50
         },
         {
           "id": "com-telehealth",
