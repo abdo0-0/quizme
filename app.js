@@ -1926,25 +1926,33 @@
     sb.auth.getSession().then(function (res) {
       var s = res && res.data && res.data.session;
       if (!s) throw new Error('signed out');
-      return fetch(SUPABASE_URL + '/functions/v1/explain', {
+      // the explanation is usually already generated and stored, so read it
+      // straight from the table; only a question nobody has asked yet pays for
+      // the model round trip
+      return fetch(SUPABASE_URL + '/rest/v1/explanations?select=body&qid=eq.' + encodeURIComponent(q.id), {
+        headers: { 'apikey': SUPABASE_KEY, 'Authorization': 'Bearer ' + s.access_token }
+      }).then(function (r) { return r.ok ? r.json() : []; }).then(function (rows) {
+        if (rows && rows.length && rows[0].body) return { explanation: rows[0].body };
+        return fetch(SUPABASE_URL + '/functions/v1/explain', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           'apikey': SUPABASE_KEY,
           'Authorization': 'Bearer ' + s.access_token
         },
-        body: JSON.stringify({
-          qid: q.id,
-          book: bookOf(q.id),
-          question: q.q,
-          options: q.options,
-          correct: q.answer,
-          page: q.page
-        })
+          body: JSON.stringify({
+            qid: q.id,
+            book: bookOf(q.id),
+            question: q.q,
+            options: q.options,
+            correct: q.answer,
+            page: q.page
+          })
+        }).then(function (r2) {
+          if (!r2.ok) throw new Error('http');
+          return r2.json();
+        });
       });
-    }).then(function (r) {
-      if (!r.ok) throw new Error('http');
-      return r.json();
     }).then(function (data) {
       var text = (data && data.explanation) || '';
       if (!text) throw new Error('empty');
