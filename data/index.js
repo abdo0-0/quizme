@@ -365,7 +365,7 @@ window.QBANK_INDEX = {
           "name_ar": "تغذية الفئات الخاصة",
           "name_en": "Feeding of vulnerable groups",
           "pages": "37-45",
-          "count": 31
+          "count": 50
         },
         {
           "id": "nut-malnutrition",
