@@ -1,549 +1,1053 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["med-anemia"] = [
   {
-    "id": "med-anemia-001",
+    "id": "med-anemia-new-01",
     "difficulty": "easy",
-    "q": "Which four main components make up blood?",
+    "q": "Blood has four main components: plasma, red blood cells, white blood cells and ...",
     "options": [
-      "Plasma, red blood cells, white blood cells and platelets",
-      "Red cells, white cells, platelets and lymph",
-      "Serum, albumin, globulin and fibrinogen",
-      "Plasma, serum, red cells and platelets"
+      "platelets",
+      "lymph",
+      "serum",
+      "fibroblasts"
     ],
     "answer": 0,
-    "why_ar": "الدم بيتكون من بلازما وكريات حمراء وكريات بيضاء وصفائح.",
-    "why_en": "Blood has four main components: plasma, red cells, white cells and platelets.",
+    "why_ar": "ص135: «It has four main components: plasma, red blood cells, white blood cells, and platelets».",
+    "why_en": "Platelets are the fourth component.",
     "page": 135,
     "x_ar": [
-      "صح، الدم بيتكون من بلازما وكريات حمراء وكريات بيضاء وصفائح.",
-      "غلط، الليمف مش مكون أساسي للدم.",
-      "غلط، دي بروتينات في البلازما.",
-      "غلط، السيروم جزء من البلازما."
+      "صح: platelets (ص135).",
+      "غلط: اللمف سائل مش مكون رابع.",
+      "غلط: السيرم جزء من البلازما.",
+      "غلط: مش مذكور."
     ]
   },
   {
-    "id": "med-anemia-002",
+    "id": "med-anemia-new-02",
     "difficulty": "easy",
-    "q": "Which type of anemia results from replacement of bone marrow by tumour, fibrosis or granulomas?",
+    "q": "Anemia is a decrease in the total amount of red blood cells or ... in the blood.",
     "options": [
-      "Aplastic anemia",
-      "Iron deficiency anemia",
-      "Myelophthisic anemia",
-      "Sickle cell anemia"
+      "hemoglobin",
+      "platelets",
+      "white cells",
+      "albumin"
     ],
-    "answer": 2,
-    "why_ar": "الـ myelophthisic anemia بيحصل لما النخاع يتحل محله ورم أو تليف أو حبيبات، فبيقل تصنيع الدم.",
-    "why_en": "Myelophthisic anemia results from replacement of the marrow by malignant tumours, fibrosis or granulomas.",
-    "page": 137,
+    "answer": 0,
+    "why_ar": "ص135: «Anemia: is a decrease in the total amount of red blood cells (RBCs) or hemoglobin in the blood».",
+    "why_en": "Anemia is low RBCs or haemoglobin.",
+    "page": 135,
     "x_ar": [
-      "غلط، الـ Aplastic anemia فشل في النخاع مش استبدال.",
-      "غلط، دي أنيميا نقص حديد.",
-      "صح، الـ Myelophthisic anemia بيحصل بسبب استبدال النخاع بأورام أو تليف.",
-      "غلط، دي أنيميا تكسيرية وراثية."
+      "صح: hemoglobin (ص135).",
+      "غلط: الصفائح مش تعريف الأنيميا.",
+      "غلط: الكرات البيضاء مش الأنيميا.",
+      "غلط: الألبومين بروتين تاني."
     ]
   },
   {
-    "id": "med-anemia-003",
-    "difficulty": "medium",
-    "q": "Fanconi anemia is described as:",
+    "id": "med-anemia-new-03",
+    "difficulty": "easy",
+    "q": "Iron deficiency anemia is the most common type of anemia ...",
     "options": [
-      "A hemolytic anemia from a membrane defect",
-      "An acquired iron deficiency",
-      "A megaloblastic anemia from B12 deficiency",
-      "A hereditary disorder featuring aplastic anemia with other abnormalities"
+      "overall",
+      "in the elderly only",
+      "in pregnancy only",
+      "in children only"
+    ],
+    "answer": 0,
+    "why_ar": "ص138: «Iron deficiency anemia is the most common type of anemia overall».",
+    "why_en": "Iron deficiency is the commonest anemia overall.",
+    "page": 138,
+    "x_ar": [
+      "صح: overall (ص138).",
+      "غلط: مش للمسنين بس.",
+      "غلط: مش للحمل بس.",
+      "غلط: مش للأطفال بس."
+    ]
+  },
+  {
+    "id": "med-anemia-new-04",
+    "difficulty": "easy",
+    "q": "In iron deficiency anemia, red blood cells appear hypochromic and ...",
+    "options": [
+      "microcytic",
+      "macrocytic",
+      "normocytic",
+      "spherocytic"
+    ],
+    "answer": 0,
+    "why_ar": "ص138: «RBCs often appear hypochromic (paler than usual) and microcytic (smaller than usual) when viewed with a microscope».",
+    "why_en": "The cells are small and pale.",
+    "page": 138,
+    "x_ar": [
+      "صح: microcytic (ص138).",
+      "غلط: الكبيرة في عوز B12.",
+      "غلط: الطبيعية في النزف الحاد.",
+      "غلط: الكروية الوراثية مرض تاني."
+    ]
+  },
+  {
+    "id": "med-anemia-new-05",
+    "difficulty": "easy",
+    "q": "Megaloblastic anemia is the most common cause of ... anemia.",
+    "options": [
+      "macrocytic",
+      "microcytic",
+      "normocytic",
+      "hemolytic"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «Megaloblastic anemia, the most common cause of macrocytic anemia, is due to a deficiency of either vitamin B12, folic acid, or both».",
+    "why_en": "Megaloblastic anemia is the commonest macrocytic cause.",
+    "page": 139,
+    "x_ar": [
+      "صح: macrocytic (ص139).",
+      "غلط: الصغيرة للحديد.",
+      "غلط: الطبيعية للنزف.",
+      "غلط: الانحلالي فئة تانية."
+    ]
+  },
+  {
+    "id": "med-anemia-new-06",
+    "difficulty": "medium",
+    "q": "Functions of blood include all of the following except ...",
+    "options": [
+      "transporting oxygen and nutrients",
+      "forming clots to prevent blood loss",
+      "carrying cells and antibodies that fight infection",
+      "producing bile"
     ],
     "answer": 3,
-    "why_ar": "أنيميا فانكوني مرض وراثي فيه فشل نخاع عظمي مع تشوهات تانية.",
-    "why_en": "Fanconi anemia is a hereditary disorder featuring aplastic anemia and various other abnormalities.",
+    "why_ar": "ص135: «transporting oxygen and nutrients … forming blood clots … carrying cells and antibodies that fight infection … bringing waste products to the kidneys and liver … regulating body temperature».",
+    "why_en": "Bile is produced by the liver, not by blood.",
+    "page": 135,
+    "x_ar": [
+      "غلط: transport مذكور.",
+      "غلط: clotting مذكور.",
+      "غلط: antibodies مذكورة.",
+      "صح: إنتاج الصفراء من الكبد (ص135)."
+    ]
+  },
+  {
+    "id": "med-anemia-new-07",
+    "difficulty": "medium",
+    "q": "Aplastic anemia affects ... kinds of blood cells.",
+    "options": [
+      "all",
+      "only red",
+      "only white",
+      "only platelet"
+    ],
+    "answer": 0,
+    "why_ar": "ص136: «Aplastic anemia affects all kinds of blood cells».",
+    "why_en": "Aplastic anemia hits all three cell lines.",
     "page": 136,
     "x_ar": [
-      "غلط، ده وصف لأنيميا تانية زي الـ Hereditary Spherocytosis.",
-      "غلط، دي مش أنيميا مكتسبة بسبب نقص الحديد.",
-      "غلط، دي مش أنيميا ميجالوبلاستيك.",
-      "صح، أنيميا فانكوني مرض وراثي بيتميز بفشل نخاع العظم وتشوهات تانية."
+      "صح: all (ص136).",
+      "غلط: مش الحمر فقط.",
+      "غلط: مش البيض فقط.",
+      "غلط: مش الصفائح فقط."
     ]
   },
   {
-    "id": "med-anemia-004",
-    "difficulty": "hard",
-    "q": "Hereditary spherocytosis causes hemolysis because:",
+    "id": "med-anemia-new-08",
+    "difficulty": "medium",
+    "q": "Fanconi anemia is a ... disorder featuring aplastic anemia and various other abnormalities.",
     "options": [
-      "An enzyme of glycolysis is missing",
-      "A membrane defect makes the red cells sequestered and destroyed by the spleen",
-      "Antibodies coat the red cells",
-      "Hemoglobin is replaced by an abnormal globin"
-    ],
-    "answer": 1,
-    "why_ar": "في الـ spherocytosis فيه خلل في غشاء الكرية، فبتحتجز في الطحال وبتتكسر.",
-    "why_en": "Hereditary spherocytosis is a membrane defect that causes the erythrocytes to be sequestered and destroyed by the spleen.",
-    "page": 137,
-    "x_ar": [
-      "غلط، مش بسبب إنزيم.",
-      "صح، في الـ spherocytosis فيه خلل في غشاء الكرية، فبتحتجز في الطحال وبتتكسر.",
-      "غلط، مش بسبب أجسام مضادة.",
-      "غلط، مش بسبب الهيموجلوبين."
-    ]
-  },
-  {
-    "id": "med-anemia-005",
-    "difficulty": "hard",
-    "q": "Which enzyme deficiencies cause hemolysis through increased oxidative stress?",
-    "options": [
-      "Glucose-6-phosphate dehydrogenase and glutathione synthetase deficiency",
-      "Pyruvate kinase and hexokinase deficiency",
-      "Pyruvate carboxylase deficiency",
-      "Adenosine deaminase deficiency"
+      "hereditary",
+      "acquired",
+      "infectious",
+      "drug-induced"
     ],
     "answer": 0,
-    "why_ar": "نقص G6PD ونقص glutathione synthetase بيعملوا إجهاد تأكسدي. أما نقص pyruvate kinase و hexokinase فبيأثر على الجليكوليز.",
-    "why_en": "G6PD and glutathione synthetase deficiency increase oxidative stress, while pyruvate kinase and hexokinase affect glycolysis.",
-    "page": 137,
+    "why_ar": "ص136: «Fanconi anemia is a hereditary disorder or defect featuring aplastic anemia and various other abnormalities».",
+    "why_en": "Fanconi anemia is hereditary.",
+    "page": 136,
     "x_ar": [
-      "صح، النقص ده بيعمل إجهاد تأكسدي للخلية.",
-      "غلط، دي بتأثر على الجليكوليز.",
-      "غلط، دي بتأثر على التمثيل الغذائي.",
-      "غلط، دي بتأثر على المناعة."
+      "صح: hereditary (ص136).",
+      "غلط: المكتسب مش الوصف.",
+      "غلط: مش معدٍ.",
+      "غلط: مش دوائي."
     ]
   },
   {
-    "id": "med-anemia-006",
+    "id": "med-anemia-new-09",
     "difficulty": "medium",
-    "q": "Warm autoimmune hemolytic anemia is mediated mainly by which antibody?",
+    "q": "Pernicious anemia is a form of megaloblastic anemia due to ... deficiency.",
+    "options": [
+      "vitamin B12",
+      "folate",
+      "iron",
+      "copper"
+    ],
+    "answer": 0,
+    "why_ar": "ص136: «Pernicious anemia is a form of megaloblastic anemia due to vitamin B12 deficiency dependent on impaired absorption of vitamin B12».",
+    "why_en": "Pernicious anemia is B12 deficiency.",
+    "page": 136,
+    "x_ar": [
+      "صح: vitamin B12 (ص136).",
+      "غلط: الفولات نوع تاني من الميجالوبلاستيك.",
+      "غلط: الحديد للأنيميا الصغيرة.",
+      "غلط: النحاس مش مذكور."
+    ]
+  },
+  {
+    "id": "med-anemia-new-10",
+    "difficulty": "medium",
+    "q": "Pernicious anemia depends on impaired ... of vitamin B12.",
+    "options": [
+      "absorption",
+      "storage",
+      "excretion",
+      "synthesis"
+    ],
+    "answer": 0,
+    "why_ar": "ص136: «dependent on impaired absorption of vitamin B12».",
+    "why_en": "It is an absorption problem.",
+    "page": 136,
+    "x_ar": [
+      "صح: absorption (ص136).",
+      "غلط: التخزين مش الوصف.",
+      "غلط: الإخراج مش مذكور.",
+      "غلط: التصنيع مش المشكلة."
+    ]
+  },
+  {
+    "id": "med-anemia-new-11",
+    "difficulty": "medium",
+    "q": "Lack of dietary B12 causes ... megaloblastic anemia.",
+    "options": [
+      "nonpernicious",
+      "pernicious",
+      "sideroblastic",
+      "aplastic"
+    ],
+    "answer": 0,
+    "why_ar": "ص136: «Lack of dietary B12 causes nonpernicious megaloblastic anemia».",
+    "why_en": "Dietary lack gives non-pernicious megaloblastic anemia.",
+    "page": 136,
+    "x_ar": [
+      "صح: nonpernicious (ص136).",
+      "غلط: الخبيثة بسبب نقص العامل الداخلي.",
+      "غلط: السيدروبلاستيك مش كده.",
+      "غلط: اللاتنسجية مش كده."
+    ]
+  },
+  {
+    "id": "med-anemia-new-12",
+    "difficulty": "medium",
+    "q": "Iron deficiency anemia results in deficient ... synthesis.",
+    "options": [
+      "heme",
+      "globin",
+      "DNA",
+      "RNA"
+    ],
+    "answer": 0,
+    "why_ar": "ص136: «Iron deficiency anemia, resulting in deficient heme synthesis».",
+    "why_en": "Iron lack blocks haem synthesis.",
+    "page": 136,
+    "x_ar": [
+      "صح: heme (ص136).",
+      "غلط: الجلوبين في التلاسيميا.",
+      "غلط: DNA في الميجالوبلاستيك.",
+      "غلط: RNA مش الوصف."
+    ]
+  },
+  {
+    "id": "med-anemia-new-13",
+    "difficulty": "medium",
+    "q": "Thalassemias cause deficient ... synthesis.",
+    "options": [
+      "globin",
+      "heme",
+      "folate",
+      "intrinsic factor"
+    ],
+    "answer": 0,
+    "why_ar": "ص136: «Thalassemias, causing deficient globin synthesis».",
+    "why_en": "Thalassaemia is a globin chain defect.",
+    "page": 136,
+    "x_ar": [
+      "صح: globin (ص136).",
+      "غلط: الهيم في نقص الحديد.",
+      "غلط: الفولات مش كده.",
+      "غلط: العامل الداخلي في الخبيثة."
+    ]
+  },
+  {
+    "id": "med-anemia-new-14",
+    "difficulty": "medium",
+    "q": "Myelophthisic anemia results from replacement of bone marrow by malignant tumours, fibrosis or ...",
+    "options": [
+      "granulomas",
+      "fat only",
+      "blood",
+      "cartilage only"
+    ],
+    "answer": 0,
+    "why_ar": "ص137: «Myelophthisic anemia … resulting from the replacement of bone marrow by other materials, such as malignant tumors, fibrosis, or granulomas».",
+    "why_en": "Granulomas are one of the replacements.",
+    "page": 137,
+    "x_ar": [
+      "صح: granulomas (ص137).",
+      "غلط: الدهون مش المذكورة.",
+      "غلط: الدم مش الوصف.",
+      "غلط: الغضروف مش مذكور."
+    ]
+  },
+  {
+    "id": "med-anemia-new-15",
+    "difficulty": "medium",
+    "q": "Hemolytic anemias generally feature jaundice and elevated ... levels.",
+    "options": [
+      "lactate dehydrogenase",
+      "alkaline phosphatase",
+      "creatinine",
+      "amylase"
+    ],
+    "answer": 0,
+    "why_ar": "ص137: «These are generally featuring jaundice and elevated lactate dehydrogenase levels».",
+    "why_en": "Haemolysis raises LDH.",
+    "page": 137,
+    "x_ar": [
+      "صح: LDH (ص137).",
+      "غلط: الفوسفاتيز الكبدي.",
+      "غلط: الكرياتينين كلوي.",
+      "غلط: الأميليز بنكرياسي."
+    ]
+  },
+  {
+    "id": "med-anemia-new-16",
+    "difficulty": "medium",
+    "q": "Hereditary spherocytosis causes erythrocytes to be sequestered and destroyed by the ...",
+    "options": [
+      "spleen",
+      "liver",
+      "bone marrow",
+      "kidney"
+    ],
+    "answer": 0,
+    "why_ar": "ص137: «Hereditary spherocytosis … causing the erythrocytes to be sequestered and destroyed by the spleen».",
+    "why_en": "The spleen destroys spherocytes.",
+    "page": 137,
+    "x_ar": [
+      "صح: spleen (ص137).",
+      "غلط: الكبد مش المذكور.",
+      "غلط: النخاع مش المذكور.",
+      "غلط: الكلى مش مذكورة."
+    ]
+  },
+  {
+    "id": "med-anemia-new-17",
+    "difficulty": "medium",
+    "q": "Pyruvate kinase and hexokinase deficiencies cause defective ...",
+    "options": [
+      "glycolysis",
+      "oxidative stress defence",
+      "globin synthesis",
+      "heme synthesis"
+    ],
+    "answer": 0,
+    "why_ar": "ص137: «Pyruvate kinase and hexokinase deficiencies, causing defect glycolysis».",
+    "why_en": "They break glycolysis.",
+    "page": 137,
+    "x_ar": [
+      "صح: glycolysis (ص137).",
+      "غلط: ده في G6PD.",
+      "غلط: الجلوبين في التلاسيميا.",
+      "غلط: الهيم في نقص الحديد."
+    ]
+  },
+  {
+    "id": "med-anemia-new-18",
+    "difficulty": "medium",
+    "q": "Glucose-6-phosphate dehydrogenase deficiency causes increased ... stress.",
+    "options": [
+      "oxidative",
+      "mechanical",
+      "osmotic",
+      "immune"
+    ],
+    "answer": 0,
+    "why_ar": "ص137: «Glucose-6-phosphate dehydrogenase deficiency and glutathione synthetase deficiency, causing increased oxidative stress».",
+    "why_en": "G6PD deficiency causes oxidative stress.",
+    "page": 137,
+    "x_ar": [
+      "صح: oxidative (ص137).",
+      "غلط: الميكانيكي في الصمامات.",
+      "غلط: الأسموزي مش مذكور.",
+      "غلط: المناعي في AIHA."
+    ]
+  },
+  {
+    "id": "med-anemia-new-19",
+    "difficulty": "medium",
+    "q": "All intrinsic hemolytic anemias except ... are hereditary genetic disorders.",
+    "options": [
+      "paroxysmal nocturnal hemoglobinuria",
+      "hereditary spherocytosis",
+      "sickle cell anemia",
+      "hereditary elliptocytosis"
+    ],
+    "answer": 0,
+    "why_ar": "ص137: «All of these, except paroxysmal nocturnal hemoglobinuria, are hereditary genetic disorders».",
+    "why_en": "PNH is the acquired exception.",
+    "page": 137,
+    "x_ar": [
+      "صح: PNH (ص137).",
+      "غلط: الكروية الوراثية وراثية.",
+      "غلط: المنجلية وراثية.",
+      "غلط: الإهليلجية وراثية."
+    ]
+  },
+  {
+    "id": "med-anemia-new-20",
+    "difficulty": "medium",
+    "q": "Warm autoimmune hemolytic anemia is primarily mediated by ...",
+    "options": [
+      "IgG",
+      "IgM",
+      "IgE",
+      "IgA"
+    ],
+    "answer": 0,
+    "why_ar": "ص137: «Warm autoimmune hemolytic anemia is caused by autoimmune attack against red blood cells, primarily by IgG».",
+    "why_en": "Warm AIHA is IgG mediated.",
+    "page": 137,
+    "x_ar": [
+      "صح: IgG (ص137).",
+      "غلط: IgM للباردة.",
+      "غلط: IgE للحساسية.",
+      "غلط: IgA مش مذكور."
+    ]
+  },
+  {
+    "id": "med-anemia-new-21",
+    "difficulty": "medium",
+    "q": "Warm autoimmune hemolytic anemia is the most ... of the autoimmune hemolytic diseases.",
+    "options": [
+      "common",
+      "severe",
+      "rare",
+      "chronic"
+    ],
+    "answer": 0,
+    "why_ar": "ص137: «It is the most common of the autoimmune hemolytic diseases».",
+    "why_en": "Warm AIHA is the commonest autoimmune haemolysis.",
+    "page": 137,
+    "x_ar": [
+      "صح: common (ص137).",
+      "غلط: الشدة مش الوصف.",
+      "غلط: مش نادرة.",
+      "غلط: المزمن مش الوصف."
+    ]
+  },
+  {
+    "id": "med-anemia-new-22",
+    "difficulty": "medium",
+    "q": "Cold agglutinin hemolytic anemia is primarily mediated by ...",
     "options": [
       "IgM",
-      "IgA",
-      "IgE",
-      "IgG"
+      "IgG",
+      "complement only",
+      "IgE"
     ],
-    "answer": 3,
-    "why_ar": "الأنيميا الانحلالية الدافئة بوساطة IgG وهي الأشهر في المناعية، أما الباردة فبوساطة IgM.",
-    "why_en": "Warm autoimmune hemolytic anemia is mediated primarily by IgG, while cold agglutinin disease is mediated by IgM.",
+    "answer": 0,
+    "why_ar": "ص137: «Cold agglutinin hemolytic anemia is primarily mediated by IgM».",
+    "why_en": "Cold agglutinin disease is IgM mediated.",
     "page": 137,
     "x_ar": [
-      "غلط، الـ IgM مرتبط بالأنيميا الباردة.",
-      "غلط، الـ IgA مش مسؤول عن الأنيميا المناعية.",
-      "غلط، الـ IgE مرتبط بالحساسية.",
-      "صح، الـ IgG هو المسؤول عن الأنيميا المناعية الدافئة."
+      "صح: IgM (ص137).",
+      "غلط: IgG للدافئة.",
+      "غلط: الكومبليمنت مش الأساس.",
+      "غلط: IgE مش مذكور."
     ]
   },
   {
-    "id": "med-anemia-007",
-    "difficulty": "easy",
-    "q": "Which findings are typical of hemolytic anemia?",
+    "id": "med-anemia-new-23",
+    "difficulty": "medium",
+    "q": "Microangiopathic hemolytic anemias include thrombotic thrombocytopenic purpura and ...",
     "options": [
-      "Koilonychia with pica",
-      "A high platelet count with pallor",
-      "A low bilirubin with a normal LDH",
-      "Jaundice with a raised lactate dehydrogenase"
+      "disseminated intravascular coagulation",
+      "hereditary spherocytosis",
+      "sickle cell anemia",
+      "paroxysmal nocturnal hemoglobinuria"
     ],
-    "answer": 3,
-    "why_ar": "الأنيميا الانحلالية بتتميز باليرقان وارتفاع LDH.",
-    "why_en": "Hemolytic anemias generally feature jaundice and elevated lactate dehydrogenase levels.",
+    "answer": 0,
+    "why_ar": "ص137: «Microangiopathic hemolytic anemias, including thrombotic thrombocytopenic purpura and disseminated intravascular coagulation».",
+    "why_en": "TTP and DIC are the microangiopathic pair.",
     "page": 137,
     "x_ar": [
-      "غلط، ده نقص حديد.",
-      "غلط، ده مش وصف الانحلال.",
-      "غلط، ده مش وصف الانحلال.",
-      "صح، دي العلامات المميزة للأنيميا الانحلالية."
+      "صح: DIC (ص137).",
+      "غلط: الكروية الوراثية خلل غشاء.",
+      "غلط: المنجلية هيموجلوبين غير ثابت.",
+      "غلط: PNH مكمل."
     ]
   },
   {
-    "id": "med-anemia-008",
-    "difficulty": "hard",
-    "q": "Which conditions are listed as causes of microangiopathic hemolytic anemia?",
+    "id": "med-anemia-new-24",
+    "difficulty": "medium",
+    "q": "Anemia of prematurity comes from frequent ... for laboratory testing combined with insufficient RBC production.",
     "options": [
-      "Hereditary spherocytosis and elliptocytosis",
-      "G6PD deficiency",
-      "Thrombotic thrombocytopenic purpura and disseminated intravascular coagulation",
-      "Warm autoimmune hemolysis"
+      "blood sampling",
+      "transfusions",
+      "ultrasound scans",
+      "iron therapy"
     ],
-    "answer": 2,
-    "why_ar": "الأنيميا الانحلالية الميكانيكية بتشمل TTP و DIC، ومعاها العدوى زي الملاريا والصمامات الصناعية.",
-    "why_en": "Microangiopathic hemolytic anemias include thrombotic thrombocytopenic purpura and disseminated intravascular coagulation.",
-    "page": 137,
-    "x_ar": [
-      "غلط، مش دي الأسباب.",
-      "غلط، مش دي الأسباب.",
-      "صح، الأنيميا الانحلالية الميكانيكية بتشمل TTP و DIC.",
-      "غلط، مش دي الأسباب."
-    ]
-  },
-  {
-    "id": "med-anemia-009",
-    "difficulty": "easy",
-    "q": "Iron deficiency anemia belongs to which morphological category, and why?",
-    "options": [
-      "Megaloblastic, because B12 is low",
-      "Normocytic, because blood is lost acutely",
-      "Macrocytic, because DNA synthesis fails",
-      "Microcytic, because heme synthesis fails"
-    ],
-    "answer": 3,
-    "why_ar": "نقص الحديد أنيميا صغيرة الكريات (microcytic) لأن تصنيع الـ heme بيقل، والكريات بتبان شاحبة وصغيرة.",
-    "why_en": "Iron deficiency is microcytic because heme synthesis fails, and the cells appear hypochromic and microcytic.",
+    "answer": 0,
+    "why_ar": "ص138: «Anemia of prematurity, from frequent blood sampling for laboratory testing, combined with insufficient RBC production».",
+    "why_en": "Repeated sampling causes it.",
     "page": 138,
     "x_ar": [
-      "غلط، ده وصف الأنيميا الخبيثة.",
-      "غلط، ده وصف الأنيميا الناتجة عن النزيف.",
-      "غلط، ده وصف الأنيميا الضخمة.",
-      "صح، نقص الحديد بيقلل تصنيع الهيموجلوبين فبتطلع الخلايا صغيرة."
+      "صح: blood sampling (ص138).",
+      "غلط: نقل الدم علاج مش سبب.",
+      "غلط: السونار مش سبب.",
+      "غلط: الحديد علاج."
     ]
   },
   {
-    "id": "med-anemia-010",
-    "difficulty": "hard",
-    "q": "Which cause of microcytic anemia is described as sideroblastic?",
+    "id": "med-anemia-new-25",
+    "difficulty": "medium",
+    "q": "Angiodysplasia causes chronic blood loss from the ... tract.",
     "options": [
-      "Thalassemia",
-      "Lead toxicity, among the acquired causes",
-      "Iron deficiency",
-      "Anemia of chronic disease"
+      "gastrointestinal",
+      "genitourinary",
+      "respiratory",
+      "biliary"
     ],
-    "answer": 1,
-    "why_ar": "الأنيميا الـ sideroblastic ممكن تكون وراثية أو مكتسبة، والتسمم بالرصاص من الأسباب المكتسبة.",
-    "why_en": "Sideroblastic anemia can be hereditary or acquired, with lead toxicity among the acquired causes.",
+    "answer": 0,
+    "why_ar": "ص138: «Gastrointestinal tract lesions, causing either acute bleeds … or chronic blood loss (e.g., angiodysplasia)».",
+    "why_en": "Angiodysplasia bleeds chronically in the gut.",
     "page": 138,
     "x_ar": [
-      "غلط، دي أنيميا تانية.",
-      "صح، التسمم بالرصاص بيعمل أنيميا sideroblastic.",
-      "غلط، دي أنيميا نقص حديد.",
-      "غلط، دي أنيميا أمراض مزمنة."
+      "صح: gastrointestinal (ص138).",
+      "غلط: البولي مش المذكور.",
+      "غلط: التنفسي مش مذكور.",
+      "غلط: الصفراوي مش مذكور."
     ]
   },
   {
-    "id": "med-anemia-011",
+    "id": "med-anemia-new-26",
     "difficulty": "medium",
-    "q": "Which anemia is described as the most common type overall?",
+    "q": "Iron deficiency anemia is due to insufficient dietary intake or ... of iron to meet the body's needs.",
     "options": [
-      "Iron deficiency anemia",
-      "Aplastic anemia",
-      "Sickle cell anemia",
-      "Megaloblastic anemia"
+      "absorption",
+      "excretion",
+      "storage",
+      "transport"
     ],
     "answer": 0,
-    "why_ar": "نقص الحديد هو أشهر نوع أنيميا على الإطلاق.",
-    "why_en": "Iron deficiency anemia is the most common type of anemia overall.",
+    "why_ar": "ص138: «Iron deficiency anemia is due to insufficient dietary intake or absorption of iron to meet the body's needs».",
+    "why_en": "Intake or absorption falls short.",
     "page": 138,
     "x_ar": [
-      "صح، نقص الحديد هو أشهر نوع أنيميا على الإطلاق.",
-      "غلط، مش أشهر نوع.",
-      "غلط، مش أشهر نوع.",
-      "غلط، مش أشهر نوع."
+      "صح: absorption (ص138).",
+      "غلط: الإخراج مش المذكور.",
+      "غلط: التخزين نتيجة.",
+      "غلط: النقل مش المذكور."
     ]
   },
   {
-    "id": "med-anemia-012",
-    "difficulty": "hard",
-    "q": "Worldwide, what is the most common cause of iron deficiency anemia?",
-    "options": [
-      "Repeated blood donation",
-      "Poor dietary intake alone",
-      "Parasitic infestation such as hookworms, amebiasis, schistosomiasis and whipworms",
-      "Chronic kidney disease"
-    ],
-    "answer": 2,
-    "why_ar": "عالمياً أشهر سبب لنقص الحديد هو الطفيليات: الديدان الخطافية، الأميبا، البلهارسيا، والديدان السوطية.",
-    "why_en": "Worldwide the most common cause is parasitic infestation with hookworms, amebiasis, schistosomiasis and whipworms.",
-    "page": 139,
-    "x_ar": [
-      "غلط، ده سبب نادر مقارنة بالطفيليات.",
-      "غلط، النظام الغذائي لوحده مش السبب الرئيسي عالمياً.",
-      "صح، الطفيليات هي السبب الأكثر شيوعاً عالمياً.",
-      "غلط، ده سبب للأنيميا لكن مش الأكثر شيوعاً."
-    ]
-  },
-  {
-    "id": "med-anemia-013",
-    "difficulty": "easy",
-    "q": "Which finding is described in iron deficiency anemia?",
-    "options": [
-      "Bone deformities of the skull",
-      "A smooth red glazed tongue",
-      "Abnormal fissuring of the angles of the lips, known as angular stomatitis",
-      "Kayser-Fleischer rings"
-    ],
-    "answer": 2,
-    "why_ar": "نقص الحديد ممكن يعمل تشقق في زوايا الشفايف (angular stomatitis)، واللسان الأحمر الأملس من علامات نقص B12.",
-    "why_en": "Iron deficiency can cause angular stomatitis, while a smooth red glazed tongue belongs to B12 deficiency.",
-    "page": 139,
-    "x_ar": [
-      "غلط، ده مش من أعراض نقص الحديد.",
-      "غلط، ده من أعراض نقص B12.",
-      "صح، نقص الحديد ممكن يعمل تشقق في زوايا الشفايف (angular stomatitis).",
-      "غلط، ده من أعراض مرض ويلسون."
-    ]
-  },
-  {
-    "id": "med-anemia-014",
+    "id": "med-anemia-new-27",
     "difficulty": "medium",
-    "q": "Which anemia is the most common cause of macrocytic anemia?",
+    "q": "Infants, toddlers and ... women have higher than average iron needs.",
     "options": [
-      "Megaloblastic anemia from vitamin B12 or folate deficiency",
-      "Iron deficiency anemia",
-      "Thalassemia",
-      "Aplastic anemia"
+      "pregnant",
+      "postmenopausal",
+      "athletic",
+      "obese"
     ],
     "answer": 0,
-    "why_ar": "الأنيميا الضخمة الكريات الميجالوبلاستيك أشهر سبب للـ macrocytic anemia، وسببها نقص B12 أو الفوليك.",
-    "why_en": "Megaloblastic anemia from vitamin B12 or folate deficiency is the most common cause of macrocytic anemia.",
-    "page": 139,
+    "why_ar": "ص138: «Infants, toddlers, and pregnant women have higher than average needs».",
+    "why_en": "Pregnancy raises iron demand.",
+    "page": 138,
     "x_ar": [
-      "صح، نقص B12 والفوليك هو السبب الأشهر للأنيميا الضخمة.",
-      "غلط، دي بتعمل أنيميا صغيرة الخلايا.",
-      "غلط، دي بتعمل أنيميا وراثية.",
-      "غلط، دي بتعمل أنيميا نقص كل أنواع الخلايا."
+      "صح: pregnant (ص138).",
+      "غلط: بعد اليأس أقل.",
+      "غلط: الرياضيات مش مذكورات.",
+      "غلط: السمنة مش مذكورة."
     ]
   },
   {
-    "id": "med-anemia-015",
-    "difficulty": "hard",
-    "q": "Why does folate deficiency differ from B12 deficiency?",
+    "id": "med-anemia-new-28",
+    "difficulty": "medium",
+    "q": "Low iron levels result in decreased incorporation of ... into red blood cells.",
     "options": [
-      "Folate deficiency causes microcytosis",
-      "B12 deficiency does not cause anemia",
-      "Folate deficiency causes neurological damage and B12 does not",
-      "Folate deficiency does not produce neurological symptoms, while B12 deficiency does"
+      "hemoglobin",
+      "ferritin",
+      "transferrin",
+      "heme oxygenase"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «Iron is an essential part of hemoglobin, and low iron levels result in decreased incorporation of hemoglobin into red blood cells».",
+    "why_en": "Less haemoglobin is built into the cells.",
+    "page": 139,
+    "x_ar": [
+      "صح: hemoglobin (ص139).",
+      "غلط: الفيريتين مخزن.",
+      "غلط: الترانسفيرين ناقل.",
+      "غلط: إنزيم مش مذكور."
+    ]
+  },
+  {
+    "id": "med-anemia-new-29",
+    "difficulty": "medium",
+    "q": "Iron deficiency may cause abnormal fissuring of the corners of the lips, called ...",
+    "options": [
+      "angular stomatitis",
+      "glossitis",
+      "cheilitis",
+      "koilonychia"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «It is sometimes the cause of abnormal fissuring of the angular (corner) sections of the lips (angular stomatitis)».",
+    "why_en": "Angular stomatitis is the lip fissuring.",
+    "page": 139,
+    "x_ar": [
+      "صح: angular stomatitis (ص139).",
+      "غلط: التهاب اللسان في B12.",
+      "غلط: مش مذكور.",
+      "غلط: تقعر الأظافر علامة تانية."
+    ]
+  },
+  {
+    "id": "med-anemia-new-30",
+    "difficulty": "medium",
+    "q": "Worldwide, the most common cause of iron deficiency anemia is ... infestation.",
+    "options": [
+      "parasitic",
+      "fungal",
+      "bacterial",
+      "viral"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «Worldwide, the most common cause of iron deficiency anemia is parasitic infestation (hookworms, amebiasis, schistosomiasis and whipworms)».",
+    "why_en": "Parasites are the commonest cause worldwide.",
+    "page": 139,
+    "x_ar": [
+      "صح: parasitic (ص139).",
+      "غلط: الفطري مش مذكور.",
+      "غلط: البكتيري مش الأشهر.",
+      "غلط: الفيروسي مش مذكور."
+    ]
+  },
+  {
+    "id": "med-anemia-new-31",
+    "difficulty": "medium",
+    "q": "Parasites that cause iron deficiency anemia include all of the following except ...",
+    "options": [
+      "hookworms",
+      "amebiasis",
+      "schistosomiasis",
+      "giardiasis"
     ],
     "answer": 3,
-    "why_ar": "نقص الفوليك مابيعملش أعراض عصبية، لكن نقص B12 بيعمل اعتلال أعصاب طرفي وتنكس الحبل الشوكي.",
-    "why_en": "Folate deficiency does not produce neurological symptoms, while B12 deficiency does.",
+    "why_ar": "ص139: «parasitic infestation (hookworms, amebiasis, schistosomiasis and whipworms)» — الجيارديا مش من القايمة.",
+    "why_en": "Giardiasis is not on the list.",
     "page": 139,
     "x_ar": [
-      "غلط، الاتنين بيعملوا أنيميا كبيرة الخلايا (Macrocytic).",
-      "غلط، الاتنين بيعملوا أنيميا.",
-      "غلط، العكس هو الصحيح، نقص B12 هو اللي بيعمل أعراض عصبية.",
-      "صح، نقص الفوليك مبيعملش أعراض عصبية، لكن نقص B12 بيعمل."
+      "غلط: hookworms مذكورة.",
+      "غلط: amebiasis مذكور.",
+      "غلط: schistosomiasis مذكور.",
+      "صح: giardiasis مش مذكور (ص139)."
     ]
   },
   {
-    "id": "med-anemia-016",
-    "difficulty": "hard",
-    "q": "Pernicious anemia is caused by:",
-    "options": [
-      "Iron malabsorption",
-      "Dietary lack of folate",
-      "A lack of intrinsic factor needed to absorb vitamin B12",
-      "Chronic blood loss"
-    ],
-    "answer": 2,
-    "why_ar": "الأنيميا الخبيثة سببها نقص العامل الداخلي، إما بأجسام مضادة لخلايا الجدار المعدي أو للعامل نفسه.",
-    "why_en": "Pernicious anemia results from a lack of intrinsic factor, from autoimmunity against parietal cells or against intrinsic factor itself.",
-    "page": 139,
-    "x_ar": [
-      "غلط، مش بسبب سوء الامتصاص.",
-      "غلط، مش بسبب نقص الفولات.",
-      "صح، الأنيميا الخبيثة سببها نقص العامل الداخلي اللازم لامتصاص B12.",
-      "غلط، مش بسبب النزيف."
-    ]
-  },
-  {
-    "id": "med-anemia-017",
-    "difficulty": "hard",
-    "q": "Which neurological picture is described in vitamin B12 deficiency?",
-    "options": [
-      "A pure motor neuropathy with no sensory loss",
-      "Peripheral neuropathy with subacute combined degeneration of the cord and balance difficulty",
-      "A cerebellar tumour",
-      "Cranial nerve palsy only"
-    ],
-    "answer": 1,
-    "why_ar": "نقص B12 بيعمل اعتلال أعصاب طرفي وتنكس تحت حاد للحبل الشوكي، مع اختلال التوازن بسبب إصابة الأعمدة الخلفية.",
-    "why_en": "B12 deficiency gives peripheral neuropathy and subacute combined degeneration of the cord with balance difficulty.",
-    "page": 139,
-    "x_ar": [
-      "غلط، نقص B12 بيأثر على الأعصاب الحسية والحركية.",
-      "صح، نقص B12 بيعمل اعتلال أعصاب طرفي وتنكس في الحبل الشوكي.",
-      "غلط، ده مش ورم مخيخي.",
-      "غلط، مش بس أعصاب جمجمية."
-    ]
-  },
-  {
-    "id": "med-anemia-018",
-    "difficulty": "hard",
-    "q": "Which blood film finding is typical of megaloblastic anemia?",
-    "options": [
-      "Target cells",
-      "Sickle shaped cells",
-      "Neutrophil hypersegmentation with six to ten lobes",
-      "Spherocytes"
-    ],
-    "answer": 2,
-    "why_ar": "في الميجالوبلاستيك: تقسيم غير طبيعي للخلايا، وعدلات مفرطة التقسيم بـ 6 لـ 10 فصوص.",
-    "why_en": "Megaloblastic anemia often shows neutrophil hypersegmentation with six to ten lobes.",
-    "page": 139,
-    "x_ar": [
-      "غلط، ده بيحصل في أمراض تانية.",
-      "غلط، ده بيحصل في الأنيميا المنجلية.",
-      "صح، دي علامة مميزة للميجالوبلاستيك.",
-      "غلط، ده بيحصل في انحلال الدم."
-    ]
-  },
-  {
-    "id": "med-anemia-019",
+    "id": "med-anemia-new-32",
     "difficulty": "medium",
-    "q": "Which drugs are listed as causes of macrocytic anemia?",
+    "q": "Folate deficiency normally does not produce ... symptoms, while B12 deficiency does.",
     "options": [
-      "Methotrexate and zidovudine",
-      "Ferrous sulfate and folic acid",
-      "Insulin and metformin",
-      "Penicillin and paracetamol"
+      "neurological",
+      "haematological",
+      "gastrointestinal",
+      "dermatological"
     ],
     "answer": 0,
-    "why_ar": "من الأدوية اللي بتعمل macrocytosis: الميثوتريكسات والزيدوفودين والمعادن الثقيلة، لأنها بتأثر على تكرار DNA.",
-    "why_en": "Drugs such as methotrexate and zidovudine can inhibit DNA replication and cause macrocytosis.",
+    "why_ar": "ص139: «Folate deficiency normally does not produce neurological symptoms, while B12 deficiency does».",
+    "why_en": "Only B12 deficiency gives neurological signs.",
     "page": 139,
     "x_ar": [
-      "صح، الأدوية دي بتأثر على الـ DNA وتعمل كبر في حجم الخلايا.",
-      "غلط، دي أدوية بتعالج الأنيميا.",
-      "غلط، دي أدوية سكر.",
-      "غلط، دي مسكنات ومضادات حيوية."
+      "صح: neurological (ص139).",
+      "غلط: الاتنين بيسببوا أنيميا.",
+      "غلط: الهضمي مش التمييز.",
+      "غلط: الجلدي مش التمييز."
     ]
   },
   {
-    "id": "med-anemia-020",
+    "id": "med-anemia-new-33",
     "difficulty": "medium",
-    "q": "Which condition is listed as a cause of non-megaloblastic macrocytic anemia?",
+    "q": "Pernicious anemia is caused by a lack of ... factor.",
     "options": [
-      "Alcoholism and liver disease",
-      "Pernicious anemia",
-      "Folate deficiency",
-      "B12 deficiency"
+      "intrinsic",
+      "extrinsic",
+      "intrinsic and clotting",
+      "extrinsic and folate"
     ],
     "answer": 0,
-    "why_ar": "الـ macrocytosis غير الميجالوبلاستيك بيحصل في إدمان الكحول وأمراض الكبد ونقص نشاط الغدة، من غير خلل في تصنيع DNA.",
-    "why_en": "Non-megaloblastic macrocytic anemia occurs with alcoholism and liver disease.",
+    "why_ar": "ص139: «Pernicious anemia is caused by a lack of intrinsic factor, which is required to absorb vitamin B12 from food».",
+    "why_en": "Intrinsic factor is missing in pernicious anemia.",
     "page": 139,
     "x_ar": [
-      "صح، دول أسباب شائعة للأنيميا دي.",
-      "غلط، دي بتعمل أنيميا ميجالوبلاستيك.",
-      "غلط، دي بتعمل أنيميا ميجالوبلاستيك.",
-      "غلط، دي بتعمل أنيميا ميجالوبلاستيك."
+      "صح: intrinsic (ص139).",
+      "غلط: الخارجي مش المصطلح.",
+      "غلط: التخثر مش هنا.",
+      "غلط: مش مذكور."
     ]
   },
   {
-    "id": "med-anemia-021",
+    "id": "med-anemia-new-34",
     "difficulty": "medium",
-    "q": "Acute blood loss, aplastic anemia and hemolysis all produce anemia of which cell size?",
+    "q": "Intrinsic factor is produced by ... cells in the stomach.",
     "options": [
-      "Microcytic",
-      "Normocytic",
-      "Macrocytic",
-      "Megaloblastic"
+      "parietal",
+      "chief",
+      "G",
+      "mucous"
     ],
-    "answer": 1,
-    "why_ar": "الأنيميا طبيعية الحجم: نزيف حاد، أنيميا المرض المزمن، فشل النخاع، والانحلال.",
-    "why_en": "Normocytic anemia follows acute blood loss, chronic disease, aplastic anemia and hemolysis.",
+    "answer": 0,
+    "why_ar": "ص139: «A lack of intrinsic factor may arise from an autoimmune condition targeting the parietal cells (atrophic gastritis) that produce intrinsic factor».",
+    "why_en": "Parietal cells make intrinsic factor.",
     "page": 139,
     "x_ar": [
-      "غلط، دي أنيميا صغيرة.",
-      "صح، دي الأنواع اللي بتعمل أنيميا طبيعية الحجم.",
-      "غلط، دي أنيميا كبيرة.",
-      "غلط، دي أنيميا كبيرة."
+      "صح: parietal (ص139).",
+      "غلط: الخلايا الرئيسية تفرز الببسين.",
+      "غلط: G cells جاسترين.",
+      "غلط: المخاطية مش المصدر."
     ]
   },
   {
-    "id": "med-anemia-022",
+    "id": "med-anemia-new-35",
     "difficulty": "medium",
-    "q": "Which physical sign is specific to iron deficiency?",
+    "q": "Atrophic gastritis is an autoimmune condition targeting the ... cells.",
     "options": [
-      "Bone deformities",
-      "Jaundice",
-      "Leg ulcers",
-      "Koilonychia"
+      "parietal",
+      "chief",
+      "delta",
+      "enterochromaffin"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «autoimmune condition targeting the parietal cells (atrophic gastritis)».",
+    "why_en": "Atrophic gastritis targets parietal cells.",
+    "page": 139,
+    "x_ar": [
+      "صح: parietal (ص139).",
+      "غلط: الرئيسية مش مستهدفة.",
+      "غلط: دلتا مش مذكورة.",
+      "غلط: مش مذكورة."
+    ]
+  },
+  {
+    "id": "med-anemia-new-36",
+    "difficulty": "hard",
+    "q": "Macrocytic anemia can follow partial ... as in bariatric surgery, leading to reduced B12/folate absorption.",
+    "options": [
+      "gastrectomy",
+      "colectomy",
+      "thyroidectomy",
+      "splenectomy"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «Macrocytic anemia can also be caused by partial gastectomy as in bariatric surgery, leading to reduced vitamin B12/folate absorption».",
+    "why_en": "Partial gastrectomy reduces B12/folate absorption.",
+    "page": 139,
+    "x_ar": [
+      "صح: gastrectomy (ص139).",
+      "غلط: استئصال القولون مش هنا.",
+      "غلط: الدرقية مش هنا.",
+      "غلط: الطحال مش هنا."
+    ]
+  },
+  {
+    "id": "med-anemia-new-37",
+    "difficulty": "hard",
+    "q": "Alcoholism commonly causes ... although not specifically anemia.",
+    "options": [
+      "macrocytosis",
+      "microcytosis",
+      "thrombocytosis",
+      "leukopenia"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «Alcoholism commonly causes a macrocytosis, although not specifically anemia».",
+    "why_en": "Alcohol enlarges the cells without always causing anemia.",
+    "page": 139,
+    "x_ar": [
+      "صح: macrocytosis (ص139).",
+      "غلط: الصغر مش الكحول.",
+      "غلط: الصفائح مش هنا.",
+      "غلط: الكرات البيضاء مش هنا."
+    ]
+  },
+  {
+    "id": "med-anemia-new-38",
+    "difficulty": "hard",
+    "q": "Drugs such as methotrexate and zidovudine may inhibit ... replication.",
+    "options": [
+      "DNA",
+      "RNA",
+      "protein",
+      "globin"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «Drugs such as methotrexate, zidovudine, and other substances may inhibit DNA replication such as heavy metals».",
+    "why_en": "They block DNA replication.",
+    "page": 139,
+    "x_ar": [
+      "صح: DNA (ص139).",
+      "غلط: RNA محفوظ في الميجالوبلاستيك.",
+      "غلط: البروتين مش المذكور.",
+      "غلط: الجلوبين مش المذكور."
+    ]
+  },
+  {
+    "id": "med-anemia-new-39",
+    "difficulty": "hard",
+    "q": "Megaloblastic anemia is primarily a failure of DNA synthesis with preserved ... synthesis.",
+    "options": [
+      "RNA",
+      "protein",
+      "heme",
+      "folate"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «The cause of megaloblastic anemia is primarily a failure of DNA synthesis with preserved RNA synthesis, which results in restricted cell division of the progenitor cells».",
+    "why_en": "RNA synthesis is preserved while DNA fails.",
+    "page": 139,
+    "x_ar": [
+      "صح: RNA (ص139).",
+      "غلط: البروتين مش الوصف.",
+      "غلط: الهيم مش هنا.",
+      "غلط: الفولات سبب مش نتيجة."
+    ]
+  },
+  {
+    "id": "med-anemia-new-40",
+    "difficulty": "hard",
+    "q": "Megaloblastic anemias often present with neutrophil ...",
+    "options": [
+      "hypersegmentation",
+      "hyposegmentation",
+      "vacuolation",
+      "granulation"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «The megaloblastic anemias often present with neutrophil hypersegmentation (six to 10 lobes)».",
+    "why_en": "Neutrophils become hypersegmented.",
+    "page": 139,
+    "x_ar": [
+      "صح: hypersegmentation (ص139).",
+      "غلط: نقص التقسيم عكس المطلوب.",
+      "غلط: الفجوات مش مذكورة.",
+      "غلط: الحبيبات مش مذكورة."
+    ]
+  },
+  {
+    "id": "med-anemia-new-41",
+    "difficulty": "hard",
+    "q": "Neutrophil hypersegmentation in megaloblastic anemia means ... lobes.",
+    "options": [
+      "six to 10",
+      "two to three",
+      "four to five",
+      "more than 20"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «neutrophil hypersegmentation (six to 10 lobes)».",
+    "why_en": "Six to ten lobes define hypersegmentation.",
+    "page": 139,
+    "x_ar": [
+      "صح: six to 10 (ص139).",
+      "غلط: 2-3 طبيعي.",
+      "غلط: 4-5 طبيعي.",
+      "غلط: أكثر من 20 مبالغ."
+    ]
+  },
+  {
+    "id": "med-anemia-new-42",
+    "difficulty": "hard",
+    "q": "Vitamin B12 deficiency causes subacute combined degeneration of the ...",
+    "options": [
+      "cord",
+      "brain",
+      "cerebellum",
+      "peripheral nerve only"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «specific features of vitamin B12 deficiency include peripheral neuropathy and subacute combined degeneration of the cord with resulting balance difficulties from posterior column spinal cord pathology».",
+    "why_en": "The spinal cord degenerates in B12 deficiency.",
+    "page": 139,
+    "x_ar": [
+      "صح: cord (ص139).",
+      "غلط: المخ مش الوصف.",
+      "غلط: المخيخ مش مذكور.",
+      "غلط: الأعصاب الطرفية جزء مش الكل."
+    ]
+  },
+  {
+    "id": "med-anemia-new-43",
+    "difficulty": "hard",
+    "q": "The tongue in B12 deficiency may be smooth, red and glazed, a condition called ...",
+    "options": [
+      "glossitis",
+      "stomatitis",
+      "cheilosis",
+      "leukoplakia"
+    ],
+    "answer": 0,
+    "why_ar": "ص139: «Other features may include a smooth, red glazedtongue and glossitis».",
+    "why_en": "Glossitis is the smooth red glazed tongue.",
+    "page": 139,
+    "x_ar": [
+      "صح: glossitis (ص139).",
+      "غلط: الستوماتيتس في نقص الحديد.",
+      "غلط: تشقق الشفايف.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-anemia-new-44",
+    "difficulty": "hard",
+    "q": "Causes of normocytic anemia include all of the following except ...",
+    "options": [
+      "acute blood loss",
+      "anemia of chronic disease",
+      "aplastic anemia",
+      "iron deficiency anemia"
     ],
     "answer": 3,
-    "why_ar": "الـ koilonychia (تقعر الأظافر) من علامات نقص الحديد، أما اليرقان فانحلالي، وتشوهات العظام في التلاسيميا الكبرى، وقرح الساق في الأنيميا المنجلية.",
-    "why_en": "Koilonychia occurs in iron deficiency, while jaundice indicates hemolysis, bone deformities indicate thalassemia major, and leg ulcers indicate sickle cell disease.",
+    "why_ar": "ص139-140: «Normocytic anemia … Causes include: Acute blood loss — Anemia of chronic disease — Aplastic anemia (bone marrow failure) — Hemolytic anemia» — نقص الحديد أنيميا صغيرة الخلايا.",
+    "why_en": "Iron deficiency is microcytic, not normocytic.",
     "page": 140,
     "x_ar": [
-      "غلط، دي تشوهات عظام.",
-      "غلط، ده انحلال.",
-      "غلط، ده أنيميا منجلية.",
-      "صح، دي علامة مميزة لنقص الحديد."
+      "غلط: acute blood loss مذكور.",
+      "غلط: chronic disease مذكور.",
+      "غلط: aplastic anemia مذكور.",
+      "صح: نقص الحديد صغير الخلايا (ص138)."
     ]
   },
   {
-    "id": "med-anemia-023",
+    "id": "med-anemia-new-45",
     "difficulty": "hard",
-    "q": "What is pica, and which deficiency does it suggest?",
+    "q": "Koilonychia is a sign of ... deficiency.",
     "options": [
-      "Loss of taste, suggesting zinc deficiency",
-      "Eating non-food items such as ice, paper or dirt, suggesting iron deficiency",
-      "Excessive thirst, suggesting diabetes",
-      "A craving for salt, suggesting Addison's disease"
-    ],
-    "answer": 1,
-    "why_ar": "الـ pica هو أكل أشياء غير غذائية زي التلج أو الورق أو التراب، وممكن يكون من أعراض نقص الحديد.",
-    "why_en": "Pica is the consumption of non-food items such as ice, paper or dirt and may be a symptom of iron deficiency.",
-    "page": 140,
-    "x_ar": [
-      "غلط، ده نقص زنك.",
-      "صح، الـ pica عرض لنقص الحديد.",
-      "غلط، ده سكر.",
-      "غلط، ده أديسون."
-    ]
-  },
-  {
-    "id": "med-anemia-024",
-    "difficulty": "hard",
-    "q": "In a patient with coronary artery disease who is not bleeding, at what haemoglobin level is transfusion recommended?",
-    "options": [
-      "Below 7 to 8 g/dL",
-      "At any level if symptomatic",
-      "Below 10 g/dL",
-      "Below 12 g/dL"
+      "iron",
+      "B12",
+      "folate",
+      "copper"
     ],
     "answer": 0,
-    "why_ar": "في مرضى الشرايين التاجية غير النازفين، الدم بيتعطى لما الهيموجلوبين يقل عن 7-8 جم/دل. أما غيرهم فتحت 6-8.",
-    "why_en": "In coronary artery disease without active bleeding, transfusion is recommended below 7-8 g/dL.",
-    "page": 141,
+    "why_ar": "ص140: «There may be signs of specific causes of anemia, e.g., koilonychia (in iron deficiency)».",
+    "why_en": "Koilonychia indicates iron deficiency.",
+    "page": 140,
     "x_ar": [
-      "صح، ده المستوى اللي بنبدأ عنده نقل الدم لمرضى القلب.",
-      "غلط، لازم نعتمد على رقم الهيموجلوبين.",
-      "غلط، الرقم ده عالي زيادة عن اللزوم.",
-      "غلط، ده رقم طبيعي تقريباً."
+      "صح: iron (ص140).",
+      "غلط: B12 بيسبب اعتلال عصبي.",
+      "غلط: الفولات مش كده.",
+      "غلط: النحاس مش مذكور."
     ]
   },
   {
-    "id": "med-anemia-025",
+    "id": "med-anemia-new-46",
     "difficulty": "hard",
-    "q": "When are erythropoiesis-stimulating agents recommended in chronic kidney disease?",
+    "q": "Bone deformities in anemia are found in ... major.",
     "options": [
-      "In every patient with CKD",
-      "Only when haemoglobin is below 10 g/dL or there are symptoms of anemia, together with parenteral iron",
-      "Only when haemoglobin is above 12 g/dL",
-      "Only in dialysis patients with a normal iron store"
+      "thalassemia",
+      "sickle cell",
+      "Fanconi",
+      "pernicious"
     ],
-    "answer": 1,
-    "why_ar": "منشطات تكوين الكريات مش بتستخدم في الأنيميا الخفيفة أو المتوسطة، وفي الكلى بتستخدم لما الهيموجلوبين أقل من 10 أو فيه أعراض، ومعاها حديد وريدياً.",
-    "why_en": "They are not recommended in CKD unless haemoglobin is below 10 g/dL or there are symptoms, and are used with parenteral iron.",
-    "page": 141,
+    "answer": 0,
+    "why_ar": "ص140: «bone deformities (found in thalassemia major)».",
+    "why_en": "Thalassaemia major deforms bone.",
+    "page": 140,
     "x_ar": [
-      "غلط، مش لكل المرضى.",
-      "صح، دي الشروط المذكورة لاستخدام المنشطات.",
-      "غلط، ده رقم عالي.",
-      "غلط، مش بس لمرضى الغسيل."
+      "صح: thalassemia major (ص140).",
+      "غلط: المنجلية ليها قرح ساق.",
+      "غلط: فانكوني مش مذكور.",
+      "غلط: الخبيثة مش كده."
     ]
   },
   {
-    "id": "med-anemia-026",
-    "difficulty": "medium",
-    "q": "When is parenteral iron used instead of oral iron?",
+    "id": "med-anemia-new-47",
+    "difficulty": "hard",
+    "q": "Leg ulcers in anemia are seen in ... disease.",
     "options": [
-      "Only when the patient refuses tablets",
-      "As the first choice in every patient",
-      "Only in children",
-      "When oral iron is ineffective, too slow such as before surgery, or absorption is impeded by inflammation"
+      "sickle-cell",
+      "thalassaemia",
+      "aplastic",
+      "pernicious"
     ],
-    "answer": 3,
-    "why_ar": "الحديد بالحقن لما الفموي مش فعال أو بطيء زي قبل الجراحة أو الامتصاص ضعيف بسبب التهاب، وهو مفيد في نزيف ما بعد الولادة والقولون التقرحي وفشل القلب.",
-    "why_en": "Parenteral iron is used when oral iron is ineffective, too slow such as preoperatively, or absorption is impeded by inflammation.",
-    "page": 141,
+    "answer": 0,
+    "why_ar": "ص140: «or leg ulcers (seen in sickle-cell disease)».",
+    "why_en": "Sickle-cell disease causes leg ulcers.",
+    "page": 140,
     "x_ar": [
-      "غلط، مش بس للرفض.",
-      "غلط، مش أول اختيار.",
-      "غلط، مش للأطفال بس.",
-      "صح، دي الحالات اللي بنحتاج فيها حديد بالحقن."
+      "صح: sickle-cell (ص140).",
+      "غلط: التلاسيميا تشوه عظام.",
+      "غلط: اللاتنسجية مش كده.",
+      "غلط: الخبيثة مش كده."
+    ]
+  },
+  {
+    "id": "med-anemia-new-48",
+    "difficulty": "hard",
+    "q": "Pica is the consumption of ... items such as ice, paper, wax or dirt.",
+    "options": [
+      "non-food",
+      "raw food",
+      "spicy food",
+      "high-iron"
+    ],
+    "answer": 0,
+    "why_ar": "ص140: «Pica, the consumption of non-food items such as ice, but also paper, wax, or grass, and even hair or dirt, may be a symptom of iron deficiency».",
+    "why_en": "Pica is eating non-food items.",
+    "page": 140,
+    "x_ar": [
+      "صح: non-food (ص140).",
+      "غلط: الأكل النيء مش الوصف.",
+      "غلط: الحار مش مذكور.",
+      "غلط: عالي الحديد عكس ذلك."
+    ]
+  },
+  {
+    "id": "med-anemia-new-49",
+    "difficulty": "hard",
+    "q": "In very severe anemia the body may compensate by increasing ...",
+    "options": [
+      "cardiac output",
+      "respiratory rate only",
+      "blood pressure only",
+      "body temperature"
+    ],
+    "answer": 0,
+    "why_ar": "ص140: «In very severe anemia, the body may compensate for the lack of oxygen-carrying capability of the blood by increasing cardiac output».",
+    "why_en": "Cardiac output rises to compensate.",
+    "page": 140,
+    "x_ar": [
+      "صح: cardiac output (ص140).",
+      "غلط: التنفس مش الوصف.",
+      "غلط: الضغط مش الوصف.",
+      "غلط: الحرارة مش الوصف."
+    ]
+  },
+  {
+    "id": "med-anemia-new-50",
+    "difficulty": "hard",
+    "q": "Vitamin B12 can be given orally or ...",
+    "options": [
+      "intramuscularly",
+      "intravenously",
+      "subcutaneously",
+      "rectally"
+    ],
+    "answer": 0,
+    "why_ar": "ص140: «Vitamin supplements given orally (folic acid or vitamin B12) or intramuscularly (vitamin B12) will replace specific deficiencies».",
+    "why_en": "B12 is given orally or IM.",
+    "page": 140,
+    "x_ar": [
+      "صح: intramuscularly (ص140).",
+      "غلط: الوريدي مش المذكور.",
+      "غلط: تحت الجلد مش المذكور.",
+      "غلط: الشرجي مش مذكور."
     ]
   }
 ];

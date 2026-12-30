@@ -1,528 +1,1053 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["med-blood-transfusion"] = [
   {
-    "id": "med-blood-transfusion-001",
+    "id": "med-blood-transfusion-new-01",
     "difficulty": "easy",
-    "q": "What is the minimum weight for a blood donor?",
+    "q": "Mild to moderate iron deficiency anemia is treated with oral iron such as ferrous sulfate, ferrous fumarate or ...",
     "options": [
-      "Above 40 kg",
-      "Above 60 kg",
-      "Above 50 kg",
-      "Above 70 kg"
-    ],
-    "answer": 2,
-    "why_ar": "شروط المتبرع: السن من 17 لـ 70، والوزن أكثر من 50 كجم، والهيموجلوبين أكثر من 13 للرجال و12 للستات.",
-    "why_en": "Donors must weigh above 50 kg, be aged 17-70 and have a haemoglobin above 13 g/dL for men and 12 for women.",
-    "page": 142,
-    "x_ar": [
-      "غلط، الوزن لازم يكون أكتر من 50 كجم.",
-      "غلط، 60 كجم وزن زيادة عن المطلوب.",
-      "صح، شروط المتبرع إن وزنه يكون أكتر من 50 كجم.",
-      "غلط، 70 كجم وزن زيادة عن المطلوب."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-002",
-    "difficulty": "medium",
-    "q": "What is the maximum age for a first blood donation?",
-    "options": [
-      "45 years",
-      "50 years",
-      "70 years",
-      "60 years"
-    ],
-    "answer": 3,
-    "why_ar": "السن من 17 لـ 70، لكن أول تبرع يكون بحد أقصى 60 سنة.",
-    "why_en": "Donors are aged 17-70, with a maximum of 60 years at the first donation.",
-    "page": 142,
-    "x_ar": [
-      "غلط، السن أكبر من كده.",
-      "غلط، السن أكبر من كده.",
-      "غلط، ده السن الأقصى للتبرع عموماً.",
-      "صح، أول تبرع يكون بحد أقصى 60 سنة."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-003",
-    "difficulty": "easy",
-    "q": "What is the minimum interval between blood donations?",
-    "options": [
-      "2 weeks",
-      "12 weeks, with 16 weeks advised, and a maximum of three donations a year",
-      "6 months",
-      "4 weeks"
-    ],
-    "answer": 1,
-    "why_ar": "أقل مدة بين التبرعين 12 أسبوع (ويفضل 16)، وبحد أقصى 3 تبرعات في السنة.",
-    "why_en": "The minimum interval is 12 weeks, 16 advised, with a maximum of three donations a year.",
-    "page": 142,
-    "x_ar": [
-      "غلط، المدة دي قصيرة جداً.",
-      "صح، دي المدة المذكورة في الكتاب.",
-      "غلط، المدة دي طويلة جداً.",
-      "غلط، المدة دي قصيرة."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-004",
-    "difficulty": "hard",
-    "q": "Why are pregnant and lactating women excluded from blood donation?",
-    "options": [
-      "Because of the risk of transmitting hormones",
-      "Because their blood is always anemic",
-      "Because of their high iron requirements, and donation is delayed for 9 months after pregnancy",
-      "Because their blood pressure is unstable"
-    ],
-    "answer": 2,
-    "why_ar": "الحوامل والمرضعات مستبعدات لاحتياجهم العالي للحديد، والتبرع بيتأجل 9 شهور بعد الولادة.",
-    "why_en": "They are excluded because of high iron requirements, and donation is delayed for 9 months after pregnancy.",
-    "page": 142,
-    "x_ar": [
-      "غلط، ده مش السبب.",
-      "غلط، ده مش السبب.",
-      "صح، عشان احتياجهم العالي للحديد.",
-      "غلط، ده مش السبب."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-005",
-    "difficulty": "medium",
-    "q": "Which conditions exclude a person from donating blood?",
-    "options": [
-      "A history of appendicectomy",
-      "Known cardiovascular disease including hypertension, significant respiratory disease, epilepsy, insulin-dependent diabetes and chronic renal failure",
-      "A cold in the past month",
-      "Mild iron deficiency corrected by diet"
-    ],
-    "answer": 1,
-    "why_ar": "من موانع التبرع: أمراض القلب والضغط، أمراض الصدر المهمة، الصرع وأمراض الجهاز العصبي، أمراض الجهاز الهضمي بسوء امتصاص، السكري المعتمد على الأنسولين، والفشل الكلوي المزمن.",
-    "why_en": "Exclusions include cardiovascular disease including hypertension, significant respiratory disease, epilepsy and CNS disorders, insulin-dependent diabetes and chronic renal failure.",
-    "page": 142,
-    "x_ar": [
-      "غلط، مش مانع للتبرع.",
-      "صح، من موانع التبرع: أمراض القلب والضغط، أمراض الصدر، الصرع، السكري المعتمد على الأنسولين، والفشل الكلوي.",
-      "غلط، مش مانع دائم.",
-      "غلط، مش مانع للتبرع."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-006",
-    "difficulty": "easy",
-    "q": "Which infections does the WHO recommend screening all donated blood for?",
-    "options": [
-      "HIV, hepatitis B, hepatitis C, syphilis and, where relevant, Chagas disease, malaria and CMV",
-      "Measles and mumps",
-      "Brucellosis and toxoplasmosis only",
-      "Only HIV and hepatitis B"
+      "ferrous gluconate",
+      "ferric chloride",
+      "iron dextran",
+      "ferritin"
     ],
     "answer": 0,
-    "why_ar": "الـ WHO بتوصي بفحص كل الدم للـ HIV و B و C والزهري، وحسب الحاجة لمرض شاغاس والملاريا والفيروس المضخم للخلايا.",
-    "why_en": "The WHO recommends testing for HIV, hepatitis B and C, syphilis, and where relevant T. cruzi, malaria and CMV.",
-    "page": 142,
+    "why_ar": "ص141: «treated by oral iron supplementation with ferrous sulfate, ferrous fumarate, or ferrous gluconate».",
+    "why_en": "Ferrous gluconate is the third oral salt.",
+    "page": 141,
     "x_ar": [
-      "صح، دي التوصيات العالمية لفحص الدم.",
-      "غلط، دي أمراض مش بتتنقل بالدم.",
-      "غلط، ده فحص ناقص.",
-      "غلط، ده فحص ناقص."
+      "صح: ferrous gluconate (ص141).",
+      "غلط: مش مذكور.",
+      "غلط: ده حديد حقن.",
+      "غلط: الفيريتين مخزن."
     ]
   },
   {
-    "id": "med-blood-transfusion-007",
-    "difficulty": "medium",
-    "q": "When is plasma transfusion indicated?",
+    "id": "med-blood-transfusion-new-02",
+    "difficulty": "easy",
+    "q": "Oral iron supplements commonly cause stomach upset or ... of the feces.",
     "options": [
-      "Anemia from iron deficiency",
-      "Severe burns, infections or liver failure",
-      "Severe traumatic hemorrhage",
-      "Low platelet count from chemotherapy"
+      "darkening",
+      "bleaching",
+      "softening",
+      "greening"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «stomach upset or darkening of the feces are commonly experienced».",
+    "why_en": "Iron darkens the stool.",
+    "page": 141,
+    "x_ar": [
+      "صح: darkening (ص141).",
+      "غلط: التبييض مش مذكور.",
+      "غلط: الطراوة مش مذكورة.",
+      "غلط: الاخضرار مش مذكور."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-03",
+    "difficulty": "easy",
+    "q": "Vitamin C aids the body's ability to ... iron.",
+    "options": [
+      "absorb",
+      "excrete",
+      "store",
+      "destroy"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «Vitamin C aids in the body's ability to absorb iron, so taking oral iron supplements with orange juice is of benefit».",
+    "why_en": "Vitamin C improves iron absorption.",
+    "page": 141,
+    "x_ar": [
+      "صح: absorb (ص141).",
+      "غلط: الإخراج مش مذكور.",
+      "غلط: التخزين مش الوصف.",
+      "غلط: التكسير مش مذكور."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-04",
+    "difficulty": "easy",
+    "q": "Blood donors should weigh above ... kg.",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "70"
     ],
     "answer": 1,
-    "why_ar": "البلازما في الحروق الشديدة والعدوى وفشل الكبد، والكريات الحمراء لفقد الدم والأنيميا، والصفائح لنقصها، والدم الكامل للنزيف الرضي الشديد.",
-    "why_en": "Plasma is indicated for severe burns, infections or liver failure.",
+    "why_ar": "ص142: «Weight above 50 kg».",
+    "why_en": "Donors must exceed 50 kg.",
+    "page": 142,
+    "x_ar": [
+      "غلط: 40 أقل من الحد.",
+      "صح: 50 kg (ص142).",
+      "غلط: 60 أعلى.",
+      "غلط: 70 أعلى."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-05",
+    "difficulty": "easy",
+    "q": "Blood transfusion is the process of transferring blood products into one's circulation ...",
+    "options": [
+      "intravenously",
+      "intramuscularly",
+      "subcutaneously",
+      "orally"
+    ],
+    "answer": 0,
+    "why_ar": "ص142: «Blood transfusion is the process of transferring blood products into one's circulation intravenously».",
+    "why_en": "Transfusion is intravenous.",
+    "page": 142,
+    "x_ar": [
+      "صح: intravenously (ص142).",
+      "غلط: العضل مش الطريق.",
+      "غلط: تحت الجلد مش الطريق.",
+      "غلط: الفم مش الطريق."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-06",
+    "difficulty": "medium",
+    "q": "Taking iron with food alleviates the stomach upset but ... the amount of iron absorbed.",
+    "options": [
+      "decreases",
+      "increases",
+      "has no effect on",
+      "doubles"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «The stomach upset can be alleviated by taking the iron with food; however, this decreases the amount of iron absorbed».",
+    "why_en": "Food reduces absorption.",
+    "page": 141,
+    "x_ar": [
+      "صح: decreases (ص141).",
+      "غلط: العكس.",
+      "غلط: ليه تأثير.",
+      "غلط: مش بيضاعف."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-07",
+    "difficulty": "medium",
+    "q": "Taking oral iron supplements with ... juice is of benefit.",
+    "options": [
+      "orange",
+      "apple",
+      "grape",
+      "carrot"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «so taking oral iron supplements with orange juice is of benefit».",
+    "why_en": "Orange juice supplies vitamin C.",
+    "page": 141,
+    "x_ar": [
+      "صح: orange (ص141).",
+      "غلط: مش المذكور.",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-08",
+    "difficulty": "medium",
+    "q": "Parenteral iron is used when oral iron is ineffective, too slow or absorption is impeded by ...",
+    "options": [
+      "inflammation",
+      "surgery",
+      "pregnancy",
+      "exercise"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «where absorption is impeded (for example in cases of inflammation), parenteral iron preparations can be used».",
+    "why_en": "Inflammation blocks absorption.",
+    "page": 141,
+    "x_ar": [
+      "صح: inflammation (ص141).",
+      "غلط: الجراحة سبب للسرعة مش الامتصاص.",
+      "غلط: الحمل مش المذكور هنا.",
+      "غلط: الرياضة مش مذكورة."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-09",
+    "difficulty": "medium",
+    "q": "Parenteral iron is effective in postpartum hemorrhage, inflammatory bowel disease and chronic ...",
+    "options": [
+      "heart failure",
+      "kidney disease",
+      "liver disease",
+      "lung disease"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «is also effective for treating people with postpartum hemorrhage, inflammatory bowel disease, and chronic heart failure».",
+    "why_en": "Chronic heart failure is the third indication.",
+    "page": 141,
+    "x_ar": [
+      "صح: heart failure (ص141).",
+      "غلط: الكلى مش في الجملة.",
+      "غلط: الكبد مش في الجملة.",
+      "غلط: الرئة مش في الجملة."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-10",
+    "difficulty": "medium",
+    "q": "In patients without symptoms, transfusion is not recommended until haemoglobin is below ... g/L.",
+    "options": [
+      "60 to 80",
+      "90 to 100",
+      "110 to 120",
+      "130"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «Blood transfusions in those without symptoms is not recommended until the hemoglobin is below 60 to 80 g/L (6 to 8 g/dL)».",
+    "why_en": "The threshold is 60-80 g/L.",
+    "page": 141,
+    "x_ar": [
+      "صح: 60-80 g/L (ص141).",
+      "غلط: 90-100 أعلى.",
+      "غلط: 110-120 أعلى.",
+      "غلط: 130 أعلى."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-11",
+    "difficulty": "medium",
+    "q": "In coronary artery disease without active bleeding, transfusion is recommended only when haemoglobin is below ... g/dL.",
+    "options": [
+      "7 to 8",
+      "9 to 10",
+      "11 to 12",
+      "13"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «In those with coronary artery disease who are not actively bleeding transfusions are only recommended when the hemoglobin is below 7 to 8g/dL».",
+    "why_en": "Cardiac patients are transfused below 7-8 g/dL.",
+    "page": 141,
+    "x_ar": [
+      "صح: 7-8 g/dL (ص141).",
+      "غلط: 9-10 أعلى.",
+      "غلط: 11-12 أعلى.",
+      "غلط: 13 أعلى."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-12",
+    "difficulty": "medium",
+    "q": "Erythropoiesis-stimulating agents should not be used for ... anemia.",
+    "options": [
+      "mild or moderate",
+      "severe",
+      "haemolytic",
+      "aplastic"
+    ],
+    "answer": 0,
+    "why_ar": "ص141: «They should not be used for mild or moderate anemia».",
+    "why_en": "ESAs are not for mild or moderate anemia.",
+    "page": 141,
+    "x_ar": [
+      "صح: mild or moderate (ص141).",
+      "غلط: الشديدة من الاستخدام.",
+      "غلط: الانحلالية مش مذكورة.",
+      "غلط: اللاتنسجية مش مذكورة."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-13",
+    "difficulty": "medium",
+    "q": "ESAs are not recommended in chronic kidney disease unless haemoglobin is less than ... g/dL.",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 1,
+    "why_ar": "ص141: «They are not recommended in people with chronic kidney disease unless hemoglobin levels are less than 10 g/dL or they have symptoms of anemia».",
+    "why_en": "CKD needs Hb under 10 g/dL for an ESA.",
+    "page": 141,
+    "x_ar": [
+      "غلط: 8 أقل.",
+      "صح: 10 g/dL (ص141).",
+      "غلط: 12 أعلى.",
+      "غلط: 14 أعلى."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-14",
+    "difficulty": "medium",
+    "q": "Blood donor age is ... years.",
+    "options": [
+      "17-70",
+      "15-65",
+      "18-60",
+      "20-75"
+    ],
+    "answer": 0,
+    "why_ar": "ص142: «Age 17 – 70 years (maximum 60 at first donation)».",
+    "why_en": "Donors are 17 to 70 years old.",
+    "page": 142,
+    "x_ar": [
+      "صح: 17-70 (ص142).",
+      "غلط: 15-65 مش المذكور.",
+      "غلط: 18-60 مش المذكور.",
+      "غلط: 20-75 مش المذكور."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-15",
+    "difficulty": "medium",
+    "q": "The maximum age at first donation is ... years.",
+    "options": [
+      "50",
+      "60",
+      "65",
+      "70"
+    ],
+    "answer": 1,
+    "why_ar": "ص142: «Age 17 – 70 years (maximum 60 at first donation)».",
+    "why_en": "First donation is allowed up to 60.",
+    "page": 142,
+    "x_ar": [
+      "غلط: 50 أقل.",
+      "صح: 60 (ص142).",
+      "غلط: 65 أعلى.",
+      "غلط: 70 هو الحد العام مش الأول."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-16",
+    "difficulty": "medium",
+    "q": "Haemoglobin should be above ... g/dL for male blood donors.",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "why_ar": "ص142: «Haemoglobin > 13 g/dL for men, > 12 g/dL for women».",
+    "why_en": "Men need above 13 g/dL.",
+    "page": 142,
+    "x_ar": [
+      "غلط: 11 أقل.",
+      "غلط: 12 للنساء.",
+      "صح: 13 g/dL (ص142).",
+      "غلط: 14 أعلى من المذكور."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-17",
+    "difficulty": "medium",
+    "q": "Haemoglobin should be above ... g/dL for female blood donors.",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 2,
+    "why_ar": "ص142: «> 12 g/dL for women».",
+    "why_en": "Women need above 12 g/dL.",
+    "page": 142,
+    "x_ar": [
+      "غلط: 10 أقل.",
+      "غلط: 11 أقل.",
+      "صح: 12 g/dL (ص142).",
+      "غلط: 13 للرجال."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-18",
+    "difficulty": "medium",
+    "q": "The minimum donation interval is ... weeks.",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "20"
+    ],
+    "answer": 2,
+    "why_ar": "ص142: «Minimum donation interval of 12 weeks (16weeks advised) and three donations per year maximum».",
+    "why_en": "Twelve weeks is the minimum interval.",
+    "page": 142,
+    "x_ar": [
+      "غلط: 4 أسابيع قليل.",
+      "غلط: 8 أسابيع أقل.",
+      "صح: 12 weeks (ص142).",
+      "غلط: 20 أطول."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-19",
+    "difficulty": "medium",
+    "q": "Donation should be retarded ... months post pregnancy.",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "answer": 2,
+    "why_ar": "ص142: «Pregnant and lactating women are excluded because of high iron requirements; donation should be retarted for 9 months post pregnancy».",
+    "why_en": "Nine months after pregnancy.",
+    "page": 142,
+    "x_ar": [
+      "غلط: 3 شهور قليل.",
+      "غلط: 6 شهور أقل.",
+      "صح: 9 months (ص142).",
+      "غلط: 12 شهر أطول."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-20",
+    "difficulty": "medium",
+    "q": "People excluded from blood donation include all of the following except ...",
+    "options": [
+      "known cardiovascular disease including hypertension",
+      "epilepsy and other CNS disorders",
+      "insulin-dependent diabetes",
+      "people weighing 80 kg"
+    ],
+    "answer": 3,
+    "why_ar": "ص142: «Exclusion of those with: known cardiovascular disease, including hypertension — significant respiratory disorders — epilepsy and other CNS disorders … Insulin - dependent diabetes - chronic renal failure» — الوزن 80 كجم فوق الحد المسموح مش مانع.",
+    "why_en": "A weight of 80 kg meets the requirement, so it is no exclusion.",
+    "page": 142,
+    "x_ar": [
+      "غلط: cardiovascular مذكور.",
+      "غلط: epilepsy مذكور.",
+      "غلط: IDDM مذكور.",
+      "صح: 80 كجم مؤهل (ص142)."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-21",
+    "difficulty": "medium",
+    "q": "WHO recommends that all donated blood be tested for HIV, hepatitis B, hepatitis C and ...",
+    "options": [
+      "Treponema pallidum (syphilis)",
+      "Salmonella typhi",
+      "Brucella",
+      "Epstein-Barr virus"
+    ],
+    "answer": 0,
+    "why_ar": "ص142: «These include HIV, Hepatitis B, Hepatitis C, Treponema pallidum (syphilis) and, where relevant, other infections».",
+    "why_en": "Syphilis is one of the four core tests.",
+    "page": 142,
+    "x_ar": [
+      "صح: Treponema pallidum (ص142).",
+      "غلط: السالمونيلا مش من الأربعة.",
+      "غلط: البروسيلا من قايمة تانية.",
+      "غلط: EBV من قايمة تانية."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-22",
+    "difficulty": "medium",
+    "q": "Trypanosoma cruzi causes ... disease.",
+    "options": [
+      "Chagas",
+      "Lyme",
+      "sleeping sickness",
+      "toxoplasmosis"
+    ],
+    "answer": 0,
+    "why_ar": "ص142: «such as Trypanosoma cruzi (Chagas disease)».",
+    "why_en": "T. cruzi causes Chagas disease.",
+    "page": 142,
+    "x_ar": [
+      "صح: Chagas (ص142).",
+      "غلط: لايم من البوريليا.",
+      "غلط: مرض النوم من تريبانوسوما تانية.",
+      "غلط: التوكسوبلازما طفيل تاني."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-23",
+    "difficulty": "medium",
+    "q": "CMV testing of donated blood is relevant for ... recipients.",
+    "options": [
+      "immunosuppressed",
+      "paediatric",
+      "pregnant",
+      "elderly"
+    ],
+    "answer": 0,
+    "why_ar": "ص142: «Cytomegalovirus (CMV) – for immunosuppressed recipients».",
+    "why_en": "CMV matters for immunosuppressed recipients.",
+    "page": 142,
+    "x_ar": [
+      "صح: immunosuppressed (ص142).",
+      "غلط: الأطفال مش المذكورين.",
+      "غلط: الحمل مش مذكور.",
+      "غلط: المسنون مش مذكورين."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-24",
+    "difficulty": "medium",
+    "q": "The rational use of blood means the right blood goes to the right patients at the ...",
+    "options": [
+      "right time",
+      "lowest cost",
+      "right temperature",
+      "largest volume"
+    ],
+    "answer": 0,
+    "why_ar": "ص142: «The rational use of blood and blood products means the right blood goes to the right patients at the right time».",
+    "why_en": "Right blood, right patient, right time.",
+    "page": 142,
+    "x_ar": [
+      "صح: right time (ص142).",
+      "غلط: التكلفة مش المعنى.",
+      "غلط: الحرارة مش المعنى.",
+      "غلط: الحجم مش المعنى."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-25",
+    "difficulty": "medium",
+    "q": "Platelet transfusion is indicated for low platelet counts such as from ...",
+    "options": [
+      "chemotherapy",
+      "liver failure",
+      "severe burns",
+      "traumatic hemorrhage"
+    ],
+    "answer": 0,
+    "why_ar": "ص143: «Platelet transfusions: A platelet transfusion is for low platelet counts, such as from chemotherapy or a platelet disorder».",
+    "why_en": "Chemotherapy-induced thrombocytopenia needs platelets.",
     "page": 143,
     "x_ar": [
-      "غلط، ده بيتعالج بالحديد.",
-      "صح، دي الحالات اللي بتحتاج بلازما.",
-      "غلط، ده بيحتاج دم كامل.",
-      "غلط، ده بيحتاج صفائح."
+      "صح: chemotherapy (ص143).",
+      "غلط: فشل الكبد للبلازما.",
+      "غلط: الحروق للبلازما.",
+      "غلط: النزف الرضي للدم الكامل."
     ]
   },
   {
-    "id": "med-blood-transfusion-008",
-    "difficulty": "hard",
-    "q": "A single unit of RhD positive red cells is transfused to an RhD negative person. What may result?",
+    "id": "med-blood-transfusion-new-26",
+    "difficulty": "medium",
+    "q": "Plasma transfusion is used in severe burns, infections or ...",
     "options": [
-      "Permanent immunity with no risk",
-      "Immediate anaphylaxis in every case",
-      "Production of anti-RhD antibody, which can cause haemolytic disease of the newborn in a later pregnancy",
-      "Destruction of the donor's own red cells only"
+      "liver failure",
+      "anemia",
+      "low platelets",
+      "traumatic hemorrhage"
     ],
-    "answer": 2,
-    "why_ar": "الوحدة الموجبة للشخص السالب بتحفزه لتكوين anti-RhD، وده بيعمل مرض انحلالي للمولود في الحمل الجاي وتكسير سريع لأي نقل موجب بعد كده.",
-    "why_en": "It provokes anti-RhD antibody, which can cause haemolytic disease of the newborn in a subsequent pregnancy and rapid destruction of later RhD positive transfusions.",
+    "answer": 0,
+    "why_ar": "ص143: «Plasma transfusions: in case of severe burns, infections, or liver failure».",
+    "why_en": "Liver failure is the third indication for plasma.",
     "page": 143,
     "x_ar": [
-      "غلط، فيه خطر كبير من تكوين أجسام مضادة.",
-      "غلط، مش بيحصل حساسية فورية في كل الحالات.",
-      "صح، نقل دم موجب لشخص سالب بيحفز تكوين أجسام مضادة بتسبب مشاكل في الحمل أو النقل الجاي.",
-      "غلط، التكسير بيحصل لكرات الدم المنقولة مش الخاصة بالمريض."
+      "صح: liver failure (ص143).",
+      "غلط: الأنيميا للكرات الحمراء.",
+      "غلط: الصفائح للصفائح.",
+      "غلط: النزف الرضي للدم الكامل."
     ]
   },
   {
-    "id": "med-blood-transfusion-009",
-    "difficulty": "easy",
-    "q": "What does the crossmatch test detect?",
+    "id": "med-blood-transfusion-new-27",
+    "difficulty": "medium",
+    "q": "Whole blood transfusion is used in severe ... hemorrhage.",
     "options": [
-      "The patient's platelet count",
-      "The presence of hepatitis in the donor",
-      "The donor's blood group only",
-      "A reaction between the patient's serum and the donor's red cells"
+      "traumatic",
+      "postpartum",
+      "gastrointestinal",
+      "intracranial"
     ],
-    "answer": 3,
-    "why_ar": "الـ crossmatch بيكشف التفاعل بين سيرم المريض وكريات المتبرع، ومعاه تحديد فصيلة ABO و RhD للمريض، وبياخد حوالي ساعة.",
-    "why_en": "The crossmatch detects a reaction between the patient's serum and donor red cells.",
+    "answer": 0,
+    "why_ar": "ص143: «Whole blood transfusion: in case of severe traumatic hemorrhage».",
+    "why_en": "Severe traumatic haemorrhage is the whole-blood indication.",
+    "page": 143,
+    "x_ar": [
+      "صح: traumatic (ص143).",
+      "غلط: النفاسي مش المذكور.",
+      "غلط: الهضمي مش المذكور.",
+      "غلط: الدماغي مش مذكور."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-28",
+    "difficulty": "medium",
+    "q": "The most important red cell antigen other than the ABO system is ...",
+    "options": [
+      "RhD",
+      "Kell",
+      "Duffy",
+      "Lewis"
+    ],
+    "answer": 0,
+    "why_ar": "ص143: «The most important is the RhD antigen».",
+    "why_en": "RhD is the most important after ABO.",
+    "page": 143,
+    "x_ar": [
+      "صح: RhD (ص143).",
+      "غلط: كيل مش الأهم.",
+      "غلط: دافي مش الأهم.",
+      "غلط: لويس مش الأهم."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-29",
+    "difficulty": "medium",
+    "q": "The crossmatch detects a reaction between the patient's ... and donor red cells.",
+    "options": [
+      "serum",
+      "urine",
+      "saliva",
+      "plasma proteins only"
+    ],
+    "answer": 0,
+    "why_ar": "ص144: «This detects a reaction between Patient's serum and Donor red cells».",
+    "why_en": "Patient serum meets donor cells.",
     "page": 144,
     "x_ar": [
-      "غلط، ملوش علاقة بالصفائح.",
-      "غلط، ده فحص تاني.",
-      "غلط، مش بس الفصيلة.",
-      "صح، ده الهدف الأساسي عشان نتأكد من توافق الدم."
+      "صح: serum (ص144).",
+      "غلط: البول مش مستخدم.",
+      "غلط: اللعاب مش مستخدم.",
+      "غلط: البروتينات جزء مش الكل."
     ]
   },
   {
-    "id": "med-blood-transfusion-010",
+    "id": "med-blood-transfusion-new-30",
     "difficulty": "medium",
-    "q": "At which point after starting a transfusion is the patient checked, besides before starting and every hour?",
+    "q": "Compatibility testing normally takes about ... to complete.",
     "options": [
-      "15 minutes after starting, on completion, and 4 hours after completing",
-      "Only at the end",
-      "24 hours later",
-      "Every 5 minutes throughout"
+      "1 hour",
+      "10 minutes",
+      "6 hours",
+      "24 hours"
     ],
     "answer": 0,
-    "why_ar": "المتابعة: قبل البدء، أول ما يبدأ، بعد 15 دقيقة، كل ساعة، عند الانتهاء، وبعد 4 ساعات من الانتهاء.",
-    "why_en": "The patient is checked before starting, as soon as it starts, 15 minutes after starting, at least hourly, on completion and 4 hours after completion.",
+    "why_ar": "ص144: «These procedures normally take about 1 hour to complete».",
+    "why_en": "Crossmatching takes about an hour.",
     "page": 144,
     "x_ar": [
-      "صح، المتابعة بتبدأ قبل النقل وبعد 15 دقيقة وكل ساعة.",
-      "غلط، المتابعة لازم تكون مستمرة.",
-      "غلط، المتابعة لازم تكون أثناء النقل.",
-      "غلط، المتابعة مش كل 5 دقايق."
+      "صح: 1 hour (ص144).",
+      "غلط: 10 دقائق سريع.",
+      "غلط: 6 ساعات أطول.",
+      "غلط: 24 ساعة أطول."
     ]
   },
   {
-    "id": "med-blood-transfusion-011",
-    "difficulty": "easy",
-    "q": "Which observations are recorded at each stage of a transfusion?",
+    "id": "med-blood-transfusion-new-31",
+    "difficulty": "medium",
+    "q": "The patient is monitored ... minutes after starting the transfusion.",
     "options": [
-      "Only the temperature",
-      "General appearance, temperature, pulse, blood pressure, respiratory rate and fluid balance",
-      "The urine colour only",
-      "Only the blood pressure and pulse"
+      "15",
+      "30",
+      "45",
+      "60"
     ],
-    "answer": 1,
-    "why_ar": "بنسجل المظهر العام والحرارة والنبض والضغط والتنفس وتوازن السوائل (داخل وخارج).",
-    "why_en": "The record includes general appearance, temperature, pulse, blood pressure, respiratory rate and fluid balance.",
+    "answer": 0,
+    "why_ar": "ص144: «c) 15 minutes after starting the transfusion».",
+    "why_en": "The first check is 15 minutes in.",
     "page": 144,
     "x_ar": [
-      "غلط، مش بس الحرارة.",
-      "صح، دي الملاحظات الكاملة المطلوبة.",
-      "غلط، مش بس اللون.",
-      "غلط، مش بس الضغط والنبض."
+      "صح: 15 minutes (ص144).",
+      "غلط: 30 مش المذكور.",
+      "غلط: 45 مش المذكور.",
+      "غلط: 60 هو المتابعة كل ساعة."
     ]
   },
   {
-    "id": "med-blood-transfusion-012",
-    "difficulty": "hard",
-    "q": "Which error most often leads to an acute intravascular haemolytic reaction?",
+    "id": "med-blood-transfusion-new-32",
+    "difficulty": "medium",
+    "q": "Monitoring continues ... hours after completing the transfusion.",
     "options": [
-      "An IgA deficiency in the recipient",
-      "Bacterial contamination of the pack",
-      "Fluid overload",
-      "An ABO incompatible transfusion, usually from errors in the request form, sampling or labelling"
+      "2",
+      "4",
+      "8",
+      "24"
+    ],
+    "answer": 1,
+    "why_ar": "ص144: «f) 4 hours after completing the transfusion».",
+    "why_en": "The final check is four hours after the end.",
+    "page": 144,
+    "x_ar": [
+      "غلط: ساعتين أقل.",
+      "صح: 4 hours (ص144).",
+      "غلط: 8 ساعات أطول.",
+      "غلط: 24 ساعة أطول."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-33",
+    "difficulty": "medium",
+    "q": "At each monitoring stage, all of the following are recorded except ...",
+    "options": [
+      "temperature",
+      "pulse and blood pressure",
+      "respiratory rate",
+      "urine culture"
     ],
     "answer": 3,
-    "why_ar": "أشهر سبب هو نقل دم غير متوافق في نظام ABO، وده بيجي من أخطاء في طلب الدم أو سحب العينة أو كتابة الملصق أو التأكد من هوية المريض.",
-    "why_en": "The most common cause is ABO incompatible transfusion, almost always from errors in the request form, sampling, labelling or identity checks.",
-    "page": 146,
+    "why_ar": "ص144: «a) Patient's general appearance b) Temperature c) Pulse d) Blood pressure e) Respiratory rate f) Fluid balance» — مزرعة البول مش من المسجل.",
+    "why_en": "A urine culture is not part of the monitoring chart.",
+    "page": 144,
     "x_ar": [
-      "غلط، ده نادر.",
-      "غلط، ده بيسبب تسمم دم.",
-      "غلط، ده بيسبب فشل قلب.",
-      "صح، ده السبب الرئيسي والأكثر شيوعاً."
+      "غلط: temperature مذكورة.",
+      "غلط: pulse وBP مذكورين.",
+      "غلط: respiratory rate مذكور.",
+      "صح: urine culture مش مذكورة (ص144)."
     ]
   },
   {
-    "id": "med-blood-transfusion-013",
+    "id": "med-blood-transfusion-new-34",
     "difficulty": "medium",
-    "q": "How much incompatible blood can cause a severe reaction?",
+    "q": "Acute intravascular haemolysis is caused by infusion of ... red cells.",
     "options": [
-      "At least 500 mL",
-      "Only a full unit",
-      "10 to 50 mL",
-      "At least 200 mL"
-    ],
-    "answer": 2,
-    "why_ar": "حتى 10-50 مل من الدم غير المتوافق ممكن تعمل تفاعل شديد، والأعراض بتظهر في خلال دقايق.",
-    "why_en": "Even 10-50 mL of incompatible blood can cause a severe reaction.",
-    "page": 146,
-    "x_ar": [
-      "غلط، الكمية دي كبيرة جداً، التفاعل بيحصل بجرعة أقل بكتير.",
-      "غلط، مش لازم وحدة كاملة، كمية صغيرة كفاية تعمل تفاعل.",
-      "صح، كمية صغيرة من 10 لـ 50 مل كافية جداً تسبب تفاعل شديد.",
-      "غلط، الـ 200 مل كمية كبيرة، التفاعل بيحصل بجرعة أصغر."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-014",
-    "difficulty": "hard",
-    "q": "In an unconscious or anaesthetised patient, what may be the only signs of an incompatible transfusion?",
-    "options": [
-      "Hypotension and uncontrollable bleeding due to disseminated intravascular coagulation",
-      "Fever and a rash",
-      "Back pain and anxiety",
-      "Jaundice and dark urine"
+      "incompatible",
+      "irradiated",
+      "washed",
+      "frozen"
     ],
     "answer": 0,
-    "why_ar": "في المريض فاقد الوعي أو تحت التخدير، ممكن يبان بس هبوط ضغط ونزيف غير قابل للسيطرة بسبب DIC، فمتابعة أول كل وحدة ضرورية.",
-    "why_en": "In an unconscious or anaesthetised patient, hypotension and uncontrollable bleeding from DIC may be the only signs.",
-    "page": 146,
+    "why_ar": "ص145: «Acute intravascular haemolytic reaction is caused by the infusion of incompatible red cells».",
+    "why_en": "Incompatible cells are haemolysed.",
+    "page": 145,
     "x_ar": [
-      "صح، دول العلامات الوحيدة اللي ممكن تظهر في المريض المخدر.",
-      "غلط، المريض مش هيحس بطفح جلدي.",
-      "غلط، المريض مش هيحس بألم.",
-      "غلط، دي علامات متأخرة."
+      "صح: incompatible (ص145).",
+      "غلط: المشععة مش السبب.",
+      "غلط: المغسولة مش السبب.",
+      "غلط: المجمدة مش السبب."
     ]
   },
   {
-    "id": "med-blood-transfusion-015",
-    "difficulty": "hard",
-    "q": "Where does bacterial contamination of blood products usually come from?",
-    "options": [
-      "The intravenous cannula only",
-      "Bacteria from the donor's skin, donor bacteraemia, defects in the plastic pack, or thawing plasma in a water bath",
-      "The anticoagulant solution",
-      "The recipient's skin"
-    ],
-    "answer": 1,
-    "why_ar": "التلوث البكتيري بيجي من جلد المتبرع (غالباً ستافيلوكوكس)، أو بكتيريميا عند المتبرع زي يرسينيا، أو عيب في الكيس، أو إذابة البلازما في حمام ماء.",
-    "why_en": "Contamination comes from donor skin bacteria, donor bacteraemia, defects in the plastic pack, or thawing plasma in a water bath.",
-    "page": 146,
-    "x_ar": [
-      "غلط، ده مش المصدر الوحيد.",
-      "صح، دي المصادر المذكورة للتلوث البكتيري.",
-      "غلط، ده مش المصدر.",
-      "غلط، ده مش المصدر."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-016",
+    "id": "med-blood-transfusion-new-35",
     "difficulty": "medium",
-    "q": "Which situation predisposes to fluid overload during transfusion?",
+    "q": "Even a small volume of ... ml of incompatible blood can cause a severe reaction.",
     "options": [
-      "A slow transfusion rate",
-      "A low haemoglobin",
-      "Too much fluid, too rapid a transfusion, or impaired renal function",
-      "An RhD negative recipient"
-    ],
-    "answer": 2,
-    "why_ar": "الحمل الزائد بيحصل لو السوائل كتير أو النقل سريع أو وظائف الكلى ضعيفة، وبيعمل فشل قلب ووذمة رئوية.",
-    "why_en": "Fluid overload occurs with too much fluid, a rapid transfusion or impaired renal function, causing heart failure and pulmonary oedema.",
-    "page": 146,
-    "x_ar": [
-      "غلط، النقل البطيء بيقلل الخطر.",
-      "غلط، ده مش سبب.",
-      "صح، السوائل الكتير والنقل السريع بيعملوا حمل زائد.",
-      "غلط، ده مش سبب."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-017",
-    "difficulty": "hard",
-    "q": "Which deficiency is a rare cause of severe anaphylaxis to blood products?",
-    "options": [
-      "IgG deficiency",
-      "IgA deficiency in the recipient",
-      "Iron deficiency",
-      "Complement deficiency"
-    ],
-    "answer": 1,
-    "why_ar": "نقص IgA عند المريض سبب نادر لصدمة تحسسية شديدة، لأن أغلب مشتقات الدم فيها آثار IgA.",
-    "why_en": "IgA deficiency in the recipient is a rare cause of very severe anaphylaxis to blood products.",
-    "page": 147,
-    "x_ar": [
-      "غلط، نقص IgG مش السبب.",
-      "صح، نقص IgA عند المريض سبب نادر لصدمة تحسسية شديدة.",
-      "غلط، نقص الحديد مش السبب.",
-      "غلط، نقص المتمم مش السبب."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-018",
-    "difficulty": "hard",
-    "q": "How is transfusion-related acute lung injury (TRALI) described?",
-    "options": [
-      "An allergic wheeze that resolves with antihistamine",
-      "Rapid pulmonary failure within 1 to 4 hours with diffuse chest x-ray opacity, caused by donor plasma antibodies against the patient's leucocytes",
-      "A pneumothorax from a central line",
-      "Pulmonary oedema from fluid overload after 24 hours"
-    ],
-    "answer": 1,
-    "why_ar": "الـ TRALI: فشل رئوي سريع في 1-4 ساعات مع تعتيم منتشر بالأشعة، سببه أجسام مضادة في بلازما المتبرع ضد كريات المريض البيضاء، ومفيش علاج نوعي.",
-    "why_en": "TRALI is rapid pulmonary failure within 1-4 hours with diffuse opacity, from donor plasma antibodies against the patient's leucocytes, with no specific therapy.",
-    "page": 147,
-    "x_ar": [
-      "غلط، ده مش TRALI.",
-      "صح، الـ TRALI فشل رئوي سريع في 1-4 ساعات سببه أجسام مضادة في بلازما المتبرع.",
-      "غلط، ده مش TRALI.",
-      "غلط، ده مش TRALI."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-019",
-    "difficulty": "medium",
-    "q": "When do delayed haemolytic transfusion reactions appear, and with what features?",
-    "options": [
-      "After 6 weeks, with pancytopenia",
-      "After 24 hours, with a rash only",
-      "Within minutes, with shock",
-      "5 to 10 days after transfusion, with fever, anemia and jaundice"
-    ],
-    "answer": 3,
-    "why_ar": "التفاعلات الانحلالية المتأخرة بتظهر بعد 5-10 أيام بحرارة وأنيميا ويرقان، ونادراً صدمة وفشل كلوي و DIC.",
-    "why_en": "Delayed haemolytic reactions appear 5-10 days after transfusion with fever, anemia and jaundice.",
-    "page": 147,
-    "x_ar": [
-      "غلط، ده مش وقت التفاعل المتأخر.",
-      "غلط، ده مش وصف التفاعل المتأخر.",
-      "غلط، ده تفاعل حاد وفوري.",
-      "صح، دي الأعراض والوقت المميز للتفاعل المتأخر."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-020",
-    "difficulty": "easy",
-    "q": "At what platelet count does post-transfusion purpura become clinically important, and at what count is occult bleeding a danger?",
-    "options": [
-      "At 150 x 10^9/L, with danger at 100",
-      "At 10 x 10^9/L, with danger at 5",
-      "At 300 x 10^9/L, with danger at 200",
-      "At 50 x 10^9/L, with danger of hidden bleeding at 20 x 10^9/L"
-    ],
-    "answer": 3,
-    "why_ar": "في الـ post-transfusion purpura: الإدارة بتبقى مهمة عند 50 × 10^9/لتر، وخطر النزيف الخفي عند 20.",
-    "why_en": "Management becomes important at a platelet count of 50 x 10^9/L, with danger of occult bleeding at 20.",
-    "page": 147,
-    "x_ar": [
-      "غلط، الأرقام دي مش دقيقة.",
-      "غلط، الأرقام دي مش دقيقة.",
-      "غلط، الأرقام دي مش دقيقة.",
-      "صح، الإدارة بتبقى مهمة عند 50 × 10^9/لتر، وخطر النزيف الخفي عند 20."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-021",
-    "difficulty": "hard",
-    "q": "How is post-transfusion purpura treated?",
-    "options": [
-      "High-dose corticosteroids, high-dose intravenous immunoglobulin and plasma exchange",
-      "Antibiotics",
-      "Fresh frozen plasma",
-      "Platelet transfusion alone"
+      "10-50",
+      "100-200",
+      "250-500",
+      "500-1000"
     ],
     "answer": 0,
-    "why_ar": "العلاج: كورتيزون بجرعة عالية، وأجسام مناعية وريدية 2 جم/كجم أو 0.4 جم/كجم لمدة 5 أيام، وتبادل بلازما، مع متابعة الصفائح.",
-    "why_en": "Treatment is high-dose corticosteroids, high-dose IV immunoglobulin and plasma exchange.",
-    "page": 147,
+    "why_ar": "ص146: «Even a small volume (10–50 ml) of incompatible blood can cause a severe reaction and larger volumes increase the risk».",
+    "why_en": "Ten to fifty millilitres can be enough.",
+    "page": 146,
     "x_ar": [
-      "صح، العلاج كورتيزون بجرعة عالية، وأجسام مناعية وريدية، وتبادل بلازما.",
-      "غلط، المضادات الحيوية مش بتعالج الحالة دي.",
-      "غلط، البلازما مش العلاج الأساسي.",
-      "غلط، نقل الصفائح لوحده مش كفاية."
+      "صح: 10-50 ml (ص146).",
+      "غلط: 100-200 أكبر.",
+      "غلط: 250-500 أكبر.",
+      "غلط: 500-1000 أكبر."
     ]
   },
   {
-    "id": "med-blood-transfusion-022",
+    "id": "med-blood-transfusion-new-36",
     "difficulty": "hard",
-    "q": "Which patients are at risk of transfusion-associated graft-versus-host disease?",
+    "q": "The most common cause of acute intravascular haemolysis is ... incompatible transfusion.",
     "options": [
-      "Patients with iron overload",
-      "Immunodeficient marrow transplant recipients and immunocompetent patients given blood from a compatible HLA relative, especially a first-degree relative",
-      "Patients with a raised white cell count",
-      "Patients who received platelets only"
-    ],
-    "answer": 1,
-    "why_ar": "الـ TA-GVHD بيحصل في ناقصي المناعة بعد زراعة نخاع، وفي الأصحاء اللي بياخدوا دم من قريب متوافق في الـ HLA، وغالباً بيموت، والأعراض بعد 10-12 يوم.",
-    "why_en": "It occurs in immunodeficient marrow transplant recipients and in immunocompetent patients transfused from an HLA-compatible relative, usually a first-degree relative.",
-    "page": 148,
-    "x_ar": [
-      "غلط، ده مش السبب.",
-      "صح، ده الخطر في الحالات دي.",
-      "غلط، ده مش السبب.",
-      "غلط، ده مش السبب."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-023",
-    "difficulty": "medium",
-    "q": "How is TA-GVHD prevented when a relative must donate?",
-    "options": [
-      "Gamma irradiation of the cellular blood components",
-      "Leucodepletion by filtration alone",
-      "Using plasma instead of red cells",
-      "Warming the blood before transfusion"
+      "ABO",
+      "RhD",
+      "Kell",
+      "Duffy"
     ],
     "answer": 0,
-    "why_ar": "الوقاية: ممنوع نستخدم أقارب من الدرجة الأولى كمتبرعين إلا لو الدم اتعرّض لأشعة جاما لقتل الخلايا الليمفاوية.",
-    "why_en": "First-degree relatives should not be used as donors unless cellular components are gamma irradiated.",
-    "page": 148,
+    "why_ar": "ص146: «The most common cause is an ABO incompatible transfusion».",
+    "why_en": "ABO mismatch is the commonest cause.",
+    "page": 146,
     "x_ar": [
-      "صح، لازم إشعاع جاما للدم عشان نمنع الـ TA-GVHD.",
-      "غلط، الفلترة مش كفاية.",
-      "غلط، البلازما مش بتحل المشكلة.",
-      "غلط، التدفئة مش بتمنع الـ GVHD."
+      "صح: ABO (ص146).",
+      "غلط: RhD بيسبب تأخر مش حاد.",
+      "غلط: كيل نادر.",
+      "غلط: دافي نادر."
     ]
   },
   {
-    "id": "med-blood-transfusion-024",
-    "difficulty": "medium",
-    "q": "How is iron overload from repeated transfusions managed?",
-    "options": [
-      "Regular venesection",
-      "A low protein diet",
-      "Iron binding agents such as desferrioxamine, aiming to keep ferritin below 1000 micrograms per litre",
-      "Diuretics"
-    ],
-    "answer": 2,
-    "why_ar": "الحديد الزائد بيتعالج بعوامل ربط الحديد زي الديسفيروكسامين، والهدف إن الفيريتين يفضل أقل من 1000 ميكروجرام/لتر.",
-    "why_en": "Iron chelation with agents such as desferrioxamine aims to keep serum ferritin below 1000 micrograms per litre.",
-    "page": 148,
-    "x_ar": [
-      "غلط، ده بيزود الأنيميا.",
-      "غلط، ده مش بيشيل الحديد.",
-      "صح، ده العلاج المخصص لسحب الحديد الزائد.",
-      "غلط، ده بيقلل السوائل بس."
-    ]
-  },
-  {
-    "id": "med-blood-transfusion-025",
+    "id": "med-blood-transfusion-new-37",
     "difficulty": "hard",
-    "q": "Which sign suggests iron overload in a transfusion-dependent patient?",
+    "q": "In an unconscious or anaesthetized patient, hypotension and uncontrollable bleeding due to ... may be the only signs of an incompatible transfusion.",
     "options": [
-      "Low ferritin",
-      "A raised platelet count",
-      "Polycythaemia",
-      "Organ failure, particularly of the heart and liver"
+      "disseminated intravascular coagulation",
+      "anaphylaxis",
+      "fluid overload",
+      "TRALI"
     ],
-    "answer": 3,
-    "why_ar": "زيادة الحديد بتترسب وتعمل فشل في الأعضاء، خصوصاً القلب والكبد، لأن الجسم مالوش آلية للتخلص من الحديد الزائد.",
-    "why_en": "Iron overload causes organ failure, particularly of the heart and liver.",
+    "answer": 0,
+    "why_ar": "ص146: «In an unconscious or anaesthetized patient, hypotension and uncontrollable bleeding due to disseminated intravascular coagulation (DIC) may be the only signs».",
+    "why_en": "DIC is the hidden sign under anaesthesia.",
+    "page": 146,
+    "x_ar": [
+      "صح: DIC (ص146).",
+      "غلط: الأنافيلاكسي فيها تشنج شعبي.",
+      "غلط: الحمل الزائد وذمة رئوية.",
+      "غلط: TRALI فشل تنفسي."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-38",
+    "difficulty": "hard",
+    "q": "Bacterial contamination affects up to ... of platelet concentrates.",
+    "options": [
+      "0.4%",
+      "1-2%",
+      "5%",
+      "10%"
+    ],
+    "answer": 1,
+    "why_ar": "ص146: «Bacterial contamination affects up to 0.4% of red cells and 1–2% of platelet concentrates».",
+    "why_en": "Platelet units are contaminated in 1-2%.",
+    "page": 146,
+    "x_ar": [
+      "غلط: 0.4% دي نسبة كرات الدم الحمراء.",
+      "صح: 1-2% (ص146).",
+      "غلط: 5% أعلى.",
+      "غلط: 10% أعلى."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-39",
+    "difficulty": "hard",
+    "q": "Bacteria from the donor's ... during blood collection are usually skin staphylococci.",
+    "options": [
+      "skin",
+      "gut",
+      "urine",
+      "saliva"
+    ],
+    "answer": 0,
+    "why_ar": "ص146: «Bacteria from the donor's skin during blood collection (usually skin staphylococci)».",
+    "why_en": "Skin flora contaminates the unit.",
+    "page": 146,
+    "x_ar": [
+      "صح: skin (ص146).",
+      "غلط: الأمعاء مش المذكورة.",
+      "غلط: البول مش مذكور.",
+      "غلط: اللعاب مش مذكور."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-40",
+    "difficulty": "hard",
+    "q": "Thawing fresh frozen plasma or cryoprecipitate in a water bath can cause ...",
+    "options": [
+      "bacterial contamination",
+      "haemolysis",
+      "TRALI",
+      "iron overload"
+    ],
+    "answer": 0,
+    "why_ar": "ص146: «Thawing fresh frozen plasma or cryoprecipitate in a water bath» listed among the ways blood may become contaminated.",
+    "why_en": "A water bath is a contamination route.",
+    "page": 146,
+    "x_ar": [
+      "صح: bacterial contamination (ص146).",
+      "غلط: الانحلال مش ده.",
+      "غلط: TRALI من الأجسام المضادة.",
+      "غلط: الحديد مش ده."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-41",
+    "difficulty": "hard",
+    "q": "IgA deficiency in the recipient is a rare cause of very severe ...",
+    "options": [
+      "anaphylaxis",
+      "haemolysis",
+      "TRALI",
+      "purpura"
+    ],
+    "answer": 0,
+    "why_ar": "ص147: «IgA deficiency in the recipient is a rare cause of very severe anaphylaxis».",
+    "why_en": "IgA deficiency risks severe anaphylaxis.",
+    "page": 147,
+    "x_ar": [
+      "صح: anaphylaxis (ص147).",
+      "غلط: الانحلال مش ده.",
+      "غلط: TRALI من الأجسام ضد الكريات البيضاء.",
+      "غلط: البربورا نقص صفائح."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-42",
+    "difficulty": "hard",
+    "q": "TRALI is usually caused by donor plasma that contains antibodies against the patient's ...",
+    "options": [
+      "leucocytes",
+      "platelets",
+      "red cells",
+      "IgA"
+    ],
+    "answer": 0,
+    "why_ar": "ص147: «Usually caused by donor plasma that contains antibodies against the patient's leucocytes».",
+    "why_en": "Anti-leucocyte antibodies cause TRALI.",
+    "page": 147,
+    "x_ar": [
+      "صح: leucocytes (ص147).",
+      "غلط: الصفائح للبربورا.",
+      "غلط: الكرات الحمراء للانحلال.",
+      "غلط: IgA للأنافيلاكسي."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-43",
+    "difficulty": "hard",
+    "q": "TRALI presents within ... hours of starting transfusion with diffuse opacity on the chest X-ray.",
+    "options": [
+      "1 to 4",
+      "6 to 12",
+      "12 to 24",
+      "24 to 48"
+    ],
+    "answer": 0,
+    "why_ar": "ص147: «Rapid failure of pulmonary function usually presents within 1 to 4 hours of starting transfusion, with diffuse opacity on the chest X-ray».",
+    "why_en": "TRALI appears in one to four hours.",
+    "page": 147,
+    "x_ar": [
+      "صح: 1-4 hours (ص147).",
+      "غلط: 6-12 متأخر.",
+      "غلط: 12-24 متأخر.",
+      "غلط: 24-48 متأخر."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-44",
+    "difficulty": "hard",
+    "q": "Delayed haemolytic transfusion reactions appear ... days after transfusion.",
+    "options": [
+      "5 to 10",
+      "1 to 2",
+      "14 to 21",
+      "30 to 40"
+    ],
+    "answer": 0,
+    "why_ar": "ص147: «Signs appear 5–10 days after transfusion: Fever Anaemia Jaundice».",
+    "why_en": "They appear at 5-10 days.",
+    "page": 147,
+    "x_ar": [
+      "صح: 5-10 days (ص147).",
+      "غلط: 1-2 يوم بدري.",
+      "غلط: 14-21 متأخر.",
+      "غلط: 30-40 متأخر."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-45",
+    "difficulty": "hard",
+    "q": "Post-transfusion purpura is caused by antibodies directed against ... antigens in the recipient.",
+    "options": [
+      "platelet-specific",
+      "red cell",
+      "leucocyte",
+      "HLA class I only"
+    ],
+    "answer": 0,
+    "why_ar": "ص147: «caused by antibodies directed against platelet-specific antigens in the recipient».",
+    "why_en": "Platelet-specific antibodies cause it.",
+    "page": 147,
+    "x_ar": [
+      "صح: platelet-specific (ص147).",
+      "غلط: الكرات الحمراء مش هنا.",
+      "غلط: الكريات البيضاء TRALI.",
+      "غلط: HLA مش المذكور."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-46",
+    "difficulty": "hard",
+    "q": "Management of post-transfusion purpura becomes clinically important at a platelet count of ...",
+    "options": [
+      "50 x 10^9/L",
+      "150 x 10^9/L",
+      "250 x 10^9/L",
+      "440 x 10^9/L"
+    ],
+    "answer": 0,
+    "why_ar": "ص147: «Management becomes clinically important at a platelet count of 50 x 10⁹/L, with a danger of hidden occult bleeding at 20 x 10⁹/L».",
+    "why_en": "Fifty is the level that matters clinically.",
+    "page": 147,
+    "x_ar": [
+      "صح: 50 x10^9/L (ص147).",
+      "غلط: 150 هو الطبيعي.",
+      "غلط: 250 داخل الطبيعي.",
+      "غلط: 440 أعلى حد طبيعي."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-47",
+    "difficulty": "hard",
+    "q": "IV immunoglobulin in post-transfusion purpura is given as ... or 0.4 g/kg for 5 days.",
+    "options": [
+      "2 g/kg",
+      "0.1 g/kg",
+      "5 g/kg",
+      "10 g/kg"
+    ],
+    "answer": 0,
+    "why_ar": "ص147: «Give high dose IV immunoglobulin, 2 g/kg or 0.4 g/kg for 5 days».",
+    "why_en": "The high dose is 2 g/kg.",
+    "page": 147,
+    "x_ar": [
+      "صح: 2 g/kg (ص147).",
+      "غلط: 0.1 أقل.",
+      "غلط: 5 أعلى.",
+      "غلط: 10 أعلى."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-48",
+    "difficulty": "hard",
+    "q": "Transfusion-associated graft-versus-host disease signs typically occur ... days after transfusion.",
+    "options": [
+      "10-12",
+      "1-2",
+      "20-30",
+      "60"
+    ],
+    "answer": 0,
+    "why_ar": "ص148: «Signs and symptoms typically occur 10‐12 days after transfusion and are characterized by: Fever. Diarrhoea. Pancytopenia. Skin rash and desquamation. Hepatitis».",
+    "why_en": "TA-GVHD appears at 10-12 days.",
     "page": 148,
     "x_ar": [
-      "غلط، الفيريتين بيكون عالي.",
-      "غلط، ملوش علاقة.",
-      "غلط، ملوش علاقة.",
-      "صح، الحديد الزائد بيترسب في الأعضاء الحيوية."
+      "صح: 10-12 days (ص148).",
+      "غلط: 1-2 بدري.",
+      "غلط: 20-30 متأخر.",
+      "غلط: 60 متأخر."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-49",
+    "difficulty": "hard",
+    "q": "Iron overload in transfusion-dependent patients is managed with iron-binding agents such as ...",
+    "options": [
+      "desferrioxamine",
+      "penicillamine",
+      "deferasirox only",
+      "vitamin C"
+    ],
+    "answer": 0,
+    "why_ar": "ص148: «Iron-binding agents, such as desferrioxamine, are widely used to minimize the accumulation of iron in transfusion-dependent patients».",
+    "why_en": "Desferrioxamine chelates iron.",
+    "page": 148,
+    "x_ar": [
+      "صح: desferrioxamine (ص148).",
+      "غلط: بنيسيلامين للنحاس.",
+      "غلط: ديفيراسيروكس مش المذكور.",
+      "غلط: فيتامين سي يزيد الامتصاص."
+    ]
+  },
+  {
+    "id": "med-blood-transfusion-new-50",
+    "difficulty": "hard",
+    "q": "In transfusion-dependent patients serum ferritin should be kept at less than ...",
+    "options": [
+      "500 mg/litre",
+      "1000 mg/litre",
+      "2000 mg/litre",
+      "5000 mg/litre"
+    ],
+    "answer": 1,
+    "why_ar": "ص148: «Aim to keep serum ferritin levels at <1000 mg/litre».",
+    "why_en": "The ferritin target is under 1000.",
+    "page": 148,
+    "x_ar": [
+      "غلط: 500 أقل من الهدف.",
+      "صح: <1000 mg/litre (ص148).",
+      "غلط: 2000 أعلى.",
+      "غلط: 5000 أعلى."
     ]
   }
 ];
