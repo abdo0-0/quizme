@@ -514,7 +514,7 @@ window.QBANK_INDEX = {
           "name_ar": "عدوى الجهاز العصبي المركزي",
           "name_en": "CNS infections",
           "pages": "66-70",
-          "count": 24
+          "count": 50
         },
         {
           "id": "med-tuberculosis",
