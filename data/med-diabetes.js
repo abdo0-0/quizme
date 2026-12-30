@@ -1,675 +1,1053 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["med-diabetes"] = [
   {
-    "id": "med-diabetes-001",
+    "id": "med-diabetes-new-01",
     "difficulty": "easy",
-    "q": "Which form of diabetes is caused by autoimmune destruction of the pancreatic beta cells?",
+    "q": "Diabetes mellitus ends in chronic hyperglycemia with vasculopathy and ...",
     "options": [
-      "Type 1, which is about 10% of cases",
-      "Type 2, which is about 85% of cases",
-      "Maturity onset diabetes of the young",
-      "Gestational diabetes"
+      "neuropathy",
+      "nephropathy only",
+      "retinopathy only",
+      "hepatopathy"
     ],
     "answer": 0,
-    "why_ar": "النوع الأول (10%): تدمير مناعي ذاتي لخلايا بيتا، فنقص مطلق في الأنسولين.",
-    "why_en": "Type 1, about 10% of cases, comes from autoimmune destruction of the beta cells with absolute insulin deficiency.",
+    "why_ar": "ص81: «ending in: chronic hyperglycemia ± glucosuria, vasculopathy & neuropathy» — الاعتلال العصبي هو الثاني.",
+    "why_en": "The syndrome ends in hyperglycemia, vasculopathy and neuropathy.",
     "page": 81,
     "x_ar": [
-      "صح، النوع الأول هو اللي فيه تدمير مناعي.",
-      "غلط، النوع التاني مقاومة أنسولين.",
-      "غلط، ده نوع وراثي.",
-      "غلط، ده بيجي في الحمل."
+      "صح: neuropathy (ص81).",
+      "غلط: الكلى جزء من الأوعية الدقيقة.",
+      "غلط: الشبكية جزء من الأوعية الدقيقة.",
+      "غلط: الكبد مش في التعريف."
     ]
   },
   {
-    "id": "med-diabetes-002",
-    "difficulty": "medium",
-    "q": "Which factors are named in the pathogenesis of type 2 diabetes?",
-    "options": [
-      "Autoimmune destruction of beta cells",
-      "A viral infection of the pancreas",
-      "Genetic predisposition and obesity, with peripheral insulin resistance",
-      "Removal of the pancreas"
-    ],
-    "answer": 2,
-    "why_ar": "النوع التاني (85%): استعداد وراثي وسمنة، وبيتميز بمقاومة الأنسولين في الأطراف.",
-    "why_en": "Type 2, about 85% of cases, involves genetic predisposition and obesity with peripheral insulin resistance.",
-    "page": 81,
-    "x_ar": [
-      "غلط، ده النوع الأول.",
-      "غلط، مش بسبب فيروس.",
-      "صح، النوع التاني: استعداد وراثي وسمنة، وبيتميز بمقاومة الأنسولين.",
-      "غلط، مش بسبب إزالة البنكرياس."
-    ]
-  },
-  {
-    "id": "med-diabetes-003",
-    "difficulty": "hard",
-    "q": "Which conditions are listed as endocrinopathies that cause diabetes?",
-    "options": [
-      "Diabetes insipidus and SIADH",
-      "Hypothyroidism and hypoparathyroidism",
-      "Addison's disease and hypopituitarism",
-      "Cushing syndrome, acromegaly, pheochromocytoma, hyperthyroidism and glucagonoma"
-    ],
-    "answer": 3,
-    "why_ar": "من الأسباب الثانوية للسكري: Cushing، acromegaly، pheochromocytoma، فرط نشاط الغدة الدرقية، و glucagonoma.",
-    "why_en": "Endocrinopathies causing diabetes include Cushing syndrome, acromegaly, pheochromocytoma, hyperthyroidism and glucagonoma.",
-    "page": 81,
-    "x_ar": [
-      "غلط، دي أمراض غدد صماء بس مش بتسبب السكري كعرض أساسي.",
-      "غلط، قصور الغدة الدرقية مش من الأسباب المباشرة للسكري.",
-      "غلط، مرض أديسون بيسبب نقص في السكر مش زيادته.",
-      "صح، دي أمراض الغدد الصماء اللي بتسبب السكري كسبب ثانوي."
-    ]
-  },
-  {
-    "id": "med-diabetes-004",
+    "id": "med-diabetes-new-02",
     "difficulty": "easy",
-    "q": "Maturity onset diabetes of the young is caused by:",
+    "q": "Type 1 diabetes was previously called ...",
     "options": [
-      "Autoimmune destruction of the beta cells",
-      "A genetic defect of the beta cells",
-      "Pancreatic surgery",
-      "Insulin resistance from obesity"
+      "insulin-dependent DM (IDDM)",
+      "non-insulin-dependent DM (NIDDM)",
+      "maturity onset diabetes of the young",
+      "gestational diabetes"
+    ],
+    "answer": 0,
+    "why_ar": "ص81: «1- Type 1 : previously called Insulin-Dependant DM (IDDM) or juvenile-onset DM» — المعتمد على الأنسولين.",
+    "why_en": "Type 1 was called insulin-dependent DM.",
+    "page": 81,
+    "x_ar": [
+      "صح: IDDM (ص81).",
+      "غلط: ده اسم النوع الثاني.",
+      "غلط: ده MODY.",
+      "غلط: ده سكري الحمل."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-03",
+    "difficulty": "easy",
+    "q": "Type 2 diabetes was previously called ...",
+    "options": [
+      "non-insulin-dependent DM (NIDDM)",
+      "insulin-dependent DM (IDDM)",
+      "juvenile-onset DM",
+      "MODY"
+    ],
+    "answer": 0,
+    "why_ar": "ص81: «2- Type 2: previously called non insulin-dependant DM (NIDDM) or adult-onset DM» — غير المعتمد على الأنسولين.",
+    "why_en": "Type 2 was called non-insulin-dependent DM.",
+    "page": 81,
+    "x_ar": [
+      "صح: NIDDM (ص81).",
+      "غلط: ده اسم النوع الأول.",
+      "غلط: ده اسم النوع الأول كمان.",
+      "غلط: ده نوع وراثي خاص."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-04",
+    "difficulty": "easy",
+    "q": "Type 1 diabetes represents ... of diabetics.",
+    "options": [
+      "5%",
+      "10%",
+      "50%",
+      "85%"
     ],
     "answer": 1,
-    "why_ar": "الـ MODY سببه عيب وراثي في خلايا بيتا.",
-    "why_en": "MODY is caused by a genetic defect of the beta cells.",
+    "why_ar": "ص81: «Type 1 : 10%» — 10% بس.",
+    "why_en": "Type 1 accounts for 10%.",
     "page": 81,
     "x_ar": [
-      "غلط، ده النوع الأول.",
-      "صح، الـ MODY سببه عيب وراثي.",
-      "غلط، ده سكري ثانوي.",
-      "غلط، ده النوع التاني."
+      "غلط: 5% أقل.",
+      "صح: 10% (ص81).",
+      "غلط: 50% أعلى.",
+      "غلط: 85% دي نسبة النوع الثاني."
     ]
   },
   {
-    "id": "med-diabetes-005",
-    "difficulty": "medium",
-    "q": "Which drugs are listed as causes of diabetes?",
+    "id": "med-diabetes-new-05",
+    "difficulty": "easy",
+    "q": "Type 2 diabetes represents ... of diabetics.",
     "options": [
-      "Paracetamol and amoxicillin",
-      "Metformin and insulin",
-      "Cortisone and contraceptive pills",
-      "Furosemide and digoxin"
+      "10%",
+      "50%",
+      "85%",
+      "95%"
     ],
     "answer": 2,
-    "why_ar": "من أسباب السكري الدوائية: الكورتيزون وحبوب منع الحمل.",
-    "why_en": "Cortisone and contraceptive pills are listed among the drug causes of diabetes.",
+    "why_ar": "ص81: «Type 2 : 85%» — 85%.",
+    "why_en": "Type 2 accounts for 85%.",
     "page": 81,
     "x_ar": [
-      "غلط، دي أدوية تانية.",
-      "غلط، دي أدوية سكر.",
-      "صح، الكورتيزون وحبوب منع الحمل ممكن يرفعوا السكر.",
-      "غلط، دي أدوية تانية."
+      "غلط: 10% دي نسبة النوع الأول.",
+      "غلط: 50% أقل.",
+      "صح: 85% (ص81).",
+      "غلط: 95% أعلى من المذكور."
     ]
   },
   {
-    "id": "med-diabetes-006",
-    "difficulty": "hard",
-    "q": "Which hormones raise insulin resistance during pregnancy?",
-    "options": [
-      "Thyroxine and calcitonin",
-      "Prolactin and oxytocin only",
-      "Insulin, glucagon and adrenaline",
-      "Growth hormone, progesterone, placental lactogen and cortisol"
-    ],
-    "answer": 3,
-    "why_ar": "الحمل بيعمل مقاومة أنسولين بزيادة هرمون النمو والبروجسترون واللاكتوجين المشيمي والكورتيزول.",
-    "why_en": "Pregnancy raises growth hormone, progesterone, placental lactogen and cortisol, producing insulin resistance.",
-    "page": 81,
-    "x_ar": [
-      "غلط، مش الهرمونات دي.",
-      "غلط، مش الهرمونات دي.",
-      "غلط، مش الهرمونات دي.",
-      "صح، الحمل بيعمل مقاومة أنسولين بزيادة هرمون النمو والبروجسترون واللاكتوجين المشيمي والكورتيزول."
-    ]
-  },
-  {
-    "id": "med-diabetes-007",
+    "id": "med-diabetes-new-06",
     "difficulty": "medium",
-    "q": "Which patients are at high risk of gestational diabetes?",
+    "q": "Which of the following cells are destroyed in type 1 diabetes?",
     "options": [
-      "Those with previous gestational diabetes, a large baby, polyhydramnios, previous stillbirth, obesity or a family history",
-      "Those with low body weight",
-      "Those with no family history and a normal previous pregnancy",
-      "Those with a previous small baby"
+      "Pancreatic beta cells",
+      "Pancreatic alpha cells",
+      "Hepatic cells",
+      "Adipocytes"
     ],
     "answer": 0,
-    "why_ar": "المجموعات عالية الخطورة: سكري حمل سابق، طفل كبير، زيادة السائل الأمنيوسي، ولادة جنين ميت، سمنة الأم، وتاريخ عائلي.",
-    "why_en": "High risk groups are previous gestational diabetes, a large baby, polyhydramnios, previous stillbirth, maternal obesity and family history.",
+    "why_ar": "ص81: «An autoimmune destruction of the pancreatic β-cells leads to absolute insulin deficiency» — خلايا بيتا.",
+    "why_en": "Type 1 destroys the pancreatic beta cells.",
     "page": 81,
     "x_ar": [
-      "صح، دي عوامل الخطورة لسكري الحمل.",
-      "غلط، ده مش عامل خطورة.",
-      "غلط، ده مش عامل خطورة.",
-      "غلط، ده مش عامل خطورة."
+      "صح: beta cells (ص81).",
+      "غلط: خلايا ألفا مش المذكورة.",
+      "غلط: الكبد مش مستهدف.",
+      "غلط: الخلايا الدهنية مش مستهدفة."
     ]
   },
   {
-    "id": "med-diabetes-008",
-    "difficulty": "hard",
-    "q": "When is screening for gestational diabetes done, and when for a woman with previous gestational diabetes?",
+    "id": "med-diabetes-new-07",
+    "difficulty": "medium",
+    "q": "Type 1 diabetes leads to ... insulin deficiency.",
     "options": [
-      "After delivery only",
-      "At 36 weeks only",
-      "At 12 weeks for everyone",
-      "At 24 weeks, and at 16 weeks if there was previous gestational diabetes"
+      "absolute",
+      "relative",
+      "intermittent",
+      "nocturnal"
+    ],
+    "answer": 0,
+    "why_ar": "ص81: «An autoimmune destruction of the pancreatic β-cells leads to absolute insulin deficiency» — نقص مطلق.",
+    "why_en": "The deficiency in type 1 is absolute.",
+    "page": 81,
+    "x_ar": [
+      "صح: absolute (ص81).",
+      "غلط: النسبي في النوع الثاني.",
+      "غلط: مش متقطع.",
+      "غلط: مش ليلي."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-08",
+    "difficulty": "medium",
+    "q": "Type 2 diabetes is characterized by peripheral insulin ...",
+    "options": [
+      "resistance",
+      "deficiency only",
+      "excess",
+      "sensitivity"
+    ],
+    "answer": 0,
+    "why_ar": "ص81: «It's characterized by peripheral insulin resistance» — مقاومة الأنسولين الطرفية.",
+    "why_en": "Type 2 is marked by peripheral insulin resistance.",
+    "page": 81,
+    "x_ar": [
+      "صح: resistance (ص81).",
+      "غلط: النقص المطلق في النوع الأول.",
+      "غلط: مش زيادة.",
+      "غلط: الحساسية عكس المشكلة."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-09",
+    "difficulty": "medium",
+    "q": "Factors that may play a role in the pathogenesis of type 2 diabetes include all of the following except ...",
+    "options": [
+      "genetic predisposition",
+      "obesity",
+      "peripheral insulin resistance",
+      "autoimmune destruction of beta cells"
     ],
     "answer": 3,
-    "why_ar": "الفحص في الأسبوع 24 للمجموعات عالية الخطورة، وفي الأسبوع 16 لو كان فيه سكري حمل سابق.",
-    "why_en": "Screening is at 24 weeks, and at 16 weeks when there is a history of previous gestational diabetes.",
-    "page": 82,
+    "why_ar": "ص81: «Factors that may play a role in pathogenesis include : genetic predisposition & obesity … It's characterized by peripheral insulin resistance» — التدمير المناعي الذاتي للنوع الأول.",
+    "why_en": "Autoimmune destruction belongs to type 1, not type 2.",
+    "page": 81,
     "x_ar": [
-      "غلط، لازم قبل كده.",
-      "غلط، لازم قبل كده.",
-      "غلط، مش للكل.",
-      "صح، ده الجدول الزمني للفحص."
+      "غلط: genetic predisposition مذكور.",
+      "غلط: obesity مذكور.",
+      "غلط: resistance مذكور.",
+      "صح: ده في النوع الأول (ص81)."
     ]
   },
   {
-    "id": "med-diabetes-009",
+    "id": "med-diabetes-new-10",
     "difficulty": "medium",
-    "q": "A two-hour post-load glucose of 160 mg/dL after 75 g of glucose means:",
+    "q": "Gestational diabetes is caused by pregnancy-induced insulin resistance with an increase in growth hormone, progesterone, placental lactogen and ...",
     "options": [
-      "Gestational diabetes",
-      "Impaired glucose tolerance",
-      "Normal glucose tolerance",
-      "Diabetes mellitus"
+      "cortisol",
+      "insulin",
+      "glucagon",
+      "thyroxine"
+    ],
+    "answer": 0,
+    "why_ar": "ص81: «Pregnancy induce a state of insulin resistance with the increase of growth hormone, progestron, placental lactogen and cortisol» — الكورتيزول هو الرابع.",
+    "why_en": "Cortisol is the fourth hormone listed.",
+    "page": 81,
+    "x_ar": [
+      "صح: cortisol (ص81).",
+      "غلط: الأنسولين مش من الزيادة.",
+      "غلط: الجلوكاجون مش مذكور.",
+      "غلط: الثيروكسين مش مذكور."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-11",
+    "difficulty": "medium",
+    "q": "High risk groups for gestational diabetes include all of the following except ...",
+    "options": [
+      "previous gestational DM",
+      "large baby",
+      "polyhydramnios",
+      "first pregnancy"
+    ],
+    "answer": 3,
+    "why_ar": "ص81: «high risk groups: Previous gestational DM. Large baby. Polyhydramios. Previous still birth/ perinatal birth. Maternal obesity. Family history of diabetes» — الحمل الأول مش من المجموعات المذكورة.",
+    "why_en": "A first pregnancy is not on the high-risk list.",
+    "page": 81,
+    "x_ar": [
+      "غلط: previous GDM مذكور.",
+      "غلط: large baby مذكور.",
+      "غلط: polyhydramnios مذكور.",
+      "صح: مش مذكور (ص81)."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-12",
+    "difficulty": "medium",
+    "q": "Screening for gestational diabetes is recommended at ... weeks in high risk groups.",
+    "options": [
+      "12",
+      "16",
+      "24",
+      "32"
+    ],
+    "answer": 2,
+    "why_ar": "ص82: «Screening is recommended in 24 weeks in high risk groups» — الأسبوع 24.",
+    "why_en": "High-risk women are screened at 24 weeks.",
+    "page": 82,
+    "x_ar": [
+      "غلط: 12 مش المذكور.",
+      "غلط: 16 للحمل السابق.",
+      "صح: 24 weeks (ص82).",
+      "غلط: 32 مش المذكور."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-13",
+    "difficulty": "medium",
+    "q": "Screening for gestational diabetes is done at ... weeks if the patient had previous gestational diabetes.",
+    "options": [
+      "8",
+      "16",
+      "24",
+      "28"
     ],
     "answer": 1,
-    "why_ar": "بعد 75 جم جلوكوز: 200 أو أكتر = سكري، ومن 140 لـ 199 = impaired glucose.",
-    "why_en": "After 75 g of glucose, 200 mg/dL or more means diabetes, and 140-199 means impaired glucose.",
+    "why_ar": "ص82: «at 16 weeks if the pt had history of previous GDM» — 16 أسبوع للحالات اللي عندها تاريخ.",
+    "why_en": "Previous GDM moves screening earlier to 16 weeks.",
     "page": 82,
     "x_ar": [
-      "غلط، سكري الحمل له معايير تانية.",
-      "صح، الرقم ده في النطاق اللي بيشخص ضعف تحمل الجلوكوز.",
-      "غلط، الطبيعي أقل من 140.",
-      "غلط، السكري بيتشخص بـ 200 أو أكتر."
+      "غلط: 8 مش المذكور.",
+      "صح: 16 weeks (ص82).",
+      "غلط: 24 للحالات عالية الخطورة عموماً.",
+      "غلط: 28 مش المذكور."
     ]
   },
   {
-    "id": "med-diabetes-010",
-    "difficulty": "easy",
-    "q": "Glucosuria appears when the blood glucose exceeds which level?",
-    "options": [
-      "250 mg/dL",
-      "100 mg/dL",
-      "180 mg/dL, the renal threshold",
-      "300 mg/dL"
-    ],
-    "answer": 2,
-    "why_ar": "السكر بيظهر في البول لما يعدي 180 مجم/دل، وهو الـ renal threshold، ومش مؤشر جيد للتشخيص.",
-    "why_en": "Glucosuria appears above the renal threshold of 180 mg/dL and is not a good indicator for diagnosis.",
-    "page": 82,
-    "x_ar": [
-      "غلط، السكر بيظهر قبل الرقم ده.",
-      "غلط، ده مستوى طبيعي.",
-      "صح، ده الـ renal threshold اللي بيبدأ عنده السكر ينزل في البول.",
-      "غلط، السكر بيظهر في البول قبل ما يوصل للرقم ده."
-    ]
-  },
-  {
-    "id": "med-diabetes-011",
+    "id": "med-diabetes-new-14",
     "difficulty": "medium",
-    "q": "What does the book give as the normal value for HbA1c, and what value indicates poor control?",
+    "q": "Fasting blood glucose is measured after no caloric intake for at least ...",
     "options": [
-      "Normally under 10%, with more than 15% poor control",
-      "Normally under 7%, with more than 12% indicating poor control over the past 3 months",
-      "Normally under 5%, with more than 7% poor control",
-      "Normally under 4%, with more than 6% poor control"
+      "4 hours",
+      "8 hours",
+      "12 hours",
+      "16 hours"
     ],
     "answer": 1,
-    "why_ar": "الـ HbA1c الطبيعي أقل من 7%، وأكثر من 12% معناه تحكم ضعيف في الـ 3 شهور اللي فاتوا.",
-    "why_en": "HbA1c is normally under 7%, and above 12% indicates poor control over the past three months.",
+    "why_ar": "ص82: «Fasting blood glucose : ( no caloric intake for at least 8 hours)» — 8 ساعات.",
+    "why_en": "Fasting means at least eight hours without calories.",
     "page": 82,
     "x_ar": [
-      "غلط، الأرقام دي مش دقيقة.",
-      "صح، ده المرجع المذكور في الكتاب للتحكم في السكر.",
-      "غلط، الأرقام دي مش هي اللي في الكتاب.",
-      "غلط، الأرقام دي مش هي اللي في الكتاب."
+      "غلط: 4 ساعات أقل.",
+      "صح: 8 hours (ص82).",
+      "غلط: 12 ساعة مش المذكورة.",
+      "غلط: 16 ساعة مش المذكورة."
     ]
   },
   {
-    "id": "med-diabetes-012",
-    "difficulty": "hard",
-    "q": "How often should a patient with type 2 diabetes on oral medication measure blood glucose at home?",
+    "id": "med-diabetes-new-15",
+    "difficulty": "medium",
+    "q": "The 2-hour post-prandial blood sugar test is done after ingestion of ... glucose.",
     "options": [
-      "One to two measurements a day",
-      "Only when symptomatic",
-      "Once a week",
-      "Three or more times a day"
+      "50 gm",
+      "75 gm",
+      "100 gm",
+      "150 gm"
     ],
-    "answer": 0,
-    "why_ar": "النوع التاني على أدوية فموية: قياس أو اتنين يومياً، أما النوع الأول أو اللي بياخد أنسولين عدة مرات فـ 3 مرات أو أكتر يومياً.",
-    "why_en": "Type 2 patients on oral agents measure once or twice daily, while type 1 or multiple insulin injections need three or more measurements a day.",
+    "answer": 1,
+    "why_ar": "ص82: «2 h. post-prandial : ( after ingestion of 75 gm glucose)» — 75 جرام.",
+    "why_en": "The test uses 75 g of glucose.",
     "page": 82,
     "x_ar": [
-      "صح، مريض النوع التاني على أدوية فموية بيقيس مرة أو اتنين يومياً.",
-      "غلط، القياس الدوري ضروري حتى لو مفيش أعراض.",
-      "غلط، مرة في الأسبوع مش كفاية.",
-      "غلط، ده للنوع الأول أو اللي بياخد أنسولين كتير."
+      "غلط: 50 جرام مش المذكور.",
+      "صح: 75 gm (ص82).",
+      "غلط: 100 جرام مش المذكور.",
+      "غلط: 150 جرام مش المذكور."
     ]
   },
   {
-    "id": "med-diabetes-013",
+    "id": "med-diabetes-new-16",
     "difficulty": "medium",
-    "q": "Why is urine glucose testing not used to assess control?",
+    "q": "A 2-hour post-prandial blood sugar of ... or more means diabetes.",
     "options": [
-      "It requires a fasting sample",
-      "It measures ketones instead",
-      "It is too expensive",
-      "It does not give an accurate assessment of glycaemic control"
+      "126 mg%",
+      "140 mg%",
+      "180 mg%",
+      "200 mg%"
     ],
     "answer": 3,
-    "why_ar": "تحليل السكر في البول مش بيدي تقييم دقيق للتحكم في السكر.",
-    "why_en": "Urine glucose testing does not provide an accurate assessment of glycaemic control.",
+    "why_ar": "ص82: «≥ 200 mg % → DM» — 200 أو أكتر.",
+    "why_en": "A 2-hour value of 200 mg% or more is diabetes.",
     "page": 82,
     "x_ar": [
-      "غلط، مش ده السبب الأساسي.",
-      "غلط، هو بيقيس الجلوكوز مش الكيتونات.",
-      "غلط، التكلفة مش هي المشكلة.",
-      "صح، تحليل البول مش دقيق كفاية عشان نعتمد عليه في ضبط السكر."
+      "غلط: 126 رقم فاطر مش المذكور هنا.",
+      "غلط: 140 بداية الضعف.",
+      "غلط: 180 هو الحد الكلوي للجلوكوز.",
+      "صح: ≥200 mg% (ص82)."
     ]
   },
   {
-    "id": "med-diabetes-014",
+    "id": "med-diabetes-new-17",
     "difficulty": "medium",
-    "q": "Which investigation screens for early diabetic kidney disease?",
+    "q": "A 2-hour post-prandial blood sugar of 140-199 mg/dl means ...",
     "options": [
-      "A urine culture",
-      "An abdominal x-ray",
-      "The urinary albumin to creatinine ratio with serum creatinine",
-      "Serum amylase"
+      "impaired glucose",
+      "diabetes mellitus",
+      "normal glucose",
+      "gestational diabetes"
+    ],
+    "answer": 0,
+    "why_ar": "ص82: «140 – 199 mg/dl : impaired glucose» — ضعف تحمل الجلوكوز.",
+    "why_en": "140-199 mg/dl is impaired glucose.",
+    "page": 82,
+    "x_ar": [
+      "صح: impaired glucose (ص82).",
+      "غلط: السكري من 200.",
+      "غلط: الطبيعي أقل من 140.",
+      "غلط: سكري الحمل له معايير تانية."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-18",
+    "difficulty": "medium",
+    "q": "Glucosuria occurs when the serum glucose exceeds ... mg% (renal threshold).",
+    "options": [
+      "140",
+      "160",
+      "180",
+      "200"
     ],
     "answer": 2,
-    "why_ar": "من فحوصات المضاعفات: الدهون، تحليل بول، ECG، كرياتينين مع نسبة الألبومين/الكرياتينين في البول، ووظائف كبد وأشعة لتقييم الكبد الدهني.",
-    "why_en": "Complication screening includes lipids, urine analysis, ECG, creatinine with the urinary albumin to creatinine ratio, and liver tests with ultrasound for fatty liver.",
+    "why_ar": "ص82: «Glucosuria : occurs when glucose serum level exceeds 180 mg % ( renal threshold)» — 180 مجم%.",
+    "why_en": "The renal threshold for glucose is 180 mg%.",
+    "page": 82,
+    "x_ar": [
+      "غلط: 140 حد الضعف.",
+      "غلط: 160 مش المذكور.",
+      "صح: 180 mg% (ص82).",
+      "غلط: 200 حد تشخيص السكري."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-19",
+    "difficulty": "medium",
+    "q": "Ketonuria is used for the diagnosis of ...",
+    "options": [
+      "diabetic ketoacidosis",
+      "impaired glucose tolerance",
+      "gestational diabetes",
+      "hypoglycemia"
+    ],
+    "answer": 0,
+    "why_ar": "ص82: «Ketonuria : for diagnosis of diabetic ketoacidosis» — الكيتونات في البول للحُماض الكيتوني.",
+    "why_en": "Ketonuria points to diabetic ketoacidosis.",
+    "page": 82,
+    "x_ar": [
+      "صح: diabetic ketoacidosis (ص82).",
+      "غلط: مش لتشخيص الضعف.",
+      "غلط: مش لسكري الحمل.",
+      "غلط: نقص السكر مفيش فيه كيتونات."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-20",
+    "difficulty": "medium",
+    "q": "HbA1c is normally less than ... of total haemoglobin.",
+    "options": [
+      "5%",
+      "6%",
+      "7%",
+      "10%"
+    ],
+    "answer": 2,
+    "why_ar": "ص82: «Glycosylated hemoglobin (HBA1c) … Normally it's less than 7 % of total HB» — أقل من 7%.",
+    "why_en": "Normal HbA1c is under 7%.",
+    "page": 82,
+    "x_ar": [
+      "غلط: 5% أقل من المذكور.",
+      "غلط: 6% مش المذكور.",
+      "صح: <7% (ص82).",
+      "غلط: 10% أعلى."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-21",
+    "difficulty": "medium",
+    "q": "An HbA1c above ... indicates poor glycemic control in the past 3 months.",
+    "options": [
+      "7%",
+      "9%",
+      "10%",
+      "12%"
+    ],
+    "answer": 3,
+    "why_ar": "ص82: «> 12% → poor glycemic control in the past 3 months» — فوق 12%.",
+    "why_en": "HbA1c above 12% means poor control over three months.",
+    "page": 82,
+    "x_ar": [
+      "غلط: 7% هو الطبيعي.",
+      "غلط: 9% مش المذكور.",
+      "غلط: 10% مش المذكور.",
+      "صح: >12% (ص82)."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-22",
+    "difficulty": "medium",
+    "q": "Type 1 diabetics should measure plasma glucose ... per day.",
+    "options": [
+      "once",
+      "three or more times",
+      "weekly",
+      "only when symptomatic"
+    ],
+    "answer": 1,
+    "why_ar": "ص82: «type 1 DM or type 2 DM taking multiple insulin injections each day should routinely measure their plasma glucose three or more times per day» — 3 مرات أو أكتر.",
+    "why_en": "Type 1 patients measure glucose three or more times daily.",
+    "page": 82,
+    "x_ar": [
+      "غلط: مرة واحدة مش كافي.",
+      "صح: three or more times (ص82).",
+      "غلط: أسبوعياً قليل جداً.",
+      "غلط: مش عند الأعراض بس."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-23",
+    "difficulty": "medium",
+    "q": "Type 2 diabetics on oral medications need ... SMBG measurements per day.",
+    "options": [
+      "one to two",
+      "three or more",
+      "five",
+      "none"
+    ],
+    "answer": 0,
+    "why_ar": "ص82: «one to two SMBG measurements per day for type 2 DM who are on oral medications» — مرة أو مرتين.",
+    "why_en": "One to two measurements daily suffice on oral therapy.",
+    "page": 82,
+    "x_ar": [
+      "صح: one to two (ص82).",
+      "غلط: 3+ للنوع الأول.",
+      "غلط: خمسة كتير.",
+      "غلط: القياس مطلوب."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-24",
+    "difficulty": "medium",
+    "q": "All of the following is a microangiopathic complication of diabetes except ...",
+    "options": [
+      "diabetic retinopathy",
+      "diabetic nephropathy",
+      "diabetic neuropathy",
+      "peripheral arterial disease"
+    ],
+    "answer": 3,
+    "why_ar": "ص83: «Microangiopathy : a) Diabetic retinopathy … b) Diabetic nephropathy … c) Diabetic neuropathy» — أما أمراض الشرايين الطرفية فتحت macroangiopathy.",
+    "why_en": "Peripheral arterial disease is a macroangiopathic complication.",
     "page": 83,
     "x_ar": [
-      "غلط، ده للعدوى.",
-      "غلط، ده مش للسكري.",
-      "صح، ده الفحص الأساسي للكلى.",
-      "غلط، ده للبنكرياس."
+      "غلط: retinopathy مذكورة.",
+      "غلط: nephropathy مذكورة.",
+      "غلط: neuropathy مذكورة.",
+      "صح: macroangiopathy (ص83)."
     ]
   },
   {
-    "id": "med-diabetes-015",
-    "difficulty": "hard",
-    "q": "Why may a myocardial infarction be painless in a diabetic patient?",
+    "id": "med-diabetes-new-25",
+    "difficulty": "medium",
+    "q": "Myocardial infarction in diabetes may be painless because of ...",
     "options": [
-      "Because of hyperinsulinaemia",
-      "Because of gastroparesis",
-      "Because of diabetic neuropathy",
-      "Because of a low cholesterol level"
+      "neuropathy",
+      "nephropathy",
+      "retinopathy",
+      "vasculopathy only"
     ],
-    "answer": 2,
-    "why_ar": "الجلطة في مريض السكر ممكن تيجي من غير ألم بسبب الـ neuropathy.",
-    "why_en": "Coronary events may be painless in diabetes because of neuropathy.",
+    "answer": 0,
+    "why_ar": "ص83: «coronary : angina & MI ,may be painless due to neuropathy» — الاعتلال العصبي بيخفي الألم.",
+    "why_en": "Neuropathy explains the painless infarct.",
     "page": 83,
     "x_ar": [
-      "غلط، ده مش السبب.",
-      "غلط، ده بيعمل مشاكل هضمية.",
-      "صح، الاعتلال العصبي السكري بيخلي المريض مبيحسش بألم الجلطة.",
-      "غلط، ده مش السبب."
+      "صح: neuropathy (ص83).",
+      "غلط: الكلى مش سبب الألم.",
+      "غلط: الشبكية مش السبب.",
+      "غلط: مش الوصف."
     ]
   },
   {
-    "id": "med-diabetes-016",
+    "id": "med-diabetes-new-26",
     "difficulty": "medium",
-    "q": "Which gastrointestinal manifestation is listed in diabetes?",
+    "q": "Lipodystrophy in diabetes occurs at the sites of ...",
     "options": [
-      "Gastroparesis with nausea and vomiting, and diarrhoea or constipation",
-      "Melaena from varices",
-      "Ascites from cirrhosis",
-      "Dysphagia from achalasia"
+      "insulin injection",
+      "blood pressure cuff",
+      "ECG leads",
+      "urine testing"
     ],
     "answer": 0,
-    "why_ar": "الجهاز الهضمي في السكر: التهاب لثة، gastroparesis، إسهال أو إمساك، كبد دهني، وحصوات مرارة.",
-    "why_en": "Diabetes affects the gut with gingivitis, gastroparesis, diarrhoea or constipation, fatty liver and gallstones.",
+    "why_ar": "ص83: «Lipodystrophy : at the sites of insulin injection» — أماكن حقن الأنسولين.",
+    "why_en": "Lipodystrophy appears at insulin injection sites.",
     "page": 83,
     "x_ar": [
-      "صح، دي المظاهر الهضمية المرتبطة بمرض السكر.",
-      "غلط، دي مضاعفات تليف الكبد.",
-      "غلط، دي نتيجة تليف الكبد.",
-      "غلط، ده مرض في المريء ملوش علاقة مباشرة بالسكر."
+      "صح: insulin injection (ص83).",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور.",
+      "غلط: مش المذكور."
     ]
   },
   {
-    "id": "med-diabetes-017",
+    "id": "med-diabetes-new-27",
     "difficulty": "medium",
-    "q": "Which factors cause hypoglycaemia in a patient on insulin?",
+    "q": "Which of the following means hypoglycemic coma?",
     "options": [
-      "A missed meal, severe exercise, an insulin overdose, or reduced elimination in renal failure",
-      "Stopping insulin suddenly",
-      "A high fever only",
-      "Eating too much carbohydrate"
+      "Insulin reaction",
+      "Insulin resistance",
+      "Dawn phenomenon",
+      "Somogyi effect"
     ],
     "answer": 0,
-    "why_ar": "أسباب نقص السكر: وجبة فاتت، مجهود شديد، جرعة أنسولين زايدة، أو قلة التخلص من الأنسولين في الفشل الكلوي.",
-    "why_en": "Hypoglycaemia follows a missed meal, severe exercise, an insulin overdose, or reduced insulin elimination in renal failure.",
-    "page": 84,
+    "why_ar": "ص83: «1. Hypoglycemic coma. ( insulin reaction )» — الاسم المرادف هو insulin reaction.",
+    "why_en": "Hypoglycemic coma is also called insulin reaction.",
+    "page": 83,
     "x_ar": [
-      "صح، دي الأسباب الشائعة لنقص السكر.",
-      "غلط، ده بيعمل ارتفاع سكر.",
-      "غلط، مش سبب مباشر.",
-      "غلط، ده بيعمل ارتفاع سكر."
+      "صح: insulin reaction (ص83).",
+      "غلط: ده مقاومة الأنسولين.",
+      "غلط: مش مذكور.",
+      "غلط: مش مذكور."
     ]
   },
   {
-    "id": "med-diabetes-018",
-    "difficulty": "easy",
-    "q": "How is a conscious patient with hypoglycaemia treated?",
+    "id": "med-diabetes-new-28",
+    "difficulty": "medium",
+    "q": "Insulin is indicated in all of the following except ...",
     "options": [
-      "Oral glucose in the form of candy",
-      "A subcutaneous insulin dose",
-      "An intramuscular injection of glucagon",
-      "Intravenous 50% glucose"
+      "all type 1 DM",
+      "type 2 DM not controlled with diet and oral drugs",
+      "DKA and HHNK",
+      "mild type 2 DM controlled by diet alone"
+    ],
+    "answer": 3,
+    "why_ar": "ص86: «Indications: i. All type 1 DM. ii. Type 2 DM not controlled with diet & oral hypoglycemic. iii. During pregnancy, infection & surgery. iv. DKA & HHNK» — الحالة البسيطة المتحكمة بالحمية مش من الدواعي.",
+    "why_en": "Diet-controlled mild type 2 does not need insulin.",
+    "page": 86,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: مش من الدواعي (ص86)."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-29",
+    "difficulty": "medium",
+    "q": "Metformin is the first line oral drug especially in ... patients.",
+    "options": [
+      "obese",
+      "thin",
+      "pregnant",
+      "paediatric"
     ],
     "answer": 0,
-    "why_ar": "لو المريض واعي: سكر فموي زي الحلوى. لو في غيبوبة: جلوكوز وريدياً 50 جم من محلول 50%.",
-    "why_en": "A conscious patient receives oral glucose such as candy, while a comatose patient receives 50 g of 50% glucose intravenously.",
-    "page": 84,
-    "x_ar": [
-      "صح، السكر الفموي هو الحل للواعي.",
-      "غلط، ده بيزود المشكلة.",
-      "غلط، ده للغيبوبة.",
-      "غلط، ده للغيبوبة."
-    ]
-  },
-  {
-    "id": "med-diabetes-019",
-    "difficulty": "hard",
-    "q": "Why may hypoglycaemia caused by a sulfonylurea last for days?",
-    "options": [
-      "The patient cannot absorb oral glucose",
-      "It causes renal failure",
-      "The drug destroys the beta cells",
-      "The drug effect persists, so glucose must be infused for a long time"
-    ],
-    "answer": 3,
-    "why_ar": "نقص السكر بسبب السلفونيل يوريا ممكن يفضل أيام، فلازم نستمر في محلول الجلوكوز الوريدي فترة طويلة.",
-    "why_en": "Hypoglycaemia from sulfonylureas may persist for days, so glucose has to be infused for a long time.",
-    "page": 84,
-    "x_ar": [
-      "غلط، مش بسبب الامتصاص.",
-      "غلط، مش بسبب الفشل الكلوي.",
-      "غلط، مش بسبب تدمير الخلايا.",
-      "صح، نقص السكر بسبب السلفونيل يوريا ممكن يفضل أيام، فلازم نستمر في محلول الجلوكوز."
-    ]
-  },
-  {
-    "id": "med-diabetes-020",
-    "difficulty": "medium",
-    "q": "Which daily calorie intake does the book give for a diabetic patient with mild activity?",
-    "options": [
-      "1000 calories",
-      "3500 calories",
-      "2500 calories",
-      "1500 calories"
-    ],
-    "answer": 3,
-    "why_ar": "النشاط الخفيف 1500 سعر، المتوسط 2500، والنشاط الشديد والحمل 3500 سعر يومياً.",
-    "why_en": "Mild activity needs 1500 calories, moderate 2500, and severe activity or pregnancy 3500 calories a day.",
-    "page": 85,
-    "x_ar": [
-      "غلط، ده مش للنشاط الخفيف.",
-      "غلط، ده مش للنشاط الخفيف.",
-      "غلط، ده مش للنشاط الخفيف.",
-      "صح، النشاط الخفيف 1500 سعر يومياً."
-    ]
-  },
-  {
-    "id": "med-diabetes-021",
-    "difficulty": "medium",
-    "q": "How are the calories of the diabetic diet divided between the macronutrients?",
-    "options": [
-      "20% carbohydrate, 50% fat and 30% protein",
-      "40% carbohydrate, 40% fat and 20% protein",
-      "70% carbohydrate, 15% fat and 15% protein",
-      "50% carbohydrate, 30% fat and 20% protein"
-    ],
-    "answer": 3,
-    "why_ar": "الكربوهيدرات 50% (مع تجنب السكريات البسيطة)، الدهون 30% (مع تجنب المشبعة)، والبروتين 20%.",
-    "why_en": "The diet is 50% carbohydrate, 30% fat and 20% protein.",
-    "page": 85,
-    "x_ar": [
-      "غلط، النسب دي مش مظبوطة.",
-      "غلط، النسب دي مش مظبوطة.",
-      "غلط، النسب دي مش مظبوطة.",
-      "صح، دي التقسيمة المذكورة في الكتاب."
-    ]
-  },
-  {
-    "id": "med-diabetes-022",
-    "difficulty": "easy",
-    "q": "How many meals a day does the diabetic diet recommend?",
-    "options": [
-      "Two meals only",
-      "One large meal",
-      "Three main meals with two snacks in between",
-      "Six small meals with no snacks"
-    ],
-    "answer": 2,
-    "why_ar": "3 وجبات رئيسية + 2 سناك بينهم لتجنب ارتفاع أو نقص السكر.",
-    "why_en": "Three main meals plus two snacks in between avoid both hyperglycaemia and hypoglycaemia.",
-    "page": 85,
-    "x_ar": [
-      "غلط، مش وجبتين.",
-      "غلط، مش وجبة واحدة.",
-      "صح، 3 وجبات رئيسية + 2 سناك بينهم لتجنب ارتفاع أو نقص السكر.",
-      "غلط، مش 6 وجبات."
-    ]
-  },
-  {
-    "id": "med-diabetes-023",
-    "difficulty": "hard",
-    "q": "What does insulin do immediately besides lowering glucose?",
-    "options": [
-      "It raises serum potassium",
-      "It increases lipolysis",
-      "It drives potassium into the cells along with glucose",
-      "It breaks down protein"
-    ],
-    "answer": 2,
-    "why_ar": "الأنسولين بيدخل حاجتين للخلية: الجلوكوز والبوتاسيوم. وعلى المدى الطويل بيزيد تكوين الدهون ويقلل تحللها، وبيشتغل anabolic على البروتين.",
-    "why_en": "Insulin stimulates glucose and potassium entry into cells, and in the longer term increases lipogenesis, reduces lipolysis and is anabolic for protein.",
-    "page": 85,
-    "x_ar": [
-      "غلط، الأنسولين بيقلل البوتاسيوم في الدم.",
-      "غلط، الأنسولين بيقلل تحلل الدهون.",
-      "صح، الأنسولين بيحفز دخول الجلوكوز والبوتاسيوم جوه الخلايا.",
-      "غلط، الأنسولين بيبني البروتين مش بيكسره."
-    ]
-  },
-  {
-    "id": "med-diabetes-024",
-    "difficulty": "medium",
-    "q": "Which patients need insulin?",
-    "options": [
-      "Only patients with renal failure",
-      "Only type 1 patients",
-      "All type 1 patients, type 2 not controlled by diet and oral drugs, during pregnancy, infection or surgery, and in ketoacidosis or hyperosmolar coma",
-      "Only pregnant women"
-    ],
-    "answer": 2,
-    "why_ar": "الأنسولين لكل النوع الأول، والنوع التاني غير المضبوط بالدايت والأدوية الفموية، وأثناء الحمل والعدوى والجراحة، وفي الـ DKA و HHNK.",
-    "why_en": "Insulin is needed by all type 1 patients, type 2 uncontrolled on diet and oral drugs, during pregnancy, infection or surgery, and in ketoacidosis or hyperosmolar coma.",
-    "page": 86,
-    "x_ar": [
-      "غلط، مش بس مرضى الكلى.",
-      "غلط، النوع التاني ممكن يحتاج أنسولين.",
-      "صح، الأنسولين ضروري للنوع الأول وللحالات غير المنضبطة في النوع التاني وللطوارئ.",
-      "غلط، مش بس الحوامل."
-    ]
-  },
-  {
-    "id": "med-diabetes-025",
-    "difficulty": "hard",
-    "q": "Which insulin has a flat action without a peak?",
-    "options": [
-      "NPH",
-      "Regular insulin",
-      "Lispro",
-      "Glargine, with an onset of 1 to 3 hours and a duration of 18-24 hours"
-    ],
-    "answer": 3,
-    "why_ar": "الجلارجين مفعوله مستوي من غير peak، وبيبدأ بعد 1-3 ساعات ويفضل 18-24 ساعة.",
-    "why_en": "Glargine has a flat action without a peak, an onset of 1-3 hours and a duration of 18-24 hours.",
-    "page": 86,
-    "x_ar": [
-      "غلط، الـ NPH له قمة مفعول (peak).",
-      "غلط، الأنسولين العادي (Regular) له قمة مفعول.",
-      "غلط، الـ Lispro أنسولين سريع المفعول وله قمة.",
-      "صح، الجلارجين مفعوله مستوي من غير peak، بيبدأ بعد 1-3 ساعات ويفضل 18-24 ساعة."
-    ]
-  },
-  {
-    "id": "med-diabetes-026",
-    "difficulty": "hard",
-    "q": "Which insulin has the longest duration in the book's table?",
-    "options": [
-      "Ultra Lente, up to 36 hours",
-      "Regular, up to 8 hours",
-      "NPH, up to 16 hours",
-      "Glargine, up to 24 hours"
-    ],
-    "answer": 0,
-    "why_ar": "الـ Ultra Lente بيفضل لحد 36 ساعة، أطول واحد في الجدول.",
-    "why_en": "Ultra Lente lasts up to 36 hours, the longest in the table.",
-    "page": 86,
-    "x_ar": [
-      "صح، ده أطول نوع في الجدول.",
-      "غلط، ده قصير.",
-      "غلط، ده متوسط.",
-      "غلط، ده طويل بس مش الأطول."
-    ]
-  },
-  {
-    "id": "med-diabetes-027",
-    "difficulty": "medium",
-    "q": "In which patients is metformin contraindicated according to the book?",
-    "options": [
-      "Those who are obese",
-      "Those over 40 years",
-      "Those with renal, hepatic or cardiac impairment",
-      "Those with a high HbA1c"
-    ],
-    "answer": 2,
-    "why_ar": "الميتفورمين ممنوع في ضعف الكلى أو الكبد أو القلب، وهو الخط الأول خصوصاً في مرضى السمنة.",
-    "why_en": "Metformin is contraindicated with renal, hepatic or cardiac impairment.",
+    "why_ar": "ص87: «Metformin is the first line especially in obese patients» — خصوصاً في مرضى السمنة.",
+    "why_en": "Metformin is first line, especially in the obese.",
     "page": 87,
     "x_ar": [
-      "غلط، ده الخط الأول للسمنة.",
-      "غلط، السن مش مانع.",
-      "صح، الميتفورمين ممنوع في حالات ضعف الأعضاء دي.",
-      "غلط، ده مش مانع."
+      "صح: obese (ص87).",
+      "غلط: النحيف مش المذكور.",
+      "غلط: الحمل مش المذكور هنا.",
+      "غلط: الأطفال مش المذكور."
     ]
   },
   {
-    "id": "med-diabetes-028",
+    "id": "med-diabetes-new-30",
     "difficulty": "medium",
-    "q": "How do sulfonylureas stimulate insulin secretion?",
+    "q": "Metformin works by reducing hepatic ... and increasing muscle glucose uptake.",
     "options": [
-      "They block the beta cell potassium channel, leading to calcium influx and insulin release",
-      "They are insulin sensitisers",
-      "They inhibit alpha glucosidase",
-      "They increase hepatic gluconeogenesis"
+      "gluconeogenesis",
+      "glycogenolysis only",
+      "insulin secretion",
+      "lipogenesis"
     ],
     "answer": 0,
-    "why_ar": "السلفونيل يوريا بتقفل قناة البوتاسيوم في خلايا بيتا، فالكالسيوم يدخل والأنسولين يتفرز، وممكن تعمل نقص سكر وزيادة وزن.",
-    "why_en": "Sulfonylureas close the beta cell potassium channel, causing calcium influx and insulin secretion.",
+    "why_ar": "ص87: «Works by reducing hepatic gluconeogenesis and increasing muscle glucose uptake/ metabolism» — تقليل تصنيع الجلوكوز الكبدي.",
+    "why_en": "Metformin cuts hepatic gluconeogenesis.",
     "page": 87,
     "x_ar": [
-      "صح، السلفونيل يوريا بتقفل قناة البوتاسيوم في خلايا بيتا، فالكالسيوم يدخل والأنسولين يتفرز.",
-      "غلط، مش حساس للأنسولين.",
-      "غلط، مش ميكانيزم عملها.",
-      "غلط، مش ميكانيزم عملها."
+      "صح: gluconeogenesis (ص87).",
+      "غلط: مش الوصف.",
+      "غلط: مش بيزود إفراز الأنسولين.",
+      "غلط: مش الوصف."
     ]
   },
   {
-    "id": "med-diabetes-029",
-    "difficulty": "hard",
-    "q": "Which oral antidiabetic must not be used in heart failure?",
+    "id": "med-diabetes-new-31",
+    "difficulty": "medium",
+    "q": "Metformin should be avoided in all of the following except ...",
     "options": [
+      "renal impairment",
+      "hepatic impairment",
+      "cardiac impairment",
+      "obesity"
+    ],
+    "answer": 3,
+    "why_ar": "ص87: «Side effects / contraindications: Renal, hepatic, or cardiac impairment» — السمنة دواعي استخدام مش مانع.",
+    "why_en": "Obesity is the indication, not a contraindication.",
+    "page": 87,
+    "x_ar": [
+      "غلط: renal مذكور.",
+      "غلط: hepatic مذكور.",
+      "غلط: cardiac مذكور.",
+      "صح: obesity دواعي الاستخدام (ص87)."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-32",
+    "difficulty": "medium",
+    "q": "Sulfonylureas stimulate the beta cell potassium channel, which leads to ... influx and subsequent insulin secretion.",
+    "options": [
+      "calcium",
+      "sodium",
+      "potassium",
+      "chloride"
+    ],
+    "answer": 0,
+    "why_ar": "ص87: «Stimulates B cells potassium channel which lead to calcium influx and sub sequent insulin secretions» — دخول الكالسيوم.",
+    "why_en": "Calcium influx follows potassium channel closure.",
+    "page": 87,
+    "x_ar": [
+      "صح: calcium (ص87).",
+      "غلط: الصوديوم مش المذكور.",
+      "غلط: البوتاسيوم هو القناة نفسها.",
+      "غلط: الكلوريد مش مذكور."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-33",
+    "difficulty": "medium",
+    "q": "Side effects of sulfonylureas include all of the following except ...",
+    "options": [
+      "hypoglycemia",
+      "weight gain",
+      "oedema",
+      "skin rash"
+    ],
+    "answer": 2,
+    "why_ar": "ص87: «Side effects: Hypoglycemia. Weight gain» — الوذمة من الثيازوليدينديون (ص88).",
+    "why_en": "Oedema belongs to the thiazolidinediones, not sulfonylureas.",
+    "page": 87,
+    "x_ar": [
+      "غلط: hypoglycemia مذكور.",
+      "غلط: weight gain مذكور.",
+      "صح: oedema للـ TZD (ص88).",
+      "غلط: الطفح مش من القايمة الأساسية."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-34",
+    "difficulty": "medium",
+    "q": "Thiazolidinediones should not be used in patients with ...",
+    "options": [
+      "heart failure",
+      "obesity",
+      "hypertension",
+      "dyslipidaemia"
+    ],
+    "answer": 0,
+    "why_ar": "ص88: «Thiazolidinedions … Should not used in pt with heart failure» — ممنوعة في فشل القلب.",
+    "why_en": "TZDs are avoided in heart failure.",
+    "page": 88,
+    "x_ar": [
+      "صح: heart failure (ص88).",
+      "غلط: السمنة مش مانع.",
+      "غلط: الضغط مش مانع.",
+      "غلط: الدهون مش مانع."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-35",
+    "difficulty": "medium",
+    "q": "The onset of action of lispro insulin is ...",
+    "options": [
+      "5 to 10 minutes",
+      "30 minutes",
+      "2 hours",
+      "4 hours"
+    ],
+    "answer": 0,
+    "why_ar": "ص86: «Lispro 5 to 10 minutes — 30 to 90 minutes — 2 to 4 hours» — البداية 5-10 دقائق.",
+    "why_en": "Lispro acts within 5-10 minutes.",
+    "page": 86,
+    "x_ar": [
+      "صح: 5-10 minutes (ص86).",
+      "غلط: 30 دقيقة للـ Regular.",
+      "غلط: ساعتين للـ NPH.",
+      "غلط: 4 ساعات للـ Ultra Lente."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-36",
+    "difficulty": "hard",
+    "q": "Which of the following means a drug that inhibits the enzyme degrading incretin hormones?",
+    "options": [
+      "Dipeptidyl peptidase-4 inhibitor",
+      "Biguanide",
+      "Sulfonylurea",
+      "Alpha glucosidase inhibitor"
+    ],
+    "answer": 0,
+    "why_ar": "ص88: «Dipeptidyl peptidase-4 inhibitor: Inhibit enzyme degradation of incretin hormonesGLP1 AND GIP» — مثبط DPP-4.",
+    "why_en": "DPP-4 inhibitors block the breakdown of GLP-1 and GIP.",
+    "page": 88,
+    "x_ar": [
+      "صح: DPP-4 inhibitor (ص88).",
+      "غلط: الميتفورمين مش كده.",
+      "غلط: السلفونيل يوريا بتزود الإفراز.",
+      "غلط: ده بيمنع هضم النشويات."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-37",
+    "difficulty": "hard",
+    "q": "Side effects of dipeptidyl peptidase-4 inhibitors are skin rashes and ...",
+    "options": [
+      "nasopharyngitis",
+      "optic neuritis",
+      "lactic acidosis",
+      "hypoglycemia"
+    ],
+    "answer": 0,
+    "why_ar": "ص88: «Side effects : Skin rashes and nasopharengitis» — طفح جلدي والتهاب الأنف والبلعوم.",
+    "why_en": "Rash and nasopharyngitis are the listed side effects.",
+    "page": 88,
+    "x_ar": [
+      "صح: nasopharyngitis (ص88).",
+      "غلط: ده للإيثامبوتول.",
+      "غلط: ده للميتفورمين مش مذكور هنا.",
+      "غلط: مش من الآثار المذكورة."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-38",
+    "difficulty": "hard",
+    "q": "Alpha glucosidase inhibitors decrease the glucose peak postprandial when ...",
+    "options": [
+      "taken with food",
+      "taken on an empty stomach",
+      "injected",
+      "taken at bedtime"
+    ],
+    "answer": 0,
+    "why_ar": "ص88: «It decreases glucose peak postprandial, when taken with food» — بتتاخد مع الأكل.",
+    "why_en": "They are taken with food to blunt the postprandial peak.",
+    "page": 88,
+    "x_ar": [
+      "صح: with food (ص88).",
+      "غلط: على معدة فاضية غلط.",
+      "غلط: دي أقراص.",
+      "غلط: قبل النوم مش المذكور."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-39",
+    "difficulty": "hard",
+    "q": "Which of the following is a GLP-1 analogue?",
+    "options": [
+      "Exenatide",
+      "Gliclazide",
       "Metformin",
-      "Thiazolidinediones, because they cause oedema and weight gain",
-      "Alpha glucosidase inhibitors",
-      "DPP-4 inhibitors"
+      "Glargine"
     ],
-    "answer": 1,
-    "why_ar": "الثيازوليدينديون (insulin sensitizers) بيعملوا edema وزيادة وزن، وممنوعين في فشل القلب.",
-    "why_en": "Thiazolidinediones cause oedema and weight gain and should not be used in heart failure.",
+    "answer": 0,
+    "why_ar": "ص88: «GLP-1 analogues: exentides, liraglutides» — إكسيناتيد وليراجلوتيد.",
+    "why_en": "Exenatide is a GLP-1 analogue.",
     "page": 88,
     "x_ar": [
-      "غلط، ده دواء أساسي للسكر.",
-      "صح، الأدوية دي بتزود الوزن وتعمل تورم فممنوعة في فشل القلب.",
-      "غلط، دي أدوية تانية.",
-      "غلط، دي أدوية تانية."
+      "صح: Exenatide (ص88).",
+      "غلط: دي سلفونيل يوريا.",
+      "غلط: ده بيجوانيد.",
+      "غلط: ده أنسولين طويل المفعول."
     ]
   },
   {
-    "id": "med-diabetes-030",
+    "id": "med-diabetes-new-40",
     "difficulty": "hard",
-    "q": "How do DPP-4 inhibitors lower blood glucose?",
+    "q": "Side effects of GLP-1 analogues include all of the following except ...",
     "options": [
-      "They close the beta cell potassium channel",
-      "They inhibit the enzyme that degrades the incretin hormones GLP-1 and GIP",
-      "They increase hepatic glucose output",
-      "They block glucose absorption in the gut"
-    ],
-    "answer": 1,
-    "why_ar": "مثبطات الـ DPP-4 بتمنع تكسير incretins (GLP-1 و GIP)، وآثارها الجانبية طفح جلدي والتهاب أنف وحلق، وبتحتاج حذر في pancreatitis وضعف الكبد.",
-    "why_en": "DPP-4 inhibitors block the enzyme that degrades the incretin hormones GLP-1 and GIP.",
-    "page": 88,
-    "x_ar": [
-      "غلط، ده شغل السلفونيل يوريا.",
-      "صح، مثبطات الـ DPP-4 بتمنع تكسير هرمونات الـ incretin.",
-      "غلط، ده عكس المطلوب.",
-      "غلط، ده شغل أدوية تانية."
-    ]
-  },
-  {
-    "id": "med-diabetes-031",
-    "difficulty": "medium",
-    "q": "When are alpha glucosidase inhibitors used?",
-    "options": [
-      "Only in pregnancy",
-      "Only in type 1 diabetes",
-      "As first-line therapy in every patient",
-      "In patients unable to tolerate other drugs, taken with food to reduce the postprandial glucose peak"
+      "nausea",
+      "vomiting",
+      "diarrhoea",
+      "weight gain"
     ],
     "answer": 3,
-    "why_ar": "مثبطات الألفا جلوكوزيديز بتتاخد مع الأكل لتقليل ارتفاع السكر بعد الأكل، وبتستخدم بس لما المريض مش بيتحمل الأدوية التانية.",
-    "why_en": "Alpha glucosidase inhibitors are used in patients who cannot tolerate other drugs, taken with food to reduce the postprandial glucose peak.",
+    "why_ar": "ص88: «Side effects: Nausea, vomiting, diarrhea. Headache and dizziness» — زيادة الوزن من السلفونيل يوريا والـ TZD (ص87-88).",
+    "why_en": "Weight gain is not among the GLP-1 side effects listed.",
     "page": 88,
     "x_ar": [
-      "غلط، مش في الحمل.",
-      "غلط، مش في النوع الأول.",
-      "غلط، مش خط أول.",
-      "صح، دي بتستخدم لما المريض مش بيتحمل الأدوية التانية."
+      "غلط: nausea مذكور.",
+      "غلط: vomiting مذكور.",
+      "غلط: diarrhoea مذكور.",
+      "صح: weight gain مش من القايمة (ص88)."
     ]
   },
   {
-    "id": "med-diabetes-032",
-    "difficulty": "medium",
-    "q": "Which side effects are listed for GLP-1 analogues such as exenatide and liraglutide?",
+    "id": "med-diabetes-new-41",
+    "difficulty": "hard",
+    "q": "Hypoglycemia in a diabetic patient may follow a missed meal or severe exercise after insulin or ...",
     "options": [
-      "Hypoglycaemia and weight gain",
-      "Optic neuritis",
-      "Nausea, vomiting, diarrhoea, headache and dizziness, with caution in pancreatitis",
-      "Oedema and heart failure"
+      "oral hypoglycemic drugs",
+      "a high-fibre meal",
+      "insulin resistance",
+      "weight gain"
+    ],
+    "answer": 0,
+    "why_ar": "ص84: «Missed meal or severe exercise after insulin or oral hypoglycemic drugs» — بعد الأنسولين أو الأدوية الفموية.",
+    "why_en": "A missed meal after insulin or an oral agent causes hypoglycemia.",
+    "page": 84,
+    "x_ar": [
+      "صح: oral hypoglycemic drugs (ص84).",
+      "غلط: الألياف مش سبب.",
+      "غلط: المقاومة مش سبب نقص السكر.",
+      "غلط: زيادة الوزن مش سبب."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-42",
+    "difficulty": "hard",
+    "q": "In the diabetic diet, severe activity and pregnancy need ... calories per day.",
+    "options": [
+      "1500",
+      "2000",
+      "2500",
+      "3500"
+    ],
+    "answer": 3,
+    "why_ar": "ص85: «iii. Severe activity & pregnancy → 3500 cal/d» — 3500 سعر.",
+    "why_en": "Severe activity and pregnancy call for 3500 calories.",
+    "page": 85,
+    "x_ar": [
+      "غلط: 1500 للنشاط الخفيف.",
+      "غلط: 2000 مش مذكور.",
+      "غلط: 2500 للنشاط المتوسط.",
+      "صح: 3500 cal/d (ص85)."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-43",
+    "difficulty": "hard",
+    "q": "Symptoms of hypoglycemia include all of the following except ...",
+    "options": [
+      "tachycardia",
+      "sweating",
+      "tremors",
+      "polyuria"
+    ],
+    "answer": 3,
+    "why_ar": "ص84: «1-Tachycardia ( palpitation ). 2- Sweating. 3- Tremors. 4- Anxiety. 5- Hunger pain … 10- Coma» — كثرة البول من أعراض ارتفاع السكر مش نقصه.",
+    "why_en": "Polyuria is a hyperglycemic symptom, not a hypoglycemic one.",
+    "page": 84,
+    "x_ar": [
+      "غلط: tachycardia مذكور.",
+      "غلط: sweating مذكور.",
+      "غلط: tremors مذكور.",
+      "صح: polyuria مش من الأعراض (ص84)."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-44",
+    "difficulty": "hard",
+    "q": "A conscious hypoglycemic patient is treated with ... in the form of candy.",
+    "options": [
+      "oral glucose",
+      "IV glucose",
+      "IM glucagon",
+      "subcutaneous insulin"
+    ],
+    "answer": 0,
+    "why_ar": "ص84: «If patient is conscious: oral glucose in the form of candy» — جلوكوز فموي.",
+    "why_en": "A conscious patient takes oral glucose.",
+    "page": 84,
+    "x_ar": [
+      "صح: oral glucose (ص84).",
+      "غلط: الوريدي للحالة الغائبة عن الوعي.",
+      "غلط: الجلوكاجون مش مذكور.",
+      "غلط: الأنسولين يزود النقص."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-45",
+    "difficulty": "hard",
+    "q": "A comatose hypoglycemic patient is treated with ... IV.",
+    "options": [
+      "50 gm of 50% glucose",
+      "10 gm of 10% glucose",
+      "insulin 10 units",
+      "normal saline"
+    ],
+    "answer": 0,
+    "why_ar": "ص84: «If there is coma: IV glucose 50 gm 50 %» — 50 جرام جلوكوز 50%.",
+    "why_en": "Coma is treated with 50 g of 50% glucose IV.",
+    "page": 84,
+    "x_ar": [
+      "صح: 50 gm 50% (ص84).",
+      "غلط: التركيز والحجم مش المذكورين.",
+      "غلط: الأنسولين ممنوع.",
+      "غلط: المحلول الملحي مش الجلوكوز."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-46",
+    "difficulty": "hard",
+    "q": "Hypoglycemia due to sulphonylurea may persist for ... so glucose has to be infused for a long time.",
+    "options": [
+      "days",
+      "minutes",
+      "hours only",
+      "weeks"
+    ],
+    "answer": 0,
+    "why_ar": "ص84: «Hypoglycemia due to oral hypoglycemic drugs ( sulphonylurea ) : may persist for long time ( days )» — أيام.",
+    "why_en": "Sulphonylurea hypoglycemia can last for days.",
+    "page": 84,
+    "x_ar": [
+      "صح: days (ص84).",
+      "غلط: دقائق قليلة جداً.",
+      "غلط: ساعات مش الوصف.",
+      "غلط: أسابيع مش المذكور."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-47",
+    "difficulty": "hard",
+    "q": "In the diabetic diet, mild activity needs ... calories per day.",
+    "options": [
+      "1500",
+      "2000",
+      "2500",
+      "3500"
+    ],
+    "answer": 0,
+    "why_ar": "ص85: «i. Mild activity → 1500 cal/d» — 1500 سعر.",
+    "why_en": "Mild activity needs 1500 calories daily.",
+    "page": 85,
+    "x_ar": [
+      "صح: 1500 cal/d (ص85).",
+      "غلط: 2000 مش مذكور.",
+      "غلط: 2500 للنشاط المتوسط.",
+      "غلط: 3500 للنشاط الشديد والحمل."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-48",
+    "difficulty": "hard",
+    "q": "Carbohydrates provide ... of the calories in the diabetic diet.",
+    "options": [
+      "30%",
+      "40%",
+      "50%",
+      "60%"
     ],
     "answer": 2,
-    "why_ar": "الـ GLP-1 analogues: غثيان وقيء وإسهال وصداع ودوخة، مع حذر في التهاب البنكرياس.",
-    "why_en": "GLP-1 analogues cause nausea, vomiting, diarrhoea, headache and dizziness, with caution in pancreatitis.",
-    "page": 88,
+    "why_ar": "ص85: «CHO : 50% of calories . avoid simple sugars» — 50% كربوهيدرات.",
+    "why_en": "Carbohydrates make up 50% of the calories.",
+    "page": 85,
     "x_ar": [
-      "غلط، الأدوية دي مش بتعمل نقص سكر ولا زيادة وزن.",
-      "غلط، ده مش من آثارها.",
-      "صح، آثارها غثيان وقيء وإسهال وصداع ودوخة، مع حذر في التهاب البنكرياس.",
-      "غلط، ده مش من آثارها."
+      "غلط: 30% دي نسبة الدهون.",
+      "غلط: 40% مش المذكور.",
+      "صح: 50% (ص85).",
+      "غلط: 60% أعلى."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-49",
+    "difficulty": "hard",
+    "q": "The diabetic diet is given as 3 main meals plus ... snacks in between.",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "why_ar": "ص85: «3 main meals + 2 snacks in between, to avoid hyperglycemia or hypoglycemia» — وجبتين خفيفتين.",
+    "why_en": "Three meals plus two snacks.",
+    "page": 85,
+    "x_ar": [
+      "صح: 2 snacks (ص85).",
+      "غلط: وجبة واحدة مش المذكور.",
+      "غلط: 3 كتير.",
+      "غلط: 4 كتير."
+    ]
+  },
+  {
+    "id": "med-diabetes-new-50",
+    "difficulty": "hard",
+    "q": "Which of the following insulins has a flat action without a peak?",
+    "options": [
+      "Glargine",
+      "Lispro",
+      "Regular",
+      "NPH"
+    ],
+    "answer": 0,
+    "why_ar": "ص86: «Glargine 1 to 3 hours — flat without a peak — 18-24 hours» — الأنسولين القاعدي بدون قمة.",
+    "why_en": "Glargine has a flat profile with no peak.",
+    "page": 86,
+    "x_ar": [
+      "صح: Glargine (ص86).",
+      "غلط: ليزبرو قمته 30-90 دقيقة.",
+      "غلط: ريجلر قمته 2-4 ساعات.",
+      "غلط: NPH قمته 6-12 ساعة."
     ]
   }
 ];

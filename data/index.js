@@ -535,7 +535,7 @@ window.QBANK_INDEX = {
           "name_ar": "مرض السكري",
           "name_en": "Diabetes mellitus",
           "pages": "80-88",
-          "count": 32
+          "count": 50
         },
         {
           "id": "med-thyroid",
