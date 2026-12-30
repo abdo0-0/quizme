@@ -308,7 +308,7 @@ window.QBANK_INDEX = {
           "name_ar": "التفكير الناقد",
           "name_en": "Critical thinking",
           "pages": "109-120",
-          "count": 19
+          "count": 50
         },
         {
           "id": "cog-abstract-thinking",

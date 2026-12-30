@@ -1,402 +1,1053 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["cog-critical-thinking"] = [
   {
-    "id": "cog-154",
+    "id": "cog-criticalthinking-new-01",
     "difficulty": "easy",
-    "q": "Critical thinking is described as thinking that is:",
+    "q": "Which form of thinking is described as reasonable, reflective and focused on determining what to believe or how to act?",
     "options": [
-      "Fast, automatic and based only on first impressions and feelings",
-      "Creative, spontaneous and free of any standards",
-      "Reasonable, reflective and focused on what to believe or do",
-      "Focused on memorising facts for examinations"
-    ],
-    "answer": 2,
-    "why_ar": "التفكير النقدي تفكير عقلاني وتأملي، وبيهتم بتحديد إيه اللي نصدقه أو إزاي نتصرّف، وبيحاسب نفسه على معايير زي الوضوح والمنطق.",
-    "why_en": "Critical thinking is reasonable, reflective thinking focused on determining what to believe or how to act, and it holds itself to standards such as clarity and rationality.",
-    "page": 110,
-    "x_ar": [
-      "غلط، التفكير النقدي مش مجرد سرعة أو مشاعر، ده تفكير عقلاني.",
-      "غلط، التفكير النقدي بيعتمد على معايير مش مجرد إبداع عشوائي.",
-      "صح، التفكير النقدي تفكير عقلاني وتأملي بيحدد إيه اللي نصدقه أو إزاي نتصرف.",
-      "غلط، التفكير النقدي مش مجرد حفظ معلومات للامتحانات."
-    ]
-  },
-  {
-    "id": "cog-155",
-    "difficulty": "medium",
-    "q": "Which of these is one of the elements of thought?",
-    "options": [
-      "Visual acuity",
-      "Point of view",
-      "Muscle tone",
-      "Reaction time"
-    ],
-    "answer": 1,
-    "why_ar": "عناصر التفكير في الكتاب: الغرض، السؤال المطروح، الافتراضات، وجهة النظر، المعلومات، المفاهيم، الاستنتاجات، والتبعات.",
-    "why_en": "The elements of thought include purpose, question at issue, assumptions, point of view, information, concepts, inferences and implications.",
-    "page": 111,
-    "x_ar": [
-      "غلط، دي قدرة بدنية مش عنصر من عناصر التفكير.",
-      "صح، وجهة النظر هي واحدة من عناصر التفكير الأساسية.",
-      "غلط، ده مصطلح طبي مش من عناصر التفكير.",
-      "غلط، ده مقياس للسرعة مش عنصر من عناصر التفكير."
-    ]
-  },
-  {
-    "id": "cog-156",
-    "difficulty": "hard",
-    "q": "In the critical thinking process, step 2 (exploring interpretations and connections) requires:",
-    "options": [
-      "Recognizing one's own bias and organizing information",
-      "Prioritizing alternatives and defending a chosen solution",
-      "Identifying the problem and all its uncertainties",
-      "Monitoring and refining the chosen strategy"
-    ],
-    "answer": 0,
-    "why_ar": "الخطوة الثانية (تعقيد معرفي متوسط) بتشمل الوعي بالتحيز الشخصي وعرض وجهات النظر البديلة وتنظيم المعلومات بشكل مفيد.",
-    "why_en": "Step 2, of moderate cognitive complexity, includes recognizing one's own bias, articulating alternative points of view and organizing information meaningfully.",
-    "page": 114,
-    "x_ar": [
-      "صح، الخطوة دي بتشمل الوعي بالتحيز الشخصي وتنظيم المعلومات.",
-      "غلط، ده بيحصل في خطوات تانية متقدمة.",
-      "غلط، تحديد المشكلة ده في الخطوة الأولى.",
-      "غلط، ده بيحصل في الخطوة الرابعة."
-    ]
-  },
-  {
-    "id": "cog-157",
-    "difficulty": "hard",
-    "q": "Which step of the critical thinking process has the highest cognitive complexity?",
-    "options": [
-      "Exploring interpretations and connections",
-      "Integrating, monitoring and refining strategies",
-      "Prioritizing alternatives and communicating conclusions",
-      "Identifying the problem and its uncertainties"
-    ],
-    "answer": 1,
-    "why_ar": "الخطوة الرابعة هي الأعلى في التعقيد المعرفي: دمج ومراقبة وتنقيح الاستراتيجيات مع الاعتراف بحدود الحل المختار.",
-    "why_en": "Step 4, integrating, monitoring and refining strategies for re-addressing the problem, has the highest cognitive complexity.",
-    "page": 114,
-    "x_ar": [
-      "غلط، دي خطوة متوسطة التعقيد.",
-      "صح، الخطوة الرابعة هي الأعلى في التعقيد المعرفي لأنها بتدمج وتراقب الاستراتيجيات.",
-      "غلط، دي خطوة تانية مش الأعلى تعقيداً.",
-      "غلط، دي الخطوة الأولى."
-    ]
-  },
-  {
-    "id": "cog-158",
-    "difficulty": "medium",
-    "q": "The first component of critical thinking for a nurse is:",
-    "options": [
-      "A large number of clinical years",
-      "A fixed set of personal beliefs",
-      "A high score in examinations",
-      "A specific knowledge base"
+      "Creative thinking",
+      "Abstract thinking",
+      "Divergent thinking",
+      "Critical thinking"
     ],
     "answer": 3,
-    "why_ar": "أول مكون هو القاعدة المعرفية الخاصة، وبتختلف حسب الخبرة التعليمية وبتشمل العلوم الأساسية والإنسانيات والتمريض.",
-    "why_en": "The first component is the nurse's specific knowledge base, which varies with educational experience and includes basic sciences, humanities and nursing.",
-    "page": 114,
+    "why_ar": "ص110: Critical thinking is a form of thinking that is reasonable, reflective, and focused on determining what to believe or how to act، وبتلتزم بمعايير زي الوضوح والعقلانية.",
+    "why_en": "Critical thinking is reasonable, reflective and focused on what to believe or how to act.",
+    "page": 110,
     "x_ar": [
-      "غلط، الخبرة السنين مش هي المكون الأول.",
-      "غلط، المعتقدات الشخصية مش هي القاعدة المعرفية.",
-      "غلط، الدرجات مش هي المكون الأساسي.",
-      "صح، القاعدة المعرفية هي أول مكون وبتشمل العلوم والتمريض."
+      "غلط: الـ Creative thinking عملية متشعبة لتوليد أفكار.",
+      "غلط: الـ Abstract thinking موضوع محاضرة تانية.",
+      "غلط: الـ Divergent وصف للتفكير الإبداعي.",
+      "صح: التعريف ده في ص110."
     ]
   },
   {
-    "id": "cog-159",
-    "difficulty": "medium",
-    "q": "Which of these is a critical thinking competency listed in the book?",
+    "id": "cog-criticalthinking-new-02",
+    "difficulty": "easy",
+    "q": "Critical thinking holds itself to various standards, like clarity and ...",
     "options": [
-      "Physical assessment only",
-      "Medication calculation only",
-      "Hand hygiene technique",
+      "rationality",
+      "popularity",
+      "speed",
+      "novelty"
+    ],
+    "answer": 0,
+    "why_ar": "ص110: It holds itself to various standards, like clarity and rationality.",
+    "why_en": "Critical thinking holds to standards such as clarity and rationality.",
+    "page": 110,
+    "x_ar": [
+      "صح: clarity and rationality (ص110).",
+      "غلط: الشعبية مش معيار للتفكير النقدي.",
+      "غلط: السرعة مش معيار.",
+      "غلط: الجدة مش معيار."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-03",
+    "difficulty": "easy",
+    "q": "Which universal intellectual standard asks whether the information is connected to the question at hand?",
+    "options": [
+      "Breadth",
+      "Relevance",
+      "Logic",
+      "Depth"
+    ],
+    "answer": 1,
+    "why_ar": "ص116: Relevant → Is the information connected to the question at hand?",
+    "why_en": "Relevance asks whether the information connects to the question at hand.",
+    "page": 116,
+    "x_ar": [
+      "غلط: الـ Breadth بيسأل عن وجهات نظر تانية.",
+      "صح: Relevant (ص116).",
+      "غلط: الـ Logic بيسأل هل الاستنتاج منطقي من الأدلة.",
+      "غلط: الـ Depth بيسأل هل الكلام بيغطي تعقيد الموضوع."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-04",
+    "difficulty": "easy",
+    "q": "Which universal intellectual standard is defined in the book simply as truth?",
+    "options": [
+      "truth",
+      "speed",
+      "novelty",
+      "clarity"
+    ],
+    "answer": 0,
+    "why_ar": "ص116: Accurate → Accuracy = TRUTH. Is it true? فالـ accuracy هي المعيار اللي الكتاب بيعرّفه بالحقيقة نفسها. الوضوح معيار منفصل في نفس الصفحة، والدقة كذلك، والشمول كذلك.",
+    "why_en": "The book equates accuracy with truth.",
+    "page": 116,
+    "x_ar": [
+      "صح: Accuracy = TRUTH (ص116).",
+      "غلط: الوضوح معيار منفصل في نفس الصفحة.",
+      "غلط: الدقة معيار منفصل.",
+      "غلط: الشمول معيار منفصل."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-05",
+    "difficulty": "easy",
+    "q": "Which critical thinking competency is described as the sum total of nursing activities including assessment, intervention and evaluation?",
+    "options": [
+      "The scientific method",
+      "Problem solving",
+      "Decision making",
       "The nursing process"
     ],
     "answer": 3,
-    "why_ar": "الكفايات المذكورة: الطريقة العلمية وحل المشكلات واتخاذ القرار والعملية التمريضية.",
-    "why_en": "The listed competencies are the scientific method, problem solving, decision making and the nursing process.",
+    "why_ar": "ص115: Nursing process → It is the sum total of nursing activities which includes assessment (identifying needs), intervention (ministering to needs), and evaluation (validating the effectiveness of the help given).",
+    "why_en": "The nursing process covers assessment, intervention and evaluation.",
     "page": 115,
     "x_ar": [
-      "غلط، التقييم جزء من العملية التمريضية مش كفاية لوحده.",
-      "غلط، حساب الجرعات مهارة تقنية مش كفاية تفكير نقدي.",
-      "غلط، غسيل الإيد مهارة عملية مش كفاية تفكير نقدي.",
-      "صح، العملية التمريضية هي واحدة من كفايات التفكير النقدي."
+      "غلط: الـ Scientific method عن الفرضيات والتجريب.",
+      "غلط: الـ Problem solving عن تفاصيل المشكلة للوصول لحل.",
+      "غلط: الـ Decision making عن الموازنة بين البدائل.",
+      "صح: Nursing process (ص115)."
     ]
   },
   {
-    "id": "cog-160",
+    "id": "cog-criticalthinking-new-06",
     "difficulty": "medium",
-    "q": "The nursing process is described as including:",
+    "q": "Critical thinking is the intellectually disciplined process of actively and skillfully conceptualizing, applying, analyzing, synthesizing and/or ... information gathered from observation, experience, reflection, reasoning or communication.",
     "options": [
-      "Planning, budgeting and staffing",
-      "Assessment, intervention and evaluation",
-      "Diagnosis, prescription and surgery of the patient",
-      "Teaching, research and publishing"
+      "repeating",
+      "evaluating",
+      "memorizing",
+      "ignoring"
     ],
     "answer": 1,
-    "why_ar": "العملية التمريضية في الكتاب: التقييم (تحديد الاحتياجات)، والتدخل (تلبية الاحتياجات)، والتقييم النهائي (التحقق من فعالية المساعدة).",
-    "why_en": "The nursing process includes assessment (identifying needs), intervention (ministering to needs) and evaluation (validating the effectiveness of the help given).",
-    "page": 115,
+    "why_ar": "ص110: ... actively and skillfully conceptualizing, applying, analyzing, synthesizing, and/or evaluating information gathered from, or generated by, observation, experience, reflection, reasoning, or communication, as a guide to belief and action.",
+    "why_en": "The definition includes evaluating the information as a guide to belief and action.",
+    "page": 110,
     "x_ar": [
-      "غلط، الميزانية والتوظيف مش جزء من العملية التمريضية.",
-      "صح، العملية التمريضية بتشمل التقييم والتدخل والتقييم النهائي.",
-      "غلط، التمريض مش بيعمل جراحة أو بيوصف أدوية.",
-      "غلط، التدريس والبحث مش هما العملية التمريضية."
+      "غلط: مش ده اللي مكتوب.",
+      "صح: evaluating (ص110).",
+      "غلط: الحفظ مش من سلسلة العمليات دي.",
+      "غلط: مش ده اللي مكتوب."
     ]
   },
   {
-    "id": "cog-161",
-    "difficulty": "hard",
-    "q": "Humility as an attitude for critical thinking means:",
+    "id": "cog-criticalthinking-new-07",
+    "difficulty": "medium",
+    "q": "Critical thinking is a purposeful, self-regulatory judgment that results in interpretation, analysis, evaluation and ... , as well as explanation of the considerations behind it.",
     "options": [
-      "Avoiding responsibility for your own decisions",
-      "Recognizing your own limitations and liability to error",
-      "Being confident that your own conclusions are always correct",
-      "Accepting every opinion without any evaluation"
+      "memorization",
+      "imitation",
+      "persuasion",
+      "inference"
+    ],
+    "answer": 3,
+    "why_ar": "ص110: Critical thinking is a purposeful, self-regulatory judgment which results in interpretation, analysis, evaluation and inference as well as explanation of the evidential conceptual, methodological, or contextual considerations.",
+    "why_en": "The definition names interpretation, analysis, evaluation and inference.",
+    "page": 110,
+    "x_ar": [
+      "غلط: مش من النواتج المذكورة.",
+      "غلط: مش من النواتج المذكورة.",
+      "غلط: مش من النواتج المذكورة.",
+      "صح: inference (ص110)."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-08",
+    "difficulty": "medium",
+    "q": "The first element of thought is that all reasoning has a ... , which you should state clearly and keep checking that you are still on target.",
+    "options": [
+      "deadline",
+      "purpose",
+      "audience",
+      "budget"
     ],
     "answer": 1,
-    "why_ar": "التواضع الفكري معناه تعترف بحدودك واحتمال وقوعك في الخطأ، وتبتعد عن الغرور اللي ممكن يظهر عند بعض المعلمين.",
-    "why_en": "Humility is recognizing one's own limitations and liability to error, and avoiding the arrogance sometimes displayed by teachers.",
+    "why_ar": "ص112: 1) All reasoning has a purpose، ومن التوجيهات: state your purpose clearly، وdistinguish your purpose from related purposes، وcheck periodically to be sure you are still on target، وchoose significant and realistic purposes.",
+    "why_en": "All reasoning has a purpose that should be stated clearly.",
+    "page": 112,
+    "x_ar": [
+      "غلط: مش من عناصر التفكير المذكورة.",
+      "صح: a purpose (ص112).",
+      "غلط: مش من عناصر التفكير المذكورة.",
+      "غلط: مش من عناصر التفكير المذكورة."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-09",
+    "difficulty": "medium",
+    "q": "The third element of thought is that all reasoning is based on ... , which you should identify and determine whether they are justifiable.",
+    "options": [
+      "statistics",
+      "opinions",
+      "emotions",
+      "assumptions"
+    ],
+    "answer": 3,
+    "why_ar": "ص112: 3) All reasoning is based on assumptions → Clearly identify your assumptions and determine whether they are justifiable، وكمان فكر إزاي الافتراضات دي بتشكّل وجهة نظرك.",
+    "why_en": "All reasoning rests on assumptions that should be checked for justification.",
+    "page": 112,
+    "x_ar": [
+      "غلط: مش ده العنصر المذكور.",
+      "غلط: مش ده العنصر المذكور.",
+      "غلط: مش ده العنصر المذكور.",
+      "صح: assumptions (ص112)."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-10",
+    "difficulty": "medium",
+    "q": "The fourth element of thought is that all reasoning is done from some ... , so you should seek others and identify their strengths as well as weaknesses.",
+    "options": [
+      "point of view",
+      "time zone",
+      "language",
+      "institution"
+    ],
+    "answer": 0,
+    "why_ar": "ص112: 4) All reasoning is done from some point of view → Identify your point of view، وSeek other points of view and identify their strengths as well as weaknesses، وStrive to be fair-minded.",
+    "why_en": "All reasoning comes from some point of view.",
+    "page": 112,
+    "x_ar": [
+      "صح: point of view (ص112).",
+      "غلط: مش من عناصر التفكير.",
+      "غلط: مش من عناصر التفكير.",
+      "غلط: مش من عناصر التفكير."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-11",
+    "difficulty": "medium",
+    "q": "The sixth element of thought is that all reasoning is expressed through, and shaped by, concepts and ...",
+    "options": [
+      "habits",
+      "numbers",
+      "feelings",
+      "ideas"
+    ],
+    "answer": 3,
+    "why_ar": "ص113: 6) All reasoning is expressed through, and shaped by, concepts and ideas، ومن التوجيهات تحديد المفاهيم الأساسية وشرحها بوضوح والنظر في مفاهيم بديلة.",
+    "why_en": "Reasoning is expressed through concepts and ideas.",
+    "page": 113,
+    "x_ar": [
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "صح: concepts and ideas (ص113)."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-12",
+    "difficulty": "medium",
+    "q": "When drawing inferences, the book advises you to infer only what the evidence ...",
+    "options": [
+      "implies",
+      "suggests elsewhere",
+      "could support with more data",
+      "is expected to show"
+    ],
+    "answer": 0,
+    "why_ar": "ص113: 7) All reasoning contains inferences or interpretations → Infer only what the evidence implies، وCheck inferences for their consistency، وIdentify assumptions that lead to inferences.",
+    "why_en": "Infer only what the evidence implies.",
+    "page": 113,
+    "x_ar": [
+      "صح: only what the evidence implies (ص113).",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-13",
+    "difficulty": "medium",
+    "q": "Step 1 of the critical thinking process includes identifying the problem, the relevant information and all uncertainties, with awareness that there is more than one correct ...",
+    "options": [
+      "assumption",
+      "standard",
+      "solution",
+      "question"
+    ],
+    "answer": 2,
+    "why_ar": "ص114: Step 1 → Identify the problem, the relevant information, and all uncertainties about the problem. This includes awareness that there is more than one correct solution. (Low cognitive complexity)",
+    "why_en": "Step 1 includes awareness that more than one correct solution exists.",
+    "page": 114,
+    "x_ar": [
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "صح: more than one correct solution (ص114).",
+      "غلط: السؤال هو الـ question at issue في عناصر التفكير."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-14",
+    "difficulty": "medium",
+    "q": "Step 3 of the critical thinking process is to prioritize alternatives and ... conclusions, defending the solution option chosen.",
+    "options": [
+      "postpone",
+      "withhold",
+      "repeat",
+      "communicate"
+    ],
+    "answer": 3,
+    "why_ar": "ص114: Step 3: Prioritize alternatives and communicate conclusions. This includes thorough analysis, developing the guidelines used for prioritizing factors, and defending the solution option chosen.",
+    "why_en": "Step 3 prioritizes alternatives and communicates conclusions.",
+    "page": 114,
+    "x_ar": [
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "صح: communicate conclusions (ص114)."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-15",
+    "difficulty": "medium",
+    "q": "The scientific method consists of the collection of data through observation and experimentation, and the formulation and testing of ...",
+    "options": [
+      "budgets",
+      "questionnaires",
+      "schedules",
+      "hypotheses"
+    ],
+    "answer": 3,
+    "why_ar": "ص115: A scientific method consists of the collection of data through observation and experimentation, and the formulation and testing of hypotheses.",
+    "why_en": "The scientific method formulates and tests hypotheses.",
+    "page": 115,
+    "x_ar": [
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "صح: hypotheses (ص115)."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-16",
+    "difficulty": "medium",
+    "q": "Humility, as an attitude for critical thinking, means recognizing one's own limitations and liability to ... , and avoiding arrogance.",
+    "options": [
+      "error",
+      "praise",
+      "change",
+      "silence"
+    ],
+    "answer": 0,
+    "why_ar": "ص116: Humility → Recognizing one's own limitations and liability to error, and avoiding the arrogance sometimes displayed by teachers.",
+    "why_en": "Humility recognises your own liability to error.",
     "page": 116,
     "x_ar": [
-      "غلط، التواضع معناه تحمل المسؤولية مش الهروب منها.",
-      "صح، التواضع الفكري هو الاعتراف بحدودك واحتمال خطئك.",
-      "غلط، ده عكس التواضع تماماً.",
-      "غلط، التواضع مش معناه قبول أي كلام من غير تفكير."
+      "صح: liability to error (ص116).",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب."
     ]
   },
   {
-    "id": "cog-162",
+    "id": "cog-criticalthinking-new-17",
     "difficulty": "medium",
-    "q": "Which of the universal intellectual standards asks whether the statement is TRUE?",
+    "q": "Which step of the critical thinking process is described as exploring interpretations and connections, recognizing one's own bias and organizing information in meaningful ways?",
+    "options": [
+      "Step 2",
+      "Step 3",
+      "Step 4",
+      "Step 1"
+    ],
+    "answer": 0,
+    "why_ar": "ص114: Step 2: Explore interpretations and connections. This includes recognize one's own bias, articulating the reasoning associated with alternative points of view, and organizing information in meaningful ways. (Moderate cognitive complexity)",
+    "why_en": "Step 2 explores interpretations and connections.",
+    "page": 114,
+    "x_ar": [
+      "صح: Step 2 (ص114).",
+      "غلط: الخطوة التالتة عن ترتيب البدائل وإعلان النتائج.",
+      "غلط: الخطوة الرابعة عن الدمج والمراقبة والتحسين.",
+      "غلط: الخطوة الأولى عن تحديد المشكلة وعدم اليقين."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-18",
+    "difficulty": "medium",
+    "q": "Which step of the critical thinking process is described as having the highest cognitive complexity?",
+    "options": [
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Step 4"
+    ],
+    "answer": 3,
+    "why_ar": "ص114: Step 4: Integrate, monitor, and refine strategies for re-addressing the problem ... (Highest cognitive complexity)، والخطوات بتزيد في التعقيد المعرفي من الأولى للرابعة.",
+    "why_en": "Step 4 carries the highest cognitive complexity.",
+    "page": 114,
+    "x_ar": [
+      "غلط: الخطوة الأولى low cognitive complexity.",
+      "غلط: الخطوة التانية moderate.",
+      "غلط: الخطوة التالتة high.",
+      "صح: Step 4 = Highest cognitive complexity (ص114)."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-19",
+    "difficulty": "medium",
+    "q": "Which critical thinking competency refers to a body of techniques for investigating phenomena, acquiring new knowledge, or correcting and integrating previous knowledge?",
+    "options": [
+      "The scientific method",
+      "The nursing process",
+      "Problem solving",
+      "Decision making"
+    ],
+    "answer": 0,
+    "why_ar": "ص115: Scientific method refers to a body of techniques for investigating phenomena, acquiring new knowledge, or correcting and integrating previous knowledge.",
+    "why_en": "The scientific method is a body of techniques for investigating phenomena.",
+    "page": 115,
+    "x_ar": [
+      "صح: the scientific method (ص115).",
+      "غلط: الـ Nursing process عن تقييم وتدخل وتقييم النتائج.",
+      "غلط: الـ Problem solving عن الوصول لحل المشكلة.",
+      "غلط: الـ Decision making عن الاختيار بين البدائل."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-20",
+    "difficulty": "medium",
+    "q": "Which competency requires thinking critically through the possible choices and weighing the positives and negatives of each option, along with all alternatives and outcomes?",
+    "options": [
+      "The scientific method",
+      "The nursing process",
+      "Problem solving",
+      "Decision making"
+    ],
+    "answer": 3,
+    "why_ar": "ص115: Decision Making → Making a choice or decision requires thinking critically through the possible choices and evaluating which will work best for you، وعشان تقرر صح لازم توازن بين إيجابيات وسلبيات كل خيار وتعتبر البدائل والنتائج.",
+    "why_en": "Decision making weighs positives and negatives of each option.",
+    "page": 115,
+    "x_ar": [
+      "غلط: الـ Scientific method عن الفرضيات والتجريب.",
+      "غلط: الـ Nursing process عن أنشطة التمريض.",
+      "غلط: الـ Problem solving عن تفاصيل المشكلة للوصول لحل.",
+      "صح: Decision making (ص115)."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-21",
+    "difficulty": "medium",
+    "q": "Which universal intellectual standard asks whether a statement addresses the complexity of the issue?",
     "options": [
       "Breadth",
       "Depth",
-      "Clarity of expression",
-      "Accuracy"
-    ],
-    "answer": 3,
-    "why_ar": "معيار الدقة (Accuracy) هو نفسه الحقيقة: هل الكلام صحيح؟ أما الوضوح فبيسأل هل العبارة مفهومة.",
-    "why_en": "Accuracy equals truth: is it true? Clarity asks whether the statement can be understood and evaluated at all.",
-    "page": 116,
-    "x_ar": [
-      "غلط، الاتساع بيسأل عن وجهات نظر تانية.",
-      "غلط، العمق بيسأل عن تفاصيل أكتر.",
-      "غلط، الوضوح بيسأل هل الكلام مفهوم.",
-      "صح، الدقة هي اللي بتسأل هل الكلام صحيح وحقيقي."
-    ]
-  },
-  {
-    "id": "cog-163",
-    "difficulty": "medium",
-    "q": "The intellectual standard of breadth asks:",
-    "options": [
-      "Is there enough detail in the statement to understand it completely",
-      "Are there other points of view or other ways to consider this?",
-      "Does the conclusion follow from the evidence given?",
-      "Is the information connected to the question at hand?"
+      "Precision",
+      "Relevance"
     ],
     "answer": 1,
-    "why_ar": "معيار الاتساع (Breadth) بيسأل هل فيه وجهات نظر تانية أو طرق تانية للنظر للموضوع، وهل بتعتبر العوامل الأساسية.",
-    "why_en": "Breadth asks whether there are other points of view or other ways to consider the question and whether the key factors are considered.",
+    "why_ar": "ص116: Depth → Does the statement, fact, etc. address the complexity of the issue?",
+    "why_en": "Depth asks whether the statement addresses the complexity of the issue.",
     "page": 116,
     "x_ar": [
-      "غلط، ده معيار العمق أو الوضوح.",
-      "صح، الاتساع بيسأل هل فيه وجهات نظر تانية أو طرق تانية للنظر للموضوع.",
-      "غلط، ده معيار المنطق.",
-      "غلط، ده معيار الصلة بالموضوع."
+      "غلط: الـ Breadth عن وجهات النظر التانية.",
+      "صح: Depth (ص116).",
+      "غلط: الـ Precision عن كفاية التفاصيل.",
+      "غلط: الـ Relevance عن ارتباط المعلومة بالسؤال."
     ]
   },
   {
-    "id": "cog-164",
+    "id": "cog-criticalthinking-new-22",
     "difficulty": "medium",
-    "q": "The dimensions of critical thinking are:",
+    "q": "Which universal intellectual standard asks whether there are other points of view or other ways to consider the question?",
     "options": [
-      "Physical strength and endurance",
-      "Attention span and reaction time",
-      "Memory capacity and processing speed of the brain",
-      "Cognitive skills and affective dispositions"
+      "Accuracy",
+      "Logic",
+      "Breadth",
+      "Depth"
     ],
-    "answer": 3,
-    "why_ar": "أبعاد التفكير النقدي بتشمل المهارات المعرفية والاستعدادات الوجدانية (Affective dispositions).",
-    "why_en": "The dimensions of critical thinking comprise cognitive skills and affective dispositions.",
+    "answer": 2,
+    "why_ar": "ص116: Breadth → Are there other points of view or other ways to consider this question? Are you considering the key factors?",
+    "why_en": "Breadth asks about other points of view.",
     "page": 116,
     "x_ar": [
-      "غلط، القوة البدنية مش من أبعاد التفكير النقدي.",
-      "غلط، سرعة رد الفعل مش من أبعاد التفكير النقدي.",
-      "غلط، الذاكرة مش هي البعد الأساسي المذكور.",
-      "صح، أبعاد التفكير النقدي هي المهارات المعرفية والاستعدادات الوجدانية."
+      "غلط: الـ Accuracy عن الحقيقة.",
+      "غلط: الـ Logic عن منطقية الاستنتاج.",
+      "صح: Breadth (ص116).",
+      "غلط: الـ Depth عن تعقيد الموضوع."
     ]
   },
   {
-    "id": "cog-165",
-    "difficulty": "hard",
-    "q": "Self-regulation as a critical thinking skill means:",
+    "id": "cog-criticalthinking-new-23",
+    "difficulty": "medium",
+    "q": "Which cognitive critical thinking skill is described as querying claims, assessing arguments, recognizing faulty reasoning and reaching appropriate conclusions?",
     "options": [
-      "Suppressing your emotions during a discussion",
-      "Constantly monitoring your own thinking against criteria",
-      "Regulating the workload of the nursing team",
-      "Following the unit's protocols without question or review"
+      "Analysis",
+      "Inference",
+      "Explanation",
+      "Interpretation"
     ],
     "answer": 1,
-    "why_ar": "التنظيم الذاتي إنك تراقب تفكيرك باستمرار حسب معايير زي الوضوح والدقة والاتساق والمنطق وتصحح نفسك.",
-    "why_en": "Self-regulation is constantly monitoring one's own thinking using universal criteria such as clarity, precision and logicalness, and correcting oneself.",
+    "why_ar": "ص117: Inference → querying claims, assessing arguments (recognizes faulty reasoning) and reaching conclusions which are appropriate to the care of the patient.",
+    "why_en": "Inference queries claims and reaches conclusions.",
     "page": 117,
     "x_ar": [
-      "غلط، التنظيم الذاتي مش كبت مشاعر.",
-      "صح، التنظيم الذاتي هو مراقبة تفكيرك وتصحيحه باستمرار.",
-      "غلط، ده شغل إداري مش مهارة تفكير نقدي.",
-      "غلط، ده عكس التفكير النقدي."
+      "غلط: الـ Analysis فحص الأفكار والحجج.",
+      "صح: Inference (ص117).",
+      "غلط: الـ Explanation شرح وتبرير الاستدلال.",
+      "غلط: الـ Interpretation تفسير المشاكل والبيانات."
     ]
   },
   {
-    "id": "cog-166",
-    "difficulty": "hard",
-    "q": "Which disposition describes being courageous about asking questions even when the answers challenge your beliefs?",
+    "id": "cog-criticalthinking-new-24",
+    "difficulty": "medium",
+    "q": "Which cognitive critical thinking skill is constantly monitoring one's own thinking using universal criteria such as clarity, precision and accuracy, and correcting oneself as appropriate?",
+    "options": [
+      "Analysis",
+      "Evaluation",
+      "Self-regulation",
+      "Interpretation"
+    ],
+    "answer": 2,
+    "why_ar": "ص117: Self-Regulation → constantly monitoring one's own thinking using universal criteria. For example, clarity, precision, accuracy, consistency, logicalness, significance etc. and correcting oneself as appropriate.",
+    "why_en": "Self-regulation monitors and corrects your own thinking.",
+    "page": 117,
+    "x_ar": [
+      "غلط: الـ Analysis فحص الأفكار والحجج.",
+      "غلط: الـ Evaluation بتقييم مصداقية المعلومة وارتباطها.",
+      "صح: Self-regulation (ص117).",
+      "غلط: الـ Interpretation تفسير البيانات."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-25",
+    "difficulty": "medium",
+    "q": "The book lists five components of critical thinking. Which of the following is NOT one of them?",
+    "options": [
+      "Memorization",
+      "A specific knowledge base",
+      "Experiences",
+      "Competencies"
+    ],
+    "answer": 0,
+    "why_ar": "مكونات التفكير النقدي في ص114: knowledge base، وexperiences، وcompetencies، وattitudes، وstandards. الحفظ مش من المكونات المذكورة.",
+    "why_en": "Memorization is not one of the five components.",
+    "page": 114,
+    "x_ar": [
+      "صح: مش من المكونات المذكورة في ص114.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-26",
+    "difficulty": "medium",
+    "q": "Which of the following is NOT one of the four critical thinking competencies the book lists?",
+    "options": [
+      "Problem solving",
+      "Decision making",
+      "Hypothesis testing",
+      "Scientific method"
+    ],
+    "answer": 2,
+    "why_ar": "الكفايات الأربع في ص115: scientific method، وproblem solving، وdecision making، وnursing process. اختبار الفرضيات جزء من الـ scientific method نفسه، مش كفاية مستقلة.",
+    "why_en": "Hypothesis testing is part of the scientific method, not a separate competency.",
+    "page": 115,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: ده جزء من الـ scientific method مش كفاية لوحدها (ص115).",
+      "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-27",
+    "difficulty": "medium",
+    "q": "Which of the following gives the four steps of the critical thinking process in the book's order?",
+    "options": [
+      "Explore interpretations and connections, identify the problem and uncertainties, prioritize alternatives and communicate conclusions, integrate and refine strategies",
+      "Integrate and refine strategies, identify the problem and uncertainties, explore interpretations and connections, prioritize alternatives and communicate conclusions",
+      "Identify the problem and uncertainties, explore interpretations and connections, prioritize alternatives and communicate conclusions, integrate and refine strategies",
+      "Identify the problem and uncertainties, prioritize alternatives and communicate conclusions, explore interpretations and connections, integrate and refine strategies"
+    ],
+    "answer": 2,
+    "why_ar": "الترتيب في ص114: 1 Identify the problem، 2 Explore interpretations and connections، 3 Prioritize alternatives and communicate conclusions، 4 Integrate, monitor and refine strategies.",
+    "why_en": "The process runs identify, explore, prioritize and communicate, integrate and refine.",
+    "page": 114,
+    "x_ar": [
+      "غلط: تحديد المشكلة أول خطوة.",
+      "غلط: الدمج والتحسين آخر خطوة.",
+      "صح: نفس ترتيب ص114.",
+      "غلط: ترتيب البدائل بيجي في الخطوة التالتة."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-28",
+    "difficulty": "medium",
+    "q": "Which of the following is NOT listed as an attitude for critical thinking?",
+    "options": [
+      "Confidence",
+      "Fairness",
+      "Curiosity",
+      "Competitiveness"
+    ],
+    "answer": 3,
+    "why_ar": "الاتجاهات في ص116: confidence، وthinking independently، وfairness، وresponsibility & accountability، وrisk taking، وdiscipline، وperseverance، وcreativity، وcuriosity، وintegrity، وhumility. التنافسية مش من القايمة.",
+    "why_en": "Competitiveness is not among the listed attitudes.",
+    "page": 116,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: مش من الاتجاهات المذكورة في ص116."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-29",
+    "difficulty": "medium",
+    "q": "How many universal intellectual standards does the book list?",
+    "options": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+    ],
+    "answer": 2,
+    "why_ar": "المعايير الفكرية في ص116 سبعة: clear، وaccurate، وprecise، وrelevant، وdepth، وbreadth، وlogic.",
+    "why_en": "The book lists seven universal intellectual standards.",
+    "page": 116,
+    "x_ar": [
+      "غلط: العدد أكبر.",
+      "غلط: العدد أكبر.",
+      "صح: سبعة معايير (ص116).",
+      "غلط: مفيش تمانية."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-30",
+    "difficulty": "medium",
+    "q": "The dimensions of critical thinking are made up of which two things?",
+    "options": [
+      "Attitudes and standards",
+      "Interpretation and explanation",
+      "Cognitive skills and affective dispositions",
+      "Knowledge and experience"
+    ],
+    "answer": 2,
+    "why_ar": "ص116-117: The dimensions of critical thinking comprise of both cognitive skills and affective dispositions.",
+    "why_en": "The dimensions are cognitive skills and affective dispositions.",
+    "page": 117,
+    "x_ar": [
+      "غلط: دي مكونين تانيين من الخمسة.",
+      "غلط: دي مهارات معرفية تحت البُعد الأول.",
+      "صح: cognitive skills and affective dispositions (ص116-117).",
+      "غلط: دي مكونات من مكونات التفكير مش أبعاده."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-31",
+    "difficulty": "medium",
+    "q": "Which of the following is NOT listed as an affective disposition of critical thinking?",
     "options": [
       "Open-minded",
-      "Analytical",
-      "Systematic in approach",
-      "Truth-seeking"
+      "Inquisitive",
+      "Truth-seeking",
+      "Competitive"
     ],
     "answer": 3,
-    "why_ar": "البحث عن الحقيقة (Truth-seeking) معناه الجرأة على السؤال للحصول على أفضل معرفة حتى لو النتيجة ما دعمتش قناعاتك.",
-    "why_en": "Truth-seeking is being courageous about asking questions to obtain the best knowledge even if it fails to support one's preconceptions or beliefs.",
+    "why_ar": "التوجهات الوجدانية في ص118: open-minded، وinquisitive، وtruth-seeking، وanalytical. التنافسية مش منهم.",
+    "why_en": "Competitiveness is not one of the listed dispositions.",
     "page": 118,
     "x_ar": [
-      "غلط، الانفتاح الذهني حاجة تانية.",
-      "غلط، التحليل حاجة تانية.",
-      "غلط، المنهجية حاجة تانية.",
-      "صح، البحث عن الحقيقة هو الجرأة على السؤال حتى لو النتيجة ضد قناعاتك."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: مش من التوجهات المذكورة في ص118."
     ]
   },
   {
-    "id": "cog-167",
-    "difficulty": "hard",
-    "q": "The scientific method, as a critical thinking competency, involves:",
-    "options": [
-      "Comparing the patient with previous similar cases",
-      "Collecting data by observation and testing hypotheses",
-      "Memorising the findings of previous researchers and books",
-      "Applying ethical rules to every clinical decision"
-    ],
-    "answer": 1,
-    "why_ar": "الطريقة العلمية هي مجموعة تقنيات لاستقصاء الظواهر وجمع البيانات بالملاحظة والتجريب وصياغة الفروض واختبارها.",
-    "why_en": "The scientific method collects data through observation and experimentation and formulates and tests hypotheses.",
-    "page": 115,
-    "x_ar": [
-      "غلط، المقارنة بالحالات السابقة مش هي الطريقة العلمية.",
-      "صح، الطريقة العلمية بتعتمد على الملاحظة وجمع البيانات واختبار الفروض.",
-      "غلط، الحفظ مش طريقة علمية.",
-      "غلط، تطبيق الأخلاق مهم بس مش هو الطريقة العلمية."
-    ]
-  },
-  {
-    "id": "cog-190",
-    "difficulty": "hard",
-    "q": "The element of thought about assumptions requires you to:",
-    "options": [
-      "State the purpose of your reasoning as clearly as you possibly can",
-      "Identify your assumptions and judge whether they are justifiable",
-      "Trace the implications and consequences of your reasoning",
-      "Search for information that opposes your own position"
-    ],
-    "answer": 1,
-    "why_ar": "عنصر الافتراضات بيطلب منك تحدد افتراضاتك بوضوح وتشوف إذا كانت مبررة، وتفكر إزاي الافتراضات دي بتشكل وجهة نظرك.",
-    "why_en": "For the element of assumptions you clearly identify your assumptions, determine whether they are justifiable and consider how they shape your point of view.",
-    "page": 112,
-    "x_ar": [
-      "غلط، ده عنصر الغرض.",
-      "صح، عنصر الافتراضات بيطلب منك تحددها وتشوف إذا كانت مبررة.",
-      "غلط، ده عنصر التبعات.",
-      "غلط، ده جزء من البحث عن وجهات نظر تانية."
-    ]
-  },
-  {
-    "id": "cog-191",
+    "id": "cog-criticalthinking-new-32",
     "difficulty": "medium",
-    "q": "Which cognitive critical thinking skill involves examining ideas and arguments in a problem?",
+    "q": "Which of the following is NOT one of the elements of thought the book lists?",
     "options": [
-      "Explanation",
-      "Interpretation",
+      "Intelligence quotient",
+      "Purpose",
+      "Question at issue",
+      "Assumptions"
+    ],
+    "answer": 0,
+    "why_ar": "عناصر التفكير في ص111-113: purpose، وquestion at issue، وassumptions، وpoint of view، وinformation and evidence، وconcepts and ideas، وinterpretation and inference، وimplications and consequences. حاصل الذكاء مش منهم.",
+    "why_en": "Intelligence quotient is not one of the elements of thought.",
+    "page": 111,
+    "x_ar": [
+      "صح: مش من عناصر التفكير في ص111.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-33",
+    "difficulty": "medium",
+    "q": "Which of the following is NOT one of the cognitive critical thinking skills?",
+    "options": [
       "Analysis",
-      "Inference"
+      "Explanation",
+      "Intuition",
+      "Interpretation"
     ],
     "answer": 2,
-    "why_ar": "التحليل (Analysis) هو فحص الأفكار والحجج في المشكلة والبيانات الذاتية والموضوعية والمسارات المحتملة للتعامل.",
-    "why_en": "Analysis is examining ideas and arguments in problems, the objective and subjective data, and possible courses of action.",
+    "why_ar": "المهارات المعرفية في ص117: interpretation، وanalysis، وinference، وexplanation، وevaluation، وself-regulation. الـ Intuition مذكورة كخاصية للممارس في محاضرة الاستدلال، مش من المهارات دي.",
+    "why_en": "Intuition is not one of the cognitive critical thinking skills.",
     "page": 117,
     "x_ar": [
-      "غلط، التفسير مهارة تانية.",
-      "غلط، التفسير مهارة تانية.",
-      "صح، التحليل هو فحص الأفكار والحجج في المشكلة.",
-      "غلط، الاستنتاج مهارة تانية."
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: مش من المهارات المذكورة في ص117.",
+      "غلط: مذكور."
     ]
   },
   {
-    "id": "cog-193",
+    "id": "cog-criticalthinking-new-34",
     "difficulty": "medium",
-    "q": "The element \"all reasoning has a purpose\" implies that you should:",
+    "q": "Which of the following is NOT part of the nursing process as the book describes it?",
     "options": [
-      "Identify the key concepts and define them precisely",
-      "Collect as much information as could possibly be found anywhere",
-      "Consider how your assumptions shape your point of view",
-      "State your purpose clearly and check you are still on target"
-    ],
-    "answer": 3,
-    "why_ar": "الغرض من التفكير لازم يكون واضح ومميز عن الأغراض المرتبطة بيه، وتراجعه بشكل دوري عشان تتأكد إنك لسه على المسار.",
-    "why_en": "For the purpose element you state your purpose clearly, distinguish it from related purposes and check periodically that you are still on target.",
-    "page": 112,
-    "x_ar": [
-      "غلط، ده عنصر المفاهيم.",
-      "غلط، ده عنصر المعلومات.",
-      "غلط، ده عنصر الافتراضات.",
-      "صح، الغرض لازم يكون واضح وتراجعه عشان تتأكد إنك على المسار."
-    ]
-  },
-  {
-    "id": "cog-194",
-    "difficulty": "medium",
-    "q": "Decision making as a critical thinking competency requires:",
-    "options": [
-      "Choosing the first option that comes to mind quickly",
-      "Avoiding any consideration of the outcomes",
-      "Weighing the positives and negatives of each option",
-      "Relying on the opinion of the most senior person"
-    ],
-    "answer": 2,
-    "why_ar": "اتخاذ القرار بيتطلب تفكير نقدي في الاختيارات المتاحة وتقييم الأنسب، بموازنة الإيجابيات والسلبيات والنظر لكل البدائل والنتائج.",
-    "why_en": "Decision making requires thinking critically through the possible choices, weighing the positives and negatives of each option and considering all alternatives and outcomes.",
-    "page": 115,
-    "x_ar": [
-      "غلط، ده تسرع مش تفكير نقدي.",
-      "غلط، لازم تدرس النتائج.",
-      "صح، اتخاذ القرار بيتطلب موازنة الإيجابيات والسلبيات لكل اختيار.",
-      "غلط، الاعتماد على حد تاني مش تفكير نقدي."
-    ]
-  },
-  {
-    "id": "cog-200",
-    "difficulty": "medium",
-    "q": "The element of thought about implications requires you to:",
-    "options": [
-      "Identify the key concepts and explain them clearly",
-      "Trace the consequences that follow from your reasoning",
-      "Restrict your claims to those that are supported by the data you have",
-      "State the question at issue clearly and precisely"
+      "Evaluation",
+      "Prescription",
+      "Assessment",
+      "Intervention"
     ],
     "answer": 1,
-    "why_ar": "عنصر التبعات والنتائج بيطلب منك تتبع النتائج اللي بتترتب على تفكيرك، وتدور على التبعات السلبية زي الإيجابية، وتعتبر كل الاحتمالات.",
-    "why_en": "For implications and consequences you trace what follows from your reasoning, search for negative as well as positive implications and consider all possible consequences.",
+    "why_ar": "ص115: Nursing process includes assessment (identifying needs)، وintervention (ministering to needs)، وevaluation (validating the effectiveness of the help given). الوصف الطبي مش من مكونات العملية التمريضية زي ما هي معرّفة هنا.",
+    "why_en": "Prescription is not one of the nursing process parts listed.",
+    "page": 115,
+    "x_ar": [
+      "غلط: مذكور.",
+      "صح: مش من المكونات المذكورة في ص115.",
+      "غلط: مذكور.",
+      "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-35",
+    "difficulty": "medium",
+    "q": "How many steps does the critical thinking process have according to the book?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "answer": 2,
+    "why_ar": "ص113-114: It includes four steps، والطلبة بيبدأوا من الخطوة الأولى وبيتقدموا لفوق بالتدريب.",
+    "why_en": "The critical thinking process has four steps.",
     "page": 113,
     "x_ar": [
-      "غلط، ده عنصر المفاهيم.",
-      "صح، التبعات بتطلب منك تتبع النتائج اللي بتترتب على تفكيرك.",
-      "غلط، ده معيار الدقة.",
-      "غلط، ده عنصر السؤال المطروح."
+      "غلط: مفيش خطوتين.",
+      "غلط: مفيش تلاتة.",
+      "صح: أربع خطوات (ص113-114).",
+      "غلط: مفيش خمسة."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-36",
+    "difficulty": "hard",
+    "q": "Step 1 of the critical thinking process, identifying the problem and uncertainties, is described as ... cognitive complexity.",
+    "options": [
+      "high",
+      "the highest",
+      "low",
+      "moderate"
+    ],
+    "answer": 2,
+    "why_ar": "ص114: Step 1 → (Low cognitive complexity)، والتعقيد بيزيد مع كل خطوة لحد الخطوة الرابعة اللي هي الأعلى.",
+    "why_en": "Step 1 has low cognitive complexity.",
+    "page": 114,
+    "x_ar": [
+      "غلط: ده وصف الخطوة التالتة.",
+      "غلط: ده وصف الخطوة الرابعة.",
+      "صح: Low cognitive complexity (ص114).",
+      "غلط: ده وصف الخطوة التانية."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-37",
+    "difficulty": "hard",
+    "q": "Step 4 of the critical thinking process includes acknowledging the ... of the chosen solution and developing an ongoing process for generating and using new information.",
+    "options": [
+      "novelty",
+      "limitations",
+      "costs",
+      "popularity"
+    ],
+    "answer": 1,
+    "why_ar": "ص114: Step 4: Integrate, monitor, and refine strategies ... This includes acknowledging limitations of chosen solution and developing an ongoing process for generating and using new information.",
+    "why_en": "Step 4 acknowledges the limitations of the chosen solution.",
+    "page": 114,
+    "x_ar": [
+      "غلط: مش ده اللي مكتوب.",
+      "صح: acknowledging limitations (ص114).",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-38",
+    "difficulty": "hard",
+    "q": "The specific knowledge base includes information and theory from the basic sciences, humanities and nursing, plus ... update knowledge.",
+    "options": [
+      "optional",
+      "historical",
+      "informal",
+      "continuing"
+    ],
+    "answer": 3,
+    "why_ar": "ص114: The first component of critical thinking is the nurse's specific knowledge base ... includes information and theory from the basic sciences, humanities and nursing and continuing update knowledge.",
+    "why_en": "The knowledge base includes continuing update knowledge.",
+    "page": 114,
+    "x_ar": [
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "صح: continuing update knowledge (ص114)."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-39",
+    "difficulty": "hard",
+    "q": "Nurses use the elements of thought to recognise that their thinking could be flawed or limited, so they ... monitor their thinking to meet the standards for intellectual thought.",
+    "options": [
+      "silently",
+      "automatically",
+      "critically",
+      "occasionally"
+    ],
+    "answer": 2,
+    "why_ar": "ص110: Nurses ... recognize that their thinking could be flawed or limited by lack of in-depth understanding of the problem at issue therefore, they critically monitor their thinking to ensure that their thinking meets the standards for intellectual thought.",
+    "why_en": "Nurses critically monitor their thinking against intellectual standards.",
+    "page": 110,
+    "x_ar": [
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب.",
+      "صح: critically monitor (ص110).",
+      "غلط: مش ده اللي مكتوب."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-40",
+    "difficulty": "hard",
+    "q": "Evaluation, as a cognitive critical thinking skill, means evaluating information to ascertain its probable ... as well as its relevance to particular patient care situations.",
+    "options": [
+      "length",
+      "trustworthiness",
+      "cost",
+      "popularity"
+    ],
+    "answer": 1,
+    "why_ar": "ص117: Evaluation → evaluating information to ascertain its probable trustworthiness as well as its relevance to particular patient care situations.",
+    "why_en": "Evaluation judges the probable trustworthiness and relevance of information.",
+    "page": 117,
+    "x_ar": [
+      "غلط: مش ده اللي مكتوب.",
+      "صح: probable trustworthiness (ص117).",
+      "غلط: مش ده اللي مكتوب.",
+      "غلط: مش ده اللي مكتوب."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-41",
+    "difficulty": "hard",
+    "q": "Which step of the critical thinking process requires thorough analysis, developing the guidelines used for prioritizing factors, and defending the solution option chosen?",
+    "options": [
+      "Step 3",
+      "Step 4",
+      "Step 1",
+      "Step 2"
+    ],
+    "answer": 0,
+    "why_ar": "ص114: Step 3: Prioritize alternatives and communicate conclusions. This includes thorough analysis, developing the guidelines used for prioritizing factors, and defending the solution option chosen.",
+    "why_en": "Step 3 requires thorough analysis and defending the chosen option.",
+    "page": 114,
+    "x_ar": [
+      "صح: Step 3 (ص114).",
+      "غلط: الخطوة الرابعة عن الدمج والمراقبة.",
+      "غلط: الخطوة الأولى عن تحديد المشكلة وعدم اليقين.",
+      "غلط: الخطوة التانية عن تفسير البدائل والتحيز."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-42",
+    "difficulty": "hard",
+    "q": "Which element of thought is described as the attempt to figure something out, to settle some question and solve a problem?",
+    "options": [
+      "Question at issue",
+      "Assumptions",
+      "Implications and consequences",
+      "Purpose"
+    ],
+    "answer": 0,
+    "why_ar": "ص112: 2) All reasoning is an attempt to figure something out, to settle some question, and solve problem، ومن التوجيهات تحديد السؤال بدقة وتقسيمه لأسئلة فرعية.",
+    "why_en": "Reasoning addresses a question at issue.",
+    "page": 112,
+    "x_ar": [
+      "صح: Question at issue (ص112).",
+      "غلط: الـ Assumptions الافتراضات اللي بيقوم عليها التفكير.",
+      "غلط: الـ Implications نتائج التفكير.",
+      "غلط: الـ Purpose الهدف من التفكير."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-43",
+    "difficulty": "hard",
+    "q": "Which competency is described as the process of working through the details of a problem to reach a solution and can be a gauge of a person's critical thinking skills?",
+    "options": [
+      "The nursing process",
+      "Problem solving",
+      "Decision making",
+      "The scientific method"
+    ],
+    "answer": 1,
+    "why_ar": "ص115: Problem Solving → It describes the process of working through details of a problem to reach a solution. Problem solving may include mathematical or systematic operations and can be a gauge of an individual's critical thinking skills.",
+    "why_en": "Problem solving works through a problem's details to a solution.",
+    "page": 115,
+    "x_ar": [
+      "غلط: الـ Nursing process عن أنشطة التمريض.",
+      "صح: Problem solving (ص115).",
+      "غلط: الـ Decision making عن الاختيار بين البدائل.",
+      "غلط: الـ Scientific method عن الفرضيات والتجريب."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-44",
+    "difficulty": "hard",
+    "q": "Which universal intellectual standard asks whether there is enough detail to completely understand the statement?",
+    "options": [
+      "Logic",
+      "Clarity",
+      "Precision",
+      "Depth"
+    ],
+    "answer": 2,
+    "why_ar": "ص116: Precise → Is there enough detail to completely understand the statement?",
+    "why_en": "Precision asks whether there is enough detail to understand the statement.",
+    "page": 116,
+    "x_ar": [
+      "غلط: الـ Logic عن منطقية الاستنتاج.",
+      "غلط: الـ Clarity بيسأل هل الكلام واضح أصلًا.",
+      "صح: Precision (ص116).",
+      "غلط: الـ Depth عن تعقيد الموضوع."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-45",
+    "difficulty": "hard",
+    "q": "Which cognitive critical thinking skill is described as clearly explaining and defending the reasoning that led to specific decisions?",
+    "options": [
+      "Explanation",
+      "Self-regulation",
+      "Interpretation",
+      "Inference"
+    ],
+    "answer": 0,
+    "why_ar": "ص117: Explanation → clearly explaining and defending the reasoning in which an individual arrives at specific decisions in the context of the health care of the patient.",
+    "why_en": "Explanation sets out and defends the reasoning behind decisions.",
+    "page": 117,
+    "x_ar": [
+      "صح: Explanation (ص117).",
+      "غلط: الـ Self-regulation مراقبة التفكير الذاتي.",
+      "غلط: الـ Interpretation تفسير المشاكل والبيانات.",
+      "غلط: الـ Inference استخلاص النتائج."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-46",
+    "difficulty": "hard",
+    "q": "Which of the following is NOT part of the book's guidance when reasoning is based on data, information and evidence?",
+    "options": [
+      "Making sure the information is clear, accurate and relevant",
+      "Gathering only the data that confirms your view",
+      "Restricting your claims to those supported by the data",
+      "Searching for information that opposes your position"
+    ],
+    "answer": 1,
+    "why_ar": "ص112-113: من التوجيهات: Restrict your claims to those supported by the data، وSearch for information that opposes your position as well as information that supports it، وMake sure all information is clear, accurate and relevant، وMake sure you gathered sufficient information. جمع الأدلة المؤيدة بس هو عكس المطلوب.",
+    "why_en": "Collecting only confirming data contradicts the book's guidance.",
+    "page": 113,
+    "x_ar": [
+      "غلط: مذكور.",
+      "صح: ده عكس التوجيه في ص113.",
+      "غلط: مذكور.",
+      "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-47",
+    "difficulty": "hard",
+    "q": "Which of the following correctly matches a step of the critical thinking process with its cognitive complexity?",
+    "options": [
+      "Step 1: highest cognitive complexity",
+      "Step 2: moderate cognitive complexity",
+      "Step 3: low cognitive complexity",
+      "Step 4: high cognitive complexity"
+    ],
+    "answer": 1,
+    "why_ar": "ص114: الخطوة الأولى low، والتانية moderate، والتالتة high، والرابعة highest. فالربط الصحيح الوحيد هو إن الخطوة التانية متوسطة التعقيد.",
+    "why_en": "Step 2 is the moderate-complexity step.",
+    "page": 114,
+    "x_ar": [
+      "غلط: الخطوة الأولى low مش highest.",
+      "صح: Step 2 = moderate (ص114).",
+      "غلط: الخطوة التالتة high مش low.",
+      "غلط: الخطوة الرابعة highest مش high."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-48",
+    "difficulty": "hard",
+    "q": "Which of the following is NOT one of the universal intellectual standards?",
+    "options": [
+      "Precision",
+      "Relevance",
+      "Popularity",
+      "Clarity"
+    ],
+    "answer": 2,
+    "why_ar": "المعايير السبعة في ص116: clear، وaccurate، وprecise، وrelevant، وdepth، وbreadth، وlogic. الشعبية مش من المعايير.",
+    "why_en": "Popularity is not one of the universal intellectual standards.",
+    "page": 116,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: مش من المعايير المذكورة في ص116.",
+      "غلط: مذكور."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-49",
+    "difficulty": "hard",
+    "q": "Which of the following correctly matches an attitude for critical thinking with its description?",
+    "options": [
+      "Confidence: recognizing one's own limitations and liability to error",
+      "Humility: recognizing one's own limitations and liability to error",
+      "Curiosity: thinking independently",
+      "Integrity: taking risks"
+    ],
+    "answer": 1,
+    "why_ar": "ص116: الـ Humility هي Recognizing one's own limitations and liability to error, and avoiding the arrogance sometimes displayed by teachers. والـ confidence هي الثقة في القدرات، والـ curiosity هي الرغبة في المعرفة، والـ integrity هي الصدق، والـ risk taking صفة منفصلة.",
+    "why_en": "Humility is recognising your own limitations and liability to error.",
+    "page": 116,
+    "x_ar": [
+      "غلط: ده تعريف الـ humility.",
+      "صح: humility (ص116).",
+      "غلط: الـ Curiosity الشغف بالمعرفة، والتفكير المستقل صفة منفصلة.",
+      "غلط: الـ Integrity الصدق، وأخذ المخاطر صفة منفصلة."
+    ]
+  },
+  {
+    "id": "cog-criticalthinking-new-50",
+    "difficulty": "hard",
+    "q": "Which of the following is NOT one of the affective dispositions of critical thinking?",
+    "options": [
+      "Inquisitive",
+      "Truth-seeking",
+      "Self-regulation",
+      "Open-minded"
+    ],
+    "answer": 2,
+    "why_ar": "ص118: التوجهات الوجدانية هي open-minded، وinquisitive، وtruth-seeking، وanalytical. أما self-regulation فهي من المهارات المعرفية (cognitive skills) في ص117، مش من التوجهات الوجدانية.",
+    "why_en": "Self-regulation is a cognitive skill, not an affective disposition.",
+    "page": 118,
+    "x_ar": [
+      "غلط: من التوجهات.",
+      "غلط: من التوجهات.",
+      "صح: دي مهارة معرفية في ص117 مش توجه وجداني.",
+      "غلط: من التوجهات."
     ]
   }
 ];
