@@ -192,27 +192,6 @@ window.QBANK["path-bacterial"] = [
   {
     "id": "path-bacterial-new-10",
     "difficulty": "medium",
-    "q": "Pneumococci are normally present in the ...",
-    "options": [
-      "nasopharynx",
-      "intestine",
-      "mouth",
-      "skin"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص46: pneumococci in the nasopharynx.",
-    "why_en": "Pneumococci are endogenous organisms of the nasopharynx.",
-    "page": 46,
-    "x_ar": [
-      "صح: nasopharynx (ص46).",
-      "غلط: intestine فيه E. coli.",
-      "غلط: mouth فيه المخضرة والمستدمية.",
-      "غلط: skin مش مذكور."
-    ]
-  },
-  {
-    "id": "path-bacterial-new-11",
-    "difficulty": "medium",
     "q": "All of the following is a mechanism of cell injury in bacterial infection except ...",
     "options": [
       "Bacterial adhesion to host cells",
@@ -232,7 +211,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-12",
+    "id": "path-bacterial-new-11",
     "difficulty": "medium",
     "q": "All of the following is one of the four pictures of bacterial infection except ...",
     "options": [
@@ -253,28 +232,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-13",
-    "difficulty": "medium",
-    "q": "Bacteraemia is a transient invasion of the blood by bacteria without significant ...",
-    "options": [
-      "toxaemia",
-      "pyrexia",
-      "anaemia",
-      "leucocytosis"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص47: Transient invasion of the blood by bacteria without significant toxaemia.",
-    "why_en": "Bacteraemia occurs without significant toxaemia.",
-    "page": 47,
-    "x_ar": [
-      "صح: toxaemia (ص47).",
-      "غلط: pyrexia ممكن تحصل حمى خفيفة.",
-      "غلط: anaemia مش الوصف.",
-      "غلط: leucocytosis مش الوصف."
-    ]
-  },
-  {
-    "id": "path-bacterial-new-14",
+    "id": "path-bacterial-new-12",
     "difficulty": "medium",
     "q": "All of the following is a source of bacteraemia except ...",
     "options": [
@@ -295,7 +253,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-15",
+    "id": "path-bacterial-new-13",
     "difficulty": "medium",
     "q": "Streptococcus viridans bacteraemia after tooth extraction may lead to subacute infective ...",
     "options": [
@@ -316,70 +274,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-16",
-    "difficulty": "medium",
-    "q": "Small numbers of bacteria in bacteraemia are rapidly eliminated by the ... system.",
-    "options": [
-      "lymphoreticular",
-      "nervous",
-      "endocrine",
-      "complement"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص47: small numbers are rapidly eliminated by the lymphoreticular system.",
-    "why_en": "The lymphoreticular system rapidly eliminates small numbers of bacteria.",
-    "page": 47,
-    "x_ar": [
-      "صح: lymphoreticular (ص47).",
-      "غلط: nervous مش مذكور.",
-      "غلط: endocrine مش مذكور.",
-      "غلط: complement مش مذكور."
-    ]
-  },
-  {
-    "id": "path-bacterial-new-17",
-    "difficulty": "medium",
-    "q": "Endotoxin is a ...",
-    "options": [
-      "lipopolysaccharide",
-      "polypeptide",
-      "glycoprotein",
-      "steroid"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص48: endotoxin is a lipopolysaccharide, a structural component of the outer cell wall of gram-negative bacteria.",
-    "why_en": "Endotoxin is a lipopolysaccharide of the gram-negative outer wall.",
-    "page": 48,
-    "x_ar": [
-      "صح: lipopolysaccharide (ص48).",
-      "غلط: polypeptide مش مذكور.",
-      "غلط: glycoprotein مش مذكور.",
-      "غلط: steroid مش مذكور."
-    ]
-  },
-  {
-    "id": "path-bacterial-new-18",
-    "difficulty": "medium",
-    "q": "Endotoxin is liberated only after ... of the bacteria.",
-    "options": [
-      "death",
-      "growth",
-      "adhesion",
-      "division"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص48: it is liberated only after death of the bacteria.",
-    "why_en": "Endotoxin is released only after bacterial death.",
-    "page": 48,
-    "x_ar": [
-      "صح: death (ص48).",
-      "غلط: growth مش مذكور.",
-      "غلط: adhesion مش مذكور.",
-      "غلط: division مش مذكور."
-    ]
-  },
-  {
-    "id": "path-bacterial-new-19",
+    "id": "path-bacterial-new-14",
     "difficulty": "medium",
     "q": "All of the following is an effect of endotoxin except ...",
     "options": [
@@ -400,7 +295,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-20",
+    "id": "path-bacterial-new-15",
     "difficulty": "medium",
     "q": "Exotoxins are produced by ... bacteria, mostly gram-positive.",
     "options": [
@@ -421,7 +316,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-21",
+    "id": "path-bacterial-new-16",
     "difficulty": "medium",
     "q": "Exotoxins have ... effects than endotoxins and their effects are selective.",
     "options": [
@@ -442,7 +337,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-22",
+    "id": "path-bacterial-new-17",
     "difficulty": "medium",
     "q": "Cholera toxin acts on ... epithelial cells causing excessive secretion of fluid.",
     "options": [
@@ -463,7 +358,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-23",
+    "id": "path-bacterial-new-18",
     "difficulty": "medium",
     "q": "Diphtheria toxin causes neural and ... dysfunction.",
     "options": [
@@ -484,7 +379,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-24",
+    "id": "path-bacterial-new-19",
     "difficulty": "medium",
     "q": "Clostridium botulinum toxin blocks release of cholinergic neurotransmitters, particularly at the ... junction.",
     "options": [
@@ -505,7 +400,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-25",
+    "id": "path-bacterial-new-20",
     "difficulty": "medium",
     "q": "Tetanospasmin acts on presynaptic terminals of spinal ...",
     "options": [
@@ -526,7 +421,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-26",
+    "id": "path-bacterial-new-21",
     "difficulty": "medium",
     "q": "Pyaemia starts with septic thrombi, most commonly in ...",
     "options": [
@@ -547,7 +442,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-27",
+    "id": "path-bacterial-new-22",
     "difficulty": "medium",
     "q": "The causative bacterium of pyaemia is usually ...",
     "options": [
@@ -568,7 +463,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-28",
+    "id": "path-bacterial-new-23",
     "difficulty": "medium",
     "q": "All of the following is a type of pyaemia except ...",
     "options": [
@@ -589,7 +484,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-29",
+    "id": "path-bacterial-new-24",
     "difficulty": "medium",
     "q": "Portal pyaemia produces abscesses in the ...",
     "options": [
@@ -610,7 +505,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-30",
+    "id": "path-bacterial-new-25",
     "difficulty": "medium",
     "q": "Which of the following means abscesses inside the lung from septic emboli originating in septic thrombophlebitis of a systemic vein?",
     "options": [
@@ -631,7 +526,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-31",
+    "id": "path-bacterial-new-26",
     "difficulty": "medium",
     "q": "Pyaemic abscesses are peripheral in the organ because larger vessels are central or ...",
     "options": [
@@ -652,7 +547,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-32",
+    "id": "path-bacterial-new-27",
     "difficulty": "medium",
     "q": "Septicaemia is more common at the ... of age.",
     "options": [
@@ -673,7 +568,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-33",
+    "id": "path-bacterial-new-28",
     "difficulty": "medium",
     "q": "Petechial haemorrhage in septicaemia results from destruction of the endothelial lining of ... by bacterial toxins.",
     "options": [
@@ -694,7 +589,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-34",
+    "id": "path-bacterial-new-29",
     "difficulty": "medium",
     "q": "All of the following is a pathological feature of septicaemia except ...",
     "options": [
@@ -715,7 +610,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-35",
+    "id": "path-bacterial-new-30",
     "difficulty": "medium",
     "q": "In acute splenic swelling the spleen is moderately enlarged, very soft and ...",
     "options": [
@@ -736,7 +631,133 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
+    "id": "path-bacterial-new-31",
+    "difficulty": "medium",
+    "q": "Which of the following means pathogenic bacteria normally present in the body without producing disease unless the defence mechanisms are overcome?",
+    "options": [
+      "Endogenous organisms",
+      "Exogenous organisms",
+      "Saprophytic organisms",
+      "Putrefactive organisms"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص46: Endogenous organisms are pathogenic bacteria normally present in the body without producing disease unless the defence mechanisms are overcome.",
+    "why_en": "Endogenous organisms live in the body and cause disease only when defences fail.",
+    "page": 46,
+    "x_ar": [
+      "صح: Endogenous organisms (ص46).",
+      "غلط: Exogenous من الخارج.",
+      "غلط: Saprophytic غير ممرضة.",
+      "غلط: Putrefactive للتعفن."
+    ]
+  },
+  {
+    "id": "path-bacterial-new-32",
+    "difficulty": "medium",
+    "q": "Which of the following means organisms that invade from outside the body — from the environment, a diseased patient or a healthy carrier?",
+    "options": [
+      "Exogenous organisms",
+      "Endogenous organisms",
+      "Saprophytic organisms",
+      "Normal flora"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص46: Exogenous organisms invade from outside the body — from the environment, a diseased patient or a healthy carrier.",
+    "why_en": "Exogenous organisms invade from outside the body.",
+    "page": 46,
+    "x_ar": [
+      "صح: Exogenous organisms (ص46).",
+      "غلط: Endogenous من داخل الجسم.",
+      "غلط: Saprophytic غير ممرضة.",
+      "غلط: Normal flora مش المصطلح هنا."
+    ]
+  },
+  {
+    "id": "path-bacterial-new-33",
+    "difficulty": "medium",
+    "q": "Which of the following means a lipopolysaccharide structural component of the outer cell wall of gram-negative bacteria?",
+    "options": [
+      "Endotoxin",
+      "Exotoxin",
+      "Tetanospasmin",
+      "Coagulase"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص48: endotoxin is a lipopolysaccharide, a structural component of the outer cell wall of gram-negative bacteria.",
+    "why_en": "Endotoxin is the lipopolysaccharide of the gram-negative outer wall.",
+    "page": 48,
+    "x_ar": [
+      "صح: Endotoxin (ص48).",
+      "غلط: Exotoxin من بكتيريا حية موجبة الغرام.",
+      "غلط: Tetanospasmin سم كزازي.",
+      "غلط: Coagulase إنزيم عنقودي."
+    ]
+  },
+  {
+    "id": "path-bacterial-new-34",
+    "difficulty": "medium",
+    "q": "Which of the following means the toxins produced by living bacteria, mostly gram-positive, with selective effects?",
+    "options": [
+      "Exotoxins",
+      "Endotoxins",
+      "Pigments",
+      "Enzymes"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص48: Exotoxic toxaemia: produced by living bacteria, mostly gram-positive ... their effects are selective.",
+    "why_en": "Exotoxins come from living bacteria and act selectively.",
+    "page": 48,
+    "x_ar": [
+      "صح: Exotoxins (ص48).",
+      "غلط: Endotoxins تتحرر بعد الموت.",
+      "غلط: Pigments أصباغ.",
+      "غلط: Enzymes إنزيمات."
+    ]
+  },
+  {
+    "id": "path-bacterial-new-35",
+    "difficulty": "medium",
+    "q": "All of the following is an example of exotoxin action except ...",
+    "options": [
+      "Cholera toxin acting on intestinal epithelial cells",
+      "Diphtheria toxin causing neural and myocardial dysfunction",
+      "Botulinum toxin blocking cholinergic neurotransmitters",
+      "Endotoxin causing septic shock"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص48: أمثلة السموم الخارجية هي سموم الكوليرا والدفتيريا والبوتولينم والتيتانوس — والصدمة الإنتانية السمية من آثار السم الداخلي.",
+    "why_en": "Septic shock is an endotoxin effect, not an exotoxin example.",
+    "page": 48,
+    "x_ar": [
+      "غلط: مثال خارجي.",
+      "غلط: مثال خارجي.",
+      "غلط: مثال خارجي.",
+      "صح: Endotoxic shock (ص48)."
+    ]
+  },
+  {
     "id": "path-bacterial-new-36",
+    "difficulty": "hard",
+    "q": "All of the following is an example of septicaemia except ...",
+    "options": [
+      "Meningococcal meningitis",
+      "Neonatal umbilical sepsis",
+      "Lobar and bronchopneumonia",
+      "Tooth extraction"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص50: Examples: severe infections such as meningococcal meningitis, neonatal umbilical sepsis, lobar and bronchopneumonia, post-operative infections and neglected infected wounds — وخلع الأسنان مصدر لتجرثم الدم (ص47).",
+    "why_en": "Tooth extraction is a source of bacteraemia, not an example of septicaemia.",
+    "page": 50,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Tooth extraction لتجرثم الدم (ص47)."
+    ]
+  },
+  {
+    "id": "path-bacterial-new-37",
     "difficulty": "hard",
     "q": "Endotoxin is liberated by living bacteria. This statement is ...",
     "options": [
@@ -757,7 +778,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-37",
+    "id": "path-bacterial-new-38",
     "difficulty": "hard",
     "q": "Exotoxins are produced mainly by gram-negative bacteria. This statement is ...",
     "options": [
@@ -778,7 +799,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-38",
+    "id": "path-bacterial-new-39",
     "difficulty": "hard",
     "q": "What is the correct configuration of the pathogenesis of pyaemia?",
     "options": [
@@ -799,7 +820,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-39",
+    "id": "path-bacterial-new-40",
     "difficulty": "hard",
     "q": "All of the following is a character of pyaemic abscesses except ...",
     "options": [
@@ -820,49 +841,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-40",
-    "difficulty": "hard",
-    "q": "Bone-marrow depression in toxaemia gives ... anaemia.",
-    "options": [
-      "normocytic",
-      "microcytic",
-      "macrocytic",
-      "haemolytic"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص48: bone-marrow depression → normocytic anaemia, particularly in prolonged toxaemia.",
-    "why_en": "Marrow depression gives normocytic anaemia.",
-    "page": 48,
-    "x_ar": [
-      "صح: normocytic (ص48).",
-      "غلط: microcytic مش مذكور.",
-      "غلط: macrocytic مش مذكور.",
-      "غلط: haemolytic من تعفن الدم."
-    ]
-  },
-  {
     "id": "path-bacterial-new-41",
-    "difficulty": "hard",
-    "q": "Haemorrhage and necrosis of the adrenal glands lead to acute adrenal ... insufficiency.",
-    "options": [
-      "cortical",
-      "medullary",
-      "tubular",
-      "hepatic"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص48: haemorrhage and necrosis of the adrenal glands → acute adrenal cortical insufficiency.",
-    "why_en": "Adrenal haemorrhage causes acute adrenal cortical insufficiency.",
-    "page": 48,
-    "x_ar": [
-      "صح: cortical (ص48).",
-      "غلط: medullary مش مذكور.",
-      "غلط: tubular وصف كلوي.",
-      "غلط: hepatic كبدي."
-    ]
-  },
-  {
-    "id": "path-bacterial-new-42",
     "difficulty": "hard",
     "q": "In children, a septic skin lesion such as a ... may give rise to bacteraemia.",
     "options": [
@@ -883,7 +862,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-43",
+    "id": "path-bacterial-new-42",
     "difficulty": "hard",
     "q": "All of the following is a site of pyaemic abscesses in systemic pyaemia except ...",
     "options": [
@@ -904,7 +883,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-44",
+    "id": "path-bacterial-new-43",
     "difficulty": "hard",
     "q": "Portal pyaemia follows septic thrombophlebitis of a tributary of the portal vein, as in acute cholecystitis, acute appendicitis or ...",
     "options": [
@@ -925,7 +904,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-45",
+    "id": "path-bacterial-new-44",
     "difficulty": "hard",
     "q": "Microscopically, pyaemic abscesses show debris, neutrophils, pus cells, macrophages and ...",
     "options": [
@@ -946,7 +925,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-46",
+    "id": "path-bacterial-new-45",
     "difficulty": "hard",
     "q": "In septicaemia, acute infective endocarditis follows invasion of the valves and formation of septic ...",
     "options": [
@@ -967,7 +946,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-47",
+    "id": "path-bacterial-new-46",
     "difficulty": "hard",
     "q": "All of the following is an endogenous organism except ...",
     "options": [
@@ -988,7 +967,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-48",
+    "id": "path-bacterial-new-47",
     "difficulty": "hard",
     "q": "Manifestations of toxaemia include degenerations, acute adrenal insufficiency, bone-marrow depression and ...",
     "options": [
@@ -1009,7 +988,7 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-49",
+    "id": "path-bacterial-new-48",
     "difficulty": "hard",
     "q": "Septicaemia complicates infections with ... organisms, particularly if immunity is lowered.",
     "options": [
@@ -1030,24 +1009,45 @@ window.QBANK["path-bacterial"] = [
     ]
   },
   {
-    "id": "path-bacterial-new-50",
+    "id": "path-bacterial-new-49",
     "difficulty": "hard",
-    "q": "In acute splenic swelling, the sinusoids are filled with neutrophils and ...",
+    "q": "Which of the following means the septic thrombi of veins that start pyaemia?",
     "options": [
-      "macrophages",
-      "erythrocytes",
-      "plasma cells",
-      "eosinophils"
+      "Septic thrombophlebitis",
+      "Phlebothrombosis",
+      "Septic vegetation",
+      "Mural thrombus"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص51: Microscopically the sinusoids are filled with neutrophils and macrophages; lymphoid follicles show hyperplasia early, then may undergo necrosis.",
-    "why_en": "The sinusoids fill with neutrophils and macrophages.",
-    "page": 51,
+    "why_ar": "الكتاب ص49: it starts with septic thrombi — most commonly in veins (septic thrombophlebitis), less commonly in the heart from valve thrombi (septic vegetations).",
+    "why_en": "Septic thrombophlebitis is the venous septic thrombus that starts pyaemia.",
+    "page": 49,
     "x_ar": [
-      "صح: macrophages (ص51).",
-      "غلط: erythrocytes مش مذكور.",
-      "غلط: plasma cells مش مذكور.",
-      "غلط: eosinophils مش مذكور."
+      "صح: Septic thrombophlebitis (ص49).",
+      "غلط: Phlebothrombosis غير إنتاني.",
+      "غلط: Septic vegetation في القلب.",
+      "غلط: Mural thrombus جدارية."
+    ]
+  },
+  {
+    "id": "path-bacterial-new-50",
+    "difficulty": "hard",
+    "q": "All of the following is a cause of pulmonary pyaemia except ...",
+    "options": [
+      "Abscesses or cellulitis",
+      "Acute haematogenous osteomyelitis",
+      "Puerperal sepsis",
+      "Acute cholecystitis"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص49: Pulmonary pyaemia — as in (a) abscesses or cellulitis, (b) acute haematogenous osteomyelitis, (c) puerperal sepsis — والتهاب المرارة الحاد من أسباب التقيح الدموي البابي.",
+    "why_en": "Acute cholecystitis causes portal, not pulmonary, pyaemia.",
+    "page": 49,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Acute cholecystitis بابي (ص49)."
     ]
   }
 ];
