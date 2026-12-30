@@ -436,7 +436,7 @@ window.QBANK_INDEX = {
           "name_ar": "الفريق الصحي",
           "name_en": "Health team",
           "pages": "48-52",
-          "count": 19
+          "count": 50
         },
         {
           "id": "com-self-awareness",
