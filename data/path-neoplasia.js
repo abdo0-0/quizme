@@ -129,27 +129,6 @@ window.QBANK["path-neoplasia"] = [
   {
     "id": "path-neoplasia-new-07",
     "difficulty": "medium",
-    "q": "The suffix \"-oma\" denotes a ... tumour.",
-    "options": [
-      "benign",
-      "malignant",
-      "metastatic",
-      "locally malignant"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص23: the suffix -oma denotes a benign tumour.",
-    "why_en": "The suffix -oma denotes a benign tumour.",
-    "page": 23,
-    "x_ar": [
-      "صح: benign (ص23).",
-      "غلط: malignant عكس القاعدة.",
-      "غلط: metastatic مش علاقة باللاحقة.",
-      "غلط: locally malignant مش علاقة."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-08",
-    "difficulty": "medium",
     "q": "All of the following is an exception to the \"-oma\" rule except ...",
     "options": [
       "Melanoma",
@@ -169,49 +148,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-09",
-    "difficulty": "medium",
-    "q": "Lymphoma is a malignant tumour of ... tissue.",
-    "options": [
-      "lymphoid",
-      "epithelial",
-      "adipose",
-      "cartilage"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص24: lymphoma (malignant tumour of lymphoid tissue).",
-    "why_en": "Lymphoma is a malignant tumour of lymphoid tissue.",
-    "page": 24,
-    "x_ar": [
-      "صح: lymphoid (ص24).",
-      "غلط: epithelial تبقى carcinoma.",
-      "غلط: adipose تبقى liposarcoma.",
-      "غلط: cartilage تبقى chondrosarcoma."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-10",
-    "difficulty": "medium",
-    "q": "Seminoma is a malignant tumour of the ...",
-    "options": [
-      "testis",
-      "ovary",
-      "thyroid",
-      "liver"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص24: seminoma (malignant tumour of the testis).",
-    "why_en": "Seminoma is a malignant tumour of the testis.",
-    "page": 24,
-    "x_ar": [
-      "صح: testis (ص24).",
-      "غلط: ovary مش مذكور.",
-      "غلط: thyroid أدينوما.",
-      "غلط: liver hepatoma."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-11",
+    "id": "path-neoplasia-new-08",
     "difficulty": "medium",
     "q": "Benign tumours grow often slow, while malignant tumours grow often ...",
     "options": [
@@ -232,7 +169,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-12",
+    "id": "path-neoplasia-new-09",
     "difficulty": "medium",
     "q": "The mode of growth of benign tumours is expansile, while that of malignant tumours is ...",
     "options": [
@@ -253,28 +190,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-13",
-    "difficulty": "medium",
-    "q": "In a solid organ, a benign tumour is globular or ovoid and often surrounded by a ... capsule.",
-    "options": [
-      "fibrous",
-      "fatty",
-      "necrotic",
-      "mucoid"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص24: Globular or ovoid, often surrounded by a fibrous capsule of condensed connective tissue.",
-    "why_en": "A benign tumour in a solid organ is often surrounded by a fibrous capsule.",
-    "page": 24,
-    "x_ar": [
-      "صح: fibrous (ص24).",
-      "غلط: fatty مش مذكور.",
-      "غلط: necrotic عكس الوصف.",
-      "غلط: mucoid مش مذكور."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-14",
+    "id": "path-neoplasia-new-10",
     "difficulty": "medium",
     "q": "The cut section of a malignant tumour often shows areas of haemorrhage and ...",
     "options": [
@@ -295,7 +211,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-15",
+    "id": "path-neoplasia-new-11",
     "difficulty": "medium",
     "q": "Which of the following is a non-capsulated polyp?",
     "options": [
@@ -316,7 +232,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-16",
+    "id": "path-neoplasia-new-12",
     "difficulty": "medium",
     "q": "In malignant tumours the nuclear/cytoplasmic ratio approaches ... instead of the normal 1:5.",
     "options": [
@@ -337,28 +253,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-17",
-    "difficulty": "medium",
-    "q": "Cellular anaplasia means ... differentiation.",
-    "options": [
-      "abnormal",
-      "complete",
-      "structural",
-      "benign"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص26: Cellular anaplasia (abnormal differentiation), from mild to marked.",
-    "why_en": "Anaplasia is abnormal differentiation.",
-    "page": 26,
-    "x_ar": [
-      "صح: abnormal (ص26).",
-      "غلط: complete وصف الحميدة.",
-      "غلط: structural هو التمايز البنيوي.",
-      "غلط: benign مش لانمطية."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-18",
+    "id": "path-neoplasia-new-13",
     "difficulty": "medium",
     "q": "Well differentiated carcinoma is grade ...",
     "options": [
@@ -379,7 +274,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-19",
+    "id": "path-neoplasia-new-14",
     "difficulty": "medium",
     "q": "Grade 4 carcinoma is sometimes called ... carcinoma.",
     "options": [
@@ -400,7 +295,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-20",
+    "id": "path-neoplasia-new-15",
     "difficulty": "medium",
     "q": "Benign tumours do not spread and do not recur if ...",
     "options": [
@@ -421,7 +316,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-21",
+    "id": "path-neoplasia-new-16",
     "difficulty": "medium",
     "q": "All of the following makes a benign tumour dangerous except ...",
     "options": [
@@ -442,7 +337,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-22",
+    "id": "path-neoplasia-new-17",
     "difficulty": "medium",
     "q": "All of the following is a cause of death in malignant tumours except ...",
     "options": [
@@ -463,7 +358,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-23",
+    "id": "path-neoplasia-new-18",
     "difficulty": "medium",
     "q": "In cachexia, TNF from activated macrophages suppresses appetite and interferes with ... metabolism.",
     "options": [
@@ -484,7 +379,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-24",
+    "id": "path-neoplasia-new-19",
     "difficulty": "medium",
     "q": "Paraneoplastic syndromes occur in ... of cases.",
     "options": [
@@ -505,7 +400,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-25",
+    "id": "path-neoplasia-new-20",
     "difficulty": "medium",
     "q": "ACTH produced by a tumour causes ... syndrome.",
     "options": [
@@ -526,7 +421,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-26",
+    "id": "path-neoplasia-new-21",
     "difficulty": "medium",
     "q": "Malignant cells spread along lines of least ...",
     "options": [
@@ -547,7 +442,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-27",
+    "id": "path-neoplasia-new-22",
     "difficulty": "medium",
     "q": "Carcinomas favour the ... route.",
     "options": [
@@ -568,7 +463,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-28",
+    "id": "path-neoplasia-new-23",
     "difficulty": "medium",
     "q": "Which of the following means walls of lymphatics invaded by malignant cells forming a continuous growth inside the channels?",
     "options": [
@@ -589,28 +484,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-29",
-    "difficulty": "medium",
-    "q": "Tumour emboli enter the draining node at its ... surface and lodge in the subcapsular sinus.",
-    "options": [
-      "convex",
-      "concave",
-      "hilum",
-      "medial"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص29: malignant cells detach, are carried with lymph to the next draining node, enter at its convex surface and lodge in the subcapsular sinus.",
-    "why_en": "Tumour emboli enter the node at its convex surface.",
-    "page": 29,
-    "x_ar": [
-      "صح: convex (ص29).",
-      "غلط: concave مش مذكور.",
-      "غلط: hilum مش مذكور.",
-      "غلط: medial مش مذكور."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-30",
+    "id": "path-neoplasia-new-24",
     "difficulty": "medium",
     "q": "All of the following is a common site of blood spread except ...",
     "options": [
@@ -631,7 +505,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-31",
+    "id": "path-neoplasia-new-25",
     "difficulty": "medium",
     "q": "Carcinoma is the most common malignant tumour, while sarcoma is ... common.",
     "options": [
@@ -652,7 +526,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-32",
+    "id": "path-neoplasia-new-26",
     "difficulty": "medium",
     "q": "In the gross picture, the consistency of carcinoma is hard while that of sarcoma is ...",
     "options": [
@@ -673,7 +547,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-33",
+    "id": "path-neoplasia-new-27",
     "difficulty": "medium",
     "q": "The word carcinoma comes from the Greek carcinos = crab, describing the ... mode of growth.",
     "options": [
@@ -694,7 +568,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-34",
+    "id": "path-neoplasia-new-28",
     "difficulty": "medium",
     "q": "Sarcoma spreads early by ... then by lymphatic.",
     "options": [
@@ -715,7 +589,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-35",
+    "id": "path-neoplasia-new-29",
     "difficulty": "medium",
     "q": "Leiomyoma of the uterus is called a ...",
     "options": [
@@ -733,6 +607,132 @@ window.QBANK["path-neoplasia"] = [
       "غلط: polyp سليلة.",
       "غلط: nevus وحمة صبغية.",
       "غلط: mole وحمة حويصلية."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-30",
+    "difficulty": "medium",
+    "q": "Which of the following means the fibrous connective tissue and blood vessels which form the framework on which the parenchymal cells grow?",
+    "options": [
+      "Supportive stroma",
+      "Parenchyma",
+      "Capsule",
+      "Pleomorphism"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص23: Supportive stroma: fibrous connective tissue and blood vessels — the framework on which the parenchymal cells grow.",
+    "why_en": "The supportive stroma is the fibrous and vascular framework of the tumour.",
+    "page": 23,
+    "x_ar": [
+      "صح: Supportive stroma (ص23).",
+      "غلط: Parenchyma الخلايا الورمية.",
+      "غلط: Capsule محفظة.",
+      "غلط: Pleomorphism اختلاف الشكل."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-31",
+    "difficulty": "medium",
+    "q": "Which of the following means a malignant tumour of melanocytes?",
+    "options": [
+      "Melanoma",
+      "Hepatoma",
+      "Lymphoma",
+      "Seminoma"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص24: Exceptions to the -oma rule: melanoma (carcinoma of melanocytes).",
+    "why_en": "Melanoma is the malignant tumour of melanocytes.",
+    "page": 24,
+    "x_ar": [
+      "صح: Melanoma (ص24).",
+      "غلط: Hepatoma سرطان خلايا الكبد.",
+      "غلط: Lymphoma ورم النسيج اللمفاوي.",
+      "غلط: Seminoma ورم الخصية."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-32",
+    "difficulty": "medium",
+    "q": "Which of the following means a malignant tumour of hepatocytes?",
+    "options": [
+      "Hepatoma",
+      "Melanoma",
+      "Adenoma",
+      "Fibroma"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص24: hepatoma (carcinoma of hepatocytes).",
+    "why_en": "Hepatoma is the malignant tumour of hepatocytes.",
+    "page": 24,
+    "x_ar": [
+      "صح: Hepatoma (ص24).",
+      "غلط: Melanoma من الخلايا الميلانية.",
+      "غلط: Adenoma ورم حميد.",
+      "غلط: Fibroma ورم حميد ليفي."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-33",
+    "difficulty": "medium",
+    "q": "Which of the following means a malignant tumour of the mesenchyme?",
+    "options": [
+      "Sarcoma",
+      "Carcinoma",
+      "Papilloma",
+      "Adenoma"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص31: Sarcoma — Definition: Malignant tumour of the mesenchyme.",
+    "why_en": "A sarcoma is a malignant tumour of the mesenchyme.",
+    "page": 31,
+    "x_ar": [
+      "صح: Sarcoma (ص31).",
+      "غلط: Carcinoma من الظهارة.",
+      "غلط: Papilloma حميد.",
+      "غلط: Adenoma حميد."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-34",
+    "difficulty": "medium",
+    "q": "All of the following is a classification of tumours according to tissue of origin except ...",
+    "options": [
+      "Epithelial",
+      "Mesenchymal",
+      "Others",
+      "Locally malignant"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص23: According to tissue of origin: epithelial · mesenchymal · others — ولوكالي malignant تصنيف حسب السلوك.",
+    "why_en": "Locally malignant is a behavioural category, not a tissue of origin.",
+    "page": 23,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Locally malignant حسب السلوك (ص23)."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-35",
+    "difficulty": "medium",
+    "q": "All of the following is a benign tumour except ...",
+    "options": [
+      "Lipoma",
+      "Leiomyoma",
+      "Fibroma",
+      "Hepatoma"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص24: hepatoma هو carcinoma of hepatocytes — أي ورم خبيث رغم اللاحقة -oma.",
+    "why_en": "Hepatoma is a malignant tumour despite its -oma suffix.",
+    "page": 24,
+    "x_ar": [
+      "غلط: حميد.",
+      "غلط: حميد.",
+      "غلط: حميد.",
+      "صح: Hepatoma خبيث (ص24)."
     ]
   },
   {
@@ -843,27 +843,6 @@ window.QBANK["path-neoplasia"] = [
   {
     "id": "path-neoplasia-new-41",
     "difficulty": "hard",
-    "q": "Emboli from organs drained by the portal vein (GIT tumours) reach the ...",
-    "options": [
-      "liver",
-      "lungs",
-      "spleen",
-      "kidney"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص30: Emboli from organs drained by the portal vein (GIT tumours) reach the liver.",
-    "why_en": "GIT tumour emboli reach the liver through the portal vein.",
-    "page": 30,
-    "x_ar": [
-      "صح: liver (ص30).",
-      "غلط: lungs من الأوردة الجهازية.",
-      "غلط: spleen موقع غير مواتٍ.",
-      "غلط: kidney مش المسار البابي."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-42",
-    "difficulty": "hard",
     "q": "Cancer cells invade capillary, venule and vein walls more than arteries because arteries are thick-walled, elastic and ... to invasion.",
     "options": [
       "resistant",
@@ -883,7 +862,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-43",
+    "id": "path-neoplasia-new-42",
     "difficulty": "hard",
     "q": "All of the following is a microscopic feature of sarcoma except ...",
     "options": [
@@ -904,7 +883,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-44",
+    "id": "path-neoplasia-new-43",
     "difficulty": "hard",
     "q": "Better differentiated tumours show less anaplasia and grow ...",
     "options": [
@@ -925,7 +904,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-45",
+    "id": "path-neoplasia-new-44",
     "difficulty": "hard",
     "q": "Nuclear hyperchromatism means increased ... synthesis.",
     "options": [
@@ -946,7 +925,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-46",
+    "id": "path-neoplasia-new-45",
     "difficulty": "hard",
     "q": "Which of the following means irregular or bizarre nuclei?",
     "options": [
@@ -967,49 +946,7 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-47",
-    "difficulty": "hard",
-    "q": "Transperitoneal spread from GIT carcinoma causes peritoneal and omental nodules with ... ascites.",
-    "options": [
-      "haemorrhagic",
-      "serous",
-      "chylous",
-      "fibrinous"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص30: transperitoneal spread from GIT carcinoma causing peritoneal and omental nodules with haemorrhagic ascites.",
-    "why_en": "Transperitoneal spread gives haemorrhagic ascites.",
-    "page": 30,
-    "x_ar": [
-      "صح: haemorrhagic (ص30).",
-      "غلط: serous مش مذكور.",
-      "غلط: chylous مش مذكور.",
-      "غلط: fibrinous مش مذكور."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-48",
-    "difficulty": "hard",
-    "q": "In the word metastasis, stasis means ...",
-    "options": [
-      "residence",
-      "transformation",
-      "invasion",
-      "lodgement"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص29: Metastasis (meta = transformation, stasis = residence).",
-    "why_en": "Stasis means residence in the word metastasis.",
-    "page": 29,
-    "x_ar": [
-      "صح: residence (ص29).",
-      "غلط: transformation معنى meta.",
-      "غلط: invasion مش معنى stasis.",
-      "غلط: lodgement نتيجة مش ترجمة الكلمة."
-    ]
-  },
-  {
-    "id": "path-neoplasia-new-49",
+    "id": "path-neoplasia-new-46",
     "difficulty": "hard",
     "q": "All of the following is a feature of lipoma except ...",
     "options": [
@@ -1030,24 +967,87 @@ window.QBANK["path-neoplasia"] = [
     ]
   },
   {
-    "id": "path-neoplasia-new-50",
+    "id": "path-neoplasia-new-47",
     "difficulty": "hard",
-    "q": "The malignant tumour of the trophoblast is ...",
+    "q": "Which of the following means cells within a tumour that vary in size and shape?",
     "options": [
-      "choriocarcinoma",
-      "vesicular mole",
-      "immature teratoma",
-      "malignant melanoma"
+      "Cellular pleomorphism",
+      "Nuclear pleomorphism",
+      "Hyperchromatism",
+      "Anaplasia"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص34: Trophoblast — Benign: Vesicular mole · Malignant: Choriocarcinoma.",
-    "why_en": "Choriocarcinoma is the malignant tumour of the trophoblast.",
-    "page": 34,
+    "why_ar": "الكتاب ص26: 1. cellular pleomorphism (vary in size and shape; some tumours are monomorphic).",
+    "why_en": "Cellular pleomorphism is variation in cell size and shape.",
+    "page": 26,
     "x_ar": [
-      "صح: choriocarcinoma (ص34).",
-      "غلط: vesicular mole حميد.",
-      "غلط: immature teratoma من الخلايا الجنينية.",
-      "غلط: melanoma من الخلايا الصبغية."
+      "صح: Cellular pleomorphism (ص26).",
+      "غلط: Nuclear pleomorphism للنواة.",
+      "غلط: Hyperchromatism زيادة الصبغ.",
+      "غلط: Anaplasia المصطلح العام."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-48",
+    "difficulty": "hard",
+    "q": "Which of the following means the rare spread of tumour by the surgeon's scalpel, needles or sutures?",
+    "options": [
+      "Implantation",
+      "Transcoelomic spread",
+      "Lymphatic permeation",
+      "Paradoxical spread"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص30: Implantation: rarely by the surgeon's scalpel, needles or sutures, or by direct contact — e.g. cancer of the lower lip to the opposing upper lip.",
+    "why_en": "Implantation is spread by instruments or direct contact.",
+    "page": 30,
+    "x_ar": [
+      "صح: Implantation (ص30).",
+      "غلط: Transcoelomic عبر الجوف.",
+      "غلط: Lymphatic permeation داخل القنوات.",
+      "غلط: Paradoxical مش مذكور."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-49",
+    "difficulty": "hard",
+    "q": "All of the following is a feature of cellular anaplasia except ...",
+    "options": [
+      "Cellular pleomorphism",
+      "Nuclear pleomorphism",
+      "Prominent nucleoli",
+      "Fibrous capsule"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص26: cellular anaplasia ... 1. cellular pleomorphism · 2. nuclear pleomorphism · 3. nuclear enlargement and hyperchromatism · 4. prominent nucleoli · 5. abundant mitoses · 6. tumour giant cells — والمحفظة الليفية صفة عيانية للورم الحميد.",
+    "why_en": "A fibrous capsule is a benign feature, not part of anaplasia.",
+    "page": 26,
+    "x_ar": [
+      "غلط: من اللانمطية.",
+      "غلط: من اللانمطية.",
+      "غلط: من اللانمطية.",
+      "صح: Capsule للحميد (ص24-26)."
+    ]
+  },
+  {
+    "id": "path-neoplasia-new-50",
+    "difficulty": "hard",
+    "q": "All of the following is a mechanism of anaemia in malignant tumours except ...",
+    "options": [
+      "Recurrent haemorrhage from the tumour",
+      "Bone-marrow destruction by metastases",
+      "Folic acid deficiency from high tumour-cell metabolism",
+      "Polycythaemia"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص28: Anaemia — recurrent haemorrhage from the tumour؛ bone-marrow destruction by metastases؛ high tumour-cell metabolism causing folic acid deficiency.",
+    "why_en": "Polycythaemia is increased red cells, not a mechanism of cancer anaemia.",
+    "page": 28,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Polycythaemia مش من الآليات (ص28)."
     ]
   }
 ];

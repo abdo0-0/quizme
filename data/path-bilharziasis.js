@@ -339,90 +339,6 @@ window.QBANK["path-bilharziasis"] = [
   {
     "id": "path-bilharziasis-new-17",
     "difficulty": "medium",
-    "q": "Calcified bilharzial ova appear ...",
-    "options": [
-      "bluish",
-      "reddish",
-      "greenish",
-      "yellowish"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص61: or calcified (appearing bluish).",
-    "why_en": "Calcified ova appear bluish.",
-    "page": 61,
-    "x_ar": [
-      "صح: bluish (ص61).",
-      "غلط: reddish مش مذكور.",
-      "غلط: greenish مش مذكور.",
-      "غلط: yellowish وصف البقع الرملية."
-    ]
-  },
-  {
-    "id": "path-bilharziasis-new-18",
-    "difficulty": "medium",
-    "q": "Living bilharzial ova have ... shells.",
-    "options": [
-      "refractile",
-      "calcified",
-      "thickened",
-      "ruptured"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص61: The ova in this reaction may be living (refractile shells).",
-    "why_en": "Living ova have refractile shells.",
-    "page": 61,
-    "x_ar": [
-      "صح: refractile (ص61).",
-      "غلط: calcified للمتكلسة.",
-      "غلط: thickened مش مذكور.",
-      "غلط: ruptured مش مذكور."
-    ]
-  },
-  {
-    "id": "path-bilharziasis-new-19",
-    "difficulty": "medium",
-    "q": "Bilharzial antigens released from worms and ova induce hyperplasia of lymphoid and ... cells.",
-    "options": [
-      "reticuloendothelial",
-      "epithelial",
-      "muscle",
-      "nerve"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص61: Released from worms and ova; they induce hyperplasia of lymphoid and reticuloendothelial cells.",
-    "why_en": "Bilharzial antigens cause hyperplasia of lymphoid and reticuloendothelial cells.",
-    "page": 61,
-    "x_ar": [
-      "صح: reticuloendothelial (ص61).",
-      "غلط: epithelial مش مذكور.",
-      "غلط: muscle مش مذكور.",
-      "غلط: nerve مش مذكور."
-    ]
-  },
-  {
-    "id": "path-bilharziasis-new-20",
-    "difficulty": "medium",
-    "q": "In the bladder, infestation occurs mainly and primarily in the submucosa of the trigone and ... wall.",
-    "options": [
-      "posterior",
-      "anterior",
-      "lateral",
-      "inferior"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص62: Infestation occurs mainly and primarily in the submucosa of the trigone and posterior wall of the bladder, as it is the most vascular part.",
-    "why_en": "The trigone and posterior wall are the primary sites.",
-    "page": 62,
-    "x_ar": [
-      "صح: posterior (ص62).",
-      "غلط: anterior مش مذكور.",
-      "غلط: lateral مش مذكور.",
-      "غلط: inferior مش مذكور."
-    ]
-  },
-  {
-    "id": "path-bilharziasis-new-21",
-    "difficulty": "medium",
     "q": "All of the following is a urothelial change in bladder bilharziasis except ...",
     "options": [
       "Hyperplasia of transitional epithelium",
@@ -442,7 +358,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-22",
+    "id": "path-bilharziasis-new-18",
     "difficulty": "medium",
     "q": "Sandy patches result from heavy submucosal deposition of ova with dystrophic calcification, and the overlying mucosa undergoes pressure atrophy and ... atrophy.",
     "options": [
@@ -463,49 +379,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-23",
-    "difficulty": "medium",
-    "q": "Bilharzial polyps measure ... cm.",
-    "options": [
-      "0.5-2",
-      "2-5",
-      "5-10",
-      "0.1-0.2"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص62: pinkish lesions with a granular surface, 0.5-2 cm.",
-    "why_en": "Bilharzial polyps measure 0.5-2 cm.",
-    "page": 62,
-    "x_ar": [
-      "صح: 0.5-2 cm (ص62).",
-      "غلط: 2-5 كبيرة.",
-      "غلط: 5-10 كبيرة.",
-      "غلط: 0.1-0.2 صغيرة جدًا."
-    ]
-  },
-  {
-    "id": "path-bilharziasis-new-24",
-    "difficulty": "medium",
-    "q": "Haematuria in bladder bilharziasis is terminal because contraction of the bladder muscle at the end of micturition pushes more ... to penetrate and damage the mucosa.",
-    "options": [
-      "ova",
-      "worms",
-      "calculi",
-      "pus"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص63: it is terminal because contraction of the bladder muscle at the end of micturition pushes more ova to penetrate and damage the mucosa, with subsequent haemorrhage.",
-    "why_en": "Bladder contraction pushes more ova into the mucosa, giving terminal haematuria.",
-    "page": 63,
-    "x_ar": [
-      "صح: ova (ص63).",
-      "غلط: worms مش المذكور.",
-      "غلط: calculi مش المذكور.",
-      "غلط: pus مش المذكور."
-    ]
-  },
-  {
-    "id": "path-bilharziasis-new-25",
+    "id": "path-bilharziasis-new-19",
     "difficulty": "medium",
     "q": "Which of the following means a herniated mucosal pouch through a weakened fibrotic area of the bladder wall?",
     "options": [
@@ -526,28 +400,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-26",
-    "difficulty": "medium",
-    "q": "In bladder bilharziasis the alkaline pH produced by infection favours ... stones.",
-    "options": [
-      "calcium phosphate",
-      "uric acid",
-      "oxalate",
-      "cystine"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص63: the alkaline pH produced by infection, favouring calcium phosphate stones.",
-    "why_en": "Alkaline urine favours calcium phosphate stones.",
-    "page": 63,
-    "x_ar": [
-      "صح: calcium phosphate (ص63).",
-      "غلط: uric acid في النقرس.",
-      "غلط: oxalate مش مذكور.",
-      "غلط: cystine مش مذكور."
-    ]
-  },
-  {
-    "id": "path-bilharziasis-new-27",
+    "id": "path-bilharziasis-new-20",
     "difficulty": "medium",
     "q": "Carcinoma of the urinary bladder in bilharziasis may be squamous cell carcinoma, transitional cell carcinoma and ...",
     "options": [
@@ -568,7 +421,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-28",
+    "id": "path-bilharziasis-new-21",
     "difficulty": "medium",
     "q": "Intestinal bilharziasis is mainly caused by S. mansoni, and the ... is the commonest site, particularly the submucosa.",
     "options": [
@@ -589,7 +442,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-29",
+    "id": "path-bilharziasis-new-22",
     "difficulty": "medium",
     "q": "In the intestine, bilharzial polyps are the commonest bilharzial lesion, particularly in the rectum and ... colon.",
     "options": [
@@ -610,7 +463,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-30",
+    "id": "path-bilharziasis-new-23",
     "difficulty": "medium",
     "q": "Which of the following means intestinal bilharziasis in which ova cannot be detected in the stool because of a pericolic mass?",
     "options": [
@@ -631,7 +484,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-31",
+    "id": "path-bilharziasis-new-24",
     "difficulty": "medium",
     "q": "On the contrary to the urinary bladder, intestinal bilharziasis is not complicated by ...",
     "options": [
@@ -652,7 +505,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-32",
+    "id": "path-bilharziasis-new-25",
     "difficulty": "medium",
     "q": "Coarse or pipe-stem fibrosis is the fibrosis of the ... portal tracts.",
     "options": [
@@ -673,7 +526,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-33",
+    "id": "path-bilharziasis-new-26",
     "difficulty": "medium",
     "q": "Angiomatoids are dilated collateral vascular channels between the branches of the hepatic artery and the ...",
     "options": [
@@ -694,7 +547,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-34",
+    "id": "path-bilharziasis-new-27",
     "difficulty": "medium",
     "q": "In bilharzial hepatic fibrosis the lobular architecture is preserved and Kupffer cells engulf the brown bilharzial ...",
     "options": [
@@ -715,7 +568,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-35",
+    "id": "path-bilharziasis-new-28",
     "difficulty": "medium",
     "q": "Which of the following means varicosities in the anterior abdominal wall radiating from the umbilicus?",
     "options": [
@@ -736,28 +589,154 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-36",
-    "difficulty": "hard",
-    "q": "Portal hypertension in bilharzial fibrosis is caused by portal tract fibrosis compressing the portal veins and by angiomatoids conveying the high pressure from the ... to the portal veins.",
+    "id": "path-bilharziasis-new-29",
+    "difficulty": "medium",
+    "q": "Which of the following means the antigenic structures within the bilharzial ova?",
     "options": [
-      "hepatic artery",
-      "hepatic vein",
-      "aorta",
-      "spleen"
+      "Miracidia",
+      "Cercariae",
+      "Adult worms",
+      "Bilharzial pigment"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص66: (a) portal tract fibrosis compressing the portal veins, (b) angiomatoids conveying the high pressure from the hepatic artery to the portal veins.",
-    "why_en": "Angiomatoids carry hepatic artery pressure into the portal veins.",
-    "page": 66,
+    "why_ar": "الكتاب ص61: Miracidia within the ova are antigenic → type IV hypersensitivity with an immune-mediated inflammatory response.",
+    "why_en": "Miracidia inside the ova are the antigenic structures.",
+    "page": 61,
     "x_ar": [
-      "صح: hepatic artery (ص66).",
-      "غلط: hepatic vein مش مذكور.",
-      "غلط: aorta مش مذكور.",
-      "غلط: spleen مش مذكور."
+      "صح: Miracidia (ص61).",
+      "غلط: Cercariae طور الجلد.",
+      "غلط: Adult worms تفاعل ضعيف.",
+      "غلط: Pigment ناتج الهضم."
     ]
   },
   {
-    "id": "path-bilharziasis-new-37",
+    "id": "path-bilharziasis-new-30",
+    "difficulty": "medium",
+    "q": "Which of the following means the mucosal elevation and hyperplasia caused by repeated submucosal deposition of ova?",
+    "options": [
+      "Bilharzial polyp",
+      "Sandy patch",
+      "Bilharzial ulcer",
+      "Brunn's nest"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص62: Bilharzial polyps — repeated submucosal deposition of ova surrounded by inflammation → mucosal elevation and hyperplasia → polyp.",
+    "why_en": "A bilharzial polyp is mucosal elevation and hyperplasia over deposited ova.",
+    "page": 62,
+    "x_ar": [
+      "صح: Bilharzial polyp (ص62).",
+      "غلط: Sandy patch بقع رملية.",
+      "غلط: Ulcer تقرح.",
+      "غلط: Brunn's nest تغير ظهاري."
+    ]
+  },
+  {
+    "id": "path-bilharziasis-new-31",
+    "difficulty": "medium",
+    "q": "Which of the following means dilated collateral vascular channels between the branches of the hepatic artery and the portal vein?",
+    "options": [
+      "Angiomatoids",
+      "Sinusoids",
+      "Portosystemic shunts",
+      "Varices"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص65: Angiomatoids are dilated collateral vascular channels between the branches of the hepatic artery and the portal vein.",
+    "why_en": "Angiomatoids connect hepatic artery branches with the portal vein.",
+    "page": 65,
+    "x_ar": [
+      "صح: Angiomatoids (ص65).",
+      "غلط: Sinusoids جيوب.",
+      "غلط: Portosystemic shunts مش المصطلح.",
+      "غلط: Varices دوالي."
+    ]
+  },
+  {
+    "id": "path-bilharziasis-new-32",
+    "difficulty": "medium",
+    "q": "Which of the following means the fibrosis of the big portal tracts?",
+    "options": [
+      "Coarse or pipe-stem fibrosis",
+      "Fine or diffuse fibrosis",
+      "Pericellular fibrosis",
+      "Capsular fibrosis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص66: Fibrosis of the big portal tracts is called coarse or pipe-stem fibrosis.",
+    "why_en": "Coarse or pipe-stem fibrosis affects the big portal tracts.",
+    "page": 66,
+    "x_ar": [
+      "صح: Coarse or pipe-stem (ص66).",
+      "غلط: Fine or diffuse للصغيرة.",
+      "غلط: Pericellular مش مذكور.",
+      "غلط: Capsular مش مذكور."
+    ]
+  },
+  {
+    "id": "path-bilharziasis-new-33",
+    "difficulty": "medium",
+    "q": "All of the following is a bilharzial lesion of the bladder except ...",
+    "options": [
+      "Hyperaemia and petechial haemorrhages",
+      "Sandy patches",
+      "Bilharzial polyps",
+      "Caseous nodules"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص62: آفات المثانة: فرط الدم والنزوف النقطية والتحبب، البقع الرملية، السلائل، التقرحات، التليف، تغيرات الظهارة — والتنخر الجبني في السل مش في البلهارسيا.",
+    "why_en": "Caseous nodules belong to tuberculosis, not to bladder bilharziasis.",
+    "page": 62,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Caseous nodules في السل (ص62)."
+    ]
+  },
+  {
+    "id": "path-bilharziasis-new-34",
+    "difficulty": "medium",
+    "q": "All of the following is a complication of bladder neck obstruction except ...",
+    "options": [
+      "Hypertrophy and dilatation of the bladder",
+      "Diverticulum",
+      "Hydroureter and hydronephrosis",
+      "Carcinoma of the bladder"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص63: انسداد عنق المثانة يؤدي إلى ضخامة وتمدد المثانة، والرتج، واحتباس البول مع موه الحالب والكلية، والفشل الكلوي المزمن — والسرطان مضاعفة منفصلة بسبب التهيج المزمن.",
+    "why_en": "Bladder carcinoma is a separate effect of chronic irritation, not of neck obstruction.",
+    "page": 63,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Carcinoma مضاعفة منفصلة (ص63)."
+    ]
+  },
+  {
+    "id": "path-bilharziasis-new-35",
+    "difficulty": "medium",
+    "q": "All of the following is a complication of bilharzial splenomegaly except ...",
+    "options": [
+      "Compression of the diaphragm",
+      "Compression of the stomach",
+      "Hypersplenism",
+      "Portal hypertension"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص68: المضاعفات: ضغط التراكيب المجاورة (الحجاب والمعدة) وفرط نشاط الطحال — وارتفاع الضغط البابي سبب لتضخم الطحال مش مضاعفة له (ص67).",
+    "why_en": "Portal hypertension causes the splenomegaly; it is not its complication.",
+    "page": 68,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Portal hypertension سبب (ص67)."
+    ]
+  },
+  {
+    "id": "path-bilharziasis-new-36",
     "difficulty": "hard",
     "q": "All of the following is a consequence of portal hypertension in bilharzial fibrosis except ...",
     "options": [
@@ -778,7 +757,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-38",
+    "id": "path-bilharziasis-new-37",
     "difficulty": "hard",
     "q": "Intestinal bilharziasis is complicated by carcinoma. This statement is ...",
     "options": [
@@ -799,7 +778,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-39",
+    "id": "path-bilharziasis-new-38",
     "difficulty": "hard",
     "q": "The reaction of the body differs between the two species of schistosoma. This statement is ...",
     "options": [
@@ -820,7 +799,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-40",
+    "id": "path-bilharziasis-new-39",
     "difficulty": "hard",
     "q": "Hepatic ammonical encephalopathy may complicate bilharzial hepatic fibrosis because of all the following except ...",
     "options": [
@@ -841,7 +820,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-41",
+    "id": "path-bilharziasis-new-40",
     "difficulty": "hard",
     "q": "Ammonia is produced by normal bacterial flora in the intestine and normally converted to ... by the liver.",
     "options": [
@@ -862,7 +841,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-42",
+    "id": "path-bilharziasis-new-41",
     "difficulty": "hard",
     "q": "In the pericolic mass, extensive fibrosis compresses the venous radicles so ova are deposited outside the wall in the surrounding ...",
     "options": [
@@ -883,7 +862,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-43",
+    "id": "path-bilharziasis-new-42",
     "difficulty": "hard",
     "q": "In bilharzial hepatic fibrosis, fibrosis of the intestinal wall blocks the ova so they reach the branches of the portal vein as ...",
     "options": [
@@ -904,7 +883,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-44",
+    "id": "path-bilharziasis-new-43",
     "difficulty": "hard",
     "q": "A bladder diverticulum occurs particularly at sites of vessel ...",
     "options": [
@@ -925,7 +904,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-45",
+    "id": "path-bilharziasis-new-44",
     "difficulty": "hard",
     "q": "In chronic bilharzial hepatic fibrosis the liver is shrunken and firm with an irregular outer surface, and cut sections have a sharp edge and ... colour.",
     "options": [
@@ -946,7 +925,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-46",
+    "id": "path-bilharziasis-new-45",
     "difficulty": "hard",
     "q": "Fine or diffuse fibrosis is the fibrosis of the ... portal tracts.",
     "options": [
@@ -967,7 +946,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-47",
+    "id": "path-bilharziasis-new-46",
     "difficulty": "hard",
     "q": "Chronic renal failure in bladder bilharziasis is the end result of bilateral hydroureter and ...",
     "options": [
@@ -988,7 +967,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-48",
+    "id": "path-bilharziasis-new-47",
     "difficulty": "hard",
     "q": "Which of the following means deterioration of brain functions from absorption of toxic products normally detoxified in the liver?",
     "options": [
@@ -1009,28 +988,7 @@ window.QBANK["path-bilharziasis"] = [
     ]
   },
   {
-    "id": "path-bilharziasis-new-49",
-    "difficulty": "hard",
-    "q": "In chronic bilharzial splenomegaly the spleen may weigh ... kg.",
-    "options": [
-      "1-3",
-      "5-10",
-      "0.3-0.5",
-      "10-15"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص67: Chronic: markedly enlarged, may weigh 1-3 kg.",
-    "why_en": "The chronic bilharzial spleen may weigh 1-3 kg.",
-    "page": 67,
-    "x_ar": [
-      "صح: 1-3 kg (ص67).",
-      "غلط: 5-10 كبيرة.",
-      "غلط: 0.3-0.5 للطور المبكر.",
-      "غلط: 10-15 كبيرة."
-    ]
-  },
-  {
-    "id": "path-bilharziasis-new-50",
+    "id": "path-bilharziasis-new-48",
     "difficulty": "hard",
     "q": "In the bilharzial spleen the lymphoid follicles of the white pulp show lymphoid hyperplasia early, then ... atrophy.",
     "options": [
@@ -1048,6 +1006,48 @@ window.QBANK["path-bilharziasis"] = [
       "غلط: ischaemic وصف مخاطية المثانة.",
       "غلط: disuse مش مذكور.",
       "غلط: senile مش مذكور."
+    ]
+  },
+  {
+    "id": "path-bilharziasis-new-49",
+    "difficulty": "hard",
+    "q": "Which of the following means the nodules formed from haemosiderin deposits and surrounding fibrosis in the bilharzial spleen?",
+    "options": [
+      "Gandy-Gamna nodules",
+      "Brunn's nests",
+      "Bilharziomas",
+      "Sandy patches"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص68: rupture of congested sinusoids may lead to interstitial haemorrhages and haemosiderin deposition — fibrosiderotic or Gandy-Gamna nodules may form from haemosiderin deposits and surrounding fibrosis.",
+    "why_en": "Gandy-Gamna nodules form from haemosiderin deposits and surrounding fibrosis.",
+    "page": 68,
+    "x_ar": [
+      "صح: Gandy-Gamna nodules (ص68).",
+      "غلط: Brunn's nests في المثانة.",
+      "غلط: Bilharziomas حول البويضات.",
+      "غلط: Sandy patches في المثانة."
+    ]
+  },
+  {
+    "id": "path-bilharziasis-new-50",
+    "difficulty": "hard",
+    "q": "All of the following is a phase of the bilharzial granuloma except ...",
+    "options": [
+      "Cellular granuloma",
+      "Fibrocellular granuloma",
+      "Fibrous granuloma",
+      "Caseating granuloma"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص61: Phases: a. Cellular granuloma · b. Fibrocellular granuloma · c. Fibrous granuloma — والورم المتجبن من السل.",
+    "why_en": "Caseating granuloma is tuberculous, not a phase of the bilharzial granuloma.",
+    "page": 61,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Caseating في السل (ص61)."
     ]
   }
 ];

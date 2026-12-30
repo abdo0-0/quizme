@@ -150,27 +150,6 @@ window.QBANK["path-cell-injury"] = [
   {
     "id": "path-cell-injury-new-08",
     "difficulty": "medium",
-    "q": "The cellular response to injury depends on the type of cell and tissue as well as on the ... and type of the injury.",
-    "options": [
-      "extent",
-      "site",
-      "age",
-      "colour"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص18: The cellular response to injury varies and depends on the type of cell and tissue involved as well as on the extent and type of the injury.",
-    "why_en": "The response depends on the extent and type of the injury.",
-    "page": 18,
-    "x_ar": [
-      "صح: extent (ص18).",
-      "غلط: site مش مذكور.",
-      "غلط: age مش مذكور.",
-      "غلط: colour مش مذكور."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-09",
-    "difficulty": "medium",
     "q": "The injured cell may recover (reversible cell injury) or ... (irreversible cell injury).",
     "options": [
       "die",
@@ -190,7 +169,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-10",
+    "id": "path-cell-injury-new-09",
     "difficulty": "medium",
     "q": "All of the following is a cause of cellular swelling except ...",
     "options": [
@@ -211,49 +190,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-11",
-    "difficulty": "medium",
-    "q": "In cellular swelling, the affected organ is enlarged and the cut surface bulges outwards and is ...",
-    "options": [
-      "pale",
-      "greasy",
-      "yellow",
-      "black"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص19: the affected organ (kidney, liver, heart muscle) is enlarged; the cut surface bulges outwards and is pale.",
-    "why_en": "In cellular swelling the cut surface bulges outwards and is pale.",
-    "page": 19,
-    "x_ar": [
-      "صح: pale (ص19).",
-      "غلط: greasy وصف الكبد الدهني.",
-      "غلط: yellow وصف التغير الدهني.",
-      "غلط: black لون صبغة الأوزميك."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-12",
-    "difficulty": "medium",
-    "q": "In cellular swelling, the cells are swollen and the surrounding capillaries are ...",
-    "options": [
-      "compressed",
-      "dilated",
-      "necrotic",
-      "ruptured"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص19: cells are swollen and the surrounding capillaries are compressed; small clear vacuoles are seen inside the cells.",
-    "why_en": "Swollen cells compress the surrounding capillaries.",
-    "page": 19,
-    "x_ar": [
-      "صح: compressed (ص19).",
-      "غلط: dilated مش مذكور.",
-      "غلط: necrotic مش مذكور.",
-      "غلط: ruptured مش مذكور."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-13",
+    "id": "path-cell-injury-new-10",
     "difficulty": "medium",
     "q": "Cloudy swelling of renal tubules occurs in ...",
     "options": [
@@ -274,7 +211,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-14",
+    "id": "path-cell-injury-new-11",
     "difficulty": "medium",
     "q": "Fatty change is common in the liver but may occur in the heart, skeletal muscle and ...",
     "options": [
@@ -295,28 +232,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-15",
-    "difficulty": "medium",
-    "q": "The liver is the commonest site of fatty change because it plays the central role in ... metabolism.",
-    "options": [
-      "fat",
-      "protein",
-      "iron",
-      "bilirubin"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص19: The liver is the commonest site because it plays the central role in fat metabolism.",
-    "why_en": "The liver is the commonest site of fatty change because of its central role in fat metabolism.",
-    "page": 19,
-    "x_ar": [
-      "صح: fat (ص19).",
-      "غلط: protein مش مذكور.",
-      "غلط: iron مش مذكور.",
-      "غلط: bilirubin مش مذكور."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-16",
+    "id": "path-cell-injury-new-12",
     "difficulty": "medium",
     "q": "The most common cause of fatty liver is ...",
     "options": [
@@ -337,7 +253,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-17",
+    "id": "path-cell-injury-new-13",
     "difficulty": "medium",
     "q": "All of the following is a cause of fatty liver except ...",
     "options": [
@@ -358,7 +274,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-18",
+    "id": "path-cell-injury-new-14",
     "difficulty": "medium",
     "q": "All of the following is a hepatotoxin except ...",
     "options": [
@@ -379,49 +295,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-19",
-    "difficulty": "medium",
-    "q": "In fatty liver the cut surface bulges slightly, is pale-yellow and ... to touch.",
-    "options": [
-      "greasy",
-      "firm",
-      "soft",
-      "dry"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص19: cut surface bulges slightly, pale-yellow, greasy to touch.",
-    "why_en": "The fatty liver cut surface is pale-yellow and greasy to touch.",
-    "page": 19,
-    "x_ar": [
-      "صح: greasy (ص19).",
-      "غلط: firm وصف التنخر التخثري المبكر.",
-      "غلط: soft وصف التنخر المتقدم.",
-      "غلط: dry مش مذكور."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-20",
-    "difficulty": "medium",
-    "q": "Mild fatty injury is spotty with a mottled ... appearance.",
-    "options": [
-      "nutmeg",
-      "signet ring",
-      "cloudy",
-      "caseous"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص19: Diffuse in severe injury or spotty in mild injury with mottled nutmeg appearance.",
-    "why_en": "Mild fatty injury gives a mottled nutmeg appearance.",
-    "page": 19,
-    "x_ar": [
-      "صح: nutmeg (ص19).",
-      "غلط: signet ring مظهر النواة المدفوعة.",
-      "غلط: cloudy وصف التورم الغائم.",
-      "غلط: caseous نوع تنخر."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-21",
+    "id": "path-cell-injury-new-15",
     "difficulty": "medium",
     "q": "In fatty change, the vacuoles enlarge and push the ... to the periphery, giving a signet ring appearance.",
     "options": [
@@ -442,7 +316,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-22",
+    "id": "path-cell-injury-new-16",
     "difficulty": "medium",
     "q": "Sudan III stains fat ...",
     "options": [
@@ -463,7 +337,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-23",
+    "id": "path-cell-injury-new-17",
     "difficulty": "medium",
     "q": "Osmic acid stains fat ...",
     "options": [
@@ -484,7 +358,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-24",
+    "id": "path-cell-injury-new-18",
     "difficulty": "medium",
     "q": "Irreversible cell injury includes all of the following except ...",
     "options": [
@@ -505,7 +379,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-25",
+    "id": "path-cell-injury-new-19",
     "difficulty": "medium",
     "q": "Autolysis occurs in the living body with inflammation, or as a ... change without inflammation.",
     "options": [
@@ -526,7 +400,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-26",
+    "id": "path-cell-injury-new-20",
     "difficulty": "medium",
     "q": "All of the following is a type of necrosis except ...",
     "options": [
@@ -547,7 +421,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-27",
+    "id": "path-cell-injury-new-21",
     "difficulty": "medium",
     "q": "Coagulative necrosis results from ... and less often from bacterial and chemical agents.",
     "options": [
@@ -568,7 +442,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-28",
+    "id": "path-cell-injury-new-22",
     "difficulty": "medium",
     "q": "Coagulative necrosis occurs in infarction of all organs but not in the ...",
     "options": [
@@ -589,7 +463,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-29",
+    "id": "path-cell-injury-new-23",
     "difficulty": "medium",
     "q": "Which of the following types of necrosis occurs in the CNS and in the centre of pyogenic abscesses?",
     "options": [
@@ -610,7 +484,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-30",
+    "id": "path-cell-injury-new-24",
     "difficulty": "medium",
     "q": "Which of the following types of necrosis is common in the breast due to trauma?",
     "options": [
@@ -631,7 +505,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-31",
+    "id": "path-cell-injury-new-25",
     "difficulty": "medium",
     "q": "Caseous necrosis occurs in ...",
     "options": [
@@ -652,7 +526,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-32",
+    "id": "path-cell-injury-new-26",
     "difficulty": "medium",
     "q": "Apoptosis means ...",
     "options": [
@@ -673,7 +547,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-33",
+    "id": "path-cell-injury-new-27",
     "difficulty": "medium",
     "q": "All of the following is a physiological example of apoptosis except ...",
     "options": [
@@ -694,7 +568,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-34",
+    "id": "path-cell-injury-new-28",
     "difficulty": "medium",
     "q": "All of the following is a pathological example of apoptosis except ...",
     "options": [
@@ -715,7 +589,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-35",
+    "id": "path-cell-injury-new-29",
     "difficulty": "medium",
     "q": "In apoptosis the nucleus shows chromatin ...",
     "options": [
@@ -733,6 +607,132 @@ window.QBANK["path-cell-injury"] = [
       "غلط: disruption في التنخر.",
       "غلط: lysis مش مذكور للنواة.",
       "غلط: swelling وصف السيتوبلازم في التنخر."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-30",
+    "difficulty": "medium",
+    "q": "Which of the following means the reversible form of cell injury?",
+    "options": [
+      "Degeneration",
+      "Necrosis",
+      "Apoptosis",
+      "Autolysis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص18: I. Reversible cell injury (degeneration).",
+    "why_en": "Reversible cell injury is called degeneration.",
+    "page": 18,
+    "x_ar": [
+      "صح: Degeneration (ص18).",
+      "غلط: Necrosis موت خلوي.",
+      "غلط: Apoptosis موت مبرمج.",
+      "غلط: Autolysis هضم ذاتي."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-31",
+    "difficulty": "medium",
+    "q": "Which of the following means the cysts formed when hepatocytes rupture and their fat vacuoles coalesce?",
+    "options": [
+      "Fatty cysts",
+      "Signet rings",
+      "Microvesicles",
+      "Fatty streaks"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: cells rupture and vacuoles coalesce forming fatty cysts.",
+    "why_en": "Ruptured cells with coalesced vacuoles form fatty cysts.",
+    "page": 20,
+    "x_ar": [
+      "صح: Fatty cysts (ص20).",
+      "غلط: Signet ring مظهر النواة قبل الانفجار.",
+      "غلط: Microvesicles فجوات صغيرة أولية.",
+      "غلط: Fatty streaks مش مذكور."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-32",
+    "difficulty": "medium",
+    "q": "Which of the following means the type of necrosis that results from ischaemia and occurs in infarction of all organs except the CNS?",
+    "options": [
+      "Coagulative necrosis",
+      "Liquefactive necrosis",
+      "Caseous necrosis",
+      "Fibrinoid necrosis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص20: Coagulative necrosis — Results from ischaemia ... occurs in infarction of all organs (liver, kidney, heart, spleen) but not in the CNS.",
+    "why_en": "Coagulative necrosis follows ischaemia and spares the CNS.",
+    "page": 20,
+    "x_ar": [
+      "صح: Coagulative necrosis (ص20).",
+      "غلط: Liquefactive في CNS والخراج.",
+      "غلط: Caseous في السل.",
+      "غلط: Fibrinoid في الأوعية."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-33",
+    "difficulty": "medium",
+    "q": "Which of the following means the type of necrosis seen in tuberculosis?",
+    "options": [
+      "Caseous necrosis",
+      "Fat necrosis",
+      "Fibrinoid necrosis",
+      "Liquefactive necrosis"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Caseous: in TB.",
+    "why_en": "Caseous necrosis occurs in tuberculosis.",
+    "page": 21,
+    "x_ar": [
+      "صح: Caseous necrosis (ص21).",
+      "غلط: Fat necrosis في الثدي.",
+      "غلط: Fibrinoid في الأوعية.",
+      "غلط: Liquefactive في CNS والخراج."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-34",
+    "difficulty": "medium",
+    "q": "Which of the following means the nuclear change seen in apoptosis?",
+    "options": [
+      "Chromatin condensation",
+      "Disruption",
+      "Blebbing",
+      "Swelling"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Nucleus — Disruption في التنخر، وChromatin condensation في الاستماتة.",
+    "why_en": "Apoptosis shows chromatin condensation of the nucleus.",
+    "page": 21,
+    "x_ar": [
+      "صح: Chromatin condensation (ص21).",
+      "غلط: Disruption في التنخر.",
+      "غلط: Blebbing في غشاء الخلية.",
+      "غلط: Swelling في السيتوبلازم بالتنخر."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-35",
+    "difficulty": "medium",
+    "q": "All of the following is a possible response of the cell to injury except ...",
+    "options": [
+      "Adapting to the changes and reverting to normal",
+      "Residual effects persisting as evidence of injury",
+      "Recovering or dying",
+      "Immediate neoplastic transformation"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص18: 1. The cell may adapt to the changes and revert to normal · 2. Residual effects may persist as evidence of cell injury · 3. The injured cell may recover or die.",
+    "why_en": "Immediate neoplastic transformation is not one of the three listed responses.",
+    "page": 18,
+    "x_ar": [
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "غلط: مذكور.",
+      "صح: Neoplastic transformation مش من الاستجابات (ص18)."
     ]
   },
   {
@@ -885,27 +885,6 @@ window.QBANK["path-cell-injury"] = [
   {
     "id": "path-cell-injury-new-43",
     "difficulty": "hard",
-    "q": "Early coagulative necrosis shows protein ... , so the foci are pale, firm and slightly swollen.",
-    "options": [
-      "denaturation",
-      "digestion",
-      "accumulation",
-      "loss"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص20: Gross: early — protein denaturation, foci are pale, firm and slightly swollen.",
-    "why_en": "Early coagulative necrosis shows protein denaturation.",
-    "page": 20,
-    "x_ar": [
-      "صح: denaturation (ص20).",
-      "غلط: digestion بيحصل مع التقدم.",
-      "غلط: accumulation مش مذكور.",
-      "غلط: loss مش مذكور."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-44",
-    "difficulty": "hard",
     "q": "All of the following is a cause of necrosis except ...",
     "options": [
       "Hypoxia",
@@ -925,70 +904,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-45",
-    "difficulty": "hard",
-    "q": "Fatty change may be mild and reversible, or severe producing irreversible injury and ...",
-    "options": [
-      "cell death",
-      "fibrosis",
-      "calcification",
-      "inflammation"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص19: Depending on cause and amount, fatty change may be mild and reversible, or severe producing irreversible injury and cell death.",
-    "why_en": "Severe fatty change produces irreversible injury and cell death.",
-    "page": 19,
-    "x_ar": [
-      "صح: cell death (ص19).",
-      "غلط: fibrosis مش مذكور.",
-      "غلط: calcification مش مذكور.",
-      "غلط: inflammation مش مذكور."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-46",
-    "difficulty": "hard",
-    "q": "In severe fatty injury the change is ...",
-    "options": [
-      "diffuse",
-      "spotty",
-      "focal",
-      "absent"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص19: Diffuse in severe injury or spotty in mild injury with mottled nutmeg appearance.",
-    "why_en": "Severe fatty injury is diffuse, while mild injury is spotty.",
-    "page": 19,
-    "x_ar": [
-      "صح: diffuse (ص19).",
-      "غلط: spotty في الإصابة الخفيفة.",
-      "غلط: focal مش مذكور.",
-      "غلط: absent مش مذكور."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-47",
-    "difficulty": "hard",
-    "q": "In fatty change the cells rupture and the vacuoles coalesce forming ...",
-    "options": [
-      "fatty cysts",
-      "fatty streaks",
-      "signet rings",
-      "vacuoles"
-    ],
-    "answer": 0,
-    "why_ar": "الكتاب ص20: cells rupture and vacuoles coalesce forming fatty cysts.",
-    "why_en": "Ruptured cells and coalesced vacuoles form fatty cysts.",
-    "page": 20,
-    "x_ar": [
-      "صح: fatty cysts (ص20).",
-      "غلط: fatty streaks مش مذكور.",
-      "غلط: signet ring مظهر قبل الانفجار.",
-      "غلط: vacuoles هي الفجوات نفسها."
-    ]
-  },
-  {
-    "id": "path-cell-injury-new-48",
+    "id": "path-cell-injury-new-44",
     "difficulty": "hard",
     "q": "What is the correct configuration of the stages of a fat vacuole in the hepatocyte?",
     "options": [
@@ -1009,7 +925,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-49",
+    "id": "path-cell-injury-new-45",
     "difficulty": "hard",
     "q": "Coagulative necrosis occurs in infarction of the CNS. This statement is ...",
     "options": [
@@ -1030,7 +946,7 @@ window.QBANK["path-cell-injury"] = [
     ]
   },
   {
-    "id": "path-cell-injury-new-50",
+    "id": "path-cell-injury-new-46",
     "difficulty": "hard",
     "q": "Apoptosis occurs only in pathological conditions. This statement is ...",
     "options": [
@@ -1048,6 +964,90 @@ window.QBANK["path-cell-injury"] = [
       "غلط: الجملة مش زي الكتاب.",
       "غلط: كونه مبرمج مش معناه مرضي بس.",
       "غلط: بيحصل في الحالتين."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-47",
+    "difficulty": "hard",
+    "q": "Which of the following means the mitochondrial change seen in necrosis?",
+    "options": [
+      "Swelling",
+      "Compaction",
+      "Intact mitochondria",
+      "Blebbing"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص22: Mitochondria — Swelling في التنخر، Compaction في الاستماتة.",
+    "why_en": "Mitochondria swell in necrosis.",
+    "page": 22,
+    "x_ar": [
+      "صح: Swelling (ص22).",
+      "غلط: Compaction في الاستماتة.",
+      "غلط: Intact وصف الجسيمات الحالة.",
+      "غلط: Blebbing في الغشاء."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-48",
+    "difficulty": "hard",
+    "q": "Which of the following means the mitochondrial change seen in apoptosis?",
+    "options": [
+      "Compaction",
+      "Swelling",
+      "Break down",
+      "Loss of integrity"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص22: Mitochondria — Swelling في التنخر، Compaction في الاستماتة.",
+    "why_en": "Mitochondria show compaction in apoptosis.",
+    "page": 22,
+    "x_ar": [
+      "صح: Compaction (ص22).",
+      "غلط: Swelling في التنخر.",
+      "غلط: Break down للجسيمات الحالة.",
+      "غلط: Loss of integrity للغشاء في التنخر."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-49",
+    "difficulty": "hard",
+    "q": "Which of the following means the nuclear change seen in necrosis?",
+    "options": [
+      "Disruption",
+      "Chromatin condensation",
+      "Compaction",
+      "Blebbing"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص21: Nucleus — Disruption في التنخر، وChromatin condensation في الاستماتة.",
+    "why_en": "The nucleus shows disruption in necrosis.",
+    "page": 21,
+    "x_ar": [
+      "صح: Disruption (ص21).",
+      "غلط: Chromatin condensation في الاستماتة.",
+      "غلط: Compaction للميتوكوندريا.",
+      "غلط: Blebbing في الغشاء."
+    ]
+  },
+  {
+    "id": "path-cell-injury-new-50",
+    "difficulty": "hard",
+    "q": "What of the following is not a feature of apoptosis?",
+    "options": [
+      "Chromatin condensation",
+      "Cytoplasmic shrinkage",
+      "Intact lysosomes",
+      "Present inflammatory response"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص22: Inflammatory response — Present في التنخر، Absent في الاستماتة.",
+    "why_en": "The inflammatory response is absent in apoptosis.",
+    "page": 22,
+    "x_ar": [
+      "غلط: من صفات الاستماتة.",
+      "غلط: من صفات الاستماتة.",
+      "غلط: من صفات الاستماتة.",
+      "صح: الالتهاب غائب (ص22)."
     ]
   }
 ];
