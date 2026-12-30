@@ -613,7 +613,7 @@ window.QBANK_INDEX = {
           "name_ar": "الالتهاب",
           "name_en": "Inflammation",
           "pages": "1-10",
-          "count": 71
+          "count": 50
         },
         {
           "id": "path-repair",
