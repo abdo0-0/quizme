@@ -3,133 +3,133 @@ window.QBANK["cog-attention"] = [
   {
     "id": "cog-attention-new-01",
     "difficulty": "easy",
-    "q": "Which type of attention is the ability to concentrate on one stimulus while ignoring other irrelevant ones?",
+    "q": "Which of the following means the ability to concentrate on one stimulus while ignoring other irrelevant ones?",
     "options": [
-      "Alternating attention",
-      "Selective attention",
       "Sustained attention",
-      "Divided attention"
+      "Divided attention",
+      "Alternating attention",
+      "Selective attention"
     ],
-    "answer": 1,
-    "why_ar": "الـ Selective attention هي التركيز على مثير واحد وتجاهل المشتتات (ص30). الـ Sustained هي الحفاظ على التركيز مدة طويلة، والـ Divided معالجة أكتر من مهمة في نفس الوقت، والـ Alternating التنقل بين مهام مختلفة.",
-    "why_en": "Selective attention is concentrating on one stimulus while ignoring irrelevant ones.",
+    "answer": 3,
+    "why_ar": "الكتاب ص30 بيقول: \"Selective Attention: The ability to concentrate on one stimulus while ignoring other irrelevant ones\" — فالتعريف ده للانتباه الانتقائي.",
+    "why_en": "Selective attention concentrates on one stimulus while ignoring irrelevant ones.",
     "page": 30,
     "x_ar": [
-      "غلط: الـ Alternating attention تنقل بين مهام ورا بعض.",
-      "صح: التعريف ده بالحرف في ص30.",
-      "غلط: الـ Sustained attention عن طول المدة، مش عن تجاهل مثيرات في نفس اللحظة.",
-      "غلط: الـ Divided attention بتقسم التركيز على أكتر من مهمة."
+      "غلط: Sustained عن طول المدة.",
+      "غلط: Divided عن تعدد المهام.",
+      "غلط: Alternating عن التنقل بين المهام.",
+      "صح: Selective Attention (ص30)."
     ]
   },
   {
     "id": "cog-attention-new-02",
     "difficulty": "easy",
-    "q": "Which type of attention is the capacity to maintain concentration on a task or stimulus over a long period?",
+    "q": "Which of the following means the capacity to maintain concentration on a task or stimulus over a long period?",
     "options": [
-      "Sustained attention",
-      "Alternating attention",
+      "Selective attention",
+      "Divided attention",
       "Executive attention",
-      "Selective attention"
+      "Sustained attention"
     ],
-    "answer": 0,
-    "why_ar": "الـ Sustained attention = الحفاظ على التركيز على مهمة أو مثير لفترة طويلة، ومقاومة ميل الانتباه للشرود (ص37).",
+    "answer": 3,
+    "why_ar": "الكتاب ص37 بيقول: \"It is the capacity to maintain concentration on a task or stimulus over a long period\" — فالتعريف ده للانتباه المستمر.",
     "why_en": "Sustained attention maintains concentration over a long period.",
     "page": 37,
     "x_ar": [
-      "صح: الحفاظ على التركيز لفترة طويلة (ص37).",
-      "غلط: الـ Alternating تنقل بين مهام.",
-      "غلط: الـ Executive أعلى مستوى تحكم، مش تعريف المدة.",
-      "غلط: الـ Selective عن اختيار مثير وتجاهل غيره، مش عن طول المدة."
+      "غلط: Selective تركيز على مثير وسط مشتتات.",
+      "غلط: Divided تقسيم التركيز.",
+      "غلط: Executive أعلى مستوى تحكم.",
+      "صح: Sustained attention (ص37)."
     ]
   },
   {
     "id": "cog-attention-new-03",
     "difficulty": "easy",
-    "q": "Which type of attention, often referred to as multitasking, is the ability to focus on and respond to multiple tasks or stimuli at the same time?",
+    "q": "Which of the following is often referred to as multitasking?",
     "options": [
       "Sustained attention",
-      "Selective attention",
+      "Alternating attention",
       "Divided attention",
-      "Alternating attention"
+      "Selective attention"
     ],
     "answer": 2,
-    "why_ar": "الـ Divided attention = القدرة على التعامل مع أكتر من مهمة أو مثير في نفس الوقت، والكتاب بيسميها multitasking (ص45).",
-    "why_en": "Divided attention, or multitasking, handles multiple tasks at the same time.",
+    "why_ar": "الكتاب ص45 بيقول: \"Divided attention, often referred to as multitasking, is the ability to focus on and respond to multiple tasks or stimuli at the same time\" — فالمصطلح هو الانتباه المقسّم.",
+    "why_en": "Divided attention is often referred to as multitasking.",
     "page": 45,
     "x_ar": [
-      "غلط: الـ Sustained عن مهمة واحدة لمدة طويلة.",
-      "غلط: الـ Selective عن مثير واحد وسط مشتتات.",
-      "صح: Divided = multitasking (ص45).",
-      "غلط: الـ Alternating تنقل بين المهام مش تزامنها."
+      "غلط: Sustained مش multitasking.",
+      "غلط: Alternating تنقل بين مهام.",
+      "صح: Divided attention (ص45).",
+      "غلط: Selective مش multitasking."
     ]
   },
   {
     "id": "cog-attention-new-04",
     "difficulty": "easy",
-    "q": "Which type of attention is the ability to flexibly shift focus between two or more separate tasks and return to the first one as needed?",
+    "q": "Which of the following means the ability to flexibly shift focus between two or more separate tasks?",
     "options": [
-      "Divided attention",
-      "Alternating attention",
+      "Selective attention",
       "Sustained attention",
-      "Executive attention"
+      "Alternating attention",
+      "Divided attention"
     ],
-    "answer": 1,
-    "why_ar": "الـ Alternating attention = التنقل المرن بين مهمتين أو أكتر، والانفصال عن مهمة والرجوع لها بعدين (ص53). الـ Divided بتشغل المهام في نفس الوقت، والـ Sustained مهمة واحدة مدة طويلة.",
+    "answer": 2,
+    "why_ar": "الكتاب ص53 بيقول: \"The ability to flexibly shift focus and attention between two or more separate tasks\" — فالتعريف ده للانتباه المتناوب.",
     "why_en": "Alternating attention shifts focus flexibly between separate tasks.",
     "page": 53,
     "x_ar": [
-      "غلط: الـ Divided عن التزامن، والـ alternating عن التنقل والرجوع.",
-      "صح: shift focus flexibly between two or more tasks (ص53).",
-      "غلط: الـ Sustained مهمة واحدة لمدة طويلة.",
-      "غلط: الـ Executive تحكم في الأهداف والصراعات، مش تنقل بين مهام."
+      "غلط: Selective تركيز على مثير.",
+      "غلط: Sustained طول المدة.",
+      "صح: Alternating attention (ص53).",
+      "غلط: Divided تزامن المهام."
     ]
   },
   {
     "id": "cog-attention-new-05",
     "difficulty": "easy",
-    "q": "Executive attention is described as the ... level of attentional control, managing thoughts, emotions and actions to achieve goals.",
+    "q": "Executive attention is the ... level of attentional control.",
     "options": [
-      "most basic",
-      "second",
       "highest",
-      "lowest"
+      "lowest",
+      "second",
+      "basic"
     ],
-    "answer": 2,
-    "why_ar": "الكتاب في ص58: Executive attention is the highest level of attentional control that involves managing thoughts, emotions, and actions in order to achieve goals.",
+    "answer": 0,
+    "why_ar": "الكتاب ص58 بيقول: \"Executive attention is the highest level of attentional control that involves managing thoughts, emotions, and actions in order to achieve goals\" — فالمستوى هو الأعلى.",
     "why_en": "Executive attention is the highest level of attentional control.",
     "page": 58,
     "x_ar": [
-      "غلط: الـ most basic ده وصف الـ focused attention في ص66، وهي ملغية.",
-      "غلط: مش ده الوصف في النص.",
-      "صح: highest level of attentional control (ص58).",
-      "غلط: عكس اللي مكتوب."
+      "صح: highest level (ص58).",
+      "غلط: عكس الوصف.",
+      "غلط: مش الوصف المستخدم.",
+      "غلط: مش الوصف المستخدم."
     ]
   },
   {
     "id": "cog-attention-new-06",
     "difficulty": "medium",
-    "q": "Selective attention differs from ..., which is when you focus hard on one thing and fail to notice unexpected things entering your visual field.",
+    "q": "Attention is a limited resource, so selective attention allows us to tune out unimportant details and focus on what ...",
     "options": [
-      "the vigilance decrement",
-      "habituation",
-      "the cocktail party effect",
-      "inattentional blindness"
+      "repeats",
+      "matters",
+      "shines",
+      "moves"
     ],
-    "answer": 3,
-    "why_ar": "الكتاب في ص30 بيفرّق بينهم: inattentional blindness هي إنك تركز بشدة في حاجة وتفشل تلاحظ حاجات غير متوقعة داخلة مجال نظرك، وهي مش الـ selective attention نفسها.",
-    "why_en": "Inattentional blindness is failing to notice unexpected objects while focusing hard on one thing.",
+    "answer": 1,
+    "why_ar": "الكتاب ص30 بيقول: \"Attention is a limited resource, so selective attention allows us to tune out unimportant details and focus on what matters\" — فالتركيز بيبقى على المهم.",
+    "why_en": "Selective attention lets us focus on what matters.",
     "page": 30,
     "x_ar": [
-      "غلط: الـ vigilance decrement هو هبوط الأداء مع طول الوقت.",
-      "غلط: الـ Habituation تعوّد على المثير، مش فشل ملاحظة.",
-      "غلط: ده إنك تتابع محادثة واحدة وسط ضوضاء، مش فشل في ملاحظة شيء غير متوقع.",
-      "صح: التعريف ده للـ inattentional blindness في ص30."
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: what matters (ص30).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-attention-new-07",
     "difficulty": "medium",
-    "q": "In selective attention, the brain's filter works like a ... selecting which stimuli are relevant for further, more detailed processing.",
+    "q": "The brain applies a filter to incoming information. This filter works like a ... , selecting which stimuli are relevant for further processing.",
     "options": [
       "buffer",
       "gatekeeper",
@@ -137,209 +137,419 @@ window.QBANK["cog-attention"] = [
       "relay station"
     ],
     "answer": 1,
-    "why_ar": "النص في ص31: This filter works like a gatekeeper, selecting which stimuli are relevant for further, more detailed processing. الـ Spotlight وصف لنموذج الانتباه البصري، والـ relay station وصف الـ thalamus.",
-    "why_en": "The filter acts like a gatekeeper choosing which stimuli get deeper processing.",
+    "why_ar": "الكتاب ص31 بيقول: \"This filter works like a gatekeeper, selecting which stimuli are relevant for further, more detailed processing\" — فالتشبيه هو gatekeeper.",
+    "why_en": "The filter works like a gatekeeper.",
     "page": 31,
     "x_ar": [
-      "غلط: الـ Buffer هو المخزن الحسي الأول، مش الفلتر.",
-      "صح: works like a gatekeeper (ص31).",
-      "غلط: الـ Spotlight اسم نموذج للانتباه البصري في ص32.",
-      "غلط: الـ Relay station وصف الـ thalamus في ص32."
+      "غلط: الـ buffer هو المخزن الحسي.",
+      "صح: gatekeeper (ص31).",
+      "غلط: الـ spotlight اسم نموذج في ص32.",
+      "غلط: الـ relay station وصف الـ thalamus."
     ]
   },
   {
     "id": "cog-attention-new-08",
     "difficulty": "medium",
-    "q": "Which term does the book use for being able to focus on a single conversation in a loud, crowded room while tuning out all the other voices?",
+    "q": "The prefrontal cortex is the ... for attention, responsible for top-down control.",
     "options": [
-      "The cocktail party effect",
-      "The switching cost",
-      "Cross-modal attention",
-      "The vigilance decrement"
+      "relay station",
+      "sensory buffer",
+      "filter gate",
+      "command center"
     ],
-    "answer": 0,
-    "why_ar": "النص في ص31: A classic example of this is the Cocktail Party Effect, where you can focus on a single conversation in a loud, crowded room while tuning out all the other voices.",
-    "why_en": "The cocktail party effect is focusing on one conversation in a noisy room.",
-    "page": 31,
+    "answer": 3,
+    "why_ar": "الكتاب ص32 بيقول: \"The Prefrontal Cortex: This area ... is the 'command center' for attention. It's responsible for top-down control\" — فالتعبير هو command center.",
+    "why_en": "The prefrontal cortex is the command center for attention.",
+    "page": 32,
     "x_ar": [
-      "صح: Cocktail Party Effect (ص31).",
-      "غلط: الـ Switching cost تكلفة التنقل بين المهام.",
-      "غلط: الـ Cross-modal نوع من الـ selective، مش الاسم ده.",
-      "غلط: الـ Vigilance decrement هبوط الأداء مع طول المهمة."
+      "غلط: ده وصف الـ thalamus.",
+      "غلط: ده المخزن الحسي.",
+      "غلط: مش التعبير المستخدم.",
+      "صح: command center (ص32)."
     ]
   },
   {
     "id": "cog-attention-new-09",
     "difficulty": "medium",
-    "q": "Which brain area does the book call the command center for attention, responsible for top-down control based on your goals and intentions?",
+    "q": "The thalamus acts as a ... for sensory information.",
     "options": [
-      "The prefrontal cortex",
-      "The anterior cingulate cortex",
-      "The parietal lobe",
-      "The thalamus"
+      "margin",
+      "relay station",
+      "command center",
+      "focal point"
     ],
-    "answer": 0,
-    "why_ar": "ص32: The Prefrontal Cortex is the command center for attention، ومسؤول عن top-down control اللي بيوجّه الانتباه حسب أهدافك. الـ parietal بيدير الانتباه المكاني، والـ thalamus محطة ترحيل، والـ ACC بيراقب الصراعات.",
-    "why_en": "The prefrontal cortex is the command center for attention and top-down control.",
+    "answer": 1,
+    "why_ar": "الكتاب ص32 بيقول: \"The Thalamus: This deep brain structure acts as a relay station for sensory information\" — فالتعبير هو relay station.",
+    "why_en": "The thalamus acts as a relay station for sensory information.",
     "page": 32,
     "x_ar": [
-      "صح: command center for attention (ص32).",
-      "غلط: الـ ACC بيراقب الصراع والأخطاء، خصوصًا في الـ executive attention.",
-      "غلط: الـ Parietal lobe بيدير الانتباه المكاني مع الـ PFC.",
-      "غلط: الـ Thalamus محطة ترحيل وفلترة للمعلومات الحسية."
+      "غلط: ده مصطلح في نموذج الـ spotlight.",
+      "صح: relay station (ص32).",
+      "غلط: ده وصف الـ prefrontal cortex.",
+      "غلط: ده مصطلح في نموذج الـ spotlight."
     ]
   },
   {
     "id": "cog-attention-new-10",
     "difficulty": "medium",
-    "q": "Which deep brain structure acts as a relay station for sensory information, filtering and gating which input reaches the cortex?",
+    "q": "The area surrounding the focal point, still visible but not clearly seen, is known as the ...",
     "options": [
-      "The parietal lobe",
-      "The prefrontal cortex",
-      "The anterior cingulate cortex",
-      "The thalamus"
+      "margin",
+      "buffer",
+      "focal point",
+      "fringe"
     ],
     "answer": 3,
-    "why_ar": "ص32: The Thalamus acts as a relay station for sensory information، وبيلعب دور مهم في فلترة وبوابة المحفزات الداخلة وتحديد اللي يتبعت للقشرة.",
-    "why_en": "The thalamus relays sensory information and gates what reaches the cortex.",
-    "page": 32,
+    "why_ar": "الكتاب ص33 بيقول: \"Fringe: The area surrounding this focal point, known as the fringe, is still visible but not clearly seen\" — فالمصطلح هو fringe.",
+    "why_en": "The fringe is the area around the focal point that is visible but not clear.",
+    "page": 33,
     "x_ar": [
-      "غلط: الـ Parietal lobe للانتباه المكاني.",
-      "غلط: الـ PFC مركز التحكم من أعلى لأسفل.",
-      "غلط: الـ ACC لمراقبة الصراع.",
-      "صح: relay station للفلترة والبوابة (ص32)."
+      "غلط: الـ margin برّه الـ fringe.",
+      "غلط: الـ buffer مصطلح تاني.",
+      "غلط: الـ focal point هو مركز التركيز.",
+      "صح: fringe (ص33)."
     ]
   },
   {
     "id": "cog-attention-new-11",
     "difficulty": "medium",
-    "q": "The book lists three types of selective attention. Which of the following is NOT one of them?",
+    "q": "In the zoom-lens model, a larger focus area also results in ... processing.",
     "options": [
-      "Motor-cognitive selective attention",
-      "Cross-modal selective attention",
-      "Visual selective attention",
-      "Auditory selective attention"
+      "slower",
+      "faster",
+      "clearer",
+      "deeper"
     ],
     "answer": 0,
-    "why_ar": "الأنواع التلاتة في ص32: Visual، وAuditory، وCross-modal selective attention. الـ Motor-cognitive ده نوع من أنواع الـ divided attention في ص47، مش من الـ selective.",
-    "why_en": "Motor-cognitive is a divided-attention type, not a selective-attention type.",
-    "page": 32,
+    "why_ar": "الكتاب ص33 بيقول: \"However, a larger focus area also results in slower-processing since it includes more information\" — فالاتساع بيبطّئ المعالجة.",
+    "why_en": "A larger focus area results in slower processing.",
+    "page": 33,
     "x_ar": [
-      "صح: مش من أنواع الـ selective في ص32.",
-      "غلط: Cross-modal selective attention مذكور.",
-      "غلط: Visual selective attention مذكور.",
-      "غلط: Auditory selective attention مذكور."
+      "صح: slower-processing (ص33).",
+      "غلط: العكس هو المذكور.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-attention-new-12",
     "difficulty": "medium",
-    "q": "In the spotlight model of visual attention, the area surrounding the focal point, which is still visible but not clearly seen, is called the ...",
+    "q": "The Pomodoro Technique involves working for a set period, usually ... minutes, followed by a short break.",
     "options": [
-      "periphery",
-      "margin",
-      "fringe",
-      "buffer"
+      "25",
+      "15",
+      "45",
+      "60"
     ],
-    "answer": 2,
-    "why_ar": "ص33: الـ Focal point هو مركز التركيز، والـ Fringe هي المنطقة المحيطة بيه اللي لسه ظاهرة بس مش واضحة، والـ Margin هي اللي برّه الـ fringe.",
-    "why_en": "The fringe is the area around the focal point that is visible but not clearly seen.",
-    "page": 33,
+    "answer": 0,
+    "why_ar": "الكتاب ص41 بيقول: \"It involves working for a set period (usually 25 minutes), followed by a short break\" — فالمدة 25 دقيقة.",
+    "why_en": "The Pomodoro Technique uses usually 25 minutes of work.",
+    "page": 41,
     "x_ar": [
-      "غلط: المصطلح ده مش من نص الكتاب.",
-      "غلط: الـ Margin هي المنطقة اللي برّه الـ fringe.",
-      "صح: الـ fringe هي المحيطة بالـ focal point (ص33).",
-      "غلط: الـ Buffer مصطلح في نموذج الفلترة، مش في نموذج الـ spotlight."
+      "صح: 25 minutes (ص41).",
+      "غلط: مش الرقم المذكور.",
+      "غلط: مش الرقم المذكور.",
+      "غلط: مش الرقم المذكور."
     ]
   },
   {
     "id": "cog-attention-new-13",
     "difficulty": "medium",
-    "q": "The zoom-lens model differs from the spotlight model by adding that we are able to ... the size of our focus, much like the zoom lens of a camera.",
+    "q": "Instead of truly performing multiple tasks simultaneously, the brain rapidly ... its focus between them.",
     "options": [
-      "only move",
-      "increase or decrease",
-      "permanently fix",
-      "split in two"
+      "merges",
+      "suppresses",
+      "stores",
+      "switches"
     ],
-    "answer": 1,
-    "why_ar": "ص33: الـ zoom-lens model فيه نفس عناصر الـ spotlight، وبضيف إننا نقدر نزوّد أو نقلل حجم التركيز زي زوم الكاميرا.",
-    "why_en": "The zoom-lens model says the focus size can be increased or decreased.",
-    "page": 33,
+    "answer": 3,
+    "why_ar": "الكتاب ص45 بيقول: \"Instead of truly performing multiple tasks simultaneously, the brain rapidly switches its focus between them\" — فالمخ بينقل تركيزه بسرعة.",
+    "why_en": "The brain rapidly switches its focus between tasks.",
+    "page": 45,
     "x_ar": [
-      "غلط: الكتاب بيتكلم عن تغيير الحجم، مش الحركة بس.",
-      "صح: increase or decrease the size of our focus (ص33).",
-      "غلط: مش تثبيت دائم.",
-      "غلط: التقسيم ده موضوع الـ divided attention."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: switches (ص45)."
     ]
   },
   {
     "id": "cog-attention-new-14",
     "difficulty": "medium",
-    "q": "In the zoom-lens model, a larger focus area results in ... processing, because the limited attentional resources must be spread over a larger area.",
+    "q": "Visual-auditory divided attention is described as the ... type, splitting attention between what is seen and heard.",
     "options": [
-      "more accurate",
-      "unchanged",
-      "faster",
-      "slower"
+      "rarest",
+      "slowest",
+      "most difficult",
+      "most common"
     ],
     "answer": 3,
-    "why_ar": "ص33: a larger focus area also results in slower-processing since it includes more information so the limited attentional resources must be distributed over a larger area.",
-    "why_en": "A wider focus slows processing because resources spread over a larger area.",
-    "page": 33,
+    "why_ar": "الكتاب ص47 بيقول: \"Visual–Auditory Divided Attention: Most common type: splitting attention between what is seen and heard\" — فهو النوع الأكثر شيوعًا.",
+    "why_en": "Visual-auditory divided attention is the most common type.",
+    "page": 47,
     "x_ar": [
-      "غلط: الكتاب بيربط الاتساع بالبطء مش بالدقة.",
-      "غلط: مفيش إن النتيجة ثابتة.",
-      "غلط: الكتاب بيقول أبطأ، مش أسرع.",
-      "صح: slower-processing (ص33)."
+      "غلط: مش الوصف المستخدم.",
+      "غلط: مش الوصف المستخدم.",
+      "غلط: مش الوصف المستخدم.",
+      "صح: most common type (ص47)."
     ]
   },
   {
     "id": "cog-attention-new-15",
     "difficulty": "medium",
-    "q": "Which cognitive exercise asks you to respond to the ink colour while ignoring the meaning of the word?",
+    "q": "According to Kahneman's capacity theory, attention is a pool of limited mental ...",
     "options": [
-      "The Flanker Task",
-      "The Stroop Test",
-      "The d2 Test",
-      "The N-back task"
+      "memory",
+      "filtering",
+      "energy",
+      "speed"
     ],
-    "answer": 1,
-    "why_ar": "ص33: Stroop Test → respond to ink colour, ignore word meaning، وهو كمان من أدوات القياس في ص35 لقياس القدرة على تجاهل المعلومات المتعارضة.",
-    "why_en": "The Stroop Test asks you to name the ink colour and ignore the word.",
-    "page": 33,
+    "answer": 2,
+    "why_ar": "الكتاب ص48 بيقول: \"Based on Kahneman's capacity theory → attention is a pool of limited mental energy\" — فالتشبيه بحوض طاقة ذهنية محدودة.",
+    "why_en": "Kahneman's capacity theory calls attention a pool of limited mental energy.",
+    "page": 48,
     "x_ar": [
-      "غلط: الـ Flanker Task بيتكلم عن سهم مركزي وتجاهل مشتتات جانبية.",
-      "صح: Stroop Test (ص33).",
-      "غلط: الـ d2 Test أداة قياس للانتباه الانتقائي البصري وسرعة المعالجة.",
-      "غلط: الـ N-back تدريب ذاكرة عاملة."
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: mental energy (ص48).",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-attention-new-16",
     "difficulty": "medium",
-    "q": "Which task asks you to respond to a central arrow while ignoring distracting arrows at the sides?",
+    "q": "Alternating attention involves rapid task switching, not true ... processing.",
     "options": [
-      "The Pomodoro task",
-      "The Stroop Test",
-      "The Flanker Task",
-      "The SART"
+      "simultaneous",
+      "sequential",
+      "automatic",
+      "selective"
     ],
-    "answer": 2,
-    "why_ar": "ص33: Flanker Task → respond to central arrow while ignoring side distractors، وبيستخدم كمان لقياس القدرة على كبت المشتتات في ص35.",
-    "why_en": "The Flanker Task asks for a response to a central arrow while ignoring side distractors.",
-    "page": 33,
+    "answer": 0,
+    "why_ar": "الكتاب ص55 بيقول: \"Involves rapid task switching, not true simultaneous processing\" — فهو تنقل سريع مش معالجة متزامنة.",
+    "why_en": "Alternating attention is rapid switching, not simultaneous processing.",
+    "page": 55,
     "x_ar": [
-      "غلط: الـ Pomodoro أسلوب إدارة وقت، مش مهمة قياس.",
-      "غلط: الـ Stroop عن لون الحبر ومعنى الكلمة.",
-      "صح: Flanker Task (ص33).",
-      "غلط: الـ SART من أدوات قياس الانتباه المستمر."
+      "صح: simultaneous (ص55).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
     ]
   },
   {
     "id": "cog-attention-new-17",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a measuring tool for selective attention?",
+    "q": "Which of the following means focusing on a single conversation in a loud, crowded room while tuning out other voices?",
+    "options": [
+      "Zoom-lens model",
+      "Vigilance",
+      "Switching cost",
+      "Cocktail party effect"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص31 بيقول: \"A classic example of this is the 'Cocktail Party Effect,' where you can focus on a single conversation in a loud, crowded room while tuning out all the other voices\" — فالمصطلح هو الـ cocktail party effect.",
+    "why_en": "The cocktail party effect is focusing on one conversation in a noisy room.",
+    "page": 31,
+    "x_ar": [
+      "غلط: Zoom-lens نموذج للانتباه البصري.",
+      "غلط: Vigilance شكل من الانتباه المستمر.",
+      "غلط: Switching cost تكلفة التنقل.",
+      "صح: Cocktail Party Effect (ص31)."
+    ]
+  },
+  {
+    "id": "cog-attention-new-18",
+    "difficulty": "medium",
+    "q": "Which of the following means focusing on a specific visual target, such as reading an X-ray despite surrounding images?",
+    "options": [
+      "Sustained attention",
+      "Visual selective attention",
+      "Auditory selective attention",
+      "Cross-modal selective attention"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص32 بيقول: \"Visual Selective Attention → focusing on a specific visual target (e.g., reading an X-ray despite surrounding images)\" — فالمثال ده للنوع البصري.",
+    "why_en": "Reading an X-ray despite surrounding images is visual selective attention.",
+    "page": 32,
+    "x_ar": [
+      "غلط: Sustained عن طول المدة.",
+      "صح: Visual Selective Attention (ص32).",
+      "غلط: Auditory عن مصدر صوتي.",
+      "غلط: Cross-modal تنقل بين الحواس."
+    ]
+  },
+  {
+    "id": "cog-attention-new-19",
+    "difficulty": "medium",
+    "q": "Which of the following means shifting between sensory modalities, such as watching a monitor while ignoring background chatter?",
+    "options": [
+      "Cross-modal selective attention",
+      "Visual selective attention",
+      "Auditory selective attention",
+      "Divided attention"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص32 بيقول: \"Cross-modal Selective Attention → shifting between sensory modalities (e.g., watching a monitor while ignoring background chatter)\" — فالمثال ده للـ cross-modal.",
+    "why_en": "Shifting between sensory modalities is cross-modal selective attention.",
+    "page": 32,
+    "x_ar": [
+      "صح: Cross-modal (ص32).",
+      "غلط: Visual عن هدف بصري بس.",
+      "غلط: Auditory عن مصدر صوتي.",
+      "غلط: Divided تعدد مهام في نفس الوقت."
+    ]
+  },
+  {
+    "id": "cog-attention-new-20",
+    "difficulty": "medium",
+    "q": "Which of the following means responding to ink colour while ignoring word meaning?",
+    "options": [
+      "Stroop Test",
+      "Flanker Task",
+      "d2 Test",
+      "N-back task"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص33 بيقول: \"Stroop Test → respond to ink color, ignore word meaning\" — فالمهمة دي هي الـ Stroop.",
+    "why_en": "The Stroop Test asks you to respond to ink colour and ignore word meaning.",
+    "page": 33,
+    "x_ar": [
+      "صح: Stroop Test (ص33).",
+      "غلط: Flanker سهم مركزي ومشتتات.",
+      "غلط: d2 أداة قياس للانتباه الانتقائي.",
+      "غلط: N-back تدريب ذاكرة عاملة."
+    ]
+  },
+  {
+    "id": "cog-attention-new-21",
+    "difficulty": "medium",
+    "q": "Which of the following means responding to a central arrow while ignoring side distractors?",
+    "options": [
+      "Stroop Test",
+      "SART",
+      "Pomodoro technique",
+      "Flanker Task"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص33 بيقول: \"Flanker Task → respond to central arrow while ignoring side distractors\" — فالمهمة دي هي الـ Flanker.",
+    "why_en": "The Flanker Task responds to a central arrow while ignoring side distractors.",
+    "page": 33,
+    "x_ar": [
+      "غلط: Stroop لون الحبر ومعنى الكلمة.",
+      "غلط: SART من أدوات الانتباه المستمر.",
+      "غلط: Pomodoro أسلوب إدارة وقت.",
+      "صح: Flanker Task (ص33)."
+    ]
+  },
+  {
+    "id": "cog-attention-new-22",
+    "difficulty": "medium",
+    "q": "Which of the following means detecting infrequent but critical signals over time, such as noticing rare arrhythmias on ECG?",
+    "options": [
+      "Vigilance",
+      "Continuous performance",
+      "Endurance attention",
+      "Divided attention"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص39 بيقول: \"Vigilance → detecting infrequent but critical signals over time (e.g., noticing rare arrhythmias on ECG)\" — فالمصطلح هو الـ vigilance.",
+    "why_en": "Vigilance detects infrequent but critical signals over time.",
+    "page": 39,
+    "x_ar": [
+      "صح: Vigilance (ص39).",
+      "غلط: Continuous performance الحفاظ على التركيز بدون انقطاع.",
+      "غلط: Endurance attention طول المجهود.",
+      "غلط: Divided نوع تاني من الانتباه."
+    ]
+  },
+  {
+    "id": "cog-attention-new-23",
+    "difficulty": "medium",
+    "q": "Which of the following means maintaining focus without lapses, such as monitoring an ICU monitor?",
+    "options": [
+      "Continuous performance",
+      "Vigilance",
+      "Endurance attention",
+      "Selective attention"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص39 بيقول: \"Continuous Performance → maintaining focus without lapses (e.g., monitoring an ICU monitor)\" — فالمصطلح هو الـ continuous performance.",
+    "why_en": "Continuous performance maintains focus without lapses.",
+    "page": 39,
+    "x_ar": [
+      "صح: Continuous Performance (ص39).",
+      "غلط: Vigilance إشارات نادرة.",
+      "غلط: Endurance طول المجهود.",
+      "غلط: Selective وسط مشتتات."
+    ]
+  },
+  {
+    "id": "cog-attention-new-24",
+    "difficulty": "medium",
+    "q": "Which of the following monitors conflict between tasks?",
+    "options": [
+      "Prefrontal cortex",
+      "Working memory",
+      "Anterior cingulate cortex",
+      "Parietal lobes"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص55 بيقول: \"Anterior Cingulate Cortex (ACC) → monitors conflict between tasks\" — فالمنطقة دي هي الـ ACC.",
+    "why_en": "The anterior cingulate cortex monitors conflict between tasks.",
+    "page": 55,
+    "x_ar": [
+      "غلط: Prefrontal cortex التحكم التنفيذي.",
+      "غلط: Working memory تحفظ المهمة الموقوفة.",
+      "صح: Anterior Cingulate Cortex (ص55).",
+      "غلط: Parietal lobes توجيه التنقل."
+    ]
+  },
+  {
+    "id": "cog-attention-new-25",
+    "difficulty": "medium",
+    "q": "What of the following is not one of the types of selective attention?",
+    "options": [
+      "Motor selective attention",
+      "Visual selective attention",
+      "Auditory selective attention",
+      "Cross-modal selective attention"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص32 بيرقم: \"1. Visual Selective Attention، 2. Auditory Selective Attention، 3. Cross-modal Selective Attention\" — مفيش نوع اسمه motor selective attention.",
+    "why_en": "Motor selective attention is not one of the three types.",
+    "page": 32,
+    "x_ar": [
+      "صح: مش من الأنواع المذكورة (ص32).",
+      "غلط: Visual مذكور.",
+      "غلط: Auditory مذكور.",
+      "غلط: Cross-modal مذكور."
+    ]
+  },
+  {
+    "id": "cog-attention-new-26",
+    "difficulty": "medium",
+    "q": "All of the following is a brain region involved in selective attention except ...",
+    "options": [
+      "Parietal lobe",
+      "Thalamus",
+      "Cerebellum",
+      "Prefrontal cortex"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص32 بيقول: \"The Prefrontal Cortex، The Parietal Lobe، The Thalamus\" — والـ cerebellum مش من المناطق المذكورة هنا.",
+    "why_en": "The cerebellum is not listed among the selective attention brain regions.",
+    "page": 32,
+    "x_ar": [
+      "غلط: Parietal lobe مذكور.",
+      "غلط: Thalamus مذكور.",
+      "صح: مش من المناطق المذكورة (ص32).",
+      "غلط: Prefrontal cortex مذكور."
+    ]
+  },
+  {
+    "id": "cog-attention-new-27",
+    "difficulty": "medium",
+    "q": "All of the following is a measuring tool for selective attention except ...",
     "options": [
       "Psychomotor Vigilance Task",
       "Stroop Color-Word Test",
@@ -347,83 +557,20 @@ window.QBANK["cog-attention"] = [
       "Flanker Task"
     ],
     "answer": 0,
-    "why_ar": "أدوات القياس في ص35: Stroop Color-Word Test، وd2، والـ Flanker، والـ Test of Everyday Attention. الـ Psychomotor Vigilance Task من أدوات قياس الانتباه المستمر في ص44.",
-    "why_en": "The Psychomotor Vigilance Task measures sustained attention, not selective attention.",
+    "why_ar": "الكتاب ص35 بيسرد: \"Stroop Color-Word Test، d2 Test of Attention، Flanker Task، Test of Everyday Attention (TEA)\" — والـ PVT من أدوات الانتباه المستمر في ص44.",
+    "why_en": "The Psychomotor Vigilance Task measures sustained attention.",
     "page": 35,
     "x_ar": [
-      "صح: ده من أدوات الانتباه المستمر (ص44).",
-      "غلط: Stroop Color-Word Test مذكور في ص35.",
-      "غلط: d2 Test مذكور في ص35.",
-      "غلط: Flanker Task مذكور في ص35."
+      "صح: ده للانتباه المستمر (ص44).",
+      "غلط: Stroop مذكور.",
+      "غلط: d2 مذكور.",
+      "غلط: Flanker مذكور."
     ]
   },
   {
-    "id": "cog-attention-new-18",
+    "id": "cog-attention-new-28",
     "difficulty": "medium",
-    "q": "In complex or fast-changing environments, an over-reliance on selective attention can limit ...",
-    "options": [
-      "the ability to filter noise",
-      "processing speed only",
-      "working memory capacity",
-      "awareness of the broader context"
-    ],
-    "answer": 3,
-    "why_ar": "ص36 تحت Impaired Situational Awareness: in complex or fast-changing environments, an over-reliance on selective attention can limit awareness of the broader context.",
-    "why_en": "Over-reliance on selective attention can limit awareness of the broader context.",
-    "page": 36,
-    "x_ar": [
-      "غلط: الفلترة دي وظيفة الانتباه الانتقائي نفسه، مش اللي بيتأثر سلبًا.",
-      "غلط: الكتاب بيتكلم عن الوعي بالسياق الأوسع.",
-      "غلط: مش ده اللي مذكور في النص.",
-      "صح: limit awareness of the broader context (ص36)."
-    ]
-  },
-  {
-    "id": "cog-attention-new-19",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a drawback of selective attention?",
-    "options": [
-      "Impaired situational awareness",
-      "Increased working memory capacity",
-      "Missing important information",
-      "Inattentional blindness"
-    ],
-    "answer": 1,
-    "why_ar": "عيوب الانتباه الانتقائي في ص36: تفويت معلومات مهمة، والـ inattentional blindness، وإعاقة اتخاذ القرار، وضعف الوعي بالموقف، والإجهاد مع التركيز المطول. زيادة سعة الذاكرة العاملة مش عيب مذكور.",
-    "why_en": "Increased working memory capacity is not listed as a drawback.",
-    "page": 36,
-    "x_ar": [
-      "غلط: ضعف الوعي بالموقف مذكور كعيب.",
-      "صح: مش من العيوب المذكورة في ص36.",
-      "غلط: تفويت المعلومات المهمة مذكور كعيب.",
-      "غلط: الـ Inattentional blindness مذكور كعيب."
-    ]
-  },
-  {
-    "id": "cog-attention-new-20",
-    "difficulty": "medium",
-    "q": "Sustained attention needs mental energy that can fluctuate, producing periods of high focus, called in the zone, and periods of decreased accuracy, called ...",
-    "options": [
-      "out of the zone",
-      "the vigilance decrement",
-      "the switching cost",
-      "the fringe"
-    ],
-    "answer": 0,
-    "why_ar": "ص37: leading to periods of high focus (\"in the zone\") and periods of decreased accuracy (\"out of the zone\"). الـ vigilance decrement مصطلح تاني في ص44 عن هبوط الأداء مع طول الوقت.",
-    "why_en": "The book contrasts in the zone with out of the zone.",
-    "page": 37,
-    "x_ar": [
-      "صح: out of the zone (ص37).",
-      "غلط: ده مصطلح في ص44 عن هبوط الأداء مع الوقت، مش المقابل هنا.",
-      "غلط: الـ Switching cost تكلفة التنقل بين المهام.",
-      "غلط: الـ Fringe مصطلح في نموذج الـ spotlight."
-    ]
-  },
-  {
-    "id": "cog-attention-new-21",
-    "difficulty": "medium",
-    "q": "The book lists three forms of sustained attention. Which of the following is NOT one of them?",
+    "q": "What of the following is not a form of sustained attention?",
     "options": [
       "Vigilance",
       "Endurance attention",
@@ -431,608 +578,125 @@ window.QBANK["cog-attention"] = [
       "Continuous performance"
     ],
     "answer": 2,
-    "why_ar": "أشكال الانتباه المستمر في ص39: Continuous Performance، وVigilance، وEndurance Attention. الـ Cross-modal نوع من الـ selective attention في ص32.",
-    "why_en": "Cross-modal attention is a selective-attention type, not a form of sustained attention.",
+    "why_ar": "الكتاب ص39 بيرقم: \"1. Continuous Performance، 2. Vigilance، 3. Endurance Attention\" — والـ cross-modal نوع من الـ selective attention في ص32.",
+    "why_en": "Cross-modal attention is a selective-attention type.",
     "page": 39,
     "x_ar": [
       "غلط: Vigilance مذكور.",
       "غلط: Endurance attention مذكور.",
-      "صح: ده من أنواع الـ selective attention (ص32).",
+      "صح: ده من الـ selective attention (ص32).",
       "غلط: Continuous performance مذكور."
-    ]
-  },
-  {
-    "id": "cog-attention-new-22",
-    "difficulty": "medium",
-    "q": "Which form of sustained attention is defined as detecting infrequent but critical signals over time, such as noticing rare arrhythmias on an ECG?",
-    "options": [
-      "Continuous performance",
-      "Vigilance",
-      "Endurance attention",
-      "Alternating attention"
-    ],
-    "answer": 1,
-    "why_ar": "ص39: Vigilance → detecting infrequent but critical signals over time، ومثالها ملاحظة الـ arrhythmias النادرة على الـ ECG. الـ Continuous performance الحفاظ على التركيز من غير انقطاع، والـ Endurance القدرة على الاستمرار في المهام الذهنية الشاقة.",
-    "why_en": "Vigilance is detecting infrequent but critical signals over time.",
-    "page": 39,
-    "x_ar": [
-      "غلط: Continuous performance عن الحفاظ على التركيز من غير lapses.",
-      "صح: Vigilance = infrequent but critical signals (ص39).",
-      "غلط: Endurance attention عن طول المجهود في المهام الصعبة.",
-      "غلط: الـ Alternating نوع تاني خالص من أنواع الانتباه."
-    ]
-  },
-  {
-    "id": "cog-attention-new-23",
-    "difficulty": "medium",
-    "q": "In sustained attention, goal maintenance means the prefrontal cortex keeps task-relevant ... active.",
-    "options": [
-      "goals",
-      "emotions",
-      "reflexes",
-      "habits"
-    ],
-    "answer": 0,
-    "why_ar": "ص39: Goal maintenance → prefrontal cortex keeps task-relevant goals active. والـ Monitoring بعدها شغل الـ parietal cortex مع المناطق الحسية.",
-    "why_en": "The prefrontal cortex keeps task-relevant goals active.",
-    "page": 39,
-    "x_ar": [
-      "صح: keeps task-relevant goals active (ص39).",
-      "غلط: تنظيم المشاعر ده موضوع الـ executive attention في ص61.",
-      "غلط: الردود المنعكسة مش محور الـ goal maintenance.",
-      "غلط: العادات مش اللي بيتحفظ نشط هنا."
-    ]
-  },
-  {
-    "id": "cog-attention-new-24",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a factor that influences sustained attention?",
-    "options": [
-      "Fatigue",
-      "Distractions",
-      "Handedness",
-      "Motivation"
-    ],
-    "answer": 2,
-    "why_ar": "عوامل الانتباه المستمر في ص40: Motivation، وFatigue، وDistractions، وDevelopment. الـ Handedness مش مذكور خالص.",
-    "why_en": "Handedness is not one of the listed factors.",
-    "page": 40,
-    "x_ar": [
-      "غلط: Fatigue مذكور.",
-      "غلط: Distractions مذكور.",
-      "صح: مش من العوامل المذكورة في ص40.",
-      "غلط: Motivation مذكور."
-    ]
-  },
-  {
-    "id": "cog-attention-new-25",
-    "difficulty": "medium",
-    "q": "In the Pomodoro Technique, how many minutes of work come before a short break?",
-    "options": [
-      "10 minutes",
-      "25 minutes",
-      "45 minutes",
-      "60 minutes"
-    ],
-    "answer": 1,
-    "why_ar": "ص41: It involves working for a set period (usually 25 minutes), followed by a short break.",
-    "why_en": "The Pomodoro Technique uses about 25 minutes of work before a break.",
-    "page": 41,
-    "x_ar": [
-      "غلط: أقل من المدة المذكورة.",
-      "صح: usually 25 minutes (ص41).",
-      "غلط: أطول من المذكور.",
-      "غلط: مش المدة المذكورة."
-    ]
-  },
-  {
-    "id": "cog-attention-new-26",
-    "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a measuring tool for sustained attention?",
-    "options": [
-      "Continuous Performance Test",
-      "Sustained Attention to Response Task",
-      "Psychomotor Vigilance Task",
-      "Stroop Color-Word Test"
-    ],
-    "answer": 3,
-    "why_ar": "أدوات قياس الانتباه المستمر في ص44: CPT، وSART، وPVT، وTest of Everyday Attention. الـ Stroop Color-Word Test من أدوات قياس الانتباه الانتقائي في ص35.",
-    "why_en": "The Stroop Color-Word Test measures selective attention.",
-    "page": 44,
-    "x_ar": [
-      "غلط: CPT مذكور.",
-      "غلط: SART مذكور.",
-      "غلط: PVT مذكور.",
-      "صح: ده من أدوات الانتباه الانتقائي (ص35)."
-    ]
-  },
-  {
-    "id": "cog-attention-new-27",
-    "difficulty": "medium",
-    "q": "Because the brain has a limited capacity for processing information, divided attention usually means the brain rapidly ... between tasks rather than truly doing them at the same time.",
-    "options": [
-      "suppresses",
-      "merges",
-      "switches",
-      "encodes"
-    ],
-    "answer": 2,
-    "why_ar": "ص45: Instead of truly performing multiple tasks simultaneously, the brain rapidly switches its focus between them, which can lead to reduced accuracy and increased errors.",
-    "why_en": "Divided attention works by rapid switching rather than true simultaneity.",
-    "page": 45,
-    "x_ar": [
-      "غلط: الكبت مش وصف العملية هنا.",
-      "غلط: الكتاب بيقول switching، مش دمج المهام.",
-      "صح: rapidly switches its focus between them (ص45).",
-      "غلط: الـ Encoding تحويل المعلومة، مش التنقل بين المهام."
-    ]
-  },
-  {
-    "id": "cog-attention-new-28",
-    "difficulty": "medium",
-    "q": "The book lists five types of divided attention. Which of the following is NOT one of them?",
-    "options": [
-      "Visual-visual divided attention",
-      "Auditory-auditory divided attention",
-      "Motor-cognitive divided attention",
-      "Sequential divided attention"
-    ],
-    "answer": 3,
-    "why_ar": "أنواع الـ divided attention في ص46-47: Visual-visual، وAuditory-auditory، وVisual-auditory، وMotor-cognitive، وComplex/multimodal. مفيش نوع اسمه Sequential divided attention.",
-    "why_en": "Sequential divided attention is not one of the five listed types.",
-    "page": 47,
-    "x_ar": [
-      "غلط: Visual-visual مذكور.",
-      "غلط: Auditory-auditory مذكور.",
-      "غلط: Motor-cognitive مذكور.",
-      "صح: مش من الأنواع الخمسة في ص46-47."
     ]
   },
   {
     "id": "cog-attention-new-29",
     "difficulty": "medium",
-    "q": "The book calls visual-auditory divided attention the most common type, splitting attention between what is ...",
+    "q": "All of the following is a factor that influences sustained attention except ...",
     "options": [
-      "thought and spoken",
-      "seen and heard",
-      "felt and tasted",
-      "read and written"
+      "Handedness",
+      "Motivation",
+      "Fatigue",
+      "Distractions"
     ],
-    "answer": 1,
-    "why_ar": "ص47: Visual-Auditory Divided Attention → Most common type: splitting attention between what is seen and heard، ومثالها السواقة مع سماع تعليمات الـ GPS.",
-    "why_en": "Visual-auditory divided attention splits attention between what is seen and heard.",
-    "page": 47,
+    "answer": 0,
+    "why_ar": "الكتاب ص40 بيقول: \"Motivation، Fatigue، Distractions، Development\" — فالـ handedness مش من العوامل المذكورة.",
+    "why_en": "Handedness is not one of the listed factors.",
+    "page": 40,
     "x_ar": [
-      "غلط: مش ده اللي مكتوب.",
-      "صح: between what is seen and heard (ص47).",
-      "غلط: مش من الأنواع المذكورة.",
-      "غلط: القراءة والكتابة مش التقسيم المذكور."
+      "صح: مش من العوامل المذكورة (ص40).",
+      "غلط: Motivation مذكور.",
+      "غلط: Fatigue مذكور.",
+      "غلط: Distractions مذكور."
     ]
   },
   {
     "id": "cog-attention-new-30",
     "difficulty": "medium",
-    "q": "Which working-memory training task involves monitoring a sequence of stimuli and responding when the current one matches a previous one?",
+    "q": "All of the following is a measuring tool for sustained attention except ...",
     "options": [
-      "The Stroop test",
-      "The N-back task",
-      "Card sorting",
-      "The Flanker task"
+      "Psychomotor Vigilance Task",
+      "Stroop Color-Word Test",
+      "Continuous Performance Test",
+      "Sustained Attention to Response Task"
     ],
     "answer": 1,
-    "why_ar": "ص48: Working Memory Training → N-back tasks (monitoring a sequence of stimuli and responding when a current one matches a previous one)، وبتقوّي القدرة على إدارة أكتر من مسار معلومات.",
-    "why_en": "The N-back task monitors a sequence and responds to matches with earlier items.",
-    "page": 48,
+    "why_ar": "الكتاب ص44 بيسرد: \"Continuous Performance Test (CPT)، Sustained Attention to Response Task (SART)، Psychomotor Vigilance Task (PVT)، Test of Everyday Attention (TEA)\" — والـ Stroop أداة للانتباه الانتقائي في ص35.",
+    "why_en": "The Stroop test measures selective attention, not sustained attention.",
+    "page": 44,
     "x_ar": [
-      "غلط: الـ Stroop عن لون الحبر ومعنى الكلمة.",
-      "صح: N-back task (ص48).",
-      "غلط: الـ Card sorting تدريب على التنقل بين القواعد في ص55.",
-      "غلط: الـ Flanker عن سهم مركزي ومشتتات جانبية."
+      "غلط: PVT مذكور.",
+      "صح: ده للانتباه الانتقائي (ص35).",
+      "غلط: CPT مذكور.",
+      "غلط: SART مذكور."
     ]
   },
   {
     "id": "cog-attention-new-31",
     "difficulty": "medium",
-    "q": "In divided attention, every switch between tasks has a cost in ...",
+    "q": "What of the following is not a type of divided attention?",
     "options": [
-      "memory and emotion",
-      "accuracy only",
-      "physical strength",
-      "time and efficiency"
+      "Motor-cognitive divided attention",
+      "Sequential divided attention",
+      "Visual-visual divided attention",
+      "Auditory-auditory divided attention"
     ],
-    "answer": 3,
-    "why_ar": "ص52 تحت Switching Costs: Divided attention often involves rapid switching rather than true parallel processing. Every switch has a \"cost\" in time and efficiency.",
-    "why_en": "Each task switch costs time and efficiency.",
-    "page": 52,
+    "answer": 1,
+    "why_ar": "الكتاب ص46-47 بيرقم خمس أنواع: \"Visual–Visual، Auditory–Auditory، Visual–Auditory، Motor–Cognitive، Complex/Multimodal\" — مفيش نوع اسمه sequential.",
+    "why_en": "Sequential divided attention is not one of the five types.",
+    "page": 47,
     "x_ar": [
-      "غلط: الذاكرة والمشاعر مش التكلفة المذكورة.",
-      "غلط: التكلفة في الوقت والكفاءة مع بعض.",
-      "غلط: مش ده اللي مكتوب.",
-      "صح: cost in time and efficiency (ص52)."
+      "غلط: Motor-cognitive مذكور.",
+      "صح: مش من الأنواع المذكورة (ص46-47).",
+      "غلط: Visual-visual مذكور.",
+      "غلط: Auditory-auditory مذكور."
     ]
   },
   {
     "id": "cog-attention-new-32",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a challenge to divided attention?",
+    "q": "What is the correct configuration of the divided attention process?",
     "options": [
-      "Switching costs",
-      "Inattentional blindness",
-      "Limited cognitive capacity",
-      "Task similarity interference"
+      "Sensory input, parallel processing, central processing, task coordination, response output",
+      "Sensory input, central processing, parallel processing, response output, task coordination",
+      "Parallel processing, sensory input, task coordination, central processing, response output",
+      "Sensory input, task coordination, parallel processing, central processing, response output"
     ],
-    "answer": 1,
-    "why_ar": "تحديات الـ divided attention في ص51-52: القدرة المحدودة، وتداخل تشابه المهام، والحمل المعرفي، وانخفاض الدقة والسرعة، وتكاليف التنقل، والتوتر والإجهاد، والتراجع مع العمر، والمشتتات البيئية. الـ Inattentional blindness من عيوب الـ selective attention في ص36.",
-    "why_en": "Inattentional blindness belongs to selective attention, not the divided-attention challenges.",
-    "page": 52,
+    "answer": 0,
+    "why_ar": "الكتاب ص47-48 بيرقم: \"1. Sensory Input، 2. Parallel Processing (Automatic Tasks)، 3. Central Processing / Resource Allocation، 4. Task Coordination (Executive Control)، 5. Response Output\" — فده الترتيب الصح.",
+    "why_en": "The divided attention process runs sensory input, parallel processing, central processing, task coordination, response output.",
+    "page": 47,
     "x_ar": [
-      "غلط: تكاليف التنقل مذكورة.",
-      "صح: ده عيب في الـ selective attention (ص36).",
-      "غلط: القدرة المحدودة مذكورة.",
-      "غلط: تداخل تشابه المهام مذكور."
+      "صح: نفس ترتيب ص47-48.",
+      "غلط: الـ parallel قبل الـ central.",
+      "غلط: المدخل الحسي أول.",
+      "غلط: تنسيق المهام بعد توزيع الموارد."
     ]
   },
   {
     "id": "cog-attention-new-33",
     "difficulty": "medium",
-    "q": "Which evidence-based programme, widely used in neurorehabilitation, includes structured tasks that gradually increase in complexity, such as switching between auditory and visual tasks?",
+    "q": "What is the correct configuration of the alternating attention process?",
     "options": [
-      "The d2 Test",
-      "Cogmed",
-      "Attention Process Training (APT)",
-      "The Test of Everyday Attention"
+      "Task engagement, cue detection, disengagement, reorientation, reactivation",
+      "Task engagement, disengagement, cue detection, reorientation, reactivation",
+      "Cue detection, task engagement, reorientation, disengagement, reactivation",
+      "Task engagement, cue detection, reorientation, disengagement, reactivation"
     ],
-    "answer": 2,
-    "why_ar": "ص55: Sohlberg & Mateer's Attention Process Training (APT) → Evidence-based program widely used in neurorehabilitation، وفيه مهام منظمة بتزيد صعوبتها تدريجيًا زي التنقل بين مهام سمعية وبصرية.",
-    "why_en": "Attention Process Training is the neurorehabilitation programme with graded switching tasks.",
-    "page": 55,
+    "answer": 0,
+    "why_ar": "الكتاب ص54 بيرقم: \"1. Task Engagement، 2. Cue Detection / Switching Trigger، 3. Disengagement from Current Task، 4. Reorientation to New Task، 5. Reactivation of Previous Task\" — فده الترتيب الصح.",
+    "why_en": "The process runs engagement, cue detection, disengagement, reorientation, reactivation.",
+    "page": 54,
     "x_ar": [
-      "غلط: d2 أداة قياس للانتباه الانتقائي.",
-      "غلط: Cogmed برنامج كمبيوتر للتدريب، مش البرنامج الموصوف هنا.",
-      "صح: APT (ص55).",
-      "غلط: TEA أداة قياس مش برنامج تدريب."
+      "صح: نفس ترتيب ص54.",
+      "غلط: الـ cue detection قبل الانفصال.",
+      "غلط: الاشتباك في المهمة أول.",
+      "غلط: الانفصال قبل إعادة التوجيه."
     ]
   },
   {
     "id": "cog-attention-new-34",
     "difficulty": "medium",
-    "q": "Which of the following is NOT listed as a neural mechanism of alternating attention?",
-    "options": [
-      "Locus coeruleus",
-      "Prefrontal cortex",
-      "Anterior cingulate cortex",
-      "Parietal lobes"
-    ],
-    "answer": 0,
-    "why_ar": "آليات الـ alternating attention العصبية في ص55: PFC للتحكم التنفيذي، والـ ACC لمراقبة التعارض بين المهام، والفص الجداري لتوجيه التنقل، والذاكرة العاملة لحفظ المهمة الموقوفة. الـ Locus coeruleus مذكور في الانتباه المستمر مع النورإبينفرين (ص39).",
-    "why_en": "The locus coeruleus belongs to sustained attention, not alternating attention.",
-    "page": 55,
-    "x_ar": [
-      "صح: ده في الانتباه المستمر (ص39).",
-      "غلط: الـ PFC مذكور.",
-      "غلط: الـ ACC مذكور.",
-      "غلط: الفص الجداري مذكور."
-    ]
-  },
-  {
-    "id": "cog-attention-new-35",
-    "difficulty": "medium",
-    "q": "Which of the following brain areas constantly scans for conflicts between competing responses?",
-    "options": [
-      "The anterior cingulate cortex",
-      "The parietal cortex",
-      "The thalamus",
-      "The dorsolateral prefrontal cortex"
-    ],
-    "answer": 0,
-    "why_ar": "ص60: Conflict Monitoring → The anterior cingulate cortex (ACC) constantly scans for conflicts between competing responses. الـ DLPFC بيحافظ على الأهداف والذاكرة العاملة، والـ parietal بيوجّه الانتباه، والـ thalamus محطة ترحيل حسية.",
-    "why_en": "The anterior cingulate cortex scans for conflicts between competing responses.",
-    "page": 61,
-    "x_ar": [
-      "صح: الـ ACC بيراقب الصراع (ص60).",
-      "غلط: الـ Parietal cortex بيوجّه الانتباه للمثيرات المهمة.",
-      "غلط: الـ Thalamus محطة ترحيل حسية.",
-      "غلط: الـ DLPFC بيحافظ على الأهداف والتخطيط."
-    ]
-  },
-  {
-    "id": "cog-attention-new-36",
-    "difficulty": "hard",
-    "q": "A nurse watches the vital signs on a screen, switches to record data in the chart, then shifts back to the monitor. Which type of attention does this illustrate?",
-    "options": [
-      "Divided attention",
-      "Alternating attention",
-      "Selective attention",
-      "Sustained attention"
-    ],
-    "answer": 1,
-    "why_ar": "ده مثال الـ alternating attention بالحرف في ص53: nurse in ICU، وبيتميز إنه انفصال عن مهمة ورجوع ليها. الـ Divided بتكون مهام في نفس اللحظة، والـ Selective تركيز على مثير وسط مشتتات، والـ Sustained مهمة واحدة مدة طويلة.",
-    "why_en": "Shifting back and forth between the monitor and the chart is alternating attention.",
-    "page": 53,
-    "x_ar": [
-      "غلط: الـ Divided تحتاج المهام في نفس الوقت مش رجوع وذهاب.",
-      "صح: نفس مثال ص53 للـ alternating attention.",
-      "غلط: الـ Selective عن تجاهل مشتتات أثناء مهمة واحدة.",
-      "غلط: الـ Sustained عن طول المدة على مهمة واحدة."
-    ]
-  },
-  {
-    "id": "cog-attention-new-37",
-    "difficulty": "hard",
-    "q": "A surgeon performs an operation while at the same time listening to the anesthesiologist's updates. Which type of attention does this illustrate?",
-    "options": [
-      "Divided attention",
-      "Sustained attention",
-      "Executive attention",
-      "Alternating attention"
-    ],
-    "answer": 0,
-    "why_ar": "ده مثال الـ divided attention في ص45: Surgeon performing a surgical procedure while listening to the anesthesiologist's updates، يعني مهمتين في نفس الوقت مش تنقل بينهم.",
-    "why_en": "Doing two tasks at once is divided attention.",
-    "page": 45,
-    "x_ar": [
-      "صح: مثال الـ divided attention في ص45.",
-      "غلط: الـ Sustained عن طول المدة على مهمة واحدة.",
-      "غلط: الـ Executive عن التحكم وحل الصراع مش التزامن.",
-      "غلط: الـ Alternating فيها تنقل ورجوع، مش تزامن."
-    ]
-  },
-  {
-    "id": "cog-attention-new-38",
-    "difficulty": "hard",
-    "q": "Which of the following gives the process of divided attention in the book's order?",
-    "options": [
-      "Sensory input, central processing, parallel processing, response output, task coordination",
-      "Parallel processing, sensory input, task coordination, central processing, response output",
-      "Sensory input, task coordination, parallel processing, central processing, response output",
-      "Sensory input, parallel processing, central processing and resource allocation, task coordination, response output"
-    ],
-    "answer": 3,
-    "why_ar": "الترتيب في ص47-48: 1 Sensory Input، 2 Parallel Processing للمهام التلقائية، 3 Central Processing / Resource Allocation، 4 Task Coordination بالتحكم التنفيذي، 5 Response Output.",
-    "why_en": "The process runs sensory input, parallel processing, central processing, task coordination, response output.",
-    "page": 47,
-    "x_ar": [
-      "غلط: الـ Parallel بيجي قبل الـ Central processing.",
-      "غلط: المدخل الحسي أول خطوة.",
-      "غلط: تنسيق المهام بيجي بعد توزيع الموارد.",
-      "صح: نفس ترتيب ص47-48."
-    ]
-  },
-  {
-    "id": "cog-attention-new-39",
-    "difficulty": "hard",
-    "q": "Which of the following gives the process of alternating attention in the book's order?",
-    "options": [
-      "Task engagement, cue detection, disengagement from current task, reorientation to new task, reactivation of previous task",
-      "Cue detection, task engagement, reorientation to new task, disengagement from current task, reactivation of previous task",
-      "Task engagement, cue detection, reorientation to new task, disengagement from current task, reactivation of previous task",
-      "Task engagement, disengagement from current task, cue detection, reorientation to new task, reactivation of previous task"
-    ],
-    "answer": 0,
-    "why_ar": "الترتيب في ص54: 1 Task Engagement، 2 Cue Detection / Switching Trigger، 3 Disengagement from Current Task، 4 Reorientation to New Task، 5 Reactivation of Previous Task.",
-    "why_en": "The process runs engagement, cue detection, disengagement, reorientation, reactivation.",
-    "page": 54,
-    "x_ar": [
-      "صح: نفس ترتيب ص54.",
-      "غلط: الاشتباك في المهمة بيجي الأول.",
-      "غلط: الانفصال بيجي قبل إعادة التوجيه.",
-      "غلط: الـ Cue detection بيجي قبل الانفصال عن المهمة."
-    ]
-  },
-  {
-    "id": "cog-attention-new-40",
-    "difficulty": "hard",
-    "q": "An ICU doctor interpreting a patient's vitals hears an alarm from another patient's monitor, weighs the urgency, and decides whether to continue or shift. Which type of attention does this illustrate?",
-    "options": [
-      "Divided attention",
-      "Selective attention",
-      "Alternating attention",
-      "Executive attention"
-    ],
-    "answer": 3,
-    "why_ar": "ده مثال الكتاب للـ executive attention في ص59: ICU doctor بيوزن الإلحاح ويقرر يكمل مع المريض الحالي ولا ينتقل للطوارئ مع كبت المشتتات غير المهمة، وده تحكم تنفيذي مش مجرد تركيز أو تنقل.",
-    "why_en": "Weighing urgency between competing demands and deciding is executive attention.",
-    "page": 59,
-    "x_ar": [
-      "غلط: الـ Divided مهمتين في نفس الوقت، مش قرار توزيع موارد.",
-      "غلط: الـ Selective مجرد تركيز على مثير وتجاهل غيره.",
-      "غلط: الـ Alternating تنقل بين مهام ورجوع، مش قرار بأولوية.",
-      "صح: مثال الـ executive attention في ص59."
-    ]
-  },
-  {
-    "id": "cog-attention-new-41",
-    "difficulty": "hard",
-    "q": "Which brain network is described as active during rest and self-reflection but also helping to tune out distractions and keep self-awareness while sustaining attention?",
-    "options": [
-      "The frontoparietal network",
-      "The salience network",
-      "The default mode network",
-      "The executive network"
-    ],
-    "answer": 2,
-    "why_ar": "ص39: Default Mode Network → active during rest and self-reflection but also contributes to maintaining attention by helping to tune out distractions and maintain a sense of self-awareness. الـ frontoparietal للسلوك الموجّه للهدف، والـ salience لتحديد المهم وتوجيه الانتباه.",
-    "why_en": "The default mode network is active at rest and also helps tune out distractions.",
-    "page": 39,
-    "x_ar": [
-      "غلط: الـ Frontoparietal للسلوك الموجّه للهدف واختيار المهم.",
-      "غلط: الـ Salience بيحدد الأهم ويساعد في تحويل الانتباه.",
-      "صح: Default Mode Network (ص39).",
-      "غلط: مفيش شبكة بالاسم ده في نص الكتاب."
-    ]
-  },
-  {
-    "id": "cog-attention-new-42",
-    "difficulty": "hard",
-    "q": "Which model of visual attention keeps the spotlight's elements but adds that the focus can be widened or narrowed like a camera lens?",
-    "options": [
-      "The capacity model",
-      "The salience model",
-      "The filter model",
-      "The zoom-lens model"
-    ],
-    "answer": 3,
-    "why_ar": "ص33: الـ zoom-lens model فيه نفس عناصر الـ spotlight، وبيضيف إننا نزوّد أو نقلل حجم التركيز زي زوم الكاميرا، وكل ما الاتساع زاد المعالجة بقت أبطأ.",
-    "why_en": "The zoom-lens model adds adjustable focus size to the spotlight model.",
-    "page": 33,
-    "x_ar": [
-      "غلط: الـ Capacity theory عن موارد الانتباه المحدودة في ص48.",
-      "غلط: الـ Salience شبكة مش نموذج للانتباه البصري.",
-      "غلط: الـ Filter model بيتكلم عن البوابة والفلترة في ص31.",
-      "صح: zoom-lens model (ص33)."
-    ]
-  },
-  {
-    "id": "cog-attention-new-43",
-    "difficulty": "hard",
-    "q": "The more a skill is practiced, the less ... it requires, freeing up cognitive resources so two tasks can be managed together.",
-    "options": [
-      "conscious effort",
-      "working memory",
-      "physical strength",
-      "sensory input"
-    ],
-    "answer": 0,
-    "why_ar": "ص46: The more a skill is practiced, the less conscious effort it requires, freeing up cognitive resources for other activities، وده اللي بيخلي السواق المحترف يتكلم وهو بيسوق.",
-    "why_en": "Practice reduces the conscious effort a skill needs, freeing resources for other tasks.",
-    "page": 46,
-    "x_ar": [
-      "صح: less conscious effort (ص46).",
-      "غلط: المهارة المتدربة بتقلل المجهود الواعي، والذاكرة العاملة بتفضل شغالة.",
-      "غلط: مش عن القوة البدنية.",
-      "غلط: المدخل الحسي مش اللي بيقل."
-    ]
-  },
-  {
-    "id": "cog-attention-new-44",
-    "difficulty": "hard",
-    "q": "Deciding how much attention to give to each of several competing tasks is the executive function the book calls ...",
-    "options": [
-      "conflict monitoring",
-      "resource allocation",
-      "goal maintenance",
-      "error detection"
-    ],
-    "answer": 1,
-    "why_ar": "ص61: Resource Allocation → Decides how much attention to give to competing tasks، ومثاله أثناء الجراحة موارد أكتر تروح لنزيف مفاجئ عن المتابعة الروتينية.",
-    "why_en": "Deciding how much attention each competing task gets is resource allocation.",
-    "page": 61,
-    "x_ar": [
-      "غلط: الـ Conflict monitoring مراقبة الصراع بين الاستجابات.",
-      "صح: resource allocation (ص61).",
-      "غلط: الـ Goal maintenance حفظ الأهداف نشطة في ص39.",
-      "غلط: الـ Error detection كشف الخطأ وإعادة التوجيه."
-    ]
-  },
-  {
-    "id": "cog-attention-new-45",
-    "difficulty": "hard",
-    "q": "Executive attention is most active in situations where you cannot rely on ...",
-    "options": [
-      "working memory",
-      "visual input",
-      "past experience",
-      "automatic responses"
-    ],
-    "answer": 3,
-    "why_ar": "ص59: Executive attention is most active in situations where you can't rely on automatic responses، والكتاب بيوصفها بأنها نظام التحكم اليدوي في المخ، وبتشتغل لما المهمة جديدة أو معقدة أو فيها مشتتات.",
-    "why_en": "Executive attention takes over when automatic responses are not enough.",
-    "page": 59,
-    "x_ar": [
-      "غلط: الذاكرة العاملة أداة بيستخدمها الـ executive attention، مش بديل عنه.",
-      "غلط: المدخل البصري مش المقصود.",
-      "غلط: الخبرة السابقة بتخلي المهام تلقائية، عكس المقصود.",
-      "صح: where you can't rely on automatic responses (ص59)."
-    ]
-  },
-  {
-    "id": "cog-attention-new-46",
-    "difficulty": "hard",
-    "q": "When alternating attention disengages from the current task, the brain temporarily ... that first task in working memory.",
-    "options": [
-      "primes",
-      "deletes",
-      "suppresses",
-      "rehearses"
-    ],
-    "answer": 2,
-    "why_ar": "ص54: Disengagement from Current Task → The brain temporarily suppresses the first task in working memory، وبيشارك فيها الـ parietal للتنقل والـ PFC للتحكم التنفيذي، وبعد كده بيسترجعها من الذاكرة العاملة.",
-    "why_en": "The brain temporarily suppresses the suspended task in working memory.",
-    "page": 54,
-    "x_ar": [
-      "غلط: الـ Priming نوع ذاكرة لا شعوري.",
-      "غلط: المهمة بتتحفظ مش بتتمسح، وبتترجع بعدين.",
-      "صح: temporarily suppresses (ص54).",
-      "غلط: الـ Rehearsal تكرار واعي، مش اللي بيحصل هنا."
-    ]
-  },
-  {
-    "id": "cog-attention-new-47",
-    "difficulty": "hard",
-    "q": "The risk that performance drops as time on task increases is called the ...",
-    "options": [
-      "attentional blink",
-      "cognitive load",
-      "switching cost",
-      "vigilance decrement"
-    ],
-    "answer": 3,
-    "why_ar": "ص44: Risk of vigilance decrement → performance drops with time on task، وهو من عيوب الانتباه المستمر. الـ Switching cost في ص52 عن تكلفة التنقل بين المهام.",
-    "why_en": "Performance dropping with time on task is the vigilance decrement.",
-    "page": 44,
-    "x_ar": [
-      "غلط: الـ Attentional blink مش من نص الكتاب.",
-      "غلط: الـ Cognitive load عبء المعالجة، مش هبوط الأداء مع الوقت.",
-      "غلط: الـ Switching cost تكلفة التنقل بين المهام (ص52).",
-      "صح: vigilance decrement (ص44)."
-    ]
-  },
-  {
-    "id": "cog-attention-new-48",
-    "difficulty": "hard",
-    "q": "Which of the following is NOT listed as a challenge to sustained attention?",
-    "options": [
-      "Neurological and psychiatric conditions such as ADHD",
-      "Aging",
-      "High motivation",
-      "Sleep deprivation"
-    ],
-    "answer": 2,
-    "why_ar": "تحديات الانتباه المستمر في ص44: قلة النوم، والحالات العصبية والنفسية زي ADHD والاكتئاب وإصابات المخ، والتقدم في العمر، والحمل الزائد. أما الـ Motivation فهي عامل بيحسّن الانتباه المستمر في ص40، مش تحدي.",
-    "why_en": "High motivation enhances sustained attention; it is not a challenge to it.",
-    "page": 44,
-    "x_ar": [
-      "غلط: الحالات العصبية والنفسية تحدٍ مذكور.",
-      "غلط: التقدم في العمر تحدٍ مذكور.",
-      "صح: دي عامل محسّن في ص40 مش تحدي.",
-      "غلط: قلة النوم تحدي مذكور."
-    ]
-  },
-  {
-    "id": "cog-attention-new-49",
-    "difficulty": "hard",
-    "q": "Which of the following is NOT listed as a disadvantage of alternating attention?",
-    "options": [
-      "Switching cost",
-      "Higher error risk",
-      "Fatigue and stress",
-      "Reduced need for working memory"
-    ],
-    "answer": 3,
-    "why_ar": "عيوب الـ alternating attention في ص57: تكلفة التنقل، وزيادة خطر الأخطاء، والإجهاد والتوتر، وانخفاض الكفاءة مقارنة بالانتباه المستمر. والكتاب بيقول كفاءتها بتعتمد على سعة الذاكرة العاملة، يعني الذاكرة العاملة مطلوبة مش بتقل الحاجة ليها.",
-    "why_en": "Alternating attention depends on working memory capacity; it does not reduce the need for it.",
-    "page": 57,
-    "x_ar": [
-      "غلط: تكلفة التنقل عيب مذكور.",
-      "غلط: زيادة خطر الأخطاء عيب مذكور.",
-      "غلط: الإجهاد والتوتر عيب مذكور.",
-      "صح: الكتاب بيقول كفاءتها تعتمد على الذاكرة العاملة (ص55)."
-    ]
-  },
-  {
-    "id": "cog-attention-new-50",
-    "difficulty": "hard",
-    "q": "Executive attention includes all of the following EXCEPT ...",
+    "q": "All of the following is included in executive attention except ...",
     "options": [
       "Detecting errors",
       "Resolving conflicts between competing responses",
@@ -1040,14 +704,350 @@ window.QBANK["cog-attention"] = [
       "Monitoring performance"
     ],
     "answer": 2,
-    "why_ar": "ص58: الـ executive attention بيتضمن مراقبة الأداء، وكشف الأخطاء، وحل التعارض بين الاستجابات المتنافسة، وتنظيم الانتباه حسب متطلبات المهمة. تحويل التفاصيل الحسية للذاكرة طويلة المدى ده موضوع الذاكرة ومعالجة المعلومات، مش من وظايف الـ executive attention.",
-    "why_en": "Encoding sensory details into long-term memory is not one of its listed functions.",
+    "why_ar": "الكتاب ص58 بيقول: \"It includes the ability to: Monitor performance. Detect errors. Resolve conflicts between competing responses. Regulate attention in line with task demands\" — والترميز للذاكرة طويلة المدى مش من الوظايف دي.",
+    "why_en": "Encoding sensory details into long-term memory is not part of executive attention.",
     "page": 58,
     "x_ar": [
-      "غلط: كشف الأخطاء من وظايفها.",
-      "غلط: حل التعارض من وظايفها.",
-      "صح: ده من محاضرة الذاكرة، مش من وظايف الـ executive attention (ص58).",
-      "غلط: مراقبة الأداء من وظايفها."
+      "غلط: Detecting errors مذكور.",
+      "غلط: Resolving conflicts مذكور.",
+      "صح: ده من محاضرة الذاكرة (ص58).",
+      "غلط: Monitoring performance مذكور."
+    ]
+  },
+  {
+    "id": "cog-attention-new-35",
+    "difficulty": "medium",
+    "q": "All of the following is a neural mechanism of executive attention except ...",
+    "options": [
+      "Parietal cortex",
+      "Locus coeruleus",
+      "Anterior cingulate cortex",
+      "Dorsolateral prefrontal cortex"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص61 بيقول: \"Anterior Cingulate Cortex (ACC): Detects conflicts, monitors errors. Dorsolateral Prefrontal Cortex (DLPFC): Maintains goals, working memory, planning. Parietal Cortex: Directs attention to relevant stimuli\" — والـ locus coeruleus مذكور في الانتباه المستمر في ص39.",
+    "why_en": "The locus coeruleus belongs to sustained attention.",
+    "page": 61,
+    "x_ar": [
+      "غلط: Parietal cortex مذكور.",
+      "صح: ده للانتباه المستمر (ص39).",
+      "غلط: ACC مذكور.",
+      "غلط: DLPFC مذكور."
+    ]
+  },
+  {
+    "id": "cog-attention-new-36",
+    "difficulty": "hard",
+    "q": "Inattentional blindness is a failure to notice unexpected, but potentially relevant, objects or events when attention is focused ...",
+    "options": [
+      "twice",
+      "elsewhere",
+      "carefully",
+      "slowly"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص36 بيقول: \"Inattentional Blindness: This is a failure to notice unexpected, but potentially relevant, objects or events when attention is focused elsewhere\" — فالفشل مرتبط بتركيز الانتباه في مكان تاني.",
+    "why_en": "Inattentional blindness happens when attention is focused elsewhere.",
+    "page": 36,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: focused elsewhere (ص36).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
+    ]
+  },
+  {
+    "id": "cog-attention-new-37",
+    "difficulty": "hard",
+    "q": "The locus coeruleus, a brainstem area, uses the neurotransmitter ... to regulate alertness and arousal.",
+    "options": [
+      "serotonin",
+      "acetylcholine",
+      "norepinephrine",
+      "dopamine"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص39 بيقول: \"The locus coeruleus, a brainstem area, uses the neurotransmitter norepinephrine to regulate alertness and arousal\" — فالناقل هو النورإبينفرين.",
+    "why_en": "The locus coeruleus uses norepinephrine to regulate alertness.",
+    "page": 39,
+    "x_ar": [
+      "غلط: مش الناقل المذكور.",
+      "غلط: مش الناقل المذكور.",
+      "صح: norepinephrine (ص39).",
+      "غلط: مش الناقل المذكور."
+    ]
+  },
+  {
+    "id": "cog-attention-new-38",
+    "difficulty": "hard",
+    "q": "Working memory holds information from the ... task until re-engaged.",
+    "options": [
+      "visual",
+      "paused",
+      "new",
+      "deleted"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص55 بيقول: \"Working Memory → holds information from the 'paused' task until re-engaged\" — فالمهمة الموقوفة هي اللي بتتحفظ.",
+    "why_en": "Working memory holds the paused task until it is re-engaged.",
+    "page": 55,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: paused (ص55).",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة."
+    ]
+  },
+  {
+    "id": "cog-attention-new-39",
+    "difficulty": "hard",
+    "q": "The anterior cingulate cortex constantly scans for conflicts between competing ...",
+    "options": [
+      "stimuli",
+      "memories",
+      "emotions",
+      "responses"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص60 بيقول: \"The anterior cingulate cortex (ACC) constantly scans for conflicts between competing responses\" — فالصراع بين الاستجابات.",
+    "why_en": "The ACC scans for conflicts between competing responses.",
+    "page": 60,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: competing responses (ص60)."
+    ]
+  },
+  {
+    "id": "cog-attention-new-40",
+    "difficulty": "hard",
+    "q": "Resource allocation decides how much attention to give to ... tasks.",
+    "options": [
+      "familiar",
+      "physical",
+      "competing",
+      "easy"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص61 بيقول: \"Resource Allocation: Decides how much attention to give to competing tasks\" — فالتوزيع بيبقى بين المهام المتنافسة.",
+    "why_en": "Resource allocation decides attention between competing tasks.",
+    "page": 61,
+    "x_ar": [
+      "غلط: مش الكلمة المستخدمة.",
+      "غلط: مش الكلمة المستخدمة.",
+      "صح: competing tasks (ص61).",
+      "غلط: مش الكلمة المستخدمة."
+    ]
+  },
+  {
+    "id": "cog-attention-new-41",
+    "difficulty": "hard",
+    "q": "Which of the following means the area outside of the fringe area of the spotlight?",
+    "options": [
+      "Fringe",
+      "Focal point",
+      "Buffer",
+      "Margin"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص33 بيقول: \"Margin: Finally, the area outside of the fringe area of the spotlight is known as the margin\" — فالمصطلح هو الـ margin.",
+    "why_en": "The margin is the area outside the fringe of the spotlight.",
+    "page": 33,
+    "x_ar": [
+      "غلط: Fringe المنطقة المحيطة بالـ focal point.",
+      "غلط: Focal point مركز التركيز.",
+      "غلط: Buffer مصطلح في نموذج الفلترة.",
+      "صح: Margin (ص33)."
+    ]
+  },
+  {
+    "id": "cog-attention-new-42",
+    "difficulty": "hard",
+    "q": "Which of the following networks is active during rest and self-reflection but also helps tune out distractions?",
+    "options": [
+      "Frontoparietal network",
+      "Executive network",
+      "Default mode network",
+      "Salience network"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص39 بيقول: \"Default Mode Network: This network is active during rest and self-reflection but also contributes to maintaining attention by helping to tune out distractions\" — فالمصطلح هو الـ default mode network.",
+    "why_en": "The default mode network is active at rest and helps tune out distractions.",
+    "page": 39,
+    "x_ar": [
+      "غلط: Frontoparietal للسلوك الموجّه للهدف.",
+      "غلط: مفيش شبكة بالاسم ده في النص.",
+      "صح: Default Mode Network (ص39).",
+      "غلط: Salience بتحدد الأهم."
+    ]
+  },
+  {
+    "id": "cog-attention-new-43",
+    "difficulty": "hard",
+    "q": "Which of the following means the drop in performance with time on task?",
+    "options": [
+      "Attentional blink",
+      "Vigilance decrement",
+      "Switching cost",
+      "Cognitive load"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص44 بيقول: \"Risk of vigilance decrement → performance drops with time on task\" — فالمصطلح هو الـ vigilance decrement.",
+    "why_en": "The vigilance decrement is performance dropping with time on task.",
+    "page": 44,
+    "x_ar": [
+      "غلط: المصطلح ده مش في النص.",
+      "صح: vigilance decrement (ص44).",
+      "غلط: Switching cost تكلفة التنقل بين المهام.",
+      "غلط: Cognitive load عبء المعالجة."
+    ]
+  },
+  {
+    "id": "cog-attention-new-44",
+    "difficulty": "hard",
+    "q": "Which of the following is an evidence-based programme widely used in neurorehabilitation for attention?",
+    "options": [
+      "Cogmed",
+      "The d2 Test",
+      "Test of Everyday Attention",
+      "Attention Process Training (APT)"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص55 بيقول: \"Sohlberg & Mateer's Attention Process Training (APT): Evidence-based program widely used in neurorehabilitation\" — فالبرنامج هو الـ APT.",
+    "why_en": "Attention Process Training is the neurorehabilitation programme.",
+    "page": 55,
+    "x_ar": [
+      "غلط: Cogmed برنامج كمبيوتر تاني.",
+      "غلط: d2 أداة قياس.",
+      "غلط: TEA أداة قياس.",
+      "صح: APT (ص55)."
+    ]
+  },
+  {
+    "id": "cog-attention-new-45",
+    "difficulty": "hard",
+    "q": "Which of the following means that every switch between tasks has a cost in time and efficiency?",
+    "options": [
+      "Environmental distractions",
+      "Switching costs",
+      "Task similarity interference",
+      "Limited cognitive capacity"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص52 بيقول: \"Divided attention often involves rapid switching rather than true parallel processing. Every switch has a 'cost' in time and efficiency\" — فالمصطلح هو الـ switching costs.",
+    "why_en": "Switching costs mean each task switch costs time and efficiency.",
+    "page": 52,
+    "x_ar": [
+      "غلط: Environmental distractions مشتتات بيئية.",
+      "صح: Switching costs (ص52).",
+      "غلط: Task similarity interference تشابه المهام.",
+      "غلط: Limited capacity سعة محدودة."
+    ]
+  },
+  {
+    "id": "cog-attention-new-46",
+    "difficulty": "hard",
+    "q": "What of the following is not a technique to develop divided attention?",
+    "options": [
+      "Dual-task training",
+      "N-back tasks",
+      "Attention switching drills",
+      "Sleep deprivation"
+    ],
+    "answer": 3,
+    "why_ar": "الكتاب ص48 بيسرد: \"Dual-Task Training، Cognitive Exercises، Working Memory Training (N-back tasks)، Attention Switching Drills\" — أما قلة النوم فمذكورة كتحدٍّ في ص44.",
+    "why_en": "Sleep deprivation is a challenge, not a training technique.",
+    "page": 48,
+    "x_ar": [
+      "غلط: Dual-task training مذكور.",
+      "غلط: N-back مذكور.",
+      "غلط: Switching drills مذكور.",
+      "صح: ده تحدي مش تدريب (ص44)."
+    ]
+  },
+  {
+    "id": "cog-attention-new-47",
+    "difficulty": "hard",
+    "q": "All of the following is a challenge to divided attention except ...",
+    "options": [
+      "Inattentional blindness",
+      "Limited cognitive capacity",
+      "Task similarity interference",
+      "Switching costs"
+    ],
+    "answer": 0,
+    "why_ar": "الكتاب ص51-52 بيسرد تحديات الـ divided attention ومنها: \"Limited Cognitive Capacity، Task Similarity Interference، Switching Costs\" — والـ inattentional blindness من عيوب الانتباه الانتقائي في ص36.",
+    "why_en": "Inattentional blindness belongs to selective attention.",
+    "page": 52,
+    "x_ar": [
+      "صح: ده من عيوب الـ selective (ص36).",
+      "غلط: Limited capacity مذكور.",
+      "غلط: Task similarity مذكور.",
+      "غلط: Switching costs مذكور."
+    ]
+  },
+  {
+    "id": "cog-attention-new-48",
+    "difficulty": "hard",
+    "q": "What of the following is not a disadvantage of alternating attention?",
+    "options": [
+      "Higher error risk",
+      "Fatigue and stress",
+      "Reduced need for working memory",
+      "Switching cost"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص57 بيسرد العيوب: \"Switching Cost (Cognitive Load)، Higher Error Risk، Fatigue & Stress، Reduced Efficiency Compared to Sustained Attention\" — والكتاب بيقول كفاءة الـ alternating بتعتمد على الذاكرة العاملة في ص55، يعني محتاجة لها مش بتقلل الحاجة ليها.",
+    "why_en": "Alternating attention depends on working memory rather than reducing the need for it.",
+    "page": 57,
+    "x_ar": [
+      "غلط: Higher error risk مذكور.",
+      "غلط: Fatigue مذكور.",
+      "صح: الكتاب بيقول كفاءتها تعتمد على الذاكرة العاملة (ص55).",
+      "غلط: Switching cost مذكور."
+    ]
+  },
+  {
+    "id": "cog-attention-new-49",
+    "difficulty": "hard",
+    "q": "All of the following is a drawback of selective attention except ...",
+    "options": [
+      "Inattentional blindness",
+      "Impaired situational awareness",
+      "Increased working memory capacity",
+      "Missing important information"
+    ],
+    "answer": 2,
+    "why_ar": "الكتاب ص36 بيسرد العيوب: \"Missing Important Information، Inattentional Blindness، Hindrance to Decision-Making، Impaired Situational Awareness\" — وزيادة سعة الذاكرة العاملة مش من العيوب المذكورة.",
+    "why_en": "Increased working memory capacity is not a listed drawback.",
+    "page": 36,
+    "x_ar": [
+      "غلط: مذكور كعيب.",
+      "غلط: مذكور كعيب.",
+      "صح: مش من العيوب المذكورة (ص36).",
+      "غلط: مذكور كعيب."
+    ]
+  },
+  {
+    "id": "cog-attention-new-50",
+    "difficulty": "hard",
+    "q": "All of the following is an advantage of divided attention except ...",
+    "options": [
+      "Improved response time",
+      "Decreased accuracy",
+      "Increased efficiency",
+      "Adaptability"
+    ],
+    "answer": 1,
+    "why_ar": "الكتاب ص49-50 بيسرد المزايا: \"Increased efficiency، Adaptability، Improved response time\" — أما انخفاض الدقة فمذكور تحت Disadvantages في ص50.",
+    "why_en": "Decreased accuracy is listed as a disadvantage, not an advantage.",
+    "page": 50,
+    "x_ar": [
+      "غلط: مذكورة كميزة.",
+      "صح: دي من العيوب في ص50.",
+      "غلط: مذكورة كميزة.",
+      "غلط: مذكورة كميزة."
     ]
   }
 ];
