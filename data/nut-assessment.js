@@ -2,29 +2,29 @@ window.QBANK = window.QBANK || {};
 window.QBANK["nut-assessment"] = [
   {
     "id": "nut-assess-new-01",
-    "difficulty": "medium",
-    "q": "Nutritional assessment is defined in the book as the interpretation of anthropometric, biochemical, clinical and dietary data to determine whether a person or group of people are ...",
+    "difficulty": "easy",
+    "q": "Nutritional assessment is the interpretation of anthropometric, biochemical, clinical and dietary data to determine whether a person or groups of people are",
     "options": [
       "well nourished or malnourished",
-      "growing normally only",
-      "eating enough fibre only",
-      "free of infection"
+      "growing or not",
+      "infected or not",
+      "rich or poor"
     ],
     "answer": 0,
-    "why_ar": "التعريف في الكتاب: تقييم الحالة التغذوية هو تفسير بيانات الأنثروبومتري والبيوكيميائي والإكلينيكي والغذائي لتحديد إذا كان الشخص أو المجموعة مغذي كويس أو سوء تغذية (زيادة أو نقص).",
-    "why_en": "Nutritional assessment interprets anthropometric, biochemical, clinical and dietary data to determine whether people are well nourished or malnourished.",
+    "why_ar": "التقييم بيحدد مغذي كويس أو سوء تغذية. | الكتاب: Nutritional assessment is the interpretation of anthropometric, biochemical (laboratory), clinical and dietary data to determine whether a person or groups of people are well nourished or malnourished.",
+    "why_en": "Nutritional assessment is the interpretation of anthropometric, biochemical (laboratory), clinical and dietary data to determine whether a person or groups of people are well nourished or malnourished.",
     "page": 58,
     "x_ar": [
-      "صح: نص التعريف ص58.",
-      "غلط: النمو جزء من الصورة مش الهدف الكامل.",
-      "غلط: الألياف عنصر واحد.",
-      "غلط: خلو الجسم من العدوى مش هدف التقييم."
+      "صح: ص58.",
+      "غلط: النمو جزء.",
+      "غلط: العدوى مش الهدف.",
+      "غلط: الدخل مش الهدف."
     ]
   },
   {
     "id": "nut-assess-new-02",
     "difficulty": "medium",
-    "q": "Which term does the book use for the use of nutrition assessment techniques to identify people who are malnourished or at risk of malnutrition?",
+    "q": "Which of the following means the use of nutrition assessment techniques to identify people who are malnourished or are at risk for malnutrition?",
     "options": [
       "nutritional assessment",
       "nutrition screening",
@@ -32,62 +32,62 @@ window.QBANK["nut-assessment"] = [
       "nutritional intervention"
     ],
     "answer": 1,
-    "why_ar": "الـ Nutrition screening هو استخدام تقنيات التقييم لتحديد الناس اللي عندهم سوء تغذية أو معرضين لخطرها، وهو غير التقييم الكامل اللي بيحدد الحالة.",
-    "why_en": "Nutrition screening uses assessment techniques to identify people who are malnourished or at risk.",
+    "why_ar": "الفرز بيحدد المعرضين للخطر. | الكتاب: Nutrition screening: the use of nutrition assessment techniques to identify people who are malnourished or are at risk for malnutrition.",
+    "why_en": "Nutrition screening: the use of nutrition assessment techniques to identify people who are malnourished or are at risk for malnutrition.",
     "page": 58,
     "x_ar": [
-      "غلط: التقييم الكامل هو التفسير الشامل للبيانات.",
-      "صح: نص الكتاب ص58.",
-      "غلط: الترصد مصطلح تاني مش في الكتاب هنا.",
-      "غلط: التدخل هو العلاج مش الكشف."
+      "غلط: التقييم تفسير شامل.",
+      "صح: ص58.",
+      "غلط: مش المصطلح.",
+      "غلط: التدخل علاج."
     ]
   },
   {
     "id": "nut-assess-new-03",
-    "difficulty": "hard",
-    "q": "Which of the following is NOT one of the direct (individual or group level) methods of nutrition assessment in the book?",
+    "difficulty": "medium",
+    "q": "Methods of nutrition assessment at the individual or group level (direct) include",
     "options": [
-      "anthropometric measurements",
-      "biochemical assessment",
       "vital statistics",
-      "clinical assessment"
+      "national food consumption",
+      "anthropometric measurements",
+      "food balance sheet"
     ],
     "answer": 2,
-    "why_ar": "المستوى الفردي أو الجماعي المباشر فيه أربعة: قياسات الجسم، التقييم البيوكيميائي، الإكلينيكي، والغذائي. الإحصاءات الحيوية طريقة غير مباشرة على المستوى القومي.",
-    "why_en": "Vital statistics are an indirect national method, not a direct individual or group method.",
+    "why_ar": "المستوى المباشر: قياسات الجسم والبيوكيميائي والإكلينيكي والغذائي. | الكتاب: Individual or group level (Direct): Anthropometric measurements, Biochemical assessment, Clinical assessment, Dietary assessment.",
+    "why_en": "Individual or group level (Direct): Anthropometric measurements, Biochemical assessment, Clinical assessment, Dietary assessment.",
     "page": 58,
     "x_ar": [
-      "غلط: قياسات الجسم أول طريقة مباشرة.",
-      "غلط: التقييم البيوكيميائي طريقة مباشرة.",
-      "صح: الإحصاءات الحيوية غير مباشرة ص58.",
-      "غلط: التقييم الإكلينيكي طريقة مباشرة."
+      "غلط: ده غير مباشر.",
+      "غلط: ده غير مباشر.",
+      "صح: ص58.",
+      "غلط: ده غير مباشر."
     ]
   },
   {
     "id": "nut-assess-new-04",
     "difficulty": "medium",
-    "q": "Which of the following are the two national level (indirect) methods of nutrition assessment given in the book?",
+    "q": "Methods of nutrition assessment at the national level (indirect) include",
     "options": [
-      "screening and surveillance",
-      "anthropometry and biochemical tests",
-      "clinical and dietary assessment",
+      "clinical assessment",
+      "anthropometric measurements",
+      "biochemical assessment",
       "national food consumption and vital statistics"
     ],
     "answer": 3,
-    "why_ar": "المستوى القومي غير المباشر في الكتاب: استهلاك الأكل القومي (food balance sheet) والإحصاءات الحيوية.",
-    "why_en": "The two indirect national methods are national food consumption and vital statistics.",
+    "why_ar": "المستوى القومي غير المباشر: استهلاك الأكل والإحصاءات الحيوية. | الكتاب: National level (Indirect): National food consumption, Vital statistics.",
+    "why_en": "National level (Indirect): National food consumption, Vital statistics.",
     "page": 58,
     "x_ar": [
-      "غلط: مش المصطلحين في الجدول.",
-      "غلط: دي طرق مباشرة.",
-      "غلط: دي طرق مباشرة كذلك.",
-      "صح: نص الجدول ص58."
+      "غلط: ده مباشر.",
+      "غلط: ده مباشر.",
+      "غلط: ده مباشر.",
+      "صح: ص58."
     ]
   },
   {
     "id": "nut-assess-new-05",
-    "difficulty": "medium",
-    "q": "The word anthropometry comes from two words: anthropo, which means human, and metry, which means ...",
+    "difficulty": "easy",
+    "q": "The word anthropometry comes from anthropo which means human and metry which means",
     "options": [
       "measurement",
       "growth",
@@ -95,125 +95,125 @@ window.QBANK["nut-assessment"] = [
       "disease"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيشرح إن Anthropo معناها إنسان وmetry معناها قياس، فالأنثروبومتري هي قياس أبعاد الجسم.",
-    "why_en": "Anthropo means human and metry means measurement.",
+    "why_ar": "أنثروبومتري = قياس الإنسان. | الكتاب: The word anthropometry comes from two words: Anthropo means 'human' and metry means 'measurement'.",
+    "why_en": "The word anthropometry comes from two words: Anthropo means 'human' and metry means 'measurement'.",
     "page": 58,
     "x_ar": [
-      "صح: نص الكتاب ص58.",
+      "صح: ص58.",
       "غلط: النمو موضوع تاني.",
-      "غلط: التغذية مش معنى metry.",
-      "غلط: المرض مش معنى metry."
+      "غلط: التغذية مش المعنى.",
+      "غلط: المرض مش المعنى."
     ]
   },
   {
     "id": "nut-assess-new-06",
-    "difficulty": "hard",
-    "q": "Nutritional anthropometry measures variation in physical dimensions and growth composition, and the book says these measurements are then compared with ...",
+    "difficulty": "medium",
+    "q": "Nutritional anthropometry is concerned with the measures of variation of physical dimensions and growth composition, and these measurements are compared with",
     "options": [
-      "the patient's own previous values only",
+      "the patient's income",
       "normal growth curves",
-      "blood test results",
-      "food intake records"
+      "food intake records",
+      "blood tests"
     ],
     "answer": 1,
-    "why_ar": "القياسات بتتقارن بمنحنيات النمو الطبيعية لكشف أي انحراف، وده اللي بيحدد وجود سوء التغذية.",
-    "why_en": "Anthropometric measurements are compared with normal growth curves to detect deviations.",
+    "why_ar": "القياسات بتتقارن بمنحنيات النمو الطبيعية. | الكتاب: Then these measurements compared with normal growth curves to detect any deviations.",
+    "why_en": "Then these measurements compared with normal growth curves to detect any deviations.",
     "page": 58,
     "x_ar": [
-      "غلط: المقارنة بالمنحنيات مش بس القيم السابقة.",
-      "صح: نص الكتاب ص58.",
-      "غلط: تحاليل الدم طريقة تانية خالص.",
-      "غلط: سجلات الأكل تخص التقييم الغذائي."
+      "غلط: الدخل مش علاقة.",
+      "صح: ص58.",
+      "غلط: سجلات الأكل تقييم غذائي.",
+      "غلط: تحاليل الدم بيوكيميائي."
     ]
   },
   {
     "id": "nut-assess-new-07",
     "difficulty": "easy",
-    "q": "Height is measured with the child or adult in a standing position, usually in children who are ...",
+    "q": "Height is measured with the child or adult in a standing position, usually children who are",
     "options": [
       "under six months",
       "under two years old",
       "two years old or more",
-      "at birth only"
+      "at birth"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن الطول بيتقاس واقف، وعادة للأطفال سنتين أو أكتر.",
-    "why_en": "Height is measured standing, usually for children two years old or more.",
+    "why_ar": "الطول بيتقاس واقف للأطفال سنتين أو أكتر. | الكتاب: This is measured with the child or adult in a standing position (usually children who are two years old or more).",
+    "why_en": "This is measured with the child or adult in a standing position (usually children who are two years old or more).",
     "page": 58,
     "x_ar": [
-      "غلط: أقل من 6 شهور مش العمر المذكور.",
-      "غلط: أقل من سنتين بيقاسوا مستلقين في العادة.",
-      "صح: نص الكتاب ص58.",
-      "غلط: عند الولادة بيقاس الطول مستلقي."
+      "غلط: أقل من 6 شهور مش العمر.",
+      "غلط: أقل من سنتين مستلقين.",
+      "صح: ص58.",
+      "غلط: عند الولادة مستلقي."
     ]
   },
   {
     "id": "nut-assess-new-08",
     "difficulty": "medium",
-    "q": "A weighing sling (spring balance), also called the Salter scale, is used for measuring the weight of children ...",
+    "q": "A weighing sling (spring balance), also called the Salter Scale, is used for measuring the weight of children",
     "options": [
-      "only at birth",
+      "over 18 years",
       "over five years old",
-      "in school age",
-      "under two years old, to the nearest 0.1 kg"
+      "at school age",
+      "under two years old"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن ميزان النابض (Salter scale) بيستخدم للأطفال تحت سنتين، والقياس لأقرب 0.1 كجم.",
-    "why_en": "The Salter scale is used for children under two years, to the nearest 0.1 kg.",
+    "why_ar": "ميزان Salter للأطفال تحت سنتين. | الكتاب: A weighing sling (spring balance), also called the 'Salter Scale' is used for measuring the weight of children under two years old.",
+    "why_en": "A weighing sling (spring balance), also called the 'Salter Scale' is used for measuring the weight of children under two years old.",
     "page": 58,
     "x_ar": [
-      "غلط: عند الولادة جزء من الفئة الأصغر بس مش التحديد.",
-      "غلط: أكبر من 5 سنين بيستخدموا الميزان العادي.",
-      "غلط: سن المدرسة مش الفئة المذكورة.",
-      "صح: نص الكتاب ص58."
+      "غلط: الكبار بالميزان العادي.",
+      "غلط: أكبر من 5 بالميزان العادي.",
+      "غلط: سن المدرسة مش الفئة.",
+      "صح: ص58."
     ]
   },
   {
     "id": "nut-assess-new-09",
-    "difficulty": "hard",
-    "q": "In adults and children over two years, weight is measured with a beam balance, and the measurement is recorded ...",
+    "difficulty": "medium",
+    "q": "In adults and children over two years a beam balance is used and the measurement is recorded to the nearest",
     "options": [
-      "to the nearest 0.1 kg",
-      "to the nearest 1 kg",
-      "to the nearest 5 kg",
-      "only in pounds"
+      "0.1 kg",
+      "1 kg",
+      "5 kg",
+      "10 kg"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن الميزان العادي (beam balance) بيستخدم للبالغين والأطفال فوق سنتين، والقياس برضه لأقرب 0.1 كجم.",
-    "why_en": "A beam balance is used for adults and children over two years, to the nearest 0.1 kg.",
+    "why_ar": "القياس لأقرب 0.1 كجم. | الكتاب: In adults and children over two years a beam balance is used and the measurement is also to the nearest 0.1 kg.",
+    "why_en": "In adults and children over two years a beam balance is used and the measurement is also to the nearest 0.1 kg.",
     "page": 58,
     "x_ar": [
-      "صح: نص الكتاب ص58.",
-      "غلط: الدقة في الكتاب 0.1 كجم.",
-      "غلط: 5 كجم دقة ضعيفة.",
-      "غلط: الوحدة كيلوجرام."
+      "صح: ص58.",
+      "غلط: 1 كجم أقل دقة.",
+      "غلط: 5 كجم غير دقيق.",
+      "غلط: 10 كجم غير دقيق."
     ]
   },
   {
     "id": "nut-assess-new-10",
     "difficulty": "medium",
-    "q": "Which term does the book use for a combination of two measurements, or one measurement plus the person's age, used to interpret anthropometric data?",
+    "q": "Which of the following means a combination of two measurements or one measurement plus the person's age?",
     "options": [
-      "a percentile",
-      "an index",
       "a ratio",
+      "an index",
+      "a percentile",
       "a curve"
     ],
     "answer": 1,
-    "why_ar": "الـ Index في الكتاب هو دمج قياسين أو قياس واحد مع عمر الشخص، زي الوزن للعمر والطول للعمر والوزن للطول.",
-    "why_en": "An index is a combination of two measurements, or one measurement plus age.",
+    "why_ar": "المؤشر دمج قياسين أو قياس مع العمر. | الكتاب: An index is a combination of two measurements or one measurement plus the person's age.",
+    "why_en": "An index is a combination of two measurements or one measurement plus the person's age.",
     "page": 59,
     "x_ar": [
-      "غلط: المئين طريقة عرض مش تعريف المؤشر.",
-      "صح: نص الكتاب ص59.",
-      "غلط: النسبة مش المصطلح ده.",
-      "غلط: المنحنى وسيلة مقارنة."
+      "غلط: النسبة قسمة.",
+      "صح: ص59.",
+      "غلط: المئين طريقة عرض.",
+      "غلط: المنحنى مقارنة."
     ]
   },
   {
     "id": "nut-assess-new-11",
     "difficulty": "medium",
-    "q": "Which index does the book use in growth monitoring for assessing children who may be underweight?",
+    "q": "Which of the following means the index used in growth monitoring for assessing children who may be underweight?",
     "options": [
       "weight-for-height",
       "height-for-age",
@@ -221,20 +221,20 @@ window.QBANK["nut-assessment"] = [
       "body mass index"
     ],
     "answer": 2,
-    "why_ar": "الوزن للعمر Weight-for-age هو المؤشر المستخدم في متابعة النمو لتقييم الأطفال اللي ممكن يكونوا تحت الوزن.",
-    "why_en": "Weight-for-age is the index used in growth monitoring to assess underweight children.",
+    "why_ar": "الوزن للعمر لمتابعة نقص الوزن. | الكتاب: Weight-for-age is an index used in growth monitoring for assessing children who may be underweight.",
+    "why_en": "Weight-for-age is an index used in growth monitoring for assessing children who may be underweight.",
     "page": 59,
     "x_ar": [
-      "غلط: الوزن للطول بيقيس الهزال.",
-      "غلط: الطول للعمر بيقيس التقزم.",
-      "صح: نص الكتاب ص59.",
-      "غلط: مؤشر كتلة الجسم للبالغين في الأساس."
+      "غلط: الوزن للطول للهزال.",
+      "غلط: الطول للعمر للتقزم.",
+      "صح: ص59.",
+      "غلط: BMI للبالغين."
     ]
   },
   {
     "id": "nut-assess-new-12",
     "difficulty": "medium",
-    "q": "Which index is used for assessing stunting, the chronic malnutrition of children?",
+    "q": "Which of the following means the index used for assessing stunting?",
     "options": [
       "waist hip ratio",
       "weight-for-age",
@@ -242,20 +242,20 @@ window.QBANK["nut-assessment"] = [
       "height-for-age"
     ],
     "answer": 3,
-    "why_ar": "الطول للعمر Height-for-age بيستخدم لتقييم التقزم، والتقزم هو طول أقل من المعتاد مقارنة بطفل سليم في نفس العمر.",
-    "why_en": "Height-for-age assesses stunting, a low height for age compared with the standard child.",
+    "why_ar": "الطول للعمر لتقييم التقزم. | الكتاب: Height-for age: Is an index used for assessing stunting (chronic malnutrition in children).",
+    "why_en": "Height-for age: Is an index used for assessing stunting (chronic malnutrition in children).",
     "page": 59,
     "x_ar": [
-      "غلط: نسبة الخصر للورك للدهون الحشوية.",
-      "غلط: الوزن للعمر بيقيس نقص الوزن.",
-      "غلط: الوزن للطول بيقيس الهزال.",
-      "صح: نص الكتاب ص59."
+      "غلط: الخصر للورك للدهون.",
+      "غلط: الوزن للعمر لنقص الوزن.",
+      "غلط: الوزن للطول للهزال.",
+      "صح: ص59."
     ]
   },
   {
     "id": "nut-assess-new-13",
     "difficulty": "medium",
-    "q": "Which index is used for assessing wasting, the acute malnutrition of children?",
+    "q": "Which of the following means the index used for assessing wasting?",
     "options": [
       "weight-for-height",
       "height-for-age",
@@ -263,83 +263,83 @@ window.QBANK["nut-assessment"] = [
       "head chest ratio"
     ],
     "answer": 0,
-    "why_ar": "الوزن للطول Weight-for-height بيستخدم لتقييم الهزال، والهزال وزن أقل من المعتاد لطفل بنفس الطول.",
-    "why_en": "Weight-for-height assesses wasting, a low weight for height.",
+    "why_ar": "الوزن للطول لتقييم الهزال. | الكتاب: Weight-for-height: Is an index used for assessing wasting (acute malnutrition).",
+    "why_en": "Weight-for-height: Is an index used for assessing wasting (acute malnutrition).",
     "page": 59,
     "x_ar": [
-      "صح: نص الكتاب ص59.",
-      "غلط: الطول للعمر للتقزم.",
-      "غلط: الوزن للعمر لنقص الوزن.",
+      "صح: ص59.",
+      "غلط: للتقزم.",
+      "غلط: لنقص الوزن.",
       "غلط: نسبة الرأس للصدر مؤشر تاني."
     ]
   },
   {
     "id": "nut-assess-new-14",
     "difficulty": "easy",
-    "q": "Body mass index is calculated as the weight in kilograms divided by ...",
+    "q": "Body mass index is the weight in kilograms divided by",
     "options": [
-      "the height in centimeters",
-      "the height in meters squared",
-      "the age in years",
-      "the waist circumference"
+      "their age in years",
+      "their height in meters squared",
+      "their waist circumference",
+      "their height in centimeters"
     ],
     "answer": 1,
-    "why_ar": "معادلة الكتاب: BMI = الوزن بالكيلوجرام ÷ مربع الطول بالمتر.",
-    "why_en": "BMI is weight in kilograms divided by height in meters squared.",
+    "why_ar": "BMI = الوزن ÷ مربع الطول بالمتر. | الكتاب: Body mass index is the weight in kilograms divided by their height in meters squared.",
+    "why_en": "Body mass index is the weight in kilograms divided by their height in meters squared.",
     "page": 59,
     "x_ar": [
-      "غلط: الطول بالمتر مش بالسنتيمتر.",
-      "صح: المعادلة ص59.",
       "غلط: العمر مش في المعادلة.",
-      "غلط: محيط الخصر مش في المعادلة."
+      "صح: ص59.",
+      "غلط: الخصر مش في المعادلة.",
+      "غلط: الطول بالمتر مش سم."
     ]
   },
   {
     "id": "nut-assess-new-15",
     "difficulty": "medium",
-    "q": "Which measurement does the book call the only simple method of measuring body fat?",
+    "q": "Which of the following means the only simple method in measuring body fat?",
     "options": [
       "body mass index",
       "mid upper arm circumference",
       "skin fold thickness",
-      "waist hip ratio"
+      "waist circumference"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن قياس ثنية الجلد Skin fold thickness هو الطريقة البسيطة الوحيدة لقياس دهون الجسم، والمواقع الشائعة فوق العضلة ثلاثية الرؤوس وزاوية لوح الكتف السفلية.",
-    "why_en": "Skin fold thickness is the only simple method of measuring body fat.",
+    "why_ar": "ثنية الجلد الطريقة البسيطة الوحيدة لقياس دهون الجسم. | الكتاب: Skin fold thickness: It is the only simple method in measuring body fat.",
+    "why_en": "Skin fold thickness: It is the only simple method in measuring body fat.",
     "page": 59,
     "x_ar": [
-      "غلط: BMI مؤشر وزن وطول مش قياس دهون مباشر.",
-      "غلط: محيط منتصف العضد لكشف نقص البروتين والطاقة.",
-      "صح: نص الكتاب ص59.",
-      "غلط: نسبة الخصر للورك للدهون الحشوية."
+      "غلط: BMI مؤشر عام.",
+      "غلط: محيط العضد لنقص البروتين.",
+      "صح: ص59.",
+      "غلط: الخصر للدهون الحشوية."
     ]
   },
   {
     "id": "nut-assess-new-16",
     "difficulty": "medium",
-    "q": "Which of the following is one of the sites frequently used for measuring skin fold thickness?",
+    "q": "Sites frequently used for skin fold thickness are",
     "options": [
-      "the palm",
-      "the forehead",
-      "the ankle",
-      "over the triceps"
+      "the palm and fingers",
+      "the forehead and chin",
+      "the ankle and heel",
+      "over triceps and inferior angle of the scapula"
     ],
     "answer": 3,
-    "why_ar": "المواقع الشائعة في الكتاب: فوق العضلة ثلاثية الرؤوس (triceps) وزاوية لوح الكتف السفلية.",
-    "why_en": "The triceps and the inferior angle of the scapula are the usual sites.",
+    "why_ar": "المواقع: العضلة ثلاثية الرؤوس وزاوية لوح الكتف السفلى. | الكتاب: The sites, which are frequently used, are over triceps and inferior angle of the scapula.",
+    "why_en": "The sites, which are frequently used, are over triceps and inferior angle of the scapula.",
     "page": 59,
     "x_ar": [
-      "غلط: الكف مش من المواقع.",
-      "غلط: الجبهة مش من المواقع.",
-      "غلط: الكاحل مش من المواقع.",
-      "صح: العضلة ثلاثية الرؤوس من المواقع ص59."
+      "غلط: مش من المواقع.",
+      "غلط: مش من المواقع.",
+      "غلط: مش من المواقع.",
+      "صح: ص59."
     ]
   },
   {
     "id": "nut-assess-new-17",
     "difficulty": "medium",
-    "q": "Mid upper arm circumference (MUAC) is used to detect ...",
+    "q": "Mid upper arm circumference (MUAC) is used to detect",
     "options": [
       "early protein caloric deficiency",
       "diabetes",
@@ -347,20 +347,20 @@ window.QBANK["nut-assessment"] = [
       "hypertension"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن محيط منتصف العضد بيستخدم لكشف نقص البروتين والطاقة المبكر، وبيتقاس بشريط معدني مرن أو فايبر جلاس.",
-    "why_en": "MUAC is used to detect early protein caloric deficiency.",
+    "why_ar": "محيط العضد لكشف نقص البروتين والطاقة المبكر. | الكتاب: Mid Upper Arm Circumference (MUAC): It is used to detect early protein caloric deficiency.",
+    "why_en": "Mid Upper Arm Circumference (MUAC): It is used to detect early protein caloric deficiency.",
     "page": 59,
     "x_ar": [
-      "صح: نص الكتاب ص59.",
+      "صح: ص59.",
       "غلط: السكري مش الهدف.",
-      "غلط: تسمم فيتامين A مش الهدف.",
+      "غلط: التسمم مش الهدف.",
       "غلط: الضغط مش الهدف."
     ]
   },
   {
     "id": "nut-assess-new-18",
-    "difficulty": "hard",
-    "q": "Head and chest circumference are equal at about ...",
+    "difficulty": "medium",
+    "q": "Head and chest circumference are equal at about",
     "options": [
       "birth",
       "6 months of age",
@@ -368,566 +368,398 @@ window.QBANK["nut-assessment"] = [
       "5 years of age"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن محيط الرأس والصدر بيتساووا عند حوالي 6 شهور، وبعدها الصدر بينمو أسرع.",
-    "why_en": "Head and chest circumference are equal at about 6 months of age.",
+    "why_ar": "محيط الرأس والصدر بيتساووا عند 6 شهور. | الكتاب: Head chest ratio: They are equal at about 6 months of age.",
+    "why_en": "Head chest ratio: They are equal at about 6 months of age.",
     "page": 60,
     "x_ar": [
-      "غلط: عند الولادة الرأس أكبر عادة.",
-      "صح: نص الكتاب ص60.",
-      "غلط: سنتين بعد مرحلة التساوي.",
-      "غلط: 5 سنين نهاية الفترة اللي الكتاب بيذكرها."
+      "غلط: عند الولادة الرأس أكبر.",
+      "صح: ص60.",
+      "غلط: سنتين بعد التساوي.",
+      "غلط: 5 سنين نهاية الفترة."
     ]
   },
   {
     "id": "nut-assess-new-19",
     "difficulty": "hard",
-    "q": "Between 6 months and 5 years, a chest to head circumference ratio of less than one may be due to ...",
+    "q": "Between 6 months and 5 years a chest/head circumference ratio of less than one may be due to",
     "options": [
       "normal growth",
       "excess vitamin D",
-      "failure to develop or wasting of the muscles and fat of the chest wall",
+      "failure to develop or wasting of muscles and fat of the chest wall",
       "heart failure"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن نسبة محيط الصدر للرأس أقل من واحد في الفترة دي ممكن تكون بسبب فشل نمو أو ضمور عضلات ودهون جدار الصدر، وبتستخدم كمؤشر لنقص البروتين والطاقة في الطفولة المبكرة.",
-    "why_en": "A chest to head ratio below one may indicate failure to develop or wasting of chest wall muscle and fat.",
+    "why_ar": "نسبة أقل من واحد ممكن تكون بسبب ضمور عضلات ودهون جدار الصدر. | الكتاب: between 6months and 5years a chest/head circumference ratio of less than one may be due to failure to develop or wasting of muscles and fat of the chest wall.",
+    "why_en": "between 6months and 5years a chest/head circumference ratio of less than one may be due to failure to develop or wasting of muscles and fat of the chest wall.",
     "page": 60,
     "x_ar": [
-      "غلط: النمو الطبيعي بيدي نسبة أكبر من واحد بعد 6 شهور.",
+      "غلط: النمو الطبيعي نسبة أكبر.",
       "غلط: فيتامين D مش علاقة.",
-      "صح: نص الكتاب ص60.",
-      "غلط: فشل القلب مش التفسير المذكور."
+      "صح: ص60.",
+      "غلط: فشل القلب مش التفسير."
     ]
   },
   {
     "id": "nut-assess-new-20",
-    "difficulty": "hard",
-    "q": "Which measurements does the book use to assess adiposity related to visceral fat?",
+    "difficulty": "medium",
+    "q": "Waist circumference and waist hip ratio are used to assess",
     "options": [
-      "body mass index only",
-      "skin fold thickness and MUAC",
-      "head chest ratio",
-      "waist circumference and waist hip ratio"
+      "muscle strength",
+      "height growth",
+      "bone density",
+      "adiposity which is related to visceral fat"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن محيط الخصر ونسبة الخصر للورك بيستخدموا لتقييم السمنة المركزية المرتبطة بالدهون الحشوية.",
-    "why_en": "Waist circumference and waist hip ratio assess adiposity related to visceral fat.",
+    "why_ar": "الخصر ونسبته للورك لتقييم الدهون الحشوية. | الكتاب: Waist circumference & Waist hip ratio: Used to assess adiposity which is related to visceral fat.",
+    "why_en": "Waist circumference & Waist hip ratio: Used to assess adiposity which is related to visceral fat.",
     "page": 60,
     "x_ar": [
-      "غلط: BMI مؤشر عام مش خاص بالدهون الحشوية.",
-      "غلط: ثنية الجلد ومحيط العضد لدهون الجسم ونقص البروتين.",
-      "غلط: نسبة الرأس للصدر للطفولة المبكرة.",
-      "صح: نص الكتاب ص60."
+      "غلط: العضلات مش الهدف.",
+      "غلط: النمو مش الهدف.",
+      "غلط: العظم مش الهدف.",
+      "صح: ص60."
     ]
   },
   {
     "id": "nut-assess-new-21",
     "difficulty": "medium",
-    "q": "Biochemical assessment is useful for detecting sub-clinical deficiency and indicates changes in nutrient supply to the tissues and ...",
+    "q": "Biochemical assessment is useful for detecting",
     "options": [
-      "systematic alterations due to imbalance or deficiency",
-      "the patient's food habits",
-      "the patient's income",
-      "the family history only"
+      "sub-clinical deficiency",
+      "clinical signs only",
+      "food habits",
+      "income level"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن التحاليل البيوكيميائية بتكشف النقص تحت الإكلينيكي وبتوضح التغيرات في إمداد الأنسجة بالعناصر والتغيرات الجهازية الناتجة عن الخلل أو النقص.",
-    "why_en": "Biochemical tests detect sub-clinical deficiency and show systemic alterations from imbalance or deficiency.",
+    "why_ar": "التحاليل بتكشف النقص تحت الإكلينيكي. | الكتاب: They are useful for detecting sub-clinical deficiency and indicate the changes in nutrient supply to the tissues.",
+    "why_en": "They are useful for detecting sub-clinical deficiency and indicate the changes in nutrient supply to the tissues.",
     "page": 60,
     "x_ar": [
-      "صح: نص الكتاب ص60.",
-      "غلط: العادات الغذائية تخص التقييم الغذائي.",
-      "غلط: الدخل مش في الجملة.",
-      "غلط: التاريخ العائلي مش المقصود."
+      "صح: ص60.",
+      "غلط: العلامات الإكلينيكية للتقييم الإكلينيكي.",
+      "غلط: العادات للتقييم الغذائي.",
+      "غلط: الدخل مش تحليل."
     ]
   },
   {
     "id": "nut-assess-new-22",
     "difficulty": "medium",
-    "q": "Which of the following is an example of a biochemical measurement used in nutritional assessment according to the book?",
+    "q": "Biochemical measurements used in nutritional assessment include",
     "options": [
       "waist hip ratio",
-      "serum zinc",
+      "hemoglobin level, plasma protein and serum zinc",
       "MUAC",
-      "24-hour recall"
+      "24 hour recall"
     ],
     "answer": 1,
-    "why_ar": "أمثلة الكتاب للتحاليل: الهيموجلوبين وبروتين البلازما وزنك المصل ومستويات فيتامين A. الباقي قياسات جسم أو أدوات تقييم غذائي.",
-    "why_en": "Serum zinc is a biochemical measure; the others are anthropometric or dietary tools.",
+    "why_ar": "أمثلة: هيموجلوبين وبروتين بلازما وزنك مصل. | الكتاب: Hemoglobin level, Plasma protein, serum zinc. Levels of vit. A, etc.",
+    "why_en": "Hemoglobin level, Plasma protein, serum zinc. Levels of vit. A, etc.",
     "page": 60,
     "x_ar": [
-      "غلط: نسبة الخصر للورك قياس جسم.",
-      "صح: نص الكتاب ص60.",
-      "غلط: محيط العضد قياس جسم.",
-      "غلط: الاستدعاء أداة غذائية."
+      "غلط: قياس جسم.",
+      "صح: ص60.",
+      "غلط: قياس جسم.",
+      "غلط: أداة غذائية."
     ]
   },
   {
     "id": "nut-assess-new-23",
     "difficulty": "easy",
-    "q": "The book calls one method one of the easiest ways to assess the nutritional status of a population. That method is ...",
+    "q": "One of the easiest ways to assess the nutritional status of a population is",
     "options": [
       "dietary assessment",
       "biochemical assessment",
       "clinical assessment",
-      "food balance sheets"
+      "food balance sheet"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن التقييم الإكلينيكي من أسهل الطرق لتقييم حالة التغذية في مجتمع، لأن العلامات ظاهرة بالعين.",
-    "why_en": "Clinical assessment is one of the easiest ways to assess a population's nutritional status.",
+    "why_ar": "التقييم الإكلينيكي من أسهل الطرق. | الكتاب: Clinical assessment: One of the easiest ways to assess the nutritional status of a population.",
+    "why_en": "Clinical assessment: One of the easiest ways to assess the nutritional status of a population.",
     "page": 60,
     "x_ar": [
-      "غلط: التقييم الغذائي محتاج وقت ومقابلات.",
-      "غلط: التحاليل محتاجة معمل وتكلفة.",
-      "صح: نص الكتاب ص60.",
-      "غلط: موازين الأكل على المستوى القومي مش أسهل طريقة إكلينيكية."
+      "غلط: محتاج مقابلات.",
+      "غلط: محتاج معمل.",
+      "صح: ص60.",
+      "غلط: قومي غير مباشر."
     ]
   },
   {
     "id": "nut-assess-new-24",
     "difficulty": "hard",
-    "q": "Although clinical assessment is easy, the book warns that clinical signs and symptoms of malnutrition are often ...",
+    "q": "Clinical signs and symptoms of malnutrition are often",
     "options": [
-      "only seen in children",
+      "only in children",
       "always diagnostic",
       "invisible",
       "not very specific"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن العلامات والأعراض الإكلينيكية غالباً مش محددة (not specific)، يعني ممكن تظهر في أمراض تانية.",
-    "why_en": "Clinical signs of malnutrition are often not very specific.",
+    "why_ar": "العلامات الإكلينيكية غالباً مش محددة. | الكتاب: Clinical signs and symptoms of malnutrition are often not very specific.",
+    "why_en": "Clinical signs and symptoms of malnutrition are often not very specific.",
     "page": 60,
     "x_ar": [
-      "غلط: بتظهر في كل الأعمار.",
-      "غلط: الكتاب بيحذر من العكس.",
-      "غلط: العلامات ظاهرة مش خفية.",
-      "صح: نص الكتاب ص60."
+      "غلط: في كل الأعمار.",
+      "غلط: الكتاب بيحذر.",
+      "غلط: ظاهرة مش خفية.",
+      "صح: ص60."
     ]
   },
   {
     "id": "nut-assess-new-25",
     "difficulty": "medium",
-    "q": "Which of the following is a mouth sign of malnutrition given in the book's clinical signs diagram?",
+    "q": "Clinical signs of malnutrition include",
     "options": [
-      "glossitis",
-      "koilonychia",
-      "Bitot's spots",
-      "bow legs"
+      "glossitis and stomatitis",
+      "night blindness only",
+      "koilonychia only",
+      "bow legs only"
     ],
     "answer": 0,
-    "why_ar": "العلامات في الفم في الرسم: التهاب اللسان (glossitis)، التهاب الفم (stomatitis)، وتبقع الأسنان. الكويلونيشيا للأظافر، وبقع بيتو للعين، وتقوس الساقين للساقين.",
-    "why_en": "Glossitis is a mouth sign; koilonychia is nails, Bitot's spots are eyes and bow legs are legs.",
+    "why_ar": "التهاب اللسان والفم من علامات الفم. | الكتاب: Mouth: Glossitis, Stomatitis, Mottling of teeth.",
+    "why_en": "Mouth: Glossitis, Stomatitis, Mottling of teeth.",
     "page": 60,
     "x_ar": [
-      "صح: التهاب اللسان من علامات الفم ص60.",
-      "غلط: الكويلونيشيا علامة أظافر.",
-      "غلط: بقع بيتو علامة عين.",
-      "غلط: تقوس الساقين علامة ساقين."
+      "صح: ص60.",
+      "غلط: جزء واحد.",
+      "غلط: جزء واحد.",
+      "غلط: جزء واحد."
     ]
   },
   {
     "id": "nut-assess-new-26",
-    "difficulty": "hard",
-    "q": "Which of the following is the nail sign of malnutrition listed in the book's clinical signs diagram?",
+    "difficulty": "medium",
+    "q": "Clinical signs of malnutrition in the hair include",
     "options": [
       "glossitis",
+      "sparse, depigmented hair with flag sign",
       "koilonychia",
-      "pallor",
-      "neuropathy"
+      "bow legs"
     ],
     "answer": 1,
-    "why_ar": "الكويلونيشيا (تقعر الأظافر) هي العلامة اللي الكتاب بيذكرها تحت Nails. الشحوب تحت الوجه، والتهاب اللسان تحت الفم، والاعتلال العصبي تحت الأعصاب الطرفية.",
-    "why_en": "Koilonychia is the nail sign of malnutrition in the book's diagram.",
+    "why_ar": "الشعر الخفيف منزوع الصبغة بعلامة العلم من علامات الشعر. | الكتاب: Hair: Sparse, depigmented, flag sign.",
+    "why_en": "Hair: Sparse, depigmented, flag sign.",
     "page": 60,
     "x_ar": [
-      "غلط: التهاب اللسان علامة فم.",
-      "صح: علامة الأظافر ص60.",
-      "غلط: الشحوب علامة وجه.",
-      "غلط: الاعتلال العصبي علامة أعصاب طرفية."
+      "غلط: علامة فم.",
+      "صح: ص60.",
+      "غلط: علامة أظافر.",
+      "غلط: علامة ساقين."
     ]
   },
   {
     "id": "nut-assess-new-27",
-    "difficulty": "medium",
-    "q": "Which dietary assessment method does the book describe as prospective, completed at the time of each meal or snack for one day or multiple days?",
+    "difficulty": "hard",
+    "q": "Clinical signs of malnutrition in the legs include",
     "options": [
-      "food frequency questionnaire",
-      "24-hour recall",
-      "food records",
-      "dietary history"
+      "Bitot's spots",
+      "glossitis",
+      "bow legs, knock knee and edema",
+      "thyroid enlargement"
     ],
     "answer": 2,
-    "why_ar": "سجلات الأكل Food records بتتعمل وقت كل وجبة أو سناك، ليوم واحد أو 3-7 أيام، وبتتسمي مستقبلية لأنها بتتسجل أثناء الأكل مش بعده.",
-    "why_en": "Food records are prospective, completed at the time of each meal for one or several days.",
-    "page": 61,
+    "why_ar": "تقوس الساقين وتقارب الركب والوديمة من علامات الساقين. | الكتاب: Legs: Bow legs, knock knee, edema.",
+    "why_en": "Legs: Bow legs, knock knee, edema.",
+    "page": 60,
     "x_ar": [
-      "غلط: الاستبيان التكراري استرجاعي.",
-      "غلط: الاستدعاء استرجاعي.",
-      "صح: نص الكتاب ص61.",
-      "غلط: التاريخ الغذائي استرجاعي."
+      "غلط: علامة عين.",
+      "غلط: علامة فم.",
+      "صح: ص60.",
+      "غلط: علامة رقبة."
     ]
   },
   {
     "id": "nut-assess-new-28",
     "difficulty": "medium",
-    "q": "Which method is a guided interview in which the food consumed in the previous 24 hours is described in detail?",
+    "q": "Which of the following means the dietary assessment method completed at the time of each meal or snack for one day or multiple days?",
     "options": [
       "dietary history",
-      "food record",
+      "24 hour recall",
       "food frequency questionnaire",
-      "24-hour dietary recall"
+      "food records"
     ],
     "answer": 3,
-    "why_ar": "الاستدعاء الغذائي لـ24 ساعة مقابلة موجهة بيوصف فيها المريض الأكل اللي تناوله في الـ24 ساعة السابقة بالتفصيل، وده أسلوب استرجاعي.",
-    "why_en": "A 24-hour recall is a guided interview about food eaten in the previous 24 hours.",
+    "why_ar": "سجلات الأكل بتتكتب وقت الأكل. | الكتاب: Food records: Completed at the time of each meal/snack for 1-day or multiple (3-7) days.",
+    "why_en": "Food records: Completed at the time of each meal/snack for 1-day or multiple (3-7) days.",
     "page": 61,
     "x_ar": [
-      "غلط: التاريخ الغذائي مقابلة أطول وأشمل.",
-      "غلط: السجل بيتكتب أثناء الأكل.",
-      "غلط: الاستبيان التكراري عن فترة طويلة.",
-      "صح: نص الكتاب ص61."
+      "غلط: مقابلة تفصيلية.",
+      "غلط: استدعاء بعد الأكل.",
+      "غلط: استبيان فترة طويلة.",
+      "صح: ص61."
     ]
   },
   {
     "id": "nut-assess-new-29",
-    "difficulty": "medium",
-    "q": "Which method is a written survey of food consumption during a specific period, often one year?",
+    "difficulty": "hard",
+    "q": "Advantages of food records include",
     "options": [
-      "food frequency questionnaire",
-      "24-hour recall",
-      "food record",
-      "food balance sheet"
+      "quantitative and no memory errors",
+      "quick and cheap",
+      "no respondent burden",
+      "no seasonality effect"
     ],
     "answer": 0,
-    "why_ar": "الـ FFQ استبيان مكتوب عن استهلاك الأكل في فترة محددة، غالباً سنة، وبيوضح المدخول المعتاد.",
-    "why_en": "The food frequency questionnaire is a written survey of intake over a period, often one year.",
-    "page": 62,
+    "why_ar": "السجلات كمية ومن غير أخطاء ذاكرة. | الكتاب: Advantages: Quantitative, No memory errors.",
+    "why_en": "Advantages: Quantitative, No memory errors.",
+    "page": 61,
     "x_ar": [
-      "صح: نص الكتاب ص62.",
-      "غلط: الاستدعاء لـ24 ساعة.",
-      "غلط: السجل لأيام قليلة.",
-      "غلط: موازين الأكل على المستوى القومي."
+      "صح: ص61.",
+      "غلط: العبء من العيوب.",
+      "غلط: العبء موجود.",
+      "غلط: الموسمية عيب."
     ]
   },
   {
     "id": "nut-assess-new-30",
     "difficulty": "hard",
-    "q": "Which of the following is an advantage of food records given in the book?",
+    "q": "Disadvantages of food records include",
     "options": [
-      "they are cheap and quick",
-      "they are quantitative and have no memory errors",
-      "they do not change the diet",
-      "they need no training"
+      "no memory errors",
+      "respondent burden and may alter diet",
+      "quick to complete",
+      "no training needed"
     ],
     "answer": 1,
-    "why_ar": "مزايا سجلات الأكل في الكتاب: كمية ودقيقة من غير أخطاء ذاكرة. عيوبها: عبء على المستجيب، ممكن تغير الأكل، صعبة التحويل لبيانات عناصر، وتأثرها بالموسم.",
-    "why_en": "Food records are quantitative with no memory errors, but they burden the respondent and may alter the diet.",
+    "why_ar": "عيوبها: العبء وتغيير الأكل وصعوبة التحويل للمواد الغذائية والموسمية. | الكتاب: Disadvantages: Respondent burden, May alter diet, Difficult to convert to nutrient data, Seasonality.",
+    "why_en": "Disadvantages: Respondent burden, May alter diet, Difficult to convert to nutrient data, Seasonality.",
     "page": 61,
     "x_ar": [
-      "غلط: العبء والتكلفة من العيوب.",
-      "صح: نص الكتاب ص61.",
-      "غلط: ممكن تغير الأكل من العيوب.",
-      "غلط: الكتاب بيذكر العبء مش السهولة."
+      "غلط: ده ميزة.",
+      "صح: ص61.",
+      "غلط: مش سريعة.",
+      "غلط: محتاجة تدريب."
     ]
   },
   {
     "id": "nut-assess-new-31",
     "difficulty": "medium",
-    "q": "Which of the following is an advantage of the 24-hour dietary recall given in the book?",
+    "q": "Which of the following means a guided interview in which the food consumed in the previous 24 hours is described in detail?",
     "options": [
-      "it includes infrequently eaten foods",
-      "it gives the usual intake in one assessment",
-      "it is easy, quick, inexpensive and needs little training",
-      "it is fully quantitative"
+      "food frequency questionnaire",
+      "food record",
+      "24-hour dietary recall",
+      "dietary history"
     ],
     "answer": 2,
-    "why_ar": "مزايا الاستدعاء: سهل وسريع ورخيص ومحتاج تدريب قليل، وبيغطي الأكل غير المعتاد والمطاعم، وبيعتمد على الذاكرة القريبة، والأكل مش بيتغير بسبب الطريقة.",
-    "why_en": "The 24-hour recall is easy, quick, inexpensive and needs little training.",
+    "why_ar": "استدعاء 24 ساعة مقابلة موجهة عن اليوم السابق. | الكتاب: 24-Hour Dietary Recall: Guided interview in which the food consumed in the previous 24 hours period are described in detail.",
+    "why_en": "24-Hour Dietary Recall: Guided interview in which the food consumed in the previous 24 hours period are described in detail.",
     "page": 61,
     "x_ar": [
-      "غلط: ده عيب في الـ FFQ.",
-      "غلط: الكتاب بيقول محتاج تقييمات متعددة.",
-      "صح: نص الكتاب ص61.",
-      "غلط: الكتاب بيقول فيه تقدير أقل من الحقيقة."
+      "غلط: الاستبيان لفترة طويلة.",
+      "غلط: السجل وقت الأكل.",
+      "صح: ص61.",
+      "غلط: التاريخ الغذائي أطول."
     ]
   },
   {
     "id": "nut-assess-new-32",
     "difficulty": "hard",
-    "q": "Which of the following is a disadvantage of the 24-hour dietary recall given in the book?",
+    "q": "Advantages of the 24-hour recall include",
     "options": [
-      "it needs long training",
-      "it alters the diet while being recorded",
-      "it has no memory errors",
-      "it requires multiple assessments and some underestimation"
+      "needs no memory",
+      "alters the diet",
+      "requires long training",
+      "easy to do, inexpensive and quick"
     ],
     "answer": 3,
-    "why_ar": "عيوب الاستدعاء في الكتاب: مش كافي لتقييم الوجبة المعتادة للفرد، ومحتاج تقييمات متعددة، وفيه بعض التقدير الأقل من الحقيقة، والأسئلة مفتوحة، وفيه تحيز لو القائم بالمقابلة.",
-    "why_en": "The recall needs multiple assessments and tends to underestimate intake.",
+    "why_ar": "مزاياها: سهلة ورخيصة وسريعة. | الكتاب: Advantages: Easy to do, little training, inexpensive, quick.",
+    "why_en": "Advantages: Easy to do, little training, inexpensive, quick.",
     "page": 61,
     "x_ar": [
-      "غلط: التدريب القليل من مزاياه.",
-      "غلط: تغيير الأكل عيب السجلات مش الاستدعاء.",
-      "غلط: الذاكرة القريبة من مزاياه مع إن فيه تقدير أقل.",
-      "صح: نص الكتاب ص61."
+      "غلط: بتعتمد على الذاكرة.",
+      "غلط: مش بتغير الأكل.",
+      "غلط: تدريب قليل.",
+      "صح: ص61."
     ]
   },
   {
     "id": "nut-assess-new-33",
-    "difficulty": "medium",
-    "q": "The food balance sheet technique is an indirect method that aims to determine the individual share from different foods, assuming that ...",
+    "difficulty": "hard",
+    "q": "Disadvantages of the 24-hour recall include",
     "options": [
-      "the available foods are distributed equally among the people",
-      "every person eats the same food daily",
-      "imports are always zero",
-      "food waste is ignored"
+      "it requires multiple assessments and some underestimation",
+      "it alters the diet",
+      "it has no memory errors",
+      "it needs long training"
     ],
     "answer": 0,
-    "why_ar": "الكتاب بيقول إن موازين الأكل طريقة غير مباشرة هدفها تحديد نصيب الفرد من كل مجموعة أكل، على افتراض إن الأكل المتاح بيتوزع بالتساوي على الناس، وده أهم عيوبها.",
-    "why_en": "The food balance sheet assumes the available food is distributed equally among people.",
-    "page": 62,
+    "why_ar": "عيوبها: محتاجة تقييمات متعددة وتقدير أقل من الحقيقة. | الكتاب: Disadvantages: Require multiple assessments, Some underestimation, Open-ended.",
+    "why_en": "Disadvantages: Require multiple assessments, Some underestimation, Open-ended.",
+    "page": 61,
     "x_ar": [
-      "صح: نص الكتاب ص62.",
-      "غلط: الافتراض مش عن نفس الأكل اليومي.",
-      "غلط: الواردات بتتحسب مش بتتحاوز.",
-      "غلط: الفاقد بيتخصم فعلاً."
+      "صح: ص61.",
+      "غلط: تغيير الأكل للسجلات.",
+      "غلط: الذاكرة القريبة.",
+      "غلط: تدريب قليل."
     ]
   },
   {
     "id": "nut-assess-new-34",
-    "difficulty": "easy",
-    "q": "The food balance sheet divides foods into how many groups?",
+    "difficulty": "medium",
+    "q": "Which of the following means a written survey of food consumption during a specific period of time, often one year?",
     "options": [
-      "5",
-      "11",
-      "7",
-      "25"
+      "24-hour recall",
+      "food frequency questionnaire",
+      "food record",
+      "dietary history"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقسم الأكل لـ11 مجموعة: حبوب، درنات نشوية، سكريات، بقوليات، خضار، فواكه، لحوم وطيور، أسماك، لبن، بيض، وزيوت ودهون.",
-    "why_en": "Foods are divided into 11 groups in the food balance sheet.",
+    "why_ar": "الـ FFQ استبيان مكتوب لفترة غالباً سنة. | الكتاب: Food Frequency Questionnaire (FFQ): Written survey of food consumption during a specific period of time, often one year period.",
+    "why_en": "Food Frequency Questionnaire (FFQ): Written survey of food consumption during a specific period of time, often one year period.",
     "page": 62,
     "x_ar": [
-      "غلط: 5 عدد أقل.",
-      "صح: 11 مجموعة ص62.",
-      "غلط: 7 عدد المعادن الكبرى.",
-      "غلط: 25 عدد العناصر الأساسية للحياة."
+      "غلط: 24 ساعة.",
+      "صح: ص62.",
+      "غلط: أيام قليلة.",
+      "غلط: مقابلة."
     ]
   },
   {
     "id": "nut-assess-new-35",
-    "difficulty": "medium",
-    "q": "In the food balance sheet, total food consumption equals ...",
+    "difficulty": "hard",
+    "q": "Advantages of the food frequency questionnaire include",
     "options": [
-      "food imported minus food produced",
-      "food produced locally only",
-      "food produced locally plus food imported minus food exported",
-      "food exported plus food imported"
+      "it alters the diet",
+      "it is fully quantitative",
+      "it indicates usual intake over a period of time",
+      "it needs a laboratory"
     ],
     "answer": 2,
-    "why_ar": "معادلة الكتاب: إجمالي استهلاك الأكل = (المنتج محلياً + المستورد) − المصدَّر.",
-    "why_en": "Total food consumption equals local production plus imports minus exports.",
+    "why_ar": "بيوضح المدخول المعتاد لفترة. | الكتاب: Advantages: Indicates usual intake over a period of time typically past year.",
+    "why_en": "Advantages: Indicates usual intake over a period of time typically past year.",
     "page": 62,
     "x_ar": [
-      "غلط: المعادلة مقلوبة.",
-      "غلط: ناقص الواردات والصادرات.",
-      "صح: المعادلة ص62.",
-      "غلط: الإنتاج المحلي ناقص."
+      "غلط: مش بتغير الأكل.",
+      "غلط: شبه كمية.",
+      "صح: ص62.",
+      "غلط: مش محتاج معمل."
     ]
   },
   {
     "id": "nut-assess-new-36",
     "difficulty": "hard",
-    "q": "In the food balance sheet, the balance is divided by 365 and then by the mid-year population to get ...",
+    "q": "Disadvantages of the food frequency questionnaire include",
     "options": [
-      "the mortality rate",
-      "the total national income",
-      "the number of meals per day",
-      "the individual share from each food group, which is the average diet"
+      "it has no memory bias",
+      "it alters the diet",
+      "it needs long training",
+      "it is semi-quantitative and does not include infrequently eaten foods"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقول إن الرصيد بيتقسم على 365 وبعدها على سكان منتصف السنة للحصول على نصيب الفرد من كل مجموعة، وده هو الوجبة المتوسطة.",
-    "why_en": "Dividing the balance by 365 and the mid-year population gives the individual share, the average diet.",
+    "why_ar": "عيوبها: شبه كمية ومش بتشمل الأكل النادر. | الكتاب: Disadvantages: Semi-quantitative, Memory (recall bias?), Doesn't include infrequently eaten foods, Underestimation.",
+    "why_en": "Disadvantages: Semi-quantitative, Memory (recall bias?), Doesn't include infrequently eaten foods, Underestimation.",
     "page": 62,
     "x_ar": [
-      "غلط: معدل الوفاة من الإحصاءات الحيوية.",
-      "غلط: الدخل القومي مش علاقة.",
-      "غلط: عدد الوجبات مش الهدف.",
-      "صح: نص الكتاب ص62."
+      "غلط: فيها تحيز ذاكرة.",
+      "غلط: مش بتغير الأكل.",
+      "غلط: سهلة نسبياً.",
+      "صح: ص62."
     ]
   },
   {
     "id": "nut-assess-new-37",
     "difficulty": "medium",
-    "q": "Which of the following is one of the 11 food groups used in the food balance sheet?",
-    "options": [
-      "starchy roots and tubers",
-      "sweets and confectionery",
-      "soft drinks",
-      "herbs and spices"
-    ],
-    "answer": 0,
-    "why_ar": "المجموعات الـ11 تشمل الدرنات النشوية والبقوليات والحبوب والسكريات والزيوت والدهون. الحلويات والمشروبات الغازية والأعشاب مش من المجموعات.",
-    "why_en": "Starchy roots and tubers are one of the 11 groups.",
-    "page": 62,
-    "x_ar": [
-      "صح: من المجموعات ص62.",
-      "غلط: الحلويات مش مجموعة.",
-      "غلط: المشروبات الغازية مش مجموعة.",
-      "غلط: الأعشاب والتوابل مش مجموعة."
-    ]
-  },
-  {
-    "id": "nut-assess-new-38",
-    "difficulty": "hard",
-    "q": "Which of the following is NOT subtracted when calculating the balance in the food balance sheet?",
-    "options": [
-      "amounts exported",
-      "amounts produced locally",
-      "amounts fed to animals",
-      "amounts used in agriculture"
-    ],
-    "answer": 1,
-    "why_ar": "الكتاب بيقول إن المصدَّر وغير المستخدم في غذاء الناس (استخدام زراعي أو علف حيواني أو صناعة أو فاقد) بيتخصم. الإنتاج المحلي بيتضاف مش بيتخصم.",
-    "why_en": "Local production is added, not subtracted; exports and non-food uses are subtracted.",
-    "page": 62,
-    "x_ar": [
-      "غلط: المصدَّر بيتخصم.",
-      "صح: الإنتاج المحلي بيتضاف ص62.",
-      "غلط: العلف الحيواني بيتخصم.",
-      "غلط: الاستخدام الزراعي بيتخصم."
-    ]
-  },
-  {
-    "id": "nut-assess-new-39",
-    "difficulty": "medium",
-    "q": "Which technique does the book describe as calculating local production plus imports minus exports, divided by the mid-year population and 365, for every calendar year separately by the ministry of agriculture?",
-    "options": [
-      "the food frequency questionnaire",
-      "the 24-hour recall",
-      "the food balance sheet technique",
-      "nutritional surveillance"
-    ],
-    "answer": 2,
-    "why_ar": "ده وصف Food balance sheet technique: طريقة غير مباشرة على المستوى القومي، بتتعمل كل سنة على وزارة الزراعة وبتنشرها FAO.",
-    "why_en": "The food balance sheet technique computes per capita consumption from production, imports and exports.",
-    "page": 62,
-    "x_ar": [
-      "غلط: الاستبيان التكراري على مستوى الفرد.",
-      "غلط: الاستدعاء على مستوى الفرد.",
-      "صح: نص الكتاب ص62.",
-      "غلط: الترصد مش المصطلح في الكتاب."
-    ]
-  },
-  {
-    "id": "nut-assess-new-40",
-    "difficulty": "medium",
-    "q": "One advantage of the food balance sheet is that by using food composition tables we can determine the nutritive value of the average food consumption, and this helps to ...",
-    "options": [
-      "assess vitamin A status in blood",
-      "diagnose individual patients",
-      "measure body fat",
-      "plan the nutritional policy for the nation"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب بيقول إن استخدام جداول تركيب الأكل مع موازين الأكل بيساعد في تحديد القيمة الغذائية للوجبة المتوسطة، وده بيساعد في تخطيط السياسة الغذائية للدولة.",
-    "why_en": "Food composition tables with the balance sheet give the nutritive value of the average diet, helping plan national nutrition policy.",
-    "page": 63,
-    "x_ar": [
-      "غلط: فيتامين A في الدم تحليل بيوكيميائي.",
-      "غلط: تشخيص الأفراد مش من مزايا الطريقة دي.",
-      "غلط: قياس دهون الجسم أنثروبومتري.",
-      "صح: نص الكتاب ص63."
-    ]
-  },
-  {
-    "id": "nut-assess-new-41",
-    "difficulty": "medium",
-    "q": "From Egypt's food balance sheet pattern, the book expects overweight and even obesity among Egyptians because ...",
-    "options": [
-      "the excessive energy is derived mainly from cereals",
-      "animal foods are eaten in large amounts",
-      "fats and oils are consumed heavily",
-      "fruit intake is very high"
-    ],
-    "answer": 0,
-    "why_ar": "نمط مصر في الكتاب: استهلاك عالي جداً للحبوب (خصوصاً الخبز) واستهلاك منخفض جداً للأكل الحيواني، فالطاقة الزائدة جاية من الحبوب فبنتوقع زيادة وزن وسمنة.",
-    "why_en": "Energy in the Egyptian pattern comes mainly from cereals, leading to overweight and obesity.",
-    "page": 63,
-    "x_ar": [
-      "صح: نص الكتاب ص63.",
-      "غلط: الكتاب بيقول الأكل الحيواني منخفض جداً.",
-      "غلط: الدهون والزيوت منخفضة نسبياً.",
-      "غلط: الفواكه استهلاكها متوسط."
-    ]
-  },
-  {
-    "id": "nut-assess-new-42",
-    "difficulty": "medium",
-    "q": "Which of the following describes the characteristic food balance sheet pattern of Egypt given in the book?",
-    "options": [
-      "very high animal food consumption with low cereals",
-      "very high cereal consumption with very low animal food consumption",
-      "equal consumption of all groups",
-      "no cereal consumption at all"
-    ],
-    "answer": 1,
-    "why_ar": "نمط مصر: حبوب عالية جداً، أكل حيواني منخفض جداً، خضار وفواكه متوسطة، بقوليات ودهون وزيوت منخفضة نسبياً.",
-    "why_en": "Egypt shows very high cereal consumption and very low animal food consumption.",
-    "page": 63,
-    "x_ar": [
-      "غلط: ده عكس النمط المصري.",
-      "صح: نص الكتاب ص63.",
-      "غلط: الاستهلاك غير متساوي.",
-      "غلط: الحبوب هي الأساس في مصر."
-    ]
-  },
-  {
-    "id": "nut-assess-new-43",
-    "difficulty": "hard",
-    "q": "The book expects a high prevalence of anemia among Egyptians because most of the iron comes from cereals and ...",
-    "options": [
-      "iron is destroyed by cooking",
-      "cereals contain no iron at all",
-      "most of it is unabsorbed owing to phytic acid, phytates and phosphates",
-      "animal foods block iron absorption"
-    ],
-    "answer": 2,
-    "why_ar": "الكتاب بيقول إن أغلب الحديد في مصر جاي من الحبوب، ومعظمه مش بيتمتص بسبب حمض الفيتيك والفيتات والفوسفات اللي في الحبوب، فبنتوقع أنيميا شائعة.",
-    "why_en": "Iron from cereals is largely unabsorbed because of phytic acid, phytates and phosphates.",
-    "page": 63,
-    "x_ar": [
-      "غلط: الطهي مش التفسير المذكور.",
-      "غلط: الكتاب بيقول فيه حديد بس مش بيتمتص.",
-      "صح: نص الكتاب ص63.",
-      "غلط: التفسير هو محتوى الحبوب مش الأكل الحيواني."
-    ]
-  },
-  {
-    "id": "nut-assess-new-44",
-    "difficulty": "easy",
-    "q": "According to the book, which of the following diseases is unlikely to be present in Egypt?",
-    "options": [
-      "obesity",
-      "anemia",
-      "protein deficiency",
-      "beri-beri and scurvy"
-    ],
-    "answer": 3,
-    "why_ar": "الكتاب بيقول إن البري بري والاسقربوط مش متوقعين في مصر لأن الحبوب بتوفر فيتامين B1 أكتر من الكفاية، والفواكه والخضار بتوفر فيتامين C.",
-    "why_en": "Beri-beri and scurvy are unlikely in Egypt because cereals supply vitamin B1 and fruits and vegetables supply vitamin C.",
-    "page": 63,
-    "x_ar": [
-      "غلط: السمنة متوقعة كذلك.",
-      "غلط: الأنيميا متوقعة بشدة.",
-      "غلط: نقص البروتين متوقع.",
-      "صح: نص الكتاب ص63."
-    ]
-  },
-  {
-    "id": "nut-assess-new-45",
-    "difficulty": "medium",
-    "q": "Which dietary assessment method is obtained by interview and records detailed data in a questionnaire form, with the disadvantage that it takes a long time?",
+    "q": "Which of the following means the method obtained by interview recording detailed data in a questionnaire form, with the disadvantage that it takes long time?",
     "options": [
       "dietary history",
       "24-hour recall",
@@ -935,119 +767,287 @@ window.QBANK["nut-assessment"] = [
       "food frequency questionnaire"
     ],
     "answer": 0,
-    "why_ar": "التاريخ الغذائي Dietary history بيتجمع بمقابلة مع الفرد وبيتسجل في استبيان مفصّل، وعيبه الأساسي إنه بياخد وقت طويل.",
-    "why_en": "Dietary history is collected by interview into a detailed questionnaire and takes a long time.",
+    "why_ar": "التاريخ الغذائي مقابلة مفصلة بتاخد وقت. | الكتاب: Dietary history: Obtained by interview with individuals and record detailed data in a questionnaire form. It's disadvantages is that it takes long time.",
+    "why_en": "Dietary history: Obtained by interview with individuals and record detailed data in a questionnaire form. It's disadvantages is that it takes long time.",
     "page": 61,
     "x_ar": [
-      "صح: نص الكتاب ص61.",
-      "غلط: الاستدعاء أسرع بكثير.",
-      "غلط: السجل بيكتبه الفرد بنفسه.",
-      "غلط: الاستبيان التكراري مكتوب مش مقابلة."
+      "صح: ص61.",
+      "غلط: 24 ساعة أسرع.",
+      "غلط: السجل مكتوب.",
+      "غلط: الاستبيان مكتوب."
+    ]
+  },
+  {
+    "id": "nut-assess-new-38",
+    "difficulty": "medium",
+    "q": "The food balance sheet technique is an indirect method that aims to determine the individual share from different foods assuming that",
+    "options": [
+      "everyone eats the same food",
+      "the available foods are distributed equally among the people",
+      "imports are zero",
+      "waste is ignored"
+    ],
+    "answer": 1,
+    "why_ar": "بيفترض التوزيع المتساوي للأكل. | الكتاب: It aims to determine the individual share from different foods, assuming that the available foods are distributed equally among the people.",
+    "why_en": "It aims to determine the individual share from different foods, assuming that the available foods are distributed equally among the people.",
+    "page": 62,
+    "x_ar": [
+      "غلط: الافتراض مختلف.",
+      "صح: ص62.",
+      "غلط: الواردات بتتحسب.",
+      "غلط: الفاقد بيتخصم."
+    ]
+  },
+  {
+    "id": "nut-assess-new-39",
+    "difficulty": "medium",
+    "q": "The food balance sheet divides foods into 11 groups which include",
+    "options": [
+      "herbs and spices",
+      "sweets and soft drinks",
+      "cereals, starchy roots and sugars",
+      "vitamin supplements"
+    ],
+    "answer": 2,
+    "why_ar": "المجموعات الـ11 فيها حبوب ودرنات وسكريات. | الكتاب: The different foods are divided into 11 groups: 1. Cereals 2. Starchy roots and tubers 3. Sugars.",
+    "why_en": "The different foods are divided into 11 groups: 1. Cereals 2. Starchy roots and tubers 3. Sugars.",
+    "page": 62,
+    "x_ar": [
+      "غلط: مش من المجموعات.",
+      "غلط: مش من المجموعات.",
+      "صح: ص62.",
+      "غلط: مش من المجموعات."
+    ]
+  },
+  {
+    "id": "nut-assess-new-40",
+    "difficulty": "hard",
+    "q": "Total food consumption equals",
+    "options": [
+      "food exported plus food imported",
+      "food produced locally only",
+      "food imported minus food produced",
+      "food produced locally plus food imported minus food exported"
+    ],
+    "answer": 3,
+    "why_ar": "المعادلة: المنتج + المستورد − المصدَّر. | الكتاب: Total food consumption = (food produced locally + food imported) - food exported.",
+    "why_en": "Total food consumption = (food produced locally + food imported) - food exported.",
+    "page": 62,
+    "x_ar": [
+      "غلط: ناقص الإنتاج.",
+      "غلط: ناقص الواردات والصادرات.",
+      "غلط: مقلوبة.",
+      "صح: ص62."
+    ]
+  },
+  {
+    "id": "nut-assess-new-41",
+    "difficulty": "hard",
+    "q": "The balance is divided by 365 and then by the mid-year population to get",
+    "options": [
+      "the individual share from each food group",
+      "the total national income",
+      "the mortality rate",
+      "the number of meals"
+    ],
+    "answer": 0,
+    "why_ar": "القسمة بتدي نصيب الفرد من كل مجموعة. | الكتاب: The balance is divided by 365 then by the mid-year population to get the individual chare from each food group (the average diet).",
+    "why_en": "The balance is divided by 365 then by the mid-year population to get the individual chare from each food group (the average diet).",
+    "page": 62,
+    "x_ar": [
+      "صح: ص62.",
+      "غلط: الدخل مش علاقة.",
+      "غلط: الوفاة إحصاء حيوي.",
+      "غلط: عدد الوجبات مش الهدف."
+    ]
+  },
+  {
+    "id": "nut-assess-new-42",
+    "difficulty": "medium",
+    "q": "Advantages of the food balance sheet include",
+    "options": [
+      "it gives individual data",
+      "it shows the pattern of food consumption in the country",
+      "it measures blood levels",
+      "it assesses clinical signs"
+    ],
+    "answer": 1,
+    "why_ar": "من مزاياها إظهار نمط استهلاك الأكل في الدولة. | الكتاب: Advantages: 1. It shows the pattern of food consumption in the country.",
+    "why_en": "Advantages: 1. It shows the pattern of food consumption in the country.",
+    "page": 63,
+    "x_ar": [
+      "غلط: دي عيوبها.",
+      "صح: ص63.",
+      "غلط: مش تحاليل.",
+      "غلط: مش علامات إكلينيكية."
+    ]
+  },
+  {
+    "id": "nut-assess-new-43",
+    "difficulty": "hard",
+    "q": "Disadvantages of the food balance sheet include",
+    "options": [
+      "it shows consumption trends",
+      "it compares countries",
+      "it assumes equal distribution of food among people",
+      "it uses food composition tables"
+    ],
+    "answer": 2,
+    "why_ar": "من عيوبها افتراض التوزيع المتساوي. | الكتاب: Disadvantages: 1. This method assumes that the available food is distributed equally among people and this never happens.",
+    "why_en": "Disadvantages: 1. This method assumes that the available food is distributed equally among people and this never happens.",
+    "page": 63,
+    "x_ar": [
+      "غلط: ده ميزة.",
+      "غلط: ده ميزة.",
+      "صح: ص63.",
+      "غلط: ده ميزة."
+    ]
+  },
+  {
+    "id": "nut-assess-new-44",
+    "difficulty": "medium",
+    "q": "The characteristic food balance sheet for Egypt shows",
+    "options": [
+      "a very high consumption of legumes",
+      "a very high consumption of animal foods",
+      "a very high consumption of fats and oils",
+      "a very high consumption of cereal foods"
+    ],
+    "answer": 3,
+    "why_ar": "مصر: استهلاك عالي جداً للحبوب. | الكتاب: A very high consumption of cereal foods, mainly those made into bread (wheat, maize and millet).",
+    "why_en": "A very high consumption of cereal foods, mainly those made into bread (wheat, maize and millet).",
+    "page": 63,
+    "x_ar": [
+      "غلط: منخفض نسبياً.",
+      "غلط: منخفض جداً.",
+      "غلط: منخفض نسبياً.",
+      "صح: ص63."
+    ]
+  },
+  {
+    "id": "nut-assess-new-45",
+    "difficulty": "hard",
+    "q": "From the Egyptian pattern, protein deficiency must be expected because most proteins come from cereals which are of",
+    "options": [
+      "low biological value",
+      "high biological value",
+      "animal origin",
+      "high digestibility"
+    ],
+    "answer": 0,
+    "why_ar": "بروتين الحبوب قليل القيمة الحيوية. | الكتاب: Protein deficiency must be expected because of low consumption of animal proteins (high biological value), and most proteins come from cereals (low biological value).",
+    "why_en": "Protein deficiency must be expected because of low consumption of animal proteins (high biological value), and most proteins come from cereals (low biological value).",
+    "page": 63,
+    "x_ar": [
+      "صح: ص63.",
+      "غلط: الحبوب منخفضة.",
+      "غلط: نباتية.",
+      "غلط: مش في الجملة."
     ]
   },
   {
     "id": "nut-assess-new-46",
-    "difficulty": "medium",
-    "q": "Which term does the book use for the individual share from each food group obtained after dividing the balance by 365 and the mid-year population?",
+    "difficulty": "hard",
+    "q": "In Egypt, most iron comes from cereals so most of it is unabsorbed owing to",
     "options": [
-      "the food balance",
-      "the average diet",
-      "the consumption trend",
-      "the nutritive value"
+      "vitamin C",
+      "phytic acid, phytates and phosphates",
+      "animal protein",
+      "cooking oil"
     ],
     "answer": 1,
-    "why_ar": "الكتاب بيقول إن ناتج القسمة هو نصيب الفرد من كل مجموعة، وده اللي بيسموه الوجبة المتوسطة (the average diet).",
-    "why_en": "The individual share from each food group is the average diet.",
-    "page": 62,
+    "why_ar": "الفيتيك والفيتات والفوسفات بتمنع امتصاص الحديد. | الكتاب: As most of iron comes from cereals, then most of it is unabsorbed owing to presence of phytic acid, phytates, and phosphates on cereals.",
+    "why_en": "As most of iron comes from cereals, then most of it is unabsorbed owing to presence of phytic acid, phytates, and phosphates on cereals.",
+    "page": 63,
     "x_ar": [
-      "غلط: الرصيد هو الفرق قبل القسمة.",
-      "صح: نص الكتاب ص62.",
-      "غلط: الاتجاه بيتحدد بمقارنة سنوات.",
-      "غلط: القيمة الغذائية بتتحسب من جداول التركيب."
+      "غلط: فيتامين C بيزود الامتصاص.",
+      "صح: ص63.",
+      "غلط: البروتين الحيواني بيزوده.",
+      "غلط: الزيت مش علاقة."
     ]
   },
   {
     "id": "nut-assess-new-47",
-    "difficulty": "medium",
-    "q": "Which mortality index does the book call a sensitive indicator of hygienic conditions in a community, reported to be high where malnutrition is common?",
+    "difficulty": "hard",
+    "q": "Diseases unlikely to be present in Egypt according to the book are",
     "options": [
-      "perinatal mortality",
-      "neonatal mortality",
-      "infant mortality",
-      "under five mortality"
+      "protein deficiency",
+      "anemia",
+      "beri-beri and scurvy",
+      "obesity"
     ],
     "answer": 2,
-    "why_ar": "الكتاب بيقول إن وفيات الرضع مؤشر حساس على الظروف الصحية في المجتمع، وبيترفع في البلاد اللي سوء التغذية شائعة فيها.",
-    "why_en": "Infant mortality is a sensitive indicator of hygienic conditions in a community.",
-    "page": 64,
+    "why_ar": "البري بري والاسقربوط غير متوقعين في مصر. | الكتاب: Diseases like beri-beri and scurvy are unlikely to be present in Egypt, because cereals supply more than enough vitamin B1 and fruits mainly and vegetables to some extent supply vitamin C.",
+    "why_en": "Diseases like beri-beri and scurvy are unlikely to be present in Egypt, because cereals supply more than enough vitamin B1 and fruits mainly and vegetables to some extent supply vitamin C.",
+    "page": 63,
     "x_ar": [
-      "غلط: وفيات ما حول الولادة بند تاني.",
-      "غلط: وفيات حديثي الولادة بند تاني في القايمة.",
-      "صح: نص الكتاب ص64.",
-      "غلط: وفيات تحت الخمسة بند تاني."
+      "غلط: نقص البروتين متوقع.",
+      "غلط: الأنيميا متوقعة.",
+      "صح: ص63.",
+      "غلط: السمنة متوقعة."
     ]
   },
   {
     "id": "nut-assess-new-48",
-    "difficulty": "hard",
-    "q": "Which term does the book use for the health statistics such as maternal and infant mortality that are influenced by malnutrition and can be used as an indirect indicator of nutritional status?",
+    "difficulty": "medium",
+    "q": "Which of the following means the mortality index that is a sensitive indicator of hygienic conditions in a community?",
     "options": [
-      "dietary indices",
-      "morbidity indices",
-      "anthropometric indices",
-      "mortality indices"
+      "under five mortality",
+      "neonatal mortality",
+      "perinatal mortality",
+      "infant mortality"
     ],
     "answer": 3,
-    "why_ar": "الكتاب بيقسم الإحصاءات الحيوية لمؤشرات وفاة (mortality indices) زي وفيات الرضع وحديثي الولادة وما حول الولادة وتحت الخمسة، ومؤشرات مرض (morbidity indices).",
-    "why_en": "Mortality indices such as maternal and infant mortality are indirect indicators of nutritional status.",
+    "why_ar": "وفيات الرضع مؤشر حساس على الظروف الصحية. | الكتاب: Infant mortality -> is a sensitive indicator of hygienic conditions in a community, and reported to be high in countries where malnutrition is common.",
+    "why_en": "Infant mortality -> is a sensitive indicator of hygienic conditions in a community, and reported to be high in countries where malnutrition is common.",
     "page": 64,
     "x_ar": [
-      "غلط: مش المصطلح في الكتاب.",
-      "غلط: مؤشرات المرض عن أمراض محددة.",
-      "غلط: المؤشرات الأنثروبومترية قياسات جسم.",
-      "صح: نص الكتاب ص64."
+      "غلط: بند تاني.",
+      "غلط: بند تاني.",
+      "غلط: بند تاني.",
+      "صح: ص64."
     ]
   },
   {
     "id": "nut-assess-new-49",
-    "difficulty": "hard",
-    "q": "Which term does the book use for the indices based on the course and outcome of specific diseases, such as diarrhoea, measles and tuberculosis, that are affected by malnutrition?",
+    "difficulty": "medium",
+    "q": "Which of the following means the indices based on the course and outcome of specific diseases affected by malnutrition?",
     "options": [
       "morbidity indices",
       "mortality indices",
-      "food balance indices",
-      "clinical indices"
+      "anthropometric indices",
+      "dietary indices"
     ],
     "answer": 0,
-    "why_ar": "مؤشرات المرض Morbidity indices في الكتاب: الإسهال (سوء التغذية سبب رئيسي فيه)، والحصبة (وفياتها أسوأ في مجتمعات سوء التغذية)، والدرن، والأنيميا والكساح ونقص البروتين والطاقة.",
-    "why_en": "Morbidity indices use specific diseases such as diarrhoea, measles and TB.",
+    "why_ar": "مؤشرات المرض عن أمراض محددة. | الكتاب: Morbidity indices: The course and outcome of some specific diseases are adversely affected by malnutrition, so that some disease specific mortality provides a good index of nutritional status.",
+    "why_en": "Morbidity indices: The course and outcome of some specific diseases are adversely affected by malnutrition, so that some disease specific mortality provides a good index of nutritional status.",
     "page": 64,
     "x_ar": [
-      "صح: نص الكتاب ص64.",
-      "غلط: مؤشرات الوفاة عن الوفيات.",
-      "غلط: موازين الأكل طريقة قومية.",
-      "غلط: المؤشرات الإكلينيكية علامات جسمية."
+      "صح: ص64.",
+      "غلط: مؤشرات الوفاة.",
+      "غلط: قياسات جسم.",
+      "غلط: مش المصطلح."
     ]
   },
   {
     "id": "nut-assess-new-50",
     "difficulty": "medium",
-    "q": "Which mortality index covers children below five years and appears in the book's list of important mortality indices?",
+    "q": "Diseases used as morbidity indices of nutritional status include",
     "options": [
-      "infant mortality",
-      "under five mortality",
-      "maternal mortality",
-      "crude mortality"
+      "diabetes",
+      "diarrhoea, measles and tuberculosis",
+      "hypertension",
+      "cancer"
     ],
     "answer": 1,
-    "why_ar": "قايمة مؤشرات الوفاة في الكتاب: وفيات الرضع، وفيات حديثي الولادة، وفيات ما حول الولادة، ووفيات تحت الخمس سنوات.",
-    "why_en": "Under five mortality is one of the mortality indices listed in the book.",
+    "why_ar": "الإسهال والحصبة والدرن من مؤشرات المرض. | الكتاب: Diarrhoea: malnutrition is a primary cause of diarrhoea. Measles: Its mortality and severity is much worse in malnourished communities. Tuberculosis: Malnutrition affects the incidence and mortality from TB.",
+    "why_en": "Diarrhoea: malnutrition is a primary cause of diarrhoea. Measles: Its mortality and severity is much worse in malnourished communities. Tuberculosis: Malnutrition affects the incidence and mortality from TB.",
     "page": 64,
     "x_ar": [
-      "غلط: وفيات الرضع بند منفصل في القايمة.",
-      "صح: تحت الخمس سنوات في القايمة ص64.",
-      "غلط: وفيات الأمهات مذكورة كمثال مش في القايمة دي.",
-      "غلط: المعدل الخام مش في القايمة."
+      "غلط: مش في القايمة.",
+      "صح: ص64.",
+      "غلط: مش في القايمة.",
+      "غلط: مش في القايمة."
     ]
   }
 ];
