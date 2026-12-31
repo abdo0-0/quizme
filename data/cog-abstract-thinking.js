@@ -137,14 +137,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "obedience"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص122 بيقول: \"This skill is fundamental to reasoning, problem-solving, and creativity\" — فالتالت هو الإبداع.",
-    "why_en": "Abstract thinking is fundamental to creativity.",
+    "why_ar": "ص122: التفكير المجرد أساسي للاستدلال وحل المشكلات والإبداع.",
+    "why_en": "The book names creativity as the third thing abstract thinking is fundamental to.",
     "page": 122,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: creativity (ص122).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الحفظ تكرار آلي للمعلومة، وص122 بتحط التفكير المجرد جنب الاستدلال وحل المشكلات والإبداع، مش جنب الحفظ (ص122).",
+      "غلط: التقليد محاكاة لسلوك حد تاني، ودي مهارة حركية واجتماعية، ومش المكوّن اللي الكتاب بيسميه مع reasoning وproblem-solving (ص122).",
+      "صح: ص122 بتقول إن التفكير المجرد أساسي للاستدلال وحل المشكلات والـ creativity، لأنه بيطلع الفكرة من مثالها لحل جديد (ص122).",
+      "غلط: الطاعة التزام بأمر، وده سلوك مش عملية معرفية، والكتاب ما ذكرهاش في مكونات التفكير المجرد (ص122)."
     ]
   },
   {
@@ -158,14 +158,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "context"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص122 بيقول: \"Decontextualization: Taking a concept or idea out of its specific, real-world context\" — فالمفهوم بيتشال من سياقه.",
-    "why_en": "Decontextualization takes a concept out of its context.",
+    "why_ar": "ص122: التجريد من السياق = إخراج المفهوم من سياقه الواقعي.",
+    "why_en": "Decontextualization takes a concept out of its real-world context.",
     "page": 122,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: الرمز في خطوة تانية.",
-      "صح: real-world context (ص122)."
+      "غلط: اللغة وسيلة تعبير، والـ decontextualization بتشيل الفكرة من سياقها، مش من لغتها (ص122).",
+      "غلط: الـ category تجميع لحاجات متشابهة، والخطوة اللي بتشيل الفكرة من سياقها اسمها decontextualization مش categorization (ص122).",
+      "غلط: الرمز هو الخطوة اللي بعدها (symbolization)، وبيتمثّل فكرة بعد ما تتجرد، مش الخطوة اللي بتجرّدها (ص122).",
+      "صح: ص122 بتعرّفها كإخراج المفهوم من الـ real-world context، زي الانتقال من «الكرسي ده» لمفهوم «كرسي» أو «أثاث» (ص122)."
     ]
   },
   {
@@ -179,14 +179,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "sounds"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص122 بيقول: \"Symbolization: Using symbols, words, or numbers to represent complex ideas\" — فالرموز بتعبر عن أفكار معقدة.",
-    "why_en": "Symbolization represents complex ideas with symbols.",
+    "why_ar": "ص122: الترميز = استخدام رموز أو كلمات أو أرقام لتمثيل أفكار معقدة.",
+    "why_en": "Symbolization uses symbols, words or numbers to stand for complex ideas.",
     "page": 122,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: complex ideas (ص122).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الـ objects حاجات مادية محسوسة، والرمز بيقف مكان فكرة مجردة، فده عكس وظيفته (ص122).",
+      "غلط: اللون خاصية بصرية في الحاجة نفسها، ومش بديل رمزي عن معنى مجرد (ص122).",
+      "صح: ص122: الرمز أو الكلمة أو الرقم بيمثل فكرة معقدة، زي حرف x للكمية المجهولة أو علامة السلام للسلام (ص122).",
+      "غلط: الصوت مادة حسية، والكتاب بيحط الرموز والكلمات والأرقام كأدوات تمثيل، مش الأصوات الخام (ص122)."
     ]
   },
   {
@@ -221,14 +221,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "creativity"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص123 بيقول: \"This is a core component of creativity, where a person might solve a problem by finding a similar structure in a completely different domain\" — فالمكوّن هو الإبداع.",
-    "why_en": "Analogical thinking is a core component of creativity.",
+    "why_ar": "ص123: رؤية العلاقة بين أشياء غير مرتبطة ظاهريًا مكوّن أساسي في الإبداع.",
+    "why_en": "Analogical thinking is described as a core component of creativity.",
     "page": 123,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: creativity (ص123)."
+      "غلط: الذاكرة تخزين واسترجاع، والتفكير القياسي عملية ربط بين مجالين، مش تخزين معلومة (ص123).",
+      "غلط: الانتباه تركيز على مثير، ومحله محاضرة الانتباه، ومش وصف للتفكير القياسي (ص123).",
+      "غلط: الانتظام discipline من اتجاهات التفكير الناقد، ومش المكوّن اللي الكتاب بيربطه بالتفكير القياسي (ص123).",
+      "صح: ص123: القدرة على شوف العلاقة بين حاجتين شكلهم مش مرتبط مكوّن أساسي في الـ creativity، لأن الحل بييجي من مجال تاني خالص (ص123)."
     ]
   },
   {
@@ -242,14 +242,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "physical"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص123 بيقول: \"Learning a new language forces you to grasp new grammatical structures and symbolic systems, which strengthens your abstract reasoning\" — فالنظم الرمزية هي المقصودة.",
-    "why_en": "A new language brings new symbolic systems.",
+    "why_ar": "ص123: تعلم لغة جديدة بيجبرك تمسك تراكيب نحوية ونظم رمزية جديدة.",
+    "why_en": "A new language brings new grammatical structures and symbolic systems.",
     "page": 123,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: symbolic systems (ص123).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: النظام القانوني منظومة قوانين في المجتمع، ومالوش علاقة بالقواعد النحوية اللي بتتعلمها في لغة جديدة (ص123).",
+      "غلط: النظام المالي حسابات وفلوس، والكتاب بيتكلم عن نظم رمزية لغوية (ص123).",
+      "صح: ص123: اللغة الجديدة بتجبرك تمسك تراكيب نحوية ونظم رمزية symbolic systems جديدة، وده اللي بيقوّي التفكير المجرد (ص123).",
+      "غلط: النظام الفيزيائي قوانين المادة، والمطلوب هنا نظام رموز زي القواعد والكلمات (ص123)."
     ]
   },
   {
@@ -263,14 +263,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "structure"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص125 بيقول: \"It allows you to tackle complex problems by seeing the underlying structure rather than just the surface-level details\" — فالمقصود البنية الأساسية.",
-    "why_en": "Abstract thinking reveals underlying structure.",
+    "why_ar": "ص125: التفكير المجرد بيشوف البنية الكامنة بدل التفاصيل السطحية.",
+    "why_en": "Abstract thinking reveals the underlying structure, not the surface details.",
     "page": 125,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: underlying structure (ص125)."
+      "غلط: اللون تفصيلة سطحية ظاهرة، والكتاب بيقول التفكير المجرد بيتجاوز السطح للمبدأ اللي تحته (ص125).",
+      "غلط: التكلفة معيار لتقييم حل من الحلول، ومش البنية الكامنة اللي بتشوفها في المشكلة (ص125).",
+      "غلط: السرعة مقياس أداء، والـ underlying اللي بيتكلم عنه الكتاب هو البنية أو المبدأ المشترك (ص125).",
+      "صح: ص125: بتحل المشكلة المعقدة لما تشوف الـ underlying structure بدل التفاصيل السطحية، وده اللي بيسمح تنقل الحل من مجال لمجال (ص125)."
     ]
   },
   {
@@ -284,35 +284,35 @@ window.QBANK["cog-abstract-thinking"] = [
       "reality"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص125 بيقول: \"Over-reliance on abstract concepts can lead to a disconnect from practical reality\" — فالانفصال عن الواقع العملي.",
-    "why_en": "Over-reliance on abstraction disconnects you from practical reality.",
+    "why_ar": "ص125: الإفراط في المفاهيم المجردة بيعمل انفصال عن الواقع العملي.",
+    "why_en": "Over-reliance on abstract concepts disconnects you from practical reality.",
     "page": 125,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: practical reality (ص125)."
+      "غلط: البحث أداة جمع بيانات، ومش الحاجة اللي بتفصل عنها لما تبالغ في التجريد (ص125).",
+      "غلط: اللغة وسيلة توصيل، والانفصال اللي الكتاب بيحذر منه بين النظرية والتطبيق العملي (ص125).",
+      "غلط: الرموز جزء من عملية التجريد نفسها، ومش الجهة اللي بتفصل عنها (ص125).",
+      "صح: ص125: الإفراط في التجريد بيعمل disconnect from practical reality، فالحل النظري الأنيق بيفشل في الواقع لتفاصيل عملية ما كانش في الحسبان (ص125)."
     ]
   },
   {
     "id": "cog-abstractthinking-new-15",
     "difficulty": "medium",
-    "q": "Analysis paralysis can lead to over-..., making it difficult to make a decision and take action.",
+    "q": "All of the following are advantages of abstract thinking except ...",
     "options": [
-      "confidence",
-      "communication",
-      "analysis",
-      "planning"
+      "enhanced problem-solving",
+      "increased creativity",
+      "disconnect from practical reality",
+      "improved planning"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص125 بيقول: \"The ability to think about all possible scenarios and relationships can sometimes lead to over-analysis, making it difficult to make a decision and take action\" — فالمشكلة زيادة التحليل.",
-    "why_en": "Analysis paralysis comes from over-analysis.",
+    "why_ar": "ص125: الانفصال عن الواقع العملي مذكور تحت العيوب (Challenges & Pitfalls) مش تحت المزايا.",
+    "why_en": "Disconnect from practical reality is listed as a challenge of abstract thinking, not an advantage.",
     "page": 125,
     "x_ar": [
-      "غلط: المشكلة زيادة التحليل.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: over-analysis (ص125).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: تحسين حل المشكلات ميزة: التجريد بيخليك تشوف البنية الكامنة وتنقل الحل من مجال لمجال (ص125).",
+      "غلط: زيادة الإبداع ميزة، لأن التجريد بيدمج أفكار غير مرتبطة بطرق جديدة (ص125).",
+      "صح: الانفصال عن الواقع العملي عيب مش ميزة: الإفراط في التجريد بيخلي الحل النظري يفشل عمليًا (ص125).",
+      "غلط: تحسين التخطيط والتفكير الاستراتيجي ميزة، لأنك بتفكر بمبادئ عامة واحتمالات مستقبلية (ص125)."
     ]
   },
   {
@@ -578,14 +578,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "random"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص125 بيقول: \"It lets you combine seemingly unrelated ideas in novel ways, leading to new inventions\" — فالتوليف بيحصل بطرق جديدة.",
+    "why_ar": "ص125: التجريد بيدمج أفكار غير مرتبطة بطرق جديدة novel ways.",
     "why_en": "Abstract thinking combines unrelated ideas in novel ways.",
     "page": 125,
     "x_ar": [
-      "غلط: عكس المعنى.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: novel ways (ص125).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الجمود عكس المطلوب؛ التجريد بيفكك الجمود ويسمح بتركيبات جديدة (ص125).",
+      "غلط: البطء مش وصف للفكرة الجديدة، والكتاب بيتكلم عن أفكار جديدة يطلع منها اختراع أو حل علمي (ص125).",
+      "صح: ص125: التجريد أساس الإبداع لأنه بيدمج أفكار غير مرتبطة بطرق novel، فتطلع اختراعات وتعبيرات فنية وحلول علمية (ص125).",
+      "غلط: العشوائية مفيش فيها منطق، والكتاب بيقول novel ways، أي تركيبة جديدة ليها معنى مش خبط عشواء (ص125)."
     ]
   },
   {
@@ -599,14 +599,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "hypothesizing"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص130 بيقول في صف Approach: الـ Concrete Thinking → \"Processes information at face value without generalizing to other situations\" — فالتعميم غايب هنا.",
-    "why_en": "Concrete thinking does not generalise to other situations.",
+    "why_ar": "ص130: جدول الفروق بيقول التفكير الملموس بيعالج المعلومة على ظاهرها من غير تعميم.",
+    "why_en": "In the table, concrete thinking takes information at face value without generalizing to other situations.",
     "page": 130,
     "x_ar": [
-      "صح: without generalizing (ص130).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: صح: جدول ص130 بيوصف التفكير الملموس في خانة Approach إنه بياخد المعلومة على ظاهرها من غير ما يعمّم على مواقف تانية (ص130).",
+      "غلط: الترميز خطوة في التفكير المجرد، والعمود اللي قصاده في الجدول اسمه generalizing (ص130).",
+      "غلط: الاستدلال موجود في التفكير المجرد بالتعميم والربط، والجدول بيحط غياب التعميم تحديدًا في عمود التفكير الملموس (ص130).",
+      "غلط: وضع الفروض من خطوات التفكير المجرد، والجدول بيقول التفكير الملموس بيمشي على خطوات مباشرة محددة (ص130)."
     ]
   },
   {
@@ -620,14 +620,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "mathematical"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص130 بيقول: \"Concrete Thinking: Is the first form of thinking to develop in early childhood, based on sensory experiences\" — فالأساس خبرات حسية.",
+    "why_ar": "ص130: التفكير الملموس أول شكل تفكير ينمو في الطفولة المبكرة وعلى أساس خبرات حسية.",
     "why_en": "Concrete thinking is based on sensory experiences.",
     "page": 130,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: sensory experiences (ص130).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الثقافة بتأثر في التصنيف والنظرة للعالم، بس الجدول بيقول أساس التفكير الملموس خبرات حسية (ص130).",
+      "صح: ص130 في خانة Development: التفكير الملموس أول شكل تفكير ينمو في الطفولة المبكرة، وعلى أساس sensory experiences (ص130).",
+      "غلط: الخبرة الأكاديمية بتيجي بعدين بالتعلم، ومش أساس أول شكل تفكير عند الطفل (ص130).",
+      "غلط: الرياضيات تفكير رمزي مجرد، وده بيدخل في العمود المقابل مش في الملموس (ص130)."
     ]
   },
   {
@@ -641,14 +641,14 @@ window.QBANK["cog-abstract-thinking"] = [
       "encountered"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص122 بيقول: \"Using these generalized concepts and symbols to form hypotheses, solve problems, and make logical deductions, even in situations you've never encountered before\" — فحتى في مواقف ما قابلتهاش.",
+    "why_ar": "ص122: الاستدلال بالمفاهيم والرموز بيشتغل حتى في مواقف لم تقابلها قبل كده.",
     "why_en": "The process works even in situations you have never encountered.",
     "page": 122,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: never encountered (ص122)."
+      "غلط: الدراسة مش شرط للاستدلال؛ الكتاب بيقول الموقف نفسه جديد عليك، مش إنك ما درستهوش (ص122).",
+      "غلط: التخيل جزء من التفكير المجرد، بس النقطة إن الاستدلال بيشتغل في موقف مش قابلته قبل كده فعلًا (ص122).",
+      "غلط: القياس إجراء عملي على بيانات، والاستدلال بالرموز مش محتاج قياس للموقف (ص122).",
+      "صح: ص122: بتستخدم المفاهيم والرموز العامة تبني فروض وتستنتج منطقيًا حتى في مواقف you've never encountered before (ص122)."
     ]
   },
   {

@@ -11,14 +11,14 @@ window.QBANK["cog-introduction"] = [
       "social"
     ],
     "answer": 2,
-    "why_ar": "ص6: Cognition refers to the mental processes involved in acquiring knowledge and understanding through thought, experience, and the senses، فالكلمة الصحيحة mental مش social.",
-    "why_en": "Cognition is defined as the mental processes for acquiring knowledge and understanding.",
+    "why_ar": "ص6: الإدراك = العمليات العقلية لاكتساب المعرفة والفهم.",
+    "why_en": "Cognition is the mental processes for acquiring knowledge and understanding.",
     "page": 6,
     "x_ar": [
-      "غلط: physical مش الكلمة المستخدمة.",
-      "غلط: emotional مش الكلمة المستخدمة.",
-      "صح: mental processes (ص6).",
-      "غلط: social كلمة غلط، والكتاب بيقول mental."
+      "غلط: العمليات البدنية جسمية (حركة وحواس)، والكتاب بيسميها mental processes (ص6).",
+      "غلط: الانفعال جانب وجداني، ومش وصف العمليات اللي بتكتسب المعرفة (ص6).",
+      "صح: ص6: الإدراك cognition = العمليات العقلية mental processes لاكتساب المعرفة والفهم عن طريق التفكير والخبرة والحواس (ص6).",
+      "غلط: الاجتماعي بيوصف التفاعل مع الناس، ومش نوع العملية المعرفية نفسها (ص6)."
     ]
   },
   {
@@ -158,14 +158,14 @@ window.QBANK["cog-introduction"] = [
       "family"
     ],
     "answer": 2,
-    "why_ar": "ص8: Cognitive skills are the foundational mental capabilities that allow people to process information and interact with the world around them.",
+    "why_ar": "ص8: المهارات المعرفية بتمكن الإنسان من التفاعل مع العالم من حوله.",
     "why_en": "Cognitive skills let people interact with the world around them.",
     "page": 8,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: the world (ص8).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الآلة طرف واحد، والكتاب بيقول التفاعل مع العالم كله (ص8).",
+      "غلط: النص وسط معلومات، ومش البيئة اللي بتتفاعل معاها المهارات (ص8).",
+      "صح: ص8: المهارات المعرفية هي القدرات الذهنية اللي بتخلي الناس يعالجوا المعلومات ويتفاعلوا مع the world around them (ص8).",
+      "غلط: الأسرة جزء من العالم، والوصف في الكتاب أعم: العالم من حواليك (ص8)."
     ]
   },
   {
@@ -683,14 +683,14 @@ window.QBANK["cog-introduction"] = [
       "foundational"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص8 بيقول: \"Cognitive skills are the foundational mental capabilities that allow people to process information and interact with the world around them\" — فالكلمة هي foundational.",
+    "why_ar": "ص8: الكتاب بيسمي المهارات المعرفية القدرات الذهنية الأساسية.",
     "why_en": "The book calls cognitive skills the foundational mental capabilities.",
     "page": 8,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: foundational (ص8)."
+      "غلط: المؤقت عكس الوصف؛ المهارات دي أساس بيتني عليه باقي التعلم (ص8).",
+      "غلط: البدني وصف جسمي، والكتاب بيقول mental capabilities (ص8).",
+      "غلط: الاجتماعي مجال تفاعل بين الناس، والوصف المطلوب لطبيعة القدرة نفسها: mental capabilities (ص8).",
+      "صح: ص8: المهارات المعرفية هي foundational mental capabilities، والكتاب بيشبهها بصندوق أدوات المخ (ص8)."
     ]
   },
   {

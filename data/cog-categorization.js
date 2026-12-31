@@ -95,14 +95,14 @@ window.QBANK["cog-categorization"] = [
       "newest"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص75 بيقول: \"This is the oldest and simplest view, suggesting that categories are defined by a set of necessary and sufficient conditions or rules\" — فالتصنيف الكلاسيكي أقدم وأبسط رأي.",
-    "why_en": "Classical categorization is the oldest and simplest view.",
+    "why_ar": "ص75: التصنيف الكلاسيكي أقدم وأبسط عرض للفئات.",
+    "why_en": "Classical categorization is the oldest and simplest view of categories.",
     "page": 75,
     "x_ar": [
-      "غلط: الكتاب بيقول simplest.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: oldest (ص75).",
-      "غلط: عكس الوصف."
+      "غلط: ده عكس الوصف؛ الكتاب بيقول simplest لأنها بتشتغل بقاعدة واحدة واضحة، فمش معقدة (ص75).",
+      "غلط: الكلاسيكية مش نادرة، دي أقدم عرض وأشهره، والكلام مش عن تكرار ظهورها (ص75).",
+      "صح: ص75: التصنيف الكلاسيكي أقدم وأبسط عرض للفئات، لأن الفئة بتتعرف بشروط ضرورية وكافية زي المثلث (ص75).",
+      "غلط: الجديد في المحاضرة هو theory-based، والكلاسيكية (نموذج أرسطو) هي القديمة (ص75)."
     ]
   },
   {
@@ -137,14 +137,14 @@ window.QBANK["cog-categorization"] = [
       "the most"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص76 بيقول: \"A penguin or an ostrich would be considered less typical members because they deviate from the prototype, even though they are still birds\" — فهم أعضاء أقل تمثيلًا.",
+    "why_ar": "ص76: البطريق والنعامة أعضاء أقل نموذجية لأنهم بيبعدوا عن الـ prototype.",
     "why_en": "Penguins and ostriches are less typical members of the bird category.",
     "page": 76,
     "x_ar": [
-      "صح: less typical (ص76).",
-      "غلط: العكس هو المذكور.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص76: البطريق والنعامة أعضاء أقل نموذجية less typical لأنهم بيبعدوا عن الـ prototype (العصفور أو أبو الحسن)، مع إنهم طيور فعلًا (ص76).",
+      "غلط: الأكثر نموذجية هو اللي بيجمع الصفات المتوقعة زي الأجنحة والريش والطيران، مش اللي ناقصه الطيران (ص76).",
+      "غلط: نظرية النموذج بتفرّق درجات التمثيل، فمفيش تساوي بين العصفور والبطريق في مدى نموذجيته (ص76).",
+      "غلط: ده وصف الـ prototype نفسه، والبطريق بيبعد عنه مش بيقرب منه (ص76)."
     ]
   },
   {
@@ -158,14 +158,14 @@ window.QBANK["cog-categorization"] = [
       "musical"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص80 بيقول: \"Categorization skills can be developed through experience, exposure, and structured training\" — فالتدريب منظم.",
+    "why_ar": "ص80: مهارات التصنيف بتتطور بالخبرة والتعرض والتدريب المنظم.",
     "why_en": "Categorization develops through experience, exposure and structured training.",
     "page": 80,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: structured (ص80).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: التدريب المالي مجال محتوى، والكتاب بيتكلم عن شكل التدريب اللي بيبني مهارة التصنيف (ص80).",
+      "صح: ص80: مهارات التصنيف بتتطور بالخبرة والتعرض والتدريب المنظم structured training، ومعاه تغذية راجعة وإبراز الصفات المهمة (ص80).",
+      "غلط: التدريب البدني بيخدم اللياقة، ومش بناء التصنيف الذهني (ص80).",
+      "غلط: التدريب الموسيقي مجال تخصص، والمطلوب وصف شكل التدريب مش موضوعه (ص80)."
     ]
   },
   {
@@ -179,14 +179,14 @@ window.QBANK["cog-categorization"] = [
       "attention"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص80 بيقول: \"Frequent interaction with varied exemplars enhances flexibility and accuracy\" — فالتعرض للأمثلة المتنوعة بيحسّن المرونة والدقة.",
+    "why_ar": "ص80: التفاعل مع أمثلة متنوعة بيزود المرونة والدقة.",
     "why_en": "Varied exemplars enhance flexibility and accuracy.",
     "page": 80,
     "x_ar": [
-      "صح: accuracy (ص80).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص80: التفاعل المتكرر مع أمثلة متنوعة بيزود المرونة والدقة accuracy في التصنيف (Hahn & Ramscar) (ص80).",
+      "غلط: الكتاب ما ذكرش السرعة هنا؛ اللي ذكره إن التنوع بيزود المرونة والدقة (ص80).",
+      "غلط: الذاكرة موضوع محاضرة تانية، والناتج المذكور للتنوع هو flexibility و accuracy (ص80).",
+      "غلط: الانتباه تركيز على مثير، والكتاب بيربط التنوع بدقة التصنيف مش بالانتباه (ص80)."
     ]
   },
   {
@@ -200,14 +200,14 @@ window.QBANK["cog-categorization"] = [
       "time"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص82 بيقول: \"Cognitive economy — reducing processing load by grouping\" — فالفايدة تقليل عبء المعالجة.",
+    "why_ar": "ص82: الاقتصاد المعرفي = تقليل حمل المعالجة عن طريق التجميع.",
     "why_en": "Cognitive economy reduces processing load by grouping.",
     "page": 82,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: processing load (ص82).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: اللون خاصية حسية لعنصر، ومفهوم الاقتصاد المعرفي بيتكلم عن تقليل الجهد الذهني (ص82).",
+      "صح: ص82: الـ cognitive economy = تقليل الـ processing load عن طريق التجميع، فبتوفر وقت ومجهود ذهني (ص82).",
+      "غلط: السرعة نتيجة جانبية، واللي بيتقلل بالتصنيف هو الحمل على المعالجة (ص82).",
+      "غلط: الوقت مكسب تابع لتقليل الحمل، والكتاب بيسمي اللي بيتقلل processing load (ص82)."
     ]
   },
   {
@@ -221,14 +221,14 @@ window.QBANK["cog-categorization"] = [
       "image"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص82 بيقول: \"Categories provide a shared mental framework that allows people to communicate more efficiently\" — فالتعبير هو shared mental framework.",
+    "why_ar": "ص82: الفئات بتوفر إطار ذهني مشترك بيسهّل التواصل.",
     "why_en": "Categories provide a shared mental framework for communication.",
     "page": 82,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: framework (ص82).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الصوت مادة لغوية، ومش الإطار الذهني المشترك اللي بيسهّل التفاهم (ص82).",
+      "غلط: القاعدة بتحدد العضوية في التصنيف الكلاسيكي، والكتاب بيقول shared mental framework للتواصل (ص82).",
+      "صح: ص82: الفئات بتوفر إطار ذهني مشترك، فكلمة زي chair الكل بيفهمها من غير ما توصف كل كرسي بالتفصيل (ص82).",
+      "غلط: الصورة الذهنية شخصية ومختلفة من واحد للتاني، والكتاب بيقول الإطار المشترك هو اللي بيسهّل الكلام (ص82)."
     ]
   },
   {
@@ -242,14 +242,14 @@ window.QBANK["cog-categorization"] = [
       "speeds"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص83 بيقول: \"Similarity judgments — rating similarity between item pairs to reveal category structures\" — فالهدف كشف بنية الفئات.",
+    "why_ar": "ص83: أداة تقييم التشابه بين أزواج العناصر بتكشف تركيب الفئات.",
     "why_en": "Similarity judgments reveal category structures.",
     "page": 83,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: category structures (ص83).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الأصوات مش محل الحكم على التشابه بين عنصرين في أداة القياس دي (ص83).",
+      "صح: ص83: أداة similarity judgments بتقيّم التشابه بين أزواج العناصر عشان تكشف category structures (Shepard) (ص83).",
+      "غلط: اللون خاصية بصرية لعنصر واحد، والحكم هنا بين عنصرين عشان يبان التركيب (ص83).",
+      "غلط: السرعة بتتقاس في تجارب زمن الاستجابة، مش في تقييم التشابه (ص83)."
     ]
   },
   {
@@ -620,14 +620,14 @@ window.QBANK["cog-categorization"] = [
       "category"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص76 بيقول: \"Exemplar Theory: This theory is similar to prototype theory but proposes that we don't store a single prototype\" — فالنظرية دي بتنفي وجود prototype واحد.",
+    "why_ar": "ص76: نظرية الأمثلة بتقول إننا مش بنخزن نموذجًا واحدًا بل مجموعة أمثلة.",
     "why_en": "Exemplar theory says we do not store a single prototype.",
     "page": 76,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: a single prototype (ص76).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الـ feature جزء من وصف العنصر، والخلاف بين النظريتين على تخزين النموذج مش على وجود الصفات (ص76).",
+      "صح: ص76: نظرية الـ exemplar بتقول إننا مش بنخزن prototype واحد، بل بنقارن بكل الأمثلة اللي قابلناها من الفئة (ص76).",
+      "غلط: القاعدة أساس التصنيف الكلاسيكي، والنظرية دي بتحل محلها المقارنة بالأمثلة المخزنة (ص76).",
+      "غلط: الفئة نفسها هي النتيجة؛ الخلاف على تخزين عضو نموذجي واحد جواها (ص76)."
     ]
   },
   {
@@ -641,14 +641,14 @@ window.QBANK["cog-categorization"] = [
       "encode"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص82 بيقول: \"once we categorize a four-legged, barking animal as a dog, we don't need to learn every single detail about it from scratch; we can immediately infer that it is likely a pet\" — فبعد التصنيف بنستنتج.",
+    "why_ar": "ص82: بعد التصنيف بنستنتج خصائص العنصر فورًا من معرفتنا بالفئة.",
     "why_en": "After categorizing, we can immediately infer properties.",
     "page": 82,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: infer (ص82).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: القياس محتاج أداة وبيانات، والكتاب بيقول بتستنتج صفاته من الفئة على طول (ص82).",
+      "صح: ص82: بعد ما تصنفه كلب بتستنتج فورًا إنه غالبًا حيوان بيتغذى في البيت وله سلوك معروف، من غير ما تتعلم كل تفصيلة (ص82).",
+      "غلط: التصنيف بيحفظ المعرفة وبيوفرها فتقدر تسترجعها، مش بينساها (ص82).",
+      "غلط: الترميز خطوة تخزين في الذاكرة، واللي بيحصل بعد التصنيف هو استنتاج خصائص (ص82)."
     ]
   },
   {
@@ -662,14 +662,14 @@ window.QBANK["cog-categorization"] = [
       "clinic"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص83 بيقول: \"By grouping similar problems into categories, we can apply solutions that have worked in the past\" — فبنستخدم حلول نجحت قبل كده.",
-    "why_en": "Grouping problems lets us apply past solutions.",
+    "why_ar": "ص83: تجميع المشاكل المتشابهة بيخليك تطبق حلولًا نجحت قبل كده.",
+    "why_en": "Grouping problems lets us apply solutions that worked in the past.",
     "page": 83,
     "x_ar": [
-      "صح: in the past (ص83).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص83: تجميع المشاكل المتشابهة بيخليك تطبق حلول نجحت في الماضي، زي ما تصنف المسألة قسمة طويلة أو جبر وتستخدم خطواتها (ص83).",
+      "غلط: المستقبل مالوش حلول مجرّبة بعد، واللي بنقيس عليه خبرة سابقة (ص83).",
+      "غلط: المعمل مكان مش زمن خبرة، والكتاب بيتكلم عن حلول اتجربت قبل كده (ص83).",
+      "غلط: العيادة مثال تطبيقي، واللي بيسمح بنقل الحل هو إنه نجح قبل كده في نفس نوع المشكلة (ص83)."
     ]
   },
   {

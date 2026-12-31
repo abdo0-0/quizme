@@ -74,14 +74,14 @@ window.QBANK["cog-problem-solving"] = [
       "stakeholders"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص103 بيقول: \"Critical Thinking: The ability to evaluate information objectively and identify biases\" — فالمطلوب كشف التحيزات.",
-    "why_en": "Critical thinking identifies biases.",
+    "why_ar": "ص103: التفكير الناقد بيقيّم المعلومة بموضوعية ويحدد التحيزات.",
+    "why_en": "Critical thinking evaluates information objectively and identifies biases.",
     "page": 103,
     "x_ar": [
-      "صح: identify biases (ص103).",
-      "غلط: التكلفة معيار تقييم الحلول.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص103: التفكير الناقد = تقييم المعلومة بموضوعية وتحديد التحيزات identify biases (ص103).",
+      "غلط: التكلفة معيار لتقييم الحلول في خطوة الاختيار، ومش وظيفة التفكير الناقد (ص103).",
+      "غلط: المواعيد النهائية ضغط وقت بيأثر على القرار (ص97)، ومش اللي بيكشفه التفكير الناقد (ص103).",
+      "غلط: أصحاب المصلحة أطراف في المشكلة، ومش وظيفة التقييم الناقد (ص103)."
     ]
   },
   {
@@ -116,14 +116,14 @@ window.QBANK["cog-problem-solving"] = [
       "reflexive"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص102 بيقول: \"They are considered a core part of higher-order thinking, linked to intelligence, creativity, and executive functions\" — فالتفكير العالي هو المقصود.",
-    "why_en": "Problem-solving is part of higher-order thinking.",
+    "why_ar": "ص102: حل المشكلات جزء من التفكير العالي الرتبة.",
+    "why_en": "Problem-solving is part of higher-order thinking, linked to intelligence, creativity and executive functions.",
     "page": 102,
     "x_ar": [
-      "صح: higher-order thinking (ص102).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص102: حل المشكلات جزء أساسي من higher-order thinking، ومتربط بالذكاء والإبداع والوظائف التنفيذية (ص102).",
+      "غلط: التفكير الملموس محدود بالموقف الحاضر، وحل المشكلات بيحتاج تعميم ونقل حل (ص102).",
+      "غلط: الآلي بيحصل من غير وعي، وحل المشكلات عملية واعية منظمة (ص102).",
+      "غلط: المنعكس استجابة فورية للمثير، ومش مهارة تحليل وتخطيط (ص102)."
     ]
   },
   {
@@ -137,14 +137,14 @@ window.QBANK["cog-problem-solving"] = [
       "habits"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص102 بيقول: \"They're not just about fixing what's broken; they're about proactively finding and implementing the best solutions\" — فالمطلوب إيجاد وتنفيذ أفضل الحلول.",
-    "why_en": "Problem-solving proactively finds and implements the best solutions.",
+    "why_ar": "ص102: حل المشكلات مش بس إصلاح عطل، ده إيجاد وتنفيذ أفضل الحلول.",
+    "why_en": "Problem-solving is about proactively finding and implementing the best solutions.",
     "page": 102,
     "x_ar": [
-      "صح: the best solutions (ص102).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص102: حل المشكلات مش بس إصلاح اللي بايظ، ده إيجاد وتنفيذ أفضل الحلول best solutions بشكل استباقي (ص102).",
+      "غلط: الأعذار تبريرات، وحل المشكلات بيدور على إجراء فعّال مش مبرر (ص102).",
+      "غلط: القواعد بتحدد التصنيف في النظرة الكلاسيكية، والمطلوب هنا حل قابل للتنفيذ (ص102).",
+      "غلط: العادات سلوك متكرر، والحل لازم يتناسب مع المشكلة الجديدة (ص102)."
     ]
   },
   {
@@ -158,14 +158,14 @@ window.QBANK["cog-problem-solving"] = [
       "manageable"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص102 بيقول: \"Effective problem-solvers use a systematic approach that allows them to break down difficult problems into smaller, more manageable parts\" — فالتقسيم بيخلي الأجزاء أسهل في الإدارة.",
-    "why_en": "A systematic approach breaks problems into manageable parts.",
+    "why_ar": "ص102: المنهج المنظم بيقسّم المشكلة لأجزاء أصغر قابلة للتعامل.",
+    "why_en": "A systematic approach breaks problems into smaller, manageable parts.",
     "page": 102,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: more manageable parts (ص102)."
+      "غلط: التفصيل التقني مش الهدف؛ التقسيم بيخلي الجزء أصغر وأسهل في التعامل (ص102).",
+      "غلط: التفكير المجرد بيبعد عن التفاصيل، والتقسيم هنا إجراء عملي لتبسيط المشكلة (ص102).",
+      "غلط: السرية مالهاش علاقة؛ الوصف بيتكلم عن حجم الجزء بعد التقسيم (ص102).",
+      "صح: ص102: المنهج المنظم بيقسّم المشكلة الصعبة لأجزاء أصغر وأكتر manageable يسهل التعامل معاها (ص102)."
     ]
   },
   {
@@ -179,14 +179,14 @@ window.QBANK["cog-problem-solving"] = [
       "avoid"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص103 بيقول: \"Research: The ability to gather and analyze information to better understand an issue\" — فالهدف فهم المشكلة.",
+    "why_ar": "ص103: البحث بيجمع ويحلل المعلومات لفهم المشكلة.",
     "why_en": "Research gathers and analyses information to understand an issue.",
     "page": 103,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: better understand (ص103).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الإخفاء بيزود الغموض، والبحث هدفه يوضح المشكلة (ص103).",
+      "غلط: التأجيل مش فهم، والبحث بيسرّع الحل بمعرفة أوضح (ص103).",
+      "صح: ص103: البحث = القدرة على جمع وتحليل المعلومات عشان تفهم المشكلة better understand (ص103).",
+      "غلط: التجنب بيبعدك عن المشكلة، والبحث بيقرّبك منها (ص103)."
     ]
   },
   {
@@ -200,14 +200,14 @@ window.QBANK["cog-problem-solving"] = [
       "affected"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص103 بيقول: \"Identify and Define the Problem: ... This requires careful observation and asking questions like 'What is happening?' and 'Who is affected?'\" — فالسؤال عن المتأثرين.",
-    "why_en": "Defining the problem asks who is affected.",
+    "why_ar": "ص103: تحديد المشكلة بيسأل إيه اللي بيحصل ومين المتأثر.",
+    "why_en": "Defining the problem asks what is happening and who is affected.",
     "page": 103,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: who is affected (ص103)."
+      "غلط: المتاح مش سؤال في تحديد المشكلة؛ الكتاب بيسأل مين المتأثر (ص103).",
+      "غلط: الغائب مش محور التحديد، والسؤال عن اللي اتأثر فعلًا (ص103).",
+      "غلط: المحاسبة سؤال عن المسؤولية، وده بييجي بعد فهم المشكلة (ص103).",
+      "صح: ص103: تحديد المشكلة بيحتاج ملاحظة دقيقة وأسئلة زي «إيه اللي بيحصل؟» و«مين affected؟» (ص103)."
     ]
   },
   {
@@ -242,14 +242,14 @@ window.QBANK["cog-problem-solving"] = [
       "duration"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص103 بيقول: \"Critically assess each option based on criteria like cost, feasibility, and potential impact\" — فالمعيار التالت هو الأثر المحتمل.",
+    "why_ar": "ص103: معايير تقييم الحل: التكلفة والجدوى والأثر المحتمل.",
     "why_en": "Solutions are judged by cost, feasibility and potential impact.",
     "page": 103,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: potential impact (ص103).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الجدة مش من المعايير المذكورة؛ المعايير التكلفة والجدوى والأثر (ص103).",
+      "صح: ص103: تقييم واختيار الحل بمعايير زي cost و feasibility و potential impact (ص103).",
+      "غلط: الدعاية نشر وشهرة، ومش معيار لتقييم حل؛ المعايير المذكورة التكلفة والجدوى والأثر (ص103).",
+      "غلط: المدة مالهاش ذكر كمعيار هنا؛ المعايير التكلفة والجدوى والأثر (ص103)."
     ]
   },
   {
@@ -263,14 +263,14 @@ window.QBANK["cog-problem-solving"] = [
       "reflecting"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص104 بيقول: \"Review and Learn: Monitor the results to see if the problem was solved. Reflect on the process to learn for future challenges\" — فالخطوة الأخيرة تأمل في العملية.",
-    "why_en": "The final step reflects on the process.",
+    "why_ar": "ص104: الخطوة الأخيرة بتتأمل العملية للتعلم من التحديات القادمة.",
+    "why_en": "The final step reflects on the process to learn for future challenges.",
     "page": 104,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: Reflect on the process (ص104)."
+      "غلط: الإصرار على الرأي بيمنع التعلم من النتيجة (ص104).",
+      "غلط: تكرار نفس الخطوات من غير مراجعة بيكرر الغلط، والخطوة بتطلب reflect على العملية (ص104).",
+      "غلط: التقرير توثيق، والخطوة المطلوبة مراجعة تأملية للعملية (ص104).",
+      "صح: ص104: Review and Learn = متابعة النتيجة و reflect على العملية عشان تتعلم للتحديات الجاية (ص104)."
     ]
   },
   {
@@ -284,14 +284,14 @@ window.QBANK["cog-problem-solving"] = [
       "write"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص105 بيقول: \"This involves both verbal and written communication, as well as the ability to listen carefully and understand the perspective of others\" — فالقدرة المطلوبة هي الاستماع.",
-    "why_en": "Communication requires listening carefully.",
+    "why_ar": "ص105: التواصل بيحتاج إنك تسمع بعناية وتفهم وجهة نظر الآخرين.",
+    "why_en": "Communication requires listening carefully and understanding others' perspective.",
     "page": 105,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: listen carefully (ص105).",
-      "غلط: الكتابة جزء بس مش النقطة."
+      "غلط: الجدل بيحاول يغلب الطرف التاني، والتواصل هنا بيفهم وجهة نظره (ص105).",
+      "غلط: الإقناع نتيجة، والكتاب بيبدأ بالسماع وفهم الآخر (ص105).",
+      "صح: ص105: التواصل = كلام مكتوب ومسموع + القدرة على listen carefully وفهم وجهة نظر الآخرين (ص105).",
+      "غلط: الكتابة جزء من التواصل بالفعل، بس النقطة الناقصة في الجملة هي الإنصات (ص105)."
     ]
   },
   {
@@ -305,14 +305,14 @@ window.QBANK["cog-problem-solving"] = [
       "debating"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص106 بيقول: \"Good decision-makers focus on solving the problem rather than wasting time analyzing all of the available data or endlessly debating which option is best\" — فالمشكلة هي الجدل المستمر.",
-    "why_en": "Good decision-makers avoid endlessly debating options.",
+    "why_ar": "ص106: صاحب القرار الجيد بيفضّل حل المشكلة على الجدل المستمر.",
+    "why_en": "Good decision-makers avoid endlessly debating which option is best.",
     "page": 106,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: endlessly debating (ص106)."
+      "غلط: الاختبار جزء من التقييم، والكتاب بيتكلم عن الدوران حوالين النقاش (ص106).",
+      "غلط: التسجيل توثيق للخطوات، ومش اللي بيأخر القرار؛ الإشكال في الجدل المستمر (ص106).",
+      "غلط: التكرار مش هو المشكلة المذكورة، المشكلة الجدل المستمر (ص106).",
+      "صح: ص106: القرار الجيد بيركز على حل المشكلة بدل إهدار الوقت في تحليل كل البيانات أو الجدل المستمر endlessly debating (ص106)."
     ]
   },
   {
@@ -326,14 +326,14 @@ window.QBANK["cog-problem-solving"] = [
       "schedule"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص106 بيقول: \"Developing these skills is a lifelong process. You can improve them through deliberate practice and a change in mindset\" — فالتغيير المطلوب في طريقة التفكير.",
+    "why_ar": "ص106: مهارات حل المشكلات بتتحسن بالتدريب المتعمد وتغيير طريقة التفكير.",
     "why_en": "Problem-solving improves through deliberate practice and a change in mindset.",
     "page": 106,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: mindset (ص106).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الميزانية مورد مالي، ومش محل التغيير اللي بيطور المهارة (ص106).",
+      "صح: ص106: التطوير عملية مستمرة مدى الحياة، وبيتحسن بالتدريب المتعمد وتغيير في الـ mindset (ص106).",
+      "غلط: العنوان بيانات مكان، ومش عامل في تنمية المهارة؛ العامل المذكور تغيير الـ mindset (ص106).",
+      "غلط: الجدول تنظيم وقت بيساعد، بس الكتاب بيقول change in mindset (ص106)."
     ]
   },
   {
@@ -683,14 +683,14 @@ window.QBANK["cog-problem-solving"] = [
       "social categorization"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص102 بيقول: \"Problem-solving is a complex skill. It involves critical thinking, decision-making, creativity, and information processing\" — فالمكون الرابع هو معالجة المعلومات.",
-    "why_en": "Problem-solving involves information processing.",
+    "why_ar": "ص102: حل المشكلات بيشمل تفكيرًا ناقدًا وقرارًا وإبداعًا ومعالجة معلومات.",
+    "why_en": "Problem-solving involves critical thinking, decision-making, creativity and information processing.",
     "page": 102,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: information processing (ص102).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: ده موضوع محاضرة التصنيف."
+      "غلط: كبت المشاعر نصيحة في اتخاذ القرار (تحلل حقائق مش انفعالات)، ومش مكوّن في تعريف حل المشكلات (ص102).",
+      "صح: ص102: حل المشكلات مهارة مركبة بتشمل التفكير الناقد واتخاذ القرار والإبداع و information processing (ص102).",
+      "غلط: التحمل البدني قدرة جسمية، ومكوّنات حل المشكلات المذكورة معرفية: تفكير ناقد وقرار وإبداع ومعالجة معلومات (ص102).",
+      "غلط: التصنيف الاجتماعي موضوع محاضرة التصنيف، ومش مكوّن في تعريف حل المشكلات (ص102)."
     ]
   },
   {
@@ -704,14 +704,14 @@ window.QBANK["cog-problem-solving"] = [
       "cheaply"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص104 بيقول: \"Only by gathering and analyzing data from multiple sources can we begin to assess the problem and determine the most appropriate solutions accurately\" — فالفايدة هي الدقة.",
-    "why_en": "Multi-source data lets you determine solutions accurately.",
+    "why_ar": "ص104: جمع وتحليل بيانات من مصادر متعددة بيخليك تحدد الحل الأنسب بدقة.",
+    "why_en": "Multi-source data lets you determine the most appropriate solutions accurately.",
     "page": 104,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: accurately (ص104).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: القرار لوحده من غير بيانات كافية مش مطلوب؛ الشرط تعدد المصادر (ص104).",
+      "صح: ص104: بس بجمع وتحليل بيانات من مصادر متعددة نقدر نقيّم المشكلة ونحدد أنسب الحلول accurately (ص104).",
+      "غلط: السرعة مش الهدف؛ التحليل المتعدد بياخد وقت مقابل دقة أعلى (ص104).",
+      "غلط: التكلفة معيار اختيار حل، ومش صفة لتحديد الحل الأنسب من البيانات (ص104)."
     ]
   },
   {
@@ -725,14 +725,14 @@ window.QBANK["cog-problem-solving"] = [
       "toolkit"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص106 بيقول: \"The more tools you have in your mental 'toolkit,' the better equipped you'll be to solve complex problems\" — فالتعبير هو mental toolkit.",
-    "why_en": "A fuller mental toolkit helps solve complex problems.",
+    "why_ar": "ص106: كل ما أدواتك الذهنية أكتر، كل ما قدرت تحل مشكلات أعقد.",
+    "why_en": "A fuller mental toolkit helps you solve complex problems.",
     "page": 106,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: toolkit (ص106)."
+      "غلط: النموذج تمثيل مبسط لحاجة، ومش مجموع الأدوات اللي بتستخدمها (ص106).",
+      "غلط: الخريطة الذهنية أداة واحدة من الأدوات، ومش الصندوق اللي فيه الأدوات (ص106).",
+      "غلط: الذاكرة مخزن معلومات، والكتاب بيتكلم عن عدة أدوات للتعامل مع المشكلة (ص106).",
+      "صح: ص106: كل ما يكون في mental toolkit أدوات أكتر، كل ما تبقى أقدر على حل المشكلات المعقدة (ص106)."
     ]
   },
   {
@@ -746,14 +746,14 @@ window.QBANK["cog-problem-solving"] = [
       "opposed"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص102 بيقول: \"They are considered a core part of higher-order thinking, linked to intelligence, creativity, and executive functions\" — فالكلمة هي linked.",
+    "why_ar": "ص102: حل المشكلات متربط بالذكاء والإبداع والوظائف التنفيذية.",
     "why_en": "Problem-solving is linked to intelligence, creativity and executive functions.",
     "page": 102,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: عكس المعنى.",
-      "صح: linked (ص102).",
-      "غلط: عكس المعنى."
+      "غلط: التشابه وصف سطحي، والعلاقة المذكورة ربط مباشر بالذكاء والإبداع (ص102).",
+      "غلط: الكتاب بيقول متربط مش منفصل؛ الوظائف التنفيذية بتشمل حل المشكلات نفسها (ص102).",
+      "صح: ص102: حل المشكلات linked بالذكاء والإبداع والوظائف التنفيذية، فهو جزء من التفكير العالي الرتبة (ص102).",
+      "غلط: المعارضة مش وصف للعلاقة؛ حل المشكلات نتيجة للذكاء والإبداع مش ضده (ص102)."
     ]
   },
   {

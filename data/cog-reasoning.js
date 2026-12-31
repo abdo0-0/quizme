@@ -74,14 +74,14 @@ window.QBANK["cog-reasoning"] = [
       "logic"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص92 بيقول: \"Reasoning skills are the cognitive abilities that allow individuals to process information, draw conclusions, solve problems, and make decisions using logic and evidence\" — فالأساس هو المنطق والأدلة.",
+    "why_ar": "ص92: مهارات الاستدلال بتستخدم المنطق والأدلة.",
     "why_en": "Reasoning uses logic and evidence.",
     "page": 92,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: العاطفة عائق في ص97.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: logic and evidence (ص92)."
+      "غلط: الحدس بيبني على خبرة ومقارنة أنماط، ومش الأساس اللي بيتكلم عنه التعريف (ص92).",
+      "غلط: العاطفة القوية بتعطّل التحليل المنطقي (ص97)، فمش هي أساس الاستدلال (ص92).",
+      "غلط: العادة تكرار سلوك، والاستدلال عملية استنتاج واعية (ص92).",
+      "صح: ص92: مهارات الاستدلال بتخلي الواحد يعالج المعلومة ويستنتج ويقرر باستخدام logic and evidence (ص92)."
     ]
   },
   {
@@ -116,14 +116,14 @@ window.QBANK["cog-reasoning"] = [
       "must"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص92 بيقول: \"If premises are true, the conclusion must also be true\" — فالنتيجة لازم تكون صحيحة.",
-    "why_en": "True premises in deduction make the conclusion necessarily true.",
+    "why_ar": "ص92: في الاستدلال الاستنباطي، لو المقدمات صحيحة فالنتيجة لازم تكون صحيحة.",
+    "why_en": "In deduction, true premises make the conclusion necessarily true.",
     "page": 92,
     "x_ar": [
-      "غلط: الاحتمال في الـ inductive.",
-      "غلط: عكس طبيعة الـ deduction.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: must (ص92)."
+      "غلط: الاحتمال طبيعة الاستدلال الاستقرائي، مش الاستنباطي (ص92).",
+      "غلط: ده عكس طبيعة الاستنباط؛ لو المقدمات صح النتيجة بتلزم (ص92).",
+      "غلط: نادرًا مش صيغة لزوم، والاستنباط بيدي نتيجة مؤكدة (ص92).",
+      "صح: ص92: في الاستدلال الاستنباطي لو المقدمات صحيحة، النتيجة must تكون صحيحة كمان، زي سقراط فاني (ص92)."
     ]
   },
   {
@@ -137,14 +137,14 @@ window.QBANK["cog-reasoning"] = [
       "authority"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص92 بيقول: \"Based on observations and probability, not certainty\" — فالأساس هو الاحتمال.",
-    "why_en": "Inductive reasoning rests on observations and probability.",
+    "why_ar": "ص92: الاستدلال الاستقرائي مبني على الملاحظات والاحتمال مش اليقين.",
+    "why_en": "Inductive reasoning rests on observations and probability, not certainty.",
     "page": 92,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: probability (ص92).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: التقاليد مصدر سلطة اجتماعية، والاستقراء بيبني على ملاحظات متكررة (ص92).",
+      "غلط: الذاكرة تخزين واسترجاع، والاستقراء عملية تعميم من حالات (ص92).",
+      "صح: ص92: الاستدلال الاستقرائي بيمشي من الخاص للعام، ومبني على الملاحظات والاحتمال probability مش اليقين (ص92).",
+      "غلط: سلطة الآخرين مش دليل، والاستقراء بيعتمد على اللي اتلاحظ فعلًا (ص92)."
     ]
   },
   {
@@ -158,14 +158,14 @@ window.QBANK["cog-reasoning"] = [
       "medicine"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص92 بيقول: \"Often used in medicine and diagnostics\" — فالاستدلال الاستثنائي بيستخدم في الطب والتشخيص.",
+    "why_ar": "ص92: الاستدلال الاستقرائي بأفضل تفسير شائع في الطب والتشخيص.",
     "why_en": "Abductive reasoning is often used in medicine and diagnostics.",
     "page": 92,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: medicine (ص92)."
+      "غلط: الشعر مجال تعبيري، ومش بيبني على أفضل تفسير لمعلومة ناقصة (ص92).",
+      "غلط: المحاسبة قواعد حسابية دقيقة، ومش تشخيص لحالة ناقصة البيانات (ص92).",
+      "غلط: المعمار تصميم وتنفيذ، ومش استنتاج سبب من أعراض (ص92).",
+      "صح: ص92: الاستدلال الاستبطاني بيطلع أفضل تفسير لمعلومة ناقصة، وبيستخدم في medicine والتشخيص، زي كحة وحرارة وتعب → أنفلونزا (ص92)."
     ]
   },
   {
@@ -179,14 +179,14 @@ window.QBANK["cog-reasoning"] = [
       "conclusions"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص93 بيقول: \"Analogical Reasoning: Drawing comparisons between similar cases\" — فالمصطلح قايم على المقارنة.",
+    "why_ar": "ص93: الاستدلال القياسي بيعمل مقارنة بين حالات متشابهة.",
     "why_en": "Analogical reasoning draws comparisons between similar cases.",
     "page": 93,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: comparisons (ص93).",
-      "غلط: الاستنتاج خطوة تانية."
+      "غلط: الحدود فكرة في التصنيف، ومش اللي بيتعمل بين حالتين متشابهتين (ص93).",
+      "غلط: الأولويات بتترتب في التفكير الناقد (Step 3)، ومش جوهر القياس (ص93).",
+      "صح: ص93: الاستدلال القياسي = مقارنة comparisons بين حالات متشابهة، زي علاج نجح مع مريض يتوقع ينجح مع مريض يشبهه (ص93).",
+      "غلط: الاستنتاج خطوة بعد المقارنة، والقياس نفسه هو عمل المقارنة (ص93)."
     ]
   },
   {
@@ -200,14 +200,14 @@ window.QBANK["cog-reasoning"] = [
       "mathematical"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص93 بيقول: \"Moral/Ethical Reasoning: Applying ethical principles to make decisions\" — فالأساس مبادئ أخلاقية.",
+    "why_ar": "ص93: الاستدلال الأخلاقي بيطبق مبادئ أخلاقية على القرار.",
     "why_en": "Moral reasoning applies ethical principles to decisions.",
     "page": 93,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: ethical principles (ص93).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: المبادئ الفيزيائية قوانين مادة، ومش أساس قرار أخلاقي (ص93).",
+      "غلط: المبادئ الكيميائية بتفسر تفاعلات، ومالهاش علاقة بالحكم الأخلاقي (ص93).",
+      "صح: ص93: الاستدلال الأخلاقي = تطبيق مبادئ أخلاقية ethical principles على القرار، زي الموازنة بين استقلالية المريض وأفضل ممارسة (ص93).",
+      "غلط: المبادئ الرياضية قواعد حساب وبرهان، ومش أساس للحكم الأخلاقي (ص93)."
     ]
   },
   {
@@ -263,14 +263,14 @@ window.QBANK["cog-reasoning"] = [
       "ignore"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص96 بيقول: \"Scientific Method Approach: Hypothesize → Test → Evaluate → Revise conclusions\" — فالخطوة الأخيرة تعديل الاستنتاجات.",
-    "why_en": "The scientific method approach revises conclusions.",
+    "why_ar": "ص96: الأسلوب العلمي في الاستدلال: فرض ← اختبار ← تقييم ← تعديل النتائج.",
+    "why_en": "The scientific method approach is hypothesize, test, evaluate and revise conclusions.",
     "page": 96,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: Revise conclusions (ص96).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الحفظ مش خطوة في الأسلوب العلمي؛ الخطوات بتنتهي بتعديل النتائج (ص96).",
+      "غلط: النسخ نقل، والأسلوب العلمي بيعيد النظر في النتيجة على ضوء الدليل (ص96).",
+      "صح: ص96: الأسلوب العلمي = Hypothesize ← Test ← Evaluate ← Revise conclusions (ص96).",
+      "غلط: التجاهل بيسيب النتيجة غلط، والأسلوب العلمي بيعدلها (ص96)."
     ]
   },
   {
@@ -284,14 +284,14 @@ window.QBANK["cog-reasoning"] = [
       "written"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص97 بيقول: \"Overgeneralization: Drawing broad conclusions from limited evidence\" — فالتعميم بيحصل من دليل محدود.",
+    "why_ar": "ص97: التعميم المفرط استنتاج واسع من دليل محدود.",
     "why_en": "Overgeneralization draws broad conclusions from limited evidence.",
     "page": 97,
     "x_ar": [
-      "صح: limited evidence (ص97).",
-      "غلط: العكس هو المشكلة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص97: التعميم المفرط = استنتاجات واسعة من دليل محدود limited evidence (ص97).",
+      "غلط: الدليل الوفير بيقلل الخطأ، والمشكلة بالعكس: تعميم على دليل قليل (ص97).",
+      "غلط: كون الدليل بصري أو مكتوب مش سبب الخطأ؛ السبب قلة الدليل (ص97).",
+      "غلط: الشكل المكتوب للدليل مش المشكلة، والمشكلة في كمه (ص97)."
     ]
   },
   {
@@ -305,14 +305,14 @@ window.QBANK["cog-reasoning"] = [
       "measure"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص97 بيقول: \"Emotional Interference: Strong emotions may override logical analysis\" — فالعاطفة القوية بتغلب التحليل المنطقي.",
+    "why_ar": "ص97: الانفعال القوي ممكن يطغى على التحليل المنطقي.",
     "why_en": "Strong emotions can override logical analysis.",
     "page": 97,
     "x_ar": [
-      "صح: override (ص97).",
-      "غلط: العكس هو المشكلة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص97: التداخل الانفعالي = الانفعالات القوية ممكن override التحليل المنطقي (ص97).",
+      "غلط: الدعم عكس اللي بيحصل؛ الكتاب بيقول الانفعال القوي بيطغى على المنطق (ص97).",
+      "غلط: التكرار مش تأثير انفعالي، والمقصود إن العاطفة تغلب التحليل (ص97).",
+      "غلط: القياس إجراء على بيانات، ومش أثر للانفعال على التفكير (ص97)."
     ]
   },
   {
@@ -326,14 +326,14 @@ window.QBANK["cog-reasoning"] = [
       "assumptions"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص98 بيقول: \"Intellectual integrity: Seeking the truth through sincere, honest processes, even if the results are contrary to ones assumptions or beliefs\" — فحتى لو النتايج خالفت افتراضاتك.",
-    "why_en": "Intellectual integrity seeks truth even against your own assumptions.",
+    "why_ar": "ص98: النزاهة الفكرية بتطلب الحقيقة حتى لو خالفت افتراضاتك.",
+    "why_en": "Intellectual integrity seeks truth even when results contradict your own assumptions.",
     "page": 98,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: assumptions (ص98)."
+      "غلط: الزملاء مش مصدر الافتراض اللي بيتعارض مع النتيجة، والكتاب بيقول assumptions (ص98).",
+      "غلط: المريض طرف في الرعاية، ومش الاعتقاد الشخصي اللي بيتعارض مع الحقيقة (ص98).",
+      "غلط: الكتب مرجع، واللي بيتعارض مع النتيجة عادةً افتراضاتك انت (ص98).",
+      "صح: ص98: النزاهة الفكرية = طلب الحقيقة بطرق صادقة حتى لو النتائج contrary to one's assumptions (ص98)."
     ]
   },
   {
@@ -767,14 +767,14 @@ window.QBANK["cog-reasoning"] = [
       "documented"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص99 بيقول: \"What started as a possibility gathers increasing momentum until it become definite and other possibilities are excluded\" — فباقي الاحتمالات بتتشال.",
-    "why_en": "Diagnostic momentum ends with other possibilities excluded.",
+    "why_ar": "ص99: في الزخم التشخيصي الاحتمالات الأخرى بتنتهي مستبعدة.",
+    "why_en": "In diagnostic momentum other possibilities end up excluded.",
     "page": 99,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: excluded (ص99).",
-      "غلط: العكس هو اللي بيحصل.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: المشاركة معناها إن الاحتمالات التانية تتناقش مع الفريق، والزخم بيعمل العكس: بيستبعدها (ص99).",
+      "صح: ص99: الزخم التشخيصي: اللي بدأ كاحتمال بياخد زخم لحد ما يبقى مؤكد، والاحتمالات التانية بتستبعد excluded (ص99).",
+      "غلط: الاختبار بيحصل قبل القفل؛ الزخم معناه إن التشخيص ثبت من غير فحص كافي (ص99).",
+      "غلط: التوثيق إجراء إداري، ومش اللي بيحصل للاحتمالات التانية (ص99)."
     ]
   },
   {
@@ -788,14 +788,14 @@ window.QBANK["cog-reasoning"] = [
       "financial"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص99 بيقول: \"The tendency to be judgmental and blame patients for their illnesses (dispositional causes) rather than examine the circumstances (situational factors) that may have been responsible\" — فالعوامل الموقفية هي اللي بتتجاهل.",
-    "why_en": "The fundamental attribution error ignores situational factors.",
+    "why_ar": "ص99: خطأ الإسناد الأساسي بيتجاهل العوامل الظرفية.",
+    "why_en": "The fundamental attribution error ignores situational factors behind illness.",
     "page": 99,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: situational factors (ص99).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الانفعال عامل شخصي، والخطأ هنا في إغفال ظروف المريض (ص99).",
+      "صح: ص99: خطأ الإسناد الأساسي = لوم المريض على مرضه (dispositional) بدل فحص الظروف situational factors اللي ممكن تكون السبب (ص99).",
+      "غلط: العوامل الوراثية سبب بيولوجي، ومش اللي بيتجاهله الخطأ الموصوف (ص99).",
+      "غلط: العوامل المالية جزء من الظروف، والخطأ أوسع من كده: إغفال كل الظروف (ص99)."
     ]
   },
   {
@@ -809,14 +809,14 @@ window.QBANK["cog-reasoning"] = [
       "logical proof"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص98 بيقول: \"Intuition: Insightful patterns of knowing brought about by previous experience and pattern recognition\" — فالتعرف على الأنماط جزء من التعريف.",
-    "why_en": "Intuition comes from experience and pattern recognition.",
+    "why_ar": "ص98: الحدس أنماط معرفة ناتجة عن الخبرة السابقة والتعرف على الأنماط.",
+    "why_en": "Intuition comes from previous experience and pattern recognition.",
     "page": 98,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: pattern recognition (ص98).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: السجلات المكتوبة مصدر خارجي، والحدس جوه الشخص من خبرته (ص98).",
+      "غلط: الاختبار الرسمي أداة قياس، والحدس معرفة ضمنية بتيجي من الخبرة مش من اختبار (ص98).",
+      "صح: ص98: الحدس = أنماط معرفة insightful patterns of knowing ناتجة عن الخبرة السابقة و pattern recognition (ص98).",
+      "غلط: البرهان المنطقي استدلال صريح، والحدس معرفة ضمنية من الخبرة (ص98)."
     ]
   },
   {
@@ -830,14 +830,14 @@ window.QBANK["cog-reasoning"] = [
       "shared"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص99 بيقول: \"This error accounts for a high proportion of missed diagnosis\" — فبيسبب نسبة كبيرة من التشخيصات المفقودة.",
-    "why_en": "Premature closure accounts for many missed diagnoses.",
+    "why_ar": "ص99: الإغلاق المبكر مسؤول عن نسبة كبيرة من التشخيصات الفائتة.",
+    "why_en": "Premature closure accounts for a high proportion of missed diagnoses.",
     "page": 99,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: missed diagnosis (ص99).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: التشخيص المكتوب إجراء توثيق، والمشكلة هنا تشخيص فات (ص99).",
+      "صح: ص99: الإغلاق المبكر (قبول تشخيص قبل التحقق الكامل) مسؤول عن نسبة كبيرة من missed diagnosis (ص99).",
+      "غلط: التأخير مش نتيجة القبول المبكر؛ النتيجة إن التشخيص يطلع غلط أو يتفوت (ص99).",
+      "غلط: التشخيص المشترك مش نتيجة الإغلاق المبكر، اللي بيقفل القرار على احتمال واحد (ص99)."
     ]
   },
   {

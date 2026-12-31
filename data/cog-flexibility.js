@@ -116,14 +116,14 @@ window.QBANK["cog-flexibility"] = [
       "abstract"
     ],
     "answer": 2,
-    "why_ar": "الكتاب ص85 بيقول: \"This cognitive skill allows you to move away from rigid thinking and find new solutions to problems\" — فالاتجاه من الجمود للاكتشاف.",
-    "why_en": "Flexibility moves you away from rigid thinking.",
+    "why_ar": "ص85: المرونة بتخليك تبعد عن التفكير الجامد وتلاقي حلولًا جديدة.",
+    "why_en": "Flexibility moves you away from rigid thinking and lets you find new solutions.",
     "page": 85,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: rigid thinking (ص85).",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الانتباه المنقسم توزيع تركيز على أكتر من مهمة، ومش نوع تفكير بتخرج منه المرونة (ص85).",
+      "غلط: الإبداع نتيجة للمرونة، مش الحاجة اللي بتتحرك بعيد عنها (ص85).",
+      "صح: ص85: المرونة بتخليك تبعد عن rigid thinking وتلاقي حلول جديدة لما الموقف يتغير (ص85).",
+      "غلط: التفكير المجرد أداة مساعدة، واللي بتخرج منه المرونة هو الجمود مش التجريد (ص85)."
     ]
   },
   {
@@ -137,14 +137,14 @@ window.QBANK["cog-flexibility"] = [
       "strength"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص85 بيقول: \"In physical domains, it means the range of motion around joints and muscles\" — فالتعبير هو range of motion.",
-    "why_en": "In physical domains flexibility means range of motion.",
+    "why_ar": "ص85: في المجال البدني المرونة = مدى الحركة.",
+    "why_en": "In physical domains, flexibility means the range of motion around joints and muscles.",
     "page": 85,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: range of motion (ص85).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: الطول مش وصف للحركة؛ الكتاب بيقول range of motion (ص85).",
+      "صح: ص85: في المجال البدني المرونة = مدى الحركة range of motion حول المفاصل والعضلات (ص85).",
+      "غلط: السرعة مقياس أداء حركي، ومش سعة الحركة اللي بتقيسها المرونة (ص85).",
+      "غلط: القوة قوة العضلة، والمرونة عن المدى اللي المفصل بيمشيه (ص85)."
     ]
   },
   {
@@ -158,14 +158,14 @@ window.QBANK["cog-flexibility"] = [
       "physical"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص86 بيقول: \"Behavioral flexibility – adapting actions or responses to environmental demands\" — فالمطالب بيئية.",
-    "why_en": "Behavioral flexibility adapts actions to environmental demands.",
+    "why_ar": "ص86: المرونة السلوكية تكييف الأفعال مع متطلبات البيئة.",
+    "why_en": "Behavioral flexibility adapts actions and responses to environmental demands.",
     "page": 86,
     "x_ar": [
-      "صح: environmental demands (ص86).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص86: المرونة السلوكية تكييف الأفعال والاستجابات مع environmental demands، زي تغيير طريقك بسبب زحمة مفاجئة (ص86).",
+      "غلط: المطالب المالية نوع واحد، والكتاب بيتكلم عن مطالب الموقف عمومًا (ص86).",
+      "غلط: الكلامي شكل تعبير، ومش وصف للمتطلبات اللي بتتكيف معاها (ص86).",
+      "غلط: البدني نوع منفصل من المرونة (مدى الحركة)، والسلوكية عن الأفعال (ص86)."
     ]
   },
   {
@@ -179,14 +179,14 @@ window.QBANK["cog-flexibility"] = [
       "numbers"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص86 بيقول: \"Emotional Flexibility: This involves the ability to recognize, understand, and adapt to your own emotions and the emotions of others\" — فبتشمل مشاعر الآخرين كذلك.",
-    "why_en": "Emotional flexibility covers your emotions and other people's.",
+    "why_ar": "ص86: المرونة الانفعالية بتشمل انفعالاتك وانفعالات الآخرين.",
+    "why_en": "Emotional flexibility covers your own emotions and other people's.",
     "page": 86,
     "x_ar": [
-      "صح: emotions of others (ص86).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص86: المرونة الانفعالية = تفهم وتتكيف مع انفعالاتك وانفعالات الآخرين، فتسيب رد فعلك هادي وقت الخلاف (ص86).",
+      "غلط: الأجهزة مالهاش انفعالات، والكتاب بيتكلم عن مشاعر الناس (ص86).",
+      "غلط: النصوص مش كائنات انفعالية؛ المقصود مشاعر الآخرين (ص86).",
+      "غلط: الأرقام كميات ورموز، ومالهاش انفعالات تتعرف وتتكيف معاها (ص86)."
     ]
   },
   {
@@ -200,14 +200,14 @@ window.QBANK["cog-flexibility"] = [
       "strategies"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص86 بيقول: \"Shifting → abandoning old strategies or positions\" — فالشيفت تخلي عن الاستراتيجيات القديمة.",
-    "why_en": "Shifting is abandoning old strategies or positions.",
+    "why_ar": "ص86: الشيفتينگ = التخلي عن استراتيجيات أو مواقف قديمة.",
+    "why_en": "Shifting means abandoning old strategies or positions.",
     "page": 86,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: old strategies (ص86)."
+      "غلط: العادة سلوك متكرر، والكتاب بيسمي اللي بتسيبه في الشيفتينگ old strategies (ص86).",
+      "غلط: المكان مش استراتيجية تفكير؛ الشيفتينگ بيغيّر طريقة الشغل (ص86).",
+      "غلط: الشيفتينگ مش بيتخلى عن ناس، ده بيغيّر الاستراتيجية أو الموقف الفكري (ص86).",
+      "صح: ص86: خطوة الشيفتينگ = التخلي عن استراتيجيات أو مواقف قديمة old strategies or positions عشان تبدأ طريقة جديدة (ص86)."
     ]
   },
   {
@@ -221,14 +221,14 @@ window.QBANK["cog-flexibility"] = [
       "new"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص86 بيقول: \"Implementation → applying the new approach\" — فالتنفيذ تطبيق الأسلوب الجديد.",
-    "why_en": "Implementation applies the new approach.",
+    "why_ar": "ص86: التنفيذ = تطبيق النهج الجديد.",
+    "why_en": "Implementation means applying the new approach.",
     "page": 86,
     "x_ar": [
-      "غلط: العكس هو المطلوب.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: the new approach (ص86)."
+      "غلط: القديم هو اللي بتسيبه في الشيفتينگ، والتنفيذ بيطبق الجديد (ص86).",
+      "غلط: تكرار نفس الأسلوب مش تنفيذ لتغيير، والمرونة بتبدأ من حاجة مختلفة (ص86).",
+      "غلط: «مخفي» مش وصف لنهج شغل؛ الخطوة بتقول applying the new approach (ص86).",
+      "صح: ص86: بعد الشيفتينگ بييجي الـ Implementation = تطبيق النهج الجديد، وبعده تغذية راجعة وتعديل (ص86)."
     ]
   },
   {
@@ -263,14 +263,14 @@ window.QBANK["cog-flexibility"] = [
       "copy"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص89 بيقول: \"Feedback-based learning: using errors and feedback to refine responses\" — فالهدف تحسين الاستجابات.",
+    "why_ar": "ص89: التعلم بالتغذية الراجعة بيحسّن الاستجابات اعتمادًا على الأخطاء.",
     "why_en": "Feedback-based learning refines responses using errors and feedback.",
     "page": 89,
     "x_ar": [
-      "صح: refine responses (ص89).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص89: التعلم بالتغذية الراجعة بيستخدم الأخطاء والملاحظات عشان refine responses وتحسّنها (ص89).",
+      "غلط: التكرار من غير تعديل مش تعلم؛ الشرط إنك تعدل الاستجابة (ص89).",
+      "غلط: إخفاء الخطأ بيمنع التحسن، والمرونة بتعتمد على استخدامه (ص89).",
+      "غلط: النسخ نقل استجابة حد تاني، واللي بيتعدل استجابتك انت (ص89)."
     ]
   },
   {
@@ -284,14 +284,14 @@ window.QBANK["cog-flexibility"] = [
       "lectures"
     ],
     "answer": 1,
-    "why_ar": "الكتاب ص89 بيقول: \"Physical flexibility: regular stretching, yoga, and dynamic warm-ups\" — فالتعبير هو dynamic warm-ups.",
-    "why_en": "Physical flexibility includes stretching, yoga and dynamic warm-ups.",
+    "why_ar": "ص89: تنمية المرونة الجسدية بتشمل التمدد واليوجا والإحماء الديناميكي.",
+    "why_en": "Physical flexibility work includes stretching, yoga and dynamic warm-ups.",
     "page": 89,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: dynamic warm-ups (ص89).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "غلط: القراءة نشاط معرفي بيدرب الذاكرة واللغة، ومش تمرين بدني لمرونة العضلات (ص89).",
+      "صح: ص89: ضمن تنمية المرونة الجسدية: تمدد منتظم ويوجا و dynamic warm-ups (ص89).",
+      "غلط: التهدئة جزء من التمرين، لكن اللي الكتاب ذكره بالاسم هو الـ dynamic warm-ups (ص89).",
+      "غلط: المحاضرات معرفية مش حركية، ومالهاش علاقة بمرونة العضلات (ص89)."
     ]
   },
   {
@@ -620,35 +620,35 @@ window.QBANK["cog-flexibility"] = [
       "numbers"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص85 بيقول: \"Flexibility refers to the ability of an individual, system, or organization to adapt effectively to changing circumstances, challenges, or demands\" — فالتكيّف مع الظروف المتغيرة.",
-    "why_en": "Flexibility is adapting effectively to changing circumstances.",
+    "why_ar": "ص85: المرونة = التكيف الفعّال مع الظروف المتغيرة.",
+    "why_en": "Flexibility is the ability to adapt effectively to changing circumstances.",
     "page": 85,
     "x_ar": [
-      "صح: changing circumstances (ص85).",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص85: المرونة = قدرة الفرد أو النظام أو المؤسسة على التكيف بفاعلية مع الظروف المتغيرة changing circumstances (ص85).",
+      "غلط: اللون خاصية حسية بتتوصف بالحواس، والمرونة بتتكلم عن ظروف ومطالب بتتغير، فمفيش تكيف مع لون (ص85).",
+      "غلط: الحروف رموز لغوية بيتبني منها كلام، والمرونة عن ظروف بيئية أو تنظيمية بتتغير (ص85).",
+      "غلط: الأرقام كميات بتتقاس، والمرونة عن ظروف بتتغير والناس بتتكيف معاها، مش عن كمية (ص85)."
     ]
   },
   {
     "id": "cog-flexibility-new-37",
     "difficulty": "hard",
-    "q": "Shifting your mindset is like pressing a mental ... button.",
+    "q": "Which of the following is the first step in the process of flexibility?",
     "options": [
-      "record",
-      "pause",
-      "delete",
-      "reset"
+      "implementation of the new approach",
+      "shifting old strategies",
+      "feedback and adjustment",
+      "recognition of change"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص86 بيقول: \"It's like pressing a mental 'reset' button\" — فالتشبيه بزر إعادة الضبط.",
-    "why_en": "Shifting your mindset is like pressing a mental reset button.",
+    "why_ar": "ص86: العملية بتبدأ بـ Recognition of change، وبعدها التقييم والشيفتينگ والتنفيذ والتغذية الراجعة.",
+    "why_en": "The flexibility process starts with recognition of change, then assessment, shifting, implementation and feedback.",
     "page": 86,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: reset button (ص86)."
+      "غلط: التنفيذ بيجي بعد الشيفتينگ، فهو الخطوة الرابعة مش الأولى (ص86).",
+      "غلط: الشيفتينگ بيجي بعد التقييم، فمش بداية العملية (ص86).",
+      "غلط: التغذية الراجعة والتعديل آخر خطوة، وبتيجي بعد التنفيذ (ص86).",
+      "صح: ص86: العملية بتبدأ بـ Recognition of change، أي ملاحظة المطالب الجديدة، وبعدها Assessment وShifting وImplementation وFeedback (ص86)."
     ]
   },
   {
@@ -662,14 +662,14 @@ window.QBANK["cog-flexibility"] = [
       "number"
     ],
     "answer": 0,
-    "why_ar": "الكتاب ص90 بيقول: \"a person is asked to list as many words as they can that fit a specific category (e.g., 'animals') or start with a specific letter\" — فالفئة أو الحرف هما المدخل.",
-    "why_en": "Verbal fluency asks for words in a category or starting with a letter.",
+    "why_ar": "ص90: اختبار الطلاقة اللفظية بيطلب كلمات ضمن فئة أو بادئة بحرف.",
+    "why_en": "Verbal fluency asks for words that fit a category or start with a letter.",
     "page": 90,
     "x_ar": [
-      "صح: specific category (ص90).",
-      "غلط: الحرف بديل مش الوحيد.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة."
+      "صح: ص90: اختبار الطلاقة اللفظية بيطلب كلمات ضمن فئة معينة زي الحيوانات أو بادئة بحرف زي F، وفي وقت محدد (ص90).",
+      "غلط: الحرف بديل تاني للمهمة مش الشرط الوحيد، فالاختبار بيمشي بفئة أو بحرف (ص90).",
+      "غلط: تكوين جملة اختبار لغة، مش طلاقة لفظية؛ المطلوب قائمة كلمات (ص90).",
+      "غلط: الأرقام بتدخل في Trail Making، ومش في اختبار الطلاقة اللفظية (ص90)."
     ]
   },
   {
@@ -683,14 +683,14 @@ window.QBANK["cog-flexibility"] = [
       "sets"
     ],
     "answer": 3,
-    "why_ar": "الكتاب ص90 بيقول: \"The time taken to complete Part B relative to Part A is a key measure of a person's ability to switch between mental sets\" — فالمصطلح هو mental sets.",
+    "why_ar": "ص90: زمن الجزء B مقابل A مقياس للتحول بين المجموعات الذهنية.",
     "why_en": "Part B relative to Part A measures switching between mental sets.",
     "page": 90,
     "x_ar": [
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "غلط: مش الكلمة المستخدمة.",
-      "صح: mental sets (ص90)."
+      "غلط: الصور مش وحدات المهمة؛ Trail Making بيمشي على أرقام وحروف (ص90).",
+      "غلط: الكلمات لوحدها مش المهمة، والجزء B بيبدّل بين أرقام وحروف (ص90).",
+      "غلط: الأرقام جزء واحد من المهمة، والتبديل بيحصل بين نوعين (ص90).",
+      "صح: ص90: زمن الجزء B مقابل الجزء A مقياس أساسي لقدرة الشخص على التبديل بين mental sets (ص90)."
     ]
   },
   {
