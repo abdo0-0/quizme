@@ -169,27 +169,6 @@ window.QBANK["cog-harder"] = [
     ]
   },
   {
-    "id": "cog-harder-09",
-    "difficulty": "hard",
-    "q": "Which type of divided attention is described as the most common type?",
-    "options": [
-      "Visual–auditory divided attention",
-      "Visual–visual divided attention",
-      "Auditory–auditory divided attention",
-      "Motor–cognitive divided attention"
-    ],
-    "answer": 0,
-    "why_ar": "النوع الأكثر شيوعًا في الانتباه المقسم هو البصري–سمعي، تقسيم الانتباه بين اللي بتشوفه واللي بتسمعه.",
-    "why_en": "Page 47: \"Visual–Auditory Divided Attention o Most common type: splitting attention between what is seen and heard.\"",
-    "page": 47,
-    "x_ar": [
-      "صح: البصري–سمعي هو النوع الأكثر شيوعًا لتقسيم الانتباه بين المرئي والمسموع.",
-      "غلط: البصري–بصري إدارة مهمتين بصريتين، مش هو النوع الأكثر شيوعًا.",
-      "غلط: السمعي–سمعي التعامل مع مسارين سمعيين، ومش هو الأكثر شيوعًا.",
-      "غلط: الحركي–معرفي مهمة بدنية ومهمة ذهنية مع بعض، ومش هو الأكثر شيوعًا."
-    ]
-  },
-  {
     "id": "cog-harder-10",
     "difficulty": "hard",
     "q": "In the process of divided attention, the idea that attention is a pool of limited mental energy is based on the capacity theory of which author?",
@@ -376,27 +355,6 @@ window.QBANK["cog-harder"] = [
       "غلط: 5±1 برضه مش الرقم المذكور لسعة الذاكرة قصيرة المدى.",
       "غلط: 9±3 مش الرقم اللي في الكتاب، والكتاب بيقول 7±2.",
       "صح: السعة حوالي 7±2 عنصر، والمدة من 15 لـ 30 ثانية."
-    ]
-  },
-  {
-    "id": "cog-harder-19",
-    "difficulty": "medium",
-    "q": "Which type of encoding is described as generally the most effective way to transfer information to long-term memory?",
-    "options": [
-      "Visual encoding",
-      "Acoustic encoding",
-      "Semantic encoding",
-      "Procedural encoding"
-    ],
-    "answer": 2,
-    "why_ar": "الترميز الدلالي، أي معالجة المعنى، هو الأنفع لنقل المعلومة للذاكرة طويلة المدى لأنه بيعمل ارتباطات أكتر.",
-    "why_en": "Page 21: \"Semantic encoding is generally the most effective way to transfer information to long-term memory because it creates more connections and associations.\"",
-    "page": 21,
-    "x_ar": [
-      "غلط: الترميز البصري بيعالج الصور والإشارات، ومش هو الأنفع للنقل لطويلة المدى.",
-      "غلط: الترميز السمعي بيعالج الأصوات، ومش هو الأكثر فاعلية في الجملة.",
-      "صح: الترميز الدلالي هو الأنفع لأنه بيخلق ارتباطات وروابط أكتر.",
-      "غلط: الترميز الإجرائي مش نوع من أنواع الترميز الثلاثة اللي ذكرها الكتاب."
     ]
   },
   {
@@ -733,27 +691,6 @@ window.QBANK["cog-harder"] = [
       "غلط: التصنيف بالنموذج الأولي بيقارن بالعضو الأكثر تمثيلًا، مش بيسأل ليه.",
       "صح: التصنيف النظري هو المهارة المتقدمة اللي بتتطور بالسؤال ليه.",
       "غلط: التصنيف بالأمثلة بيقارن بأمثلة مخزنة، ومش هو الموصوف بأنه متقدم هنا."
-    ]
-  },
-  {
-    "id": "cog-harder-36",
-    "difficulty": "hard",
-    "q": "All of the following is a component of cognition except:",
-    "options": [
-      "Perception",
-      "Language",
-      "Executive functions",
-      "Processing speed"
-    ],
-    "answer": 3,
-    "why_ar": "مكونات المعرفة السبعة هي الإدراك والانتباه والذاكرة واللغة والتعلم والاستدلال وحل المشكلات والوظائف التنفيذية. سرعة المعالجة مهارة معرفية أساسية في صفحة 8، بس مش من المكونات.",
-    "why_en": "Page 6 lists the components of cognition: \"4. Language – understanding and producing communication.\" and \"7. Executive Functions – planning, organizing, decision-making, cognitive flexibility, and self-control.\" Processing speed appears on page 8 only among the key skills of the cognitive core, not among the components of cognition.",
-    "page": 6,
-    "x_ar": [
-      "غلط: الإدراك أول مكون من مكونات المعرفة في القائمة.",
-      "غلط: اللغة المكون الرابع في قائمة مكونات المعرفة.",
-      "غلط: الوظائف التنفيذية المكون السابع والأخير في القائمة.",
-      "صح: سرعة المعالجة مهارة من مهارات النواة المعرفية في صفحة 8، ومش من مكونات المعرفة السبعة."
     ]
   },
   {
@@ -1216,27 +1153,6 @@ window.QBANK["cog-harder"] = [
       "صح: الخطوة الرابعة دمج ومراقبة وتنقيح الاستراتيجيات هي الأعلى تعقيدًا معرفيًا.",
       "غلط: استكشاف التفسيرات والروابط تعقيدها متوسط.",
       "غلط: ترتيب البدائل والتواصل تعقيدها عالي، بس مش الأعلى."
-    ]
-  },
-  {
-    "id": "cog-harder-59",
-    "difficulty": "medium",
-    "q": "According to Jean Piaget, abstract thinking begins to develop around which age?",
-    "options": [
-      "Age 7",
-      "Age 12",
-      "Age 9",
-      "Age 16"
-    ],
-    "answer": 1,
-    "why_ar": "التفكير المجرد بيبدأ يتطور حوالي سن 12 عند بياجيه، أما التفكير الملموس فأول أشكال التفكير في الطفولة المبكرة.",
-    "why_en": "Page 130: \"Development Begins to develop around age 12, according to psychologist Jean Piaget's\"",
-    "page": 130,
-    "x_ar": [
-      "غلط: سن 7 مش السن المذكور لبداية التفكير المجرد.",
-      "صح: حوالي سن 12 حسب بياجيه.",
-      "غلط: سن 9 مش السن اللي ذكره الكتاب.",
-      "غلط: سن 16 متأخر عن السن المذكور في الكتاب."
     ]
   },
   {

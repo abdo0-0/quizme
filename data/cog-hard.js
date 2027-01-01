@@ -1,48 +1,6 @@
 window.QBANK = window.QBANK || {};
 window.QBANK["cog-hard"] = [
   {
-    "id": "cog-hard-01",
-    "difficulty": "medium",
-    "q": "Which of the following means the mental processes involved in acquiring knowledge and understanding through thought, experience, and the senses?",
-    "options": [
-      "Critical thinking",
-      "Problem-solving",
-      "Abstract thinking",
-      "Cognition"
-    ],
-    "answer": 3,
-    "why_ar": "كلمة Cognition بالظبط معناها العمليات الذهنية اللي بنكتسب بيها المعرفة والفهم عن طريق التفكير والخبرة والحواس، مش أي مهارة لوحدها.",
-    "why_en": "Cognition is the term for the mental processes of acquiring knowledge and understanding. Book, p. 6: «Cognition refers to the mental processes involved in acquiring knowledge and understanding through thought, experience, and the senses.»",
-    "page": 6,
-    "x_ar": [
-      "غلط — ده تعريف Critical thinking: تفكير عاقل وتأملي بيحدد إيه اللي نصدقه أو نعمله (ص 110)، مش تعريف المعرفة نفسها.",
-      "غلط — ده Problem-solving: العمليات المعرفية والسلوكية اللي بنحدد ونحلل ونحل بيها التحديات (ص 102).",
-      "غلط — ده Abstract thinking: القدرة على فهم واستخدام مفاهيم مش مادية (ص 122).",
-      "صح — ده تعريف Cognition بالحرف زي ما الكتاب كتبه في ص 6."
-    ]
-  },
-  {
-    "id": "cog-hard-02",
-    "difficulty": "hard",
-    "q": "What is the correct configuration of the cognitive process?",
-    "options": [
-      "Input → Attention → Storage → Encoding → Retrieval → Application",
-      "Input → Attention → Encoding → Retrieval → Storage → Application",
-      "Input → Attention → Encoding → Storage → Retrieval → Application",
-      "Input → Encoding → Attention → Storage → Retrieval → Application"
-    ],
-    "answer": 2,
-    "why_ar": "الترتيب في الكتاب: Input → بعده Attention (اختيار المعلومة) → بعده Encoding → بعده Storage → Retrieval → Application. يعني الانتباه قبل الترميز، والتخزين قبل الاسترجاع.",
-    "why_en": "The book numbers the stages in this order: input, then attention (selection), then encoding, then storage, then retrieval, then application. Book, p. 6: «1. Input – sensory information enters through vision, hearing, etc. 2. Attention – selection of relevant information. 3. Encoding – transforming information into mental representations. 4. Storage – keeping information in short-term or long-term memory.»",
-    "page": 6,
-    "x_ar": [
-      "غلط — ده بيحط Storage قبل Encoding، وطبعًا مينفعش تخزن حاجة قبل ما تترمز.",
-      "غلط — ده بيحط Retrieval قبل Storage، والاسترجاع لازم يكون بعد التخزين.",
-      "صح — ده نفس ترتيب الكتاب: Input ثم Attention ثم Encoding ثم Storage ثم Retrieval ثم Application.",
-      "غلط — ده بيحط Encoding قبل Attention، والكتاب بيقول الانتباه هو اللي بيختار المعلومة الأول وبعدين تترمز."
-    ]
-  },
-  {
     "id": "cog-hard-03",
     "difficulty": "medium",
     "q": "Which component of cognition is described as interpreting sensory information?",
@@ -61,27 +19,6 @@ window.QBANK["cog-hard"] = [
       "صح — Perception = تفسير المعلومات الحسية، وده نص الكتاب.",
       "غلط — Attention = توجيه الموارد الذهنية لمعلومة معينة، مش تفسير الحس.",
       "غلط — Learning = اكتساب معرفة أو مهارة جديدة."
-    ]
-  },
-  {
-    "id": "cog-hard-04",
-    "difficulty": "medium",
-    "q": "All of the following is a component of cognition except",
-    "options": [
-      "Perception",
-      "Language",
-      "Executive functions",
-      "Social interaction"
-    ],
-    "answer": 3,
-    "why_ar": "مكونات المعرفة سبعة: الإدراك، الانتباه، الذاكرة، اللغة، التعلم، الاستدلال وحل المشكلات، الوظائف التنفيذية. التفاعل الاجتماعي مش مكوّن، هو وسيلة لتحسين المعرفة.",
-    "why_en": "The components of cognition are perception, attention, memory, language, learning, reasoning and problem-solving, and executive functions. Book, p. 6: «4. Language – understanding and producing communication.» Social interaction appears only under How to Improve Cognition, p. 7: «Social interaction (stimulates multiple cognitive domains).»",
-    "page": 6,
-    "x_ar": [
-      "غلط — Perception مكوّن أساسي من مكونات Cognition (رقم 1 في القائمة).",
-      "غلط — Language مكوّن (رقم 4): فهم وإنتاج التواصل.",
-      "غلط — Executive functions مكوّن (رقم 7): تخطيط وتنظيم وقرارات ومرونة وتحكم ذاتي.",
-      "صح — Social interaction مش من المكونات؛ الكتاب ذكره تحت How to Improve Cognition كوسيلة لتحسين المعرفة."
     ]
   },
   {
@@ -211,27 +148,6 @@ window.QBANK["cog-hard"] = [
     ]
   },
   {
-    "id": "cog-hard-11",
-    "difficulty": "medium",
-    "q": "According to the book, short-term memory holds a small amount of information (about ...) for a brief period, typically ...",
-    "options": [
-      "an unlimited number of items; days to a lifetime",
-      "7 items; 15-30 seconds",
-      "4 items; less than a second",
-      "7 items; 2-3 minutes"
-    ],
-    "answer": 1,
-    "why_ar": "الذاكرة قصيرة المدى: حوالي 7 عناصر لمدة 15-30 ثانية. الأرقام دي بتتخلط مع الذاكرة الحسية (أقل من ثانية) والطويلة (غير محدودة).",
-    "why_en": "Short-term memory holds about seven items for 15-30 seconds. Book, p. 12: «This type of memory holds a small amount of information (about 7 items) for a brief period, typically 15-30 seconds.»",
-    "page": 12,
-    "x_ar": [
-      "غلط — السعة غير المحدودة والمدة الطويلة دي صفات Long-Term Memory.",
-      "صح — العدد والمدة زي ما الكتاب كتبهم بالحرف.",
-      "غلط — 'less than a second' دي مدة Sensory memory، و4 عناصر مش رقم الكتاب.",
-      "غلط — 7 عناصر صح لكن 2-3 دقايق مدة غلط؛ الكتاب بيقول 15-30 ثانية."
-    ]
-  },
-  {
     "id": "cog-hard-12",
     "difficulty": "hard",
     "q": "All of the following brain areas are correctly paired with their memory function except",
@@ -250,27 +166,6 @@ window.QBANK["cog-hard"] = [
       "غلط — الربط صح: اللوزة (Amygdala) مسؤولة عن الذاكرة العاطفية.",
       "غلط — الربط صح: المخيخ والعقد القاعدية للذاكرة الإجرائية.",
       "صح — Prefrontal cortex = working memory والتنظيم، وتكوين الذكريات التصريحية الجديدة وظيفة الحُصين."
-    ]
-  },
-  {
-    "id": "cog-hard-13",
-    "difficulty": "medium",
-    "q": "Which type of encoding is generally the most effective way to transfer information to long-term memory?",
-    "options": [
-      "Visual encoding",
-      "Acoustic encoding",
-      "Chunking",
-      "Semantic encoding"
-    ],
-    "answer": 3,
-    "why_ar": "الترميز الدلالي (بالمعنى) هو الأقوى لنقل المعلومة للذاكرة طويلة المدى لأنه بيعمل روابط وترابطات أكتر.",
-    "why_en": "Semantic encoding is the most effective route into long-term memory. Book, p. 21: «Semantic encoding is generally the most effective way to transfer information to long-term memory because it creates more connections and associations.»",
-    "page": 21,
-    "x_ar": [
-      "غلط — Visual encoding بيعالج الصور والرموز البصرية، ومش الأشهر في الفاعلية.",
-      "غلط — Acoustic encoding بيعالج الأصوات واللغة، ومش الأشهر في الفاعلية.",
-      "غلط — Chunking استراتيجية لتجميع المعلومات في مجموعات، مش نوع ترميز.",
-      "صح — الكتاب بيقول إنه الأكثر فاعلية لأنه بيخلق ترابطات أكتر."
     ]
   },
   {
@@ -610,27 +505,6 @@ window.QBANK["cog-hard"] = [
     ]
   },
   {
-    "id": "cog-hard-30",
-    "difficulty": "medium",
-    "q": "Which type of divided attention is described as the most common?",
-    "options": [
-      "Auditory–auditory",
-      "Motor–cognitive",
-      "Visual–auditory",
-      "Visual–visual"
-    ],
-    "answer": 2,
-    "why_ar": "أشهر نوع انتباه مقسّم هو بين اللي بتشوفه واللي بتسمعه (زي السواقة مع تعليمات الـ GPS).",
-    "why_en": "The book calls the visual-auditory split the most common type. Book, p. 47: «Most common type: splitting attention between what is seen and heard.»",
-    "page": 47,
-    "x_ar": [
-      "غلط — Auditory–auditory = مسارين سمعيين مع بعض، زي محاضرة ونقاش في نفس الوقت.",
-      "غلط — Motor–cognitive = مهمة حركية ومهمة ذهنية مع بعض، زي المشي على التردميل وحل مسائل.",
-      "صح — رؤية + سمع هو النوع الأكثر شيوعًا.",
-      "غلط — Visual–visual = مهمتين بصريتين مع بعض، زي مراقبة المونيتور وكتابة الملاحظات."
-    ]
-  },
-  {
     "id": "cog-hard-31",
     "difficulty": "medium",
     "q": "Kahneman's capacity theory describes attention as",
@@ -715,27 +589,6 @@ window.QBANK["cog-hard"] = [
     ]
   },
   {
-    "id": "cog-hard-35",
-    "difficulty": "hard",
-    "q": "All of the following is a function of executive attention except",
-    "options": [
-      "detecting infrequent critical signals over time",
-      "monitoring performance",
-      "detecting errors",
-      "resolving conflicts between competing responses"
-    ],
-    "answer": 0,
-    "why_ar": "الانتباه التنفيذي بيراقب الأداء ويكتشف الأخطاء ويحل التعارض وينظّم الانتباه. أما التقاط إشارات نادرة مع الوقت فهو Vigilance من الانتباه المستمر.",
-    "why_en": "Executive attention covers monitoring performance, detecting errors, resolving conflicts and regulating attention; catching rare signals over time is vigilance, a form of sustained attention. Book, p. 58: «It includes the ability to: • Monitor performance. • Detect errors. • Resolve conflicts between competing responses. • Regulate attention in line with task demands.»",
-    "page": 58,
-    "x_ar": [
-      "صح — التقاط إشارات نادرة ومهمة مع الوقت ده Vigilance في الانتباه المستمر، مش وظيفة تنفيذية.",
-      "غلط — مراقبة الأداء من وظائف الانتباه التنفيذي.",
-      "غلط — اكتشاف الأخطاء من وظائفه كمان.",
-      "غلط — حل التعارض بين الاستجابات المتنافسة من وظائفه."
-    ]
-  },
-  {
     "id": "cog-hard-36",
     "difficulty": "medium",
     "q": "Walking on a treadmill while solving math problems is an example of which type of divided attention?",
@@ -775,27 +628,6 @@ window.QBANK["cog-hard"] = [
       "غلط — Parietal lobes بتوجّه التحولات المكانية والمهمّية للانتباه.",
       "غلط — PFC مسؤول عن التحكم التنفيذي في التنقل نفسه، مش تخزين محتوى المهمة.",
       "صح — الذاكرة العاملة هي المخزن المؤقت للمهمة الموقوفة."
-    ]
-  },
-  {
-    "id": "cog-hard-38",
-    "difficulty": "medium",
-    "q": "Executive attention is best described as",
-    "options": [
-      "the capacity to maintain concentration on a task or stimulus over a long period",
-      "the ability to concentrate on one stimulus while ignoring other irrelevant ones",
-      "the highest level of attentional control, managing thoughts, emotions and actions to achieve goals",
-      "the ability to attend to and process multiple tasks or stimuli at the same time"
-    ],
-    "answer": 2,
-    "why_ar": "الانتباه التنفيذي أعلى مستوى تحكم في الانتباه: بيدير الأفكار والمشاعر والأفعال لتحقيق الهدف.",
-    "why_en": "Executive attention is the top level of attentional control. Book, p. 58: «Executive attention is the highest level of attentional control that involves managing thoughts, emotions, and actions in order to achieve goals.»",
-    "page": 58,
-    "x_ar": [
-      "غلط — ده تعريف Sustained attention.",
-      "غلط — ده تعريف Selective attention.",
-      "صح — أعلى مستوى تحكم في الانتباه، بيدير الأفكار والمشاعر والأفعال لتحقيق هدف.",
-      "غلط — ده تعريف Divided attention."
     ]
   },
   {
@@ -901,27 +733,6 @@ window.QBANK["cog-hard"] = [
       "صح — ده تعريف Prototype Theory بالحرف.",
       "غلط — التصنيف الكلاسيكي بيعتمد على شروط ضرورية وكافية، مش على عضو أنموذجي.",
       "غلط — نظرية الأمثلة (Exemplar) بتقارن بالحالات المخزنة، مش بنموذج واحد."
-    ]
-  },
-  {
-    "id": "cog-hard-44",
-    "difficulty": "medium",
-    "q": "For something to be categorized as a triangle, it must have three straight sides and three angles that add up to 180 degrees. This illustrates",
-    "options": [
-      "Classical categorization",
-      "Prototype-based categorization",
-      "Exemplar-based categorization",
-      "Theory-based categorization"
-    ],
-    "answer": 0,
-    "why_ar": "المثلث مثال الكتاب على التصنيف الكلاسيكي: لازم تتوفر كل الخصائص المحددة، ولو واحدة ناقصة يبقى مش مثلث.",
-    "why_en": "The triangle is the book's example of definition by necessary and sufficient features, which is the classical view. Book, p. 75: «For something to be categorized as a triangle, it must have three straight sides and three angles that add up to 180 degrees.»",
-    "page": 75,
-    "x_ar": [
-      "صح — شروط ضرورية وكافية = التصنيف الكلاسيكي (الأرسطي).",
-      "غلط — البروتوتايب بيفاضل بين العنصر والنموذج الأنموذجي، مش بيشترط شروط جامدة.",
-      "غلط — الإكسيمبلار بيقارن بأمثلة مخزنة من خبرتك، مش بقاعدة.",
-      "غلط — التصنيف النظري بيرجع لسبب ارتباط الخصائص، ومش ده اللي في المثال."
     ]
   },
   {
@@ -1114,27 +925,6 @@ window.QBANK["cog-hard"] = [
     ]
   },
   {
-    "id": "cog-hard-54",
-    "difficulty": "medium",
-    "q": "Trail Making Test Part B requires the person to",
-    "options": [
-      "sort cards by a rule that changes without warning",
-      "list as many words as possible starting with a letter",
-      "alternate between numbers and letters in a sequence (1-A-2-B-3-C)",
-      "connect numbers in sequence (1-2-3-4)"
-    ],
-    "answer": 2,
-    "why_ar": "الجزء A أرقام بالترتيب، والجزء B تبديل بين أرقام وحروف؛ والفرق في الزمن بينهم هو مقياس القدرة على التنقل.",
-    "why_en": "Part A is numbers in order; Part B alternates numbers and letters. Book, p. 90: «Part A requires connecting numbers in a sequence (1-2-3-4...), while Part B requires alternating between numbers and letters in a sequence (1-A-2-B-3-C...).»",
-    "page": 90,
-    "x_ar": [
-      "غلط — فرز الكروت بقاعدة متغيرة ده WCST.",
-      "غلط — تعداد كلمات بحرف معين ده Verbal Fluency Test.",
-      "صح — الجزء B بيبدّل بين أرقام وحروف.",
-      "غلط — توصيل الأرقام بالترتيب ده الجزء A."
-    ]
-  },
-  {
     "id": "cog-hard-55",
     "difficulty": "medium",
     "q": "Changing your route to work when you meet an unexpected traffic jam is given as an example of",
@@ -1153,27 +943,6 @@ window.QBANK["cog-hard"] = [
       "صح — تعديل الفعل حسب الموقف = Behavioral flexibility.",
       "غلط — Cognitive flexibility تبديل بين مفاهيم أو مهام أو استراتيجيات ذهنية.",
       "غلط — Organizational flexibility قدرة المؤسسات على الاستجابة لتغيرات السوق والتقنية."
-    ]
-  },
-  {
-    "id": "cog-hard-56",
-    "difficulty": "hard",
-    "q": "What is the correct configuration of the process of flexibility?",
-    "options": [
-      "Recognition of change → Assessment → Shifting → Implementation → Feedback and adjustment",
-      "Recognition of change → Shifting → Assessment → Implementation → Feedback and adjustment",
-      "Assessment → Recognition of change → Shifting → Implementation → Feedback and adjustment",
-      "Recognition of change → Assessment → Implementation → Shifting → Feedback and adjustment"
-    ],
-    "answer": 0,
-    "why_ar": "الترتيب: تلاحظ التغيير ← تقيّم البدائل ← تتنازل عن الاستراتيجية القديمة ← تنفذ الجديدة ← تتعلم من النتيجة.",
-    "why_en": "The five steps start with noticing the change, then weighing responses, then abandoning the old strategy, then applying the new one, then learning from results. Book, p. 86: «➢ Recognition of change → noticing new demands. ➢ Assessment → evaluating alternative responses ➢ Shifting → abandoning old strategies or positions. ➢ Implementation → applying the new approach. ➢ Feedback and adjustment → learning from results for future flexibility»",
-    "page": 86,
-    "x_ar": [
-      "صح — ده ترتيب الكتاب للخطوات الخمسة.",
-      "غلط — التنازل عن الاستراتيجية (Shifting) لازم يكون بعد التقييم، مش قبله.",
-      "غلط — التقييم بييجي بعد ملاحظة التغيير، مش قبلها.",
-      "غلط — التنفيذ بييجي بعد التنازل عن القديم (Shifting)، مش قبله."
     ]
   },
   {
@@ -1366,27 +1135,6 @@ window.QBANK["cog-hard"] = [
     ]
   },
   {
-    "id": "cog-hard-66",
-    "difficulty": "hard",
-    "q": "What is the correct configuration of the process of reasoning?",
-    "options": [
-      "Problem identification → Information gathering → Inference → Analysis → Evaluation → Decision / conclusion",
-      "Information gathering → Problem identification → Analysis → Inference → Evaluation → Decision / conclusion",
-      "Problem identification → Information gathering → Analysis → Inference → Evaluation → Decision / conclusion",
-      "Problem identification → Analysis → Information gathering → Inference → Evaluation → Decision / conclusion"
-    ],
-    "answer": 2,
-    "why_ar": "الترتيب: تحديد المشكلة ← جمع المعلومات ← التحليل ← الاستنتاج ← التقييم ← القرار. يعني التحليل قبل الاستنتاج، والتقييم بعد الاستنتاج.",
-    "why_en": "The book numbers the six stages in this order, with analysis before inference and evaluation after it. Book, p. 93: «1. Problem Identification → Recognizing the need for reasoning. 2. Information Gathering → Collecting relevant facts, data, or evidence. 3. Analysis → Comparing, contrasting, or evaluating the information. 4. Inference → Drawing logical connections and possible conclusions.»",
-    "page": 93,
-    "x_ar": [
-      "غلط — الاستنتاج بييجي بعد التحليل، مش قبله.",
-      "غلط — تحديد المشكلة أول خطوة، مش جمع المعلومات.",
-      "صح — تحديد المشكلة ثم جمع المعلومات ثم التحليل ثم الاستنتاج ثم التقييم ثم القرار.",
-      "غلط — التحليل لازم بعد جمع المعلومات، مش قبلها."
-    ]
-  },
-  {
     "id": "cog-hard-67",
     "difficulty": "medium",
     "q": "Which type of thinking is described as a logical, step-by-step approach used for closed problems with a single correct answer?",
@@ -1426,27 +1174,6 @@ window.QBANK["cog-hard"] = [
       "غلط — تحديد المشكلة هو صياغتها وملاحظتها، مش الحفر ورا أسبابها.",
       "غلط — توليد الحلول هو العصف الذهني بدون حكم.",
       "غلط — تقييم الحلول بيقارن التكلفة والجدوى والتأثير."
-    ]
-  },
-  {
-    "id": "cog-hard-69",
-    "difficulty": "hard",
-    "q": "What is the correct configuration of the problem-solving process?",
-    "options": [
-      "Identify and define the problem → Generate potential solutions → Analyze the problem → Evaluate and select a solution → Implement the solution → Review and learn",
-      "Analyze the problem → Identify and define the problem → Generate potential solutions → Evaluate and select a solution → Implement the solution → Review and learn",
-      "Identify and define the problem → Analyze the problem → Evaluate and select a solution → Generate potential solutions → Implement the solution → Review and learn",
-      "Identify and define the problem → Analyze the problem → Generate potential solutions → Evaluate and select a solution → Implement the solution → Review and learn"
-    ],
-    "answer": 3,
-    "why_ar": "الترتيب: تحديد المشكلة ← تحليلها ← توليد الحلول ← تقييمها واختيار واحد ← التنفيذ ← المراجعة والتعلم.",
-    "why_en": "The book numbers the process with analysis before generating solutions, and evaluation before implementation. Book, p. 103: «1. Identify and Define the Problem: Clearly state what the problem is. This requires careful observation and asking questions like \"What is happening?\" and \"Who is affected?\" 2. Analyze the Problem: Investigate the root causes. Use techniques like the \"5 Whys\" to dig deeper than the surface symptoms. 3. Generate Potential Solutions: Brainstorm a wide range of solutions without judgment. Encourage creative thinking and a variety of ideas. 4. Evaluate and Select a Solution: Critically assess each option based on criteria like cost, feasibility, and potential impact. Then, choose the best one. 5. Implement the Solution: Put the chosen solution into action with a clear plan and communication.»",
-    "page": 103,
-    "x_ar": [
-      "غلط — توليد الحلول بييجي بعد التحليل، مش قبله.",
-      "غلط — تحديد المشكلة أول خطوة، مش التحليل.",
-      "غلط — تقييم الحلول لازم يكون بعد توليدها، مش قبلها.",
-      "صح — ده ترتيب الكتاب، وفيه خطوة Review and learn في الآخر (ص 104)."
     ]
   },
   {
@@ -1615,27 +1342,6 @@ window.QBANK["cog-hard"] = [
       "غلط — Symbolization هي استخدام رموز أو كلمات أو أرقام لتمثيل الأفكار.",
       "غلط — Hypothesizing and reasoning هي استخدام المفاهيم والرموز لوضع فروض وحل مشكلات.",
       "صح — ده مثال الكتاب نفسه للـ Decontextualization."
-    ]
-  },
-  {
-    "id": "cog-hard-78",
-    "difficulty": "medium",
-    "q": "Using the letter x to represent an unknown value in algebra is an example of",
-    "options": [
-      "Generalization",
-      "Analogical thinking",
-      "Symbolization",
-      "Decontextualization"
-    ],
-    "answer": 2,
-    "why_ar": "استخدام رمز (زي x) لتمثيل فكرة أو قيمة مجهولة هو Symbolization.",
-    "why_en": "Representing an idea with a symbol is symbolization, and the book's example is the algebraic x. Book, p. 122: «Symbolization: Using symbols, words, or numbers to represent complex ideas.»",
-    "page": 122,
-    "x_ar": [
-      "غلط — Generalization هي استخلاص قاعدة عامة من حالات مختلفة.",
-      "غلط — Analogical thinking هي رؤية علاقة بين شيئين يبدو أنهما غير مرتبطين.",
-      "صح — رمز يمثل قيمة مجهولة = Symbolization.",
-      "غلط — Decontextualization هي الخروج من السياق الملموس للمفهوم."
     ]
   },
   {

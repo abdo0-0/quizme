@@ -329,14 +329,14 @@ window.QBANK_INDEX = {
           "name_ar": "أسئلة صعبة · المادة كلها",
           "name_en": "Hard set",
           "pages": "5-130",
-          "count": 80
+          "count": 66
         },
         {
           "id": "cog-harder",
           "name_ar": "أسئلة متقدمة",
           "name_en": "Advanced set",
           "pages": "5-130",
-          "count": 60
+          "count": 56
         }
       ]
     },
