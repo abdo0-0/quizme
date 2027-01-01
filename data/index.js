@@ -337,6 +337,13 @@ window.QBANK_INDEX = {
           "name_en": "Advanced set",
           "pages": "5-130",
           "count": 56
+        },
+        {
+          "id": "cog-scenario",
+          "name_ar": "أسئلة حالات · المادة كلها",
+          "name_en": "Scenario set",
+          "pages": "6-130",
+          "count": 70
         }
       ]
     },
