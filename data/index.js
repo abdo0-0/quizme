@@ -323,6 +323,13 @@ window.QBANK_INDEX = {
           "name_en": "Comprehensive bank · whole book",
           "pages": "1-132",
           "count": 168
+        },
+        {
+          "id": "cog-hard",
+          "name_ar": "أسئلة صعبة · المادة كلها",
+          "name_en": "Hard set",
+          "pages": "5-130",
+          "count": 80
         }
       ]
     },
