@@ -253,6 +253,7 @@ window.QBANK_INDEX = {
       "name_ar": "المهارات المعرفية",
       "name_en": "Cognitive skills",
       "available": true,
+      "done": true,
       "lectures": [
         {
           "id": "cog-introduction",
